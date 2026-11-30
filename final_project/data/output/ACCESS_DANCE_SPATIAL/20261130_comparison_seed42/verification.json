@@ -1,0 +1,38 @@
+{
+  "new_unit_tests_passed": 9,
+  "same_frozen_dataset_for_all_models": true,
+  "same_validation_clip_ids": [
+    "07_Arm_Raise",
+    "08_Arm_Lower",
+    "11_Side_Lean",
+    "13_Side_Reach"
+  ],
+  "training_only_normalization_verified": true,
+  "original_gru_state_reproduced_exactly": true,
+  "repeat_seed42_results_identical": true,
+  "independent_process_predictions_identical_for_all_models": true,
+  "all_seven_hex_offsets_receive_gradients_and_update_in_both_layers": true,
+  "actual_hex_per_offset_weight_changes": {
+    "conv1.weight": [
+      0.059610068798065186,
+      0.059699781239032745,
+      0.05988270789384842,
+      0.05963369458913803,
+      0.05965224653482437,
+      0.05981872230768204,
+      0.05983607843518257
+    ],
+    "conv2.weight": [
+      0.05983651429414749,
+      0.05971729755401611,
+      0.05979347229003906,
+      0.05968344956636429,
+      0.05953802168369293,
+      0.059524014592170715,
+      0.05969822406768799
+    ]
+  },
+  "original_project_files_unchanged": 58,
+  "html_report_rows_and_links_verified": true,
+  "independent_test_set": false
+}

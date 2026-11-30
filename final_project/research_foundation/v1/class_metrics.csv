@@ -1,0 +1,21 @@
+﻿run_id,model,label_name,support,precision,recall,f1,evaluation_protocol
+depth_gru,gru,Arm Lower,1,0,0,0,legacy_v0_development_only
+depth_gru,gru,Arm Raise,1,1,1,1,legacy_v0_development_only
+depth_gru,gru,Side Lean,1,0.5,1,0.6666666666666666,legacy_v0_development_only
+depth_gru,gru,Side Reach,1,0,0,0,legacy_v0_development_only
+depth_square,square_cnn_gru,Arm Lower,1,0,0,0,legacy_v0_development_only
+depth_square,square_cnn_gru,Arm Raise,1,0,0,0,legacy_v0_development_only
+depth_square,square_cnn_gru,Side Lean,1,0.25,1,0.4,legacy_v0_development_only
+depth_square,square_cnn_gru,Side Reach,1,0,0,0,legacy_v0_development_only
+depth_hex7,hex7_gru,Arm Lower,1,0,0,0,legacy_v0_development_only
+depth_hex7,hex7_gru,Arm Raise,1,0.25,1,0.4,legacy_v0_development_only
+depth_hex7,hex7_gru,Side Lean,1,0,0,0,legacy_v0_development_only
+depth_hex7,hex7_gru,Side Reach,1,0,0,0,legacy_v0_development_only
+particle_control,hex_depth_gru,Arm Lower,1,0,0,0,legacy_v0_development_only
+particle_control,hex_depth_gru,Arm Raise,1,0,0,0,legacy_v0_development_only
+particle_control,hex_depth_gru,Side Lean,1,0.3333333333333333,1,0.5,legacy_v0_development_only
+particle_control,hex_depth_gru,Side Reach,1,1,1,1,legacy_v0_development_only
+particle_adaptive,adaptive_particle_gru,Arm Lower,1,0,0,0,legacy_v0_development_only
+particle_adaptive,adaptive_particle_gru,Arm Raise,1,0,0,0,legacy_v0_development_only
+particle_adaptive,adaptive_particle_gru,Side Lean,1,0.3333333333333333,1,0.5,legacy_v0_development_only
+particle_adaptive,adaptive_particle_gru,Side Reach,1,1,1,1,legacy_v0_development_only

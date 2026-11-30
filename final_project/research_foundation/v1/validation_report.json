@@ -1,0 +1,15 @@
+{
+  "record_checks_passed": true,
+  "errors": [],
+  "segment_rows": 13,
+  "pending_v1_segments": 13,
+  "approved_segments": 0,
+  "main_evaluation_segments": 0,
+  "recorded_tracking_issues": 0,
+  "new_evaluation_records": 0,
+  "human_video_review_performed_by_validator": false,
+  "reviewed_main_segments_available": false,
+  "all_active_labels_have_approved_main_data": false,
+  "independent_test_readiness": "not_assessed_requires_new_group_split",
+  "note": "기록의 구조 검사입니다. 사람의 동작·동일 인물 추적·관절 품질을 확인한 결과가 아닙니다."
+}

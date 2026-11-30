@@ -1,0 +1,20 @@
+{
+  "new_tests_passed": 10,
+  "exact_frozen_dataset_and_split": true,
+  "normalization_fitted_on_training_only": true,
+  "original_hex_depth_state_reproduced_exactly": true,
+  "independent_process_predictions_identical": true,
+  "candidate_base_and_conditional_offset_and_weight_parameters_receive_loss_gradients_and_update": true,
+  "candidate_outputs_change_on_fixed_initial_backbone_features": true,
+  "fixed_probe_candidate_offset_maximum_change_cells": 0.1410335898399353,
+  "fixed_probe_weight_maximum_change": 0.03089156746864319,
+  "exported_particle_candidates": 11455,
+  "valid_joint_queries": 2291,
+  "all_query_weights_sum_to_one": true,
+  "omitted_outside_grid": 0,
+  "original_project_files_unchanged": 123,
+  "html_report_links_verified": true,
+  "fixed_comparison_runs": 2,
+  "independent_test_set": false,
+  "recommendation": "Stop architecture search on the current single-video split."
+}

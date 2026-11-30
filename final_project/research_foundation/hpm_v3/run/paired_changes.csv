@@ -1,0 +1,17 @@
+﻿model,segment_id,group,actual,relation_prediction,prediction,changed,correct,outcome
+v3_residual_hard_frozen,V3_13,stop_1,Forward Reach,Neutral,Side Reach,1,0,changed_wrong_label
+v3_residual_hard_frozen,V3_31,chorus_1,Clap,Arm Lower,Clap,1,1,fixed
+v3_residual_continuous_frozen,V3_31,chorus_1,Clap,Arm Lower,Clap,1,1,fixed
+v3_residual_continuous_frozen,V3_42,stop_2,Arm Lower,Arm Lower,Clap,1,0,broken
+v3_residual_continuous_frozen,V3_50,chorus_2,Side Reach,Forward Reach,Arm Raise,1,0,changed_wrong_label
+v3_residual_continuous_frozen,V3_53,chorus_2,Clap,Arm Raise,Clap,1,1,fixed
+v3_integrated_frozen,V3_19,stop_1,Arm Lower,Arm Lower,Side Lean,1,0,broken
+v3_integrated_frozen,V3_31,chorus_1,Clap,Arm Lower,Clap,1,1,fixed
+v3_integrated_frozen,V3_42,stop_2,Arm Lower,Arm Lower,Clap,1,0,broken
+v3_integrated_frozen,V3_50,chorus_2,Side Reach,Forward Reach,Arm Raise,1,0,changed_wrong_label
+v3_integrated_frozen,V3_53,chorus_2,Clap,Arm Raise,Clap,1,1,fixed
+v3_integrated_joint,V3_30,chorus_1,Side Reach,Side Reach,Side Lean,1,0,broken
+v3_integrated_joint,V3_31,chorus_1,Clap,Arm Lower,Clap,1,1,fixed
+v3_integrated_joint,V3_42,stop_2,Arm Lower,Arm Lower,Clap,1,0,broken
+v3_integrated_joint,V3_46,lean_2,Side Lean,Side Lean,Arm Raise,1,0,broken
+v3_integrated_joint,V3_47,lean_2,Side Lean,Clap,Arm Raise,1,0,changed_wrong_label

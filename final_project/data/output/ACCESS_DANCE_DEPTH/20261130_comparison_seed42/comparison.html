@@ -1,0 +1,20 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>ACCESS DANCE 깊이 슬라이싱 비교</title>
+<style>body{font:16px/1.75 system-ui,sans-serif;max-width:1100px;margin:36px auto;padding:0 24px;color:#243b4b}table{border-collapse:collapse;width:100%;margin:20px 0}td,th{border:1px solid #d4dde3;padding:9px;text-align:left}th{background:#edf4f7}strong{color:#9f351b}a{color:#086b90}</style>
+<h1>ACCESS DANCE · Hexagonal Depth Slicing</h1><p>같은 관절 데이터와 분할: 학습 9구간, 내부 검증 4구간. Seed 42.
+네 모델을 같은 학습 설정으로 다시 학습했으며, 검증 손실이 최소인 저장 모델로 평가했습니다.</p>
+<table><tr><th>모델</th><th>파라미터</th><th>선택 epoch</th><th>학습 정답</th><th>내부 검증 정답</th><th>검증 macro-F1</th></tr><tr><td>gru</td><td>10,308</td><td>1</td><td>4/9</td><td>2/4 (50%)</td><td>0.417</td></tr><tr><td>square_cnn_gru</td><td>12,124</td><td>1</td><td>3/9</td><td>1/4 (25%)</td><td>0.100</td></tr><tr><td>hex7_gru</td><td>11,724</td><td>14</td><td>8/9</td><td>1/4 (25%)</td><td>0.100</td></tr><tr><td>hex_depth_gru</td><td>12,124</td><td>12</td><td>6/9</td><td>2/4 (50%)</td><td>0.375</td></tr></table>
+<h2>격자 밖 관절 제외 개선</h2><p>고정 경계 대신 각 관절의 5×5 이웃 격자를 계산합니다. 격자 간격과 원점은 고정하고,
+입력 위치에 해당하는 정수 셀을 그대로 사용합니다. 검증 좌표로 범위를 학습하거나 경계 셀에 몰아넣지 않습니다.
+이전에는 유효 검증 관측값 30개가 격자 밖으로 제외됐습니다. 이번에는 유효 검증 관측값 675개를 모두 유지했습니다.
+낮은 visibility·결측에 대한 기존 mask는 유지됩니다. 공간 모델은 개선된 동일 방식으로 재학습했습니다.</p>
+<h2>실제 깊이 연산</h2><p>원래 어깨 기준 Z를 간격 0.5로 나눈 정수 깊이층에 배치합니다.
+각 관절 주변 5개 깊이층에서 같은 Hex7 가중치를 공유하고, 3개 이웃 깊이층을 섞는 학습 가능한 연산을 두 블록에 적용합니다.
+이후 해당 XYZ 셀의 특징을 모아 GRU에 전달합니다. 전역 Z 범위 제한 없이 각 관절 주변만 계산합니다.
+Z를 2D 특징 채널에 넣기만 한 기존 Hex7과 다릅니다. 깊이 경계 자체는 고정이며, 별도의 3D 정답이나 모션 보정은 없습니다.</p>
+<p><strong>단일 영상 내부 검증이며 독립 테스트가 아닙니다.</strong> 클래스당 검증 한 구간으로 정답 하나가 정확도 25%p를 바꾸며,
+같은 검증 자료로 모델을 선택하고 구조도 비교했습니다. 파라미터·연산량·표현 차이와 단일 seed의 영향이 섞여 있습니다.
+새 사람·영상에 대한 일반화나 깊이 슬라이싱의 우월성을 주장할 수 없습니다.</p>
+<h2>이전 고정 격자 결과</h2><p>참고 기록입니다. 이전 공간 모델에는 관절 제외가 있었으므로 새 결과와 조건이 완전히 같지 않습니다.</p>
+<table><tr><th>모델</th><th>이전 검증 정확도</th><th>이전 macro-F1</th></tr><tr><td>gru</td><td>50%</td><td>0.417</td></tr><tr><td>square_cnn_gru</td><td>25%</td><td>0.100</td></tr><tr><td>hex7_gru</td><td>50%</td><td>0.375</td></tr></table>
+<h2>이번 검증 구간 예측</h2><table><tr><th>모델</th><th>구간</th><th>수동 라벨</th><th>예측</th></tr><tr><td>gru</td><td>07_Arm_Raise</td><td>Arm Raise</td><td>Arm Raise</td></tr><tr><td>gru</td><td>08_Arm_Lower</td><td>Arm Lower</td><td>Side Reach</td></tr><tr><td>gru</td><td>11_Side_Lean</td><td>Side Lean</td><td>Side Lean</td></tr><tr><td>gru</td><td>13_Side_Reach</td><td>Side Reach</td><td>Side Lean</td></tr><tr><td>square_cnn_gru</td><td>07_Arm_Raise</td><td>Arm Raise</td><td>Side Lean</td></tr><tr><td>square_cnn_gru</td><td>08_Arm_Lower</td><td>Arm Lower</td><td>Side Lean</td></tr><tr><td>square_cnn_gru</td><td>11_Side_Lean</td><td>Side Lean</td><td>Side Lean</td></tr><tr><td>square_cnn_gru</td><td>13_Side_Reach</td><td>Side Reach</td><td>Side Lean</td></tr><tr><td>hex7_gru</td><td>07_Arm_Raise</td><td>Arm Raise</td><td>Arm Raise</td></tr><tr><td>hex7_gru</td><td>08_Arm_Lower</td><td>Arm Lower</td><td>Arm Raise</td></tr><tr><td>hex7_gru</td><td>11_Side_Lean</td><td>Side Lean</td><td>Arm Raise</td></tr><tr><td>hex7_gru</td><td>13_Side_Reach</td><td>Side Reach</td><td>Arm Raise</td></tr><tr><td>hex_depth_gru</td><td>07_Arm_Raise</td><td>Arm Raise</td><td>Side Lean</td></tr><tr><td>hex_depth_gru</td><td>08_Arm_Lower</td><td>Arm Lower</td><td>Side Lean</td></tr><tr><td>hex_depth_gru</td><td>11_Side_Lean</td><td>Side Lean</td><td>Side Lean</td></tr><tr><td>hex_depth_gru</td><td>13_Side_Reach</td><td>Side Reach</td><td>Side Reach</td></tr></table>
+<p><a href="comparison.csv">비교 CSV</a> · <a href="predictions_all_models.csv">전체 예측</a> · <a href="comparison.json">설정·분할·한계</a> · <a href="coverage.json">관절 보존 확인</a></p></html>

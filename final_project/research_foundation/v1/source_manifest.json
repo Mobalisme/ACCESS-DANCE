@@ -1,0 +1,77 @@
+{
+  "project_root": "C:/Users/smsmv/AI_ML_UnityProject/AI_ML_Python_Final/final_project",
+  "created_date": "2026-11-30",
+  "legacy_annotations": "reviewed_segments.csv",
+  "legacy_annotations_sha256": "b36b2684bef0b7760a665cd7f25ec94ef1b3dac19662cf34db5e5ac86a75b5aa",
+  "legacy_frozen_dataset": "data/output/ACCESS_DANCE_GRU/20261130_baseline_seed42/dataset.json",
+  "legacy_dataset_sha256": "ae98a4ffa4e380bccdaf0a60b7f482bb1fa6f587842f39feaa1a05993395788f",
+  "run_sources": [
+    {
+      "run_id": "depth_gru",
+      "model": "gru",
+      "training_report": "data/output/ACCESS_DANCE_DEPTH/20261130_comparison_seed42/gru/training_report.json",
+      "predictions": "data/output/ACCESS_DANCE_DEPTH/20261130_comparison_seed42/gru/predictions.csv",
+      "checkpoint": "data/output/ACCESS_DANCE_DEPTH/20261130_comparison_seed42/gru/checkpoint.pt"
+    },
+    {
+      "run_id": "depth_square",
+      "model": "square_cnn_gru",
+      "training_report": "data/output/ACCESS_DANCE_DEPTH/20261130_comparison_seed42/square_cnn_gru/training_report.json",
+      "predictions": "data/output/ACCESS_DANCE_DEPTH/20261130_comparison_seed42/square_cnn_gru/predictions.csv",
+      "checkpoint": "data/output/ACCESS_DANCE_DEPTH/20261130_comparison_seed42/square_cnn_gru/checkpoint.pt"
+    },
+    {
+      "run_id": "depth_hex7",
+      "model": "hex7_gru",
+      "training_report": "data/output/ACCESS_DANCE_DEPTH/20261130_comparison_seed42/hex7_gru/training_report.json",
+      "predictions": "data/output/ACCESS_DANCE_DEPTH/20261130_comparison_seed42/hex7_gru/predictions.csv",
+      "checkpoint": "data/output/ACCESS_DANCE_DEPTH/20261130_comparison_seed42/hex7_gru/checkpoint.pt"
+    },
+    {
+      "run_id": "particle_control",
+      "model": "hex_depth_gru",
+      "training_report": "data/output/ACCESS_DANCE_PARTICLES/20261130_comparison_seed42/hex_depth_gru/training_report.json",
+      "predictions": "data/output/ACCESS_DANCE_PARTICLES/20261130_comparison_seed42/hex_depth_gru/predictions.csv",
+      "checkpoint": "data/output/ACCESS_DANCE_PARTICLES/20261130_comparison_seed42/hex_depth_gru/checkpoint.pt"
+    },
+    {
+      "run_id": "particle_adaptive",
+      "model": "adaptive_particle_gru",
+      "training_report": "data/output/ACCESS_DANCE_PARTICLES/20261130_comparison_seed42/adaptive_particle_gru/training_report.json",
+      "predictions": "data/output/ACCESS_DANCE_PARTICLES/20261130_comparison_seed42/adaptive_particle_gru/predictions.csv",
+      "checkpoint": "data/output/ACCESS_DANCE_PARTICLES/20261130_comparison_seed42/adaptive_particle_gru/checkpoint.pt"
+    }
+  ],
+  "video_sources": [
+    {
+      "video_id": "recording_001_full",
+      "recording_group_id": "recording_001",
+      "source_id": "4zww0h9cHu0",
+      "path": "data/raw_videos/Can't Stop The Feeling - Wheelchair Dance Fitness - SUBSCRIBE to my new on demand wheelchair channel - YouTube - Chrome 2026-11-30 08-02-00.mp4",
+      "derived_from_video_id": "",
+      "person_id": "",
+      "frame_count": 5722,
+      "fps": 29.69246350063524,
+      "frame_space": "full_recording",
+      "frame_map": "",
+      "identity_review_status": "not_reviewed",
+      "sha256": "60f0df36c0b54f307abd9374de8cab455af0e1529870f6cf3abf74ff178b5bb2"
+    },
+    {
+      "video_id": "clip_001",
+      "recording_group_id": "recording_001",
+      "source_id": "4zww0h9cHu0",
+      "path": "data/raw_videos/seated_choreo.mp4",
+      "derived_from_video_id": "recording_001_full",
+      "person_id": "",
+      "frame_count": 5048,
+      "fps": 29.692,
+      "frame_space": "analysis_clip",
+      "frame_map": "source_frame_map.csv",
+      "identity_review_status": "not_reviewed",
+      "sha256": "6363ecfce3e78369c6e0edcfe2f4fd42587734589a35782e3b85fba342f4c348"
+    }
+  ],
+  "model_training_performed_in_this_task": false,
+  "human_video_review_performed_in_this_task": false
+}

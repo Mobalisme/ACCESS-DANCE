@@ -1,0 +1,8 @@
+{
+  "valid_joint_queries": 2291,
+  "candidates_per_query": 5,
+  "exported_rows": 11455,
+  "maximum_weight_sum_error": 1.7881393432617188e-07,
+  "omitted_outside_grid": 0,
+  "candidate_coordinates": "shoulder-relative lattice sampling positions; not predicted anatomical ground truth"
+}

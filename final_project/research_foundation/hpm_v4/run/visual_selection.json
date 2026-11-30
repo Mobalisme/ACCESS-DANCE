@@ -1,0 +1,56 @@
+[
+  {
+    "segment_id": "V3_44",
+    "group": "stop_2",
+    "actual": "Forward Reach",
+    "predicted": "Side Reach",
+    "trace": "trace_V3_44.npz",
+    "frame_ids": [
+      3536,
+      3538,
+      3540,
+      3543,
+      3545,
+      3547
+    ],
+    "frame": 3543,
+    "time_index": 3,
+    "overlay_joint_count": 8
+  },
+  {
+    "segment_id": "V3_43",
+    "group": "stop_2",
+    "actual": "Arm Cross",
+    "predicted": "Clap",
+    "trace": "trace_V3_43.npz",
+    "frame_ids": [
+      3527,
+      3528,
+      3530,
+      3531,
+      3533,
+      3534
+    ],
+    "frame": 3531,
+    "time_index": 3,
+    "overlay_joint_count": 8
+  },
+  {
+    "segment_id": "V3_46",
+    "group": "lean_2",
+    "actual": "Side Lean",
+    "predicted": "Side Reach",
+    "trace": "trace_V3_46.npz",
+    "frame_ids": [
+      3879,
+      3881,
+      3883,
+      3886,
+      3888,
+      3890
+    ],
+    "frame": 3888,
+    "time_index": 4,
+    "overlay_joint_count": 8
+  }
+]

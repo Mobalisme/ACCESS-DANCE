@@ -1,0 +1,150 @@
+{
+  "grid_config": {
+    "pitch": 0.5,
+    "depth_pitch": 0.5,
+    "theoretical_cell_area": 0.25,
+    "origin_xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "xy_radius": 2,
+    "depth_radius": 2,
+    "tile_side": 5,
+    "xy_extent": "unbounded integer lattice; local receptive fields only",
+    "depth_extent": "unbounded integer Z slices; five local slices per joint query",
+    "coordinate_fit": "no data-dependent extent fitting or clamping",
+    "hex_offset_order": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "depth_offsets": [
+      -1,
+      0,
+      1
+    ],
+    "depth_rule": "floor(Z / depth_pitch + 0.5)",
+    "feature_units": "shoulder widths; Z is shoulder-relative before feature standardization"
+  },
+  "coverage": {
+    "train": {
+      "valid_joint_observations": 1616,
+      "annotated_joint_observations": 1800,
+      "excluded_by_existing_visibility_or_missing_mask": 184,
+      "spatial_models": {
+        "square_cnn_gru": {
+          "retained_valid_observations": 1616,
+          "omitted_outside_domain": 0,
+          "tile_shape": [
+            17,
+            5,
+            5
+          ],
+          "local_cells_per_query": 25
+        },
+        "hex7_gru": {
+          "retained_valid_observations": 1616,
+          "omitted_outside_domain": 0,
+          "tile_shape": [
+            17,
+            5,
+            5
+          ],
+          "local_cells_per_query": 25
+        },
+        "hex_depth_gru": {
+          "retained_valid_observations": 1616,
+          "omitted_outside_domain": 0,
+          "tile_shape": [
+            17,
+            5,
+            5,
+            5
+          ],
+          "local_cells_per_query": 125,
+          "occupied_global_depth_indices": [
+            -3,
+            -2,
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "validation": {
+      "valid_joint_observations": 675,
+      "annotated_joint_observations": 693,
+      "excluded_by_existing_visibility_or_missing_mask": 18,
+      "spatial_models": {
+        "square_cnn_gru": {
+          "retained_valid_observations": 675,
+          "omitted_outside_domain": 0,
+          "tile_shape": [
+            17,
+            5,
+            5
+          ],
+          "local_cells_per_query": 25
+        },
+        "hex7_gru": {
+          "retained_valid_observations": 675,
+          "omitted_outside_domain": 0,
+          "tile_shape": [
+            17,
+            5,
+            5
+          ],
+          "local_cells_per_query": 25
+        },
+        "hex_depth_gru": {
+          "retained_valid_observations": 675,
+          "omitted_outside_domain": 0,
+          "tile_shape": [
+            17,
+            5,
+            5,
+            5
+          ],
+          "local_cells_per_query": 125,
+          "occupied_global_depth_indices": [
+            -3,
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    }
+  },
+  "grid_extent_fit_clip_ids": []
+}

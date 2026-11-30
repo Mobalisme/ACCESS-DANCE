@@ -1,0 +1,184 @@
+{
+  "source": "C:\\Users\\smsmv\\OneDrive\\文档\\ChatGPT\\인머러 2\\ACCESS_DANCE\\results\\sit_down_aj\\seated_choreo.mp4",
+  "video": "C:\\Users\\smsmv\\OneDrive\\文档\\ChatGPT\\인머러 2\\ACCESS_DANCE\\results\\sit_down_aj\\seated_choreo.mp4",
+  "fps": 29.692,
+  "container_frames": 5048,
+  "detected_frames": 5048,
+  "landmarks": 33,
+  "course": "C:\\Users\\smsmv\\AI_ML_UnityProject\\AI_ML_Python_Final\\final_project",
+  "methods": {
+    "A": "Raw",
+    "B": "Foot height correction",
+    "C": "B + smoothing",
+    "D": "Shoulder-centered and scaled",
+    "E": "D + smoothing"
+  },
+  "comparison_frame": 2524,
+  "shoulder_scale_m": 0.31120270572557995,
+  "visibility_threshold": 0.5,
+  "smoothing_window": 5,
+  "smoothing_method": "centered moving average, original span edges",
+  "frames_with_low_toe_visibility": 15,
+  "measurements": {
+    "A": {
+      "left_upper_arm": {
+        "frames": 4794,
+        "length_cv_pct": 14.312762831599656
+      },
+      "left_forearm": {
+        "frames": 4251,
+        "length_cv_pct": 20.585741610758348
+      },
+      "right_upper_arm": {
+        "frames": 4492,
+        "length_cv_pct": 16.45394450730733
+      },
+      "right_forearm": {
+        "frames": 3846,
+        "length_cv_pct": 15.419047877103923
+      },
+      "left_wrist": {
+        "valid_frames": 4252,
+        "consecutive_pairs": 4218,
+        "consecutive_triples": 4187,
+        "path_cm": 24166.889835888047,
+        "step_change_p95_cm": 27.095560480735305
+      },
+      "right_wrist": {
+        "valid_frames": 3858,
+        "consecutive_pairs": 3814,
+        "consecutive_triples": 3773,
+        "path_cm": 23815.845662320542,
+        "step_change_p95_cm": 30.493041975941697
+      }
+    },
+    "B": {
+      "left_upper_arm": {
+        "frames": 4794,
+        "length_cv_pct": 14.312762831599656
+      },
+      "left_forearm": {
+        "frames": 4251,
+        "length_cv_pct": 20.585741610758348
+      },
+      "right_upper_arm": {
+        "frames": 4492,
+        "length_cv_pct": 16.45394450730733
+      },
+      "right_forearm": {
+        "frames": 3846,
+        "length_cv_pct": 15.419047877103923
+      },
+      "left_wrist": {
+        "valid_frames": 4252,
+        "consecutive_pairs": 4218,
+        "consecutive_triples": 4187,
+        "path_cm": 24166.889835888047,
+        "step_change_p95_cm": 27.095560480735305
+      },
+      "right_wrist": {
+        "valid_frames": 3858,
+        "consecutive_pairs": 3814,
+        "consecutive_triples": 3773,
+        "path_cm": 23815.845662320542,
+        "step_change_p95_cm": 30.493041975941697
+      }
+    },
+    "C": {
+      "left_upper_arm": {
+        "frames": 4794,
+        "length_cv_pct": 14.342766892677684
+      },
+      "left_forearm": {
+        "frames": 4251,
+        "length_cv_pct": 22.206421485029903
+      },
+      "right_upper_arm": {
+        "frames": 4492,
+        "length_cv_pct": 16.451700831754493
+      },
+      "right_forearm": {
+        "frames": 3846,
+        "length_cv_pct": 17.007243506244833
+      },
+      "left_wrist": {
+        "valid_frames": 4252,
+        "consecutive_pairs": 4218,
+        "consecutive_triples": 4187,
+        "path_cm": 13686.375302197635,
+        "step_change_p95_cm": 5.939084983280753
+      },
+      "right_wrist": {
+        "valid_frames": 3858,
+        "consecutive_pairs": 3814,
+        "consecutive_triples": 3773,
+        "path_cm": 13667.249374275809,
+        "step_change_p95_cm": 6.860849799098408
+      }
+    },
+    "D": {
+      "left_upper_arm": {
+        "frames": 4794,
+        "length_cv_pct": 14.312762831599658
+      },
+      "left_forearm": {
+        "frames": 4251,
+        "length_cv_pct": 20.585741610758355
+      },
+      "right_upper_arm": {
+        "frames": 4492,
+        "length_cv_pct": 16.45394450730733
+      },
+      "right_forearm": {
+        "frames": 3846,
+        "length_cv_pct": 15.419047877103921
+      },
+      "left_wrist": {
+        "valid_frames": 4252,
+        "consecutive_pairs": 4218,
+        "consecutive_triples": 4187,
+        "path_cm": 24166.889835888047,
+        "step_change_p95_cm": 27.095560480735305
+      },
+      "right_wrist": {
+        "valid_frames": 3858,
+        "consecutive_pairs": 3814,
+        "consecutive_triples": 3773,
+        "path_cm": 23815.845662320542,
+        "step_change_p95_cm": 30.493041975941697
+      }
+    },
+    "E": {
+      "left_upper_arm": {
+        "frames": 4794,
+        "length_cv_pct": 14.307211661148223
+      },
+      "left_forearm": {
+        "frames": 4251,
+        "length_cv_pct": 22.167658991194685
+      },
+      "right_upper_arm": {
+        "frames": 4492,
+        "length_cv_pct": 16.426367375302974
+      },
+      "right_forearm": {
+        "frames": 3846,
+        "length_cv_pct": 16.900338598087597
+      },
+      "left_wrist": {
+        "valid_frames": 4252,
+        "consecutive_pairs": 4218,
+        "consecutive_triples": 4187,
+        "path_cm": 13654.267472188258,
+        "step_change_p95_cm": 5.851580129945139
+      },
+      "right_wrist": {
+        "valid_frames": 3858,
+        "consecutive_pairs": 3814,
+        "consecutive_triples": 3773,
+        "path_cm": 13620.9007701915,
+        "step_change_p95_cm": 6.779735870163334
+      }
+    }
+  }
+}

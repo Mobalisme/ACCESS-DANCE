@@ -1,0 +1,324 @@
+{
+  "schema": "access_dance_adaptive_particles_v1",
+  "kind": "adaptive_particle_gru",
+  "seed": 42,
+  "device": "cpu",
+  "model_config": {
+    "input_size": 72,
+    "hidden_size": 32,
+    "num_classes": 4
+  },
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.2.6",
+  "python_version": "3.10.22",
+  "parameter_count": 12799,
+  "particle_parameter_count": 675,
+  "requested_epochs": 200,
+  "completed_epochs": 54,
+  "best_epoch": 14,
+  "patience": 40,
+  "learning_rate": 0.003,
+  "weight_decay": 0.001,
+  "initial_training_loss": 1.3941473960876465,
+  "selected_training_loss": 1.11259126663208,
+  "last_epoch_training_loss": 0.011161609552800655,
+  "train": {
+    "samples": 9,
+    "correct": 6,
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.7083333333333333,
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "class_order": [
+      "Arm Lower",
+      "Arm Raise",
+      "Side Lean",
+      "Side Reach"
+    ],
+    "per_class": {
+      "Arm Lower": {
+        "support": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666
+      },
+      "Arm Raise": {
+        "support": 3,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5
+      },
+      "Side Lean": {
+        "support": 2,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666
+      },
+      "Side Reach": {
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "validation": {
+    "samples": 4,
+    "correct": 2,
+    "accuracy": 0.5,
+    "macro_f1": 0.375,
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "class_order": [
+      "Arm Lower",
+      "Arm Raise",
+      "Side Lean",
+      "Side Reach"
+    ],
+    "per_class": {
+      "Arm Lower": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "Arm Raise": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "Side Lean": {
+        "support": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5
+      },
+      "Side Reach": {
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "last_epoch_train": {
+    "samples": 9,
+    "correct": 9,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "class_order": [
+      "Arm Lower",
+      "Arm Raise",
+      "Side Lean",
+      "Side Reach"
+    ],
+    "per_class": {
+      "Arm Lower": {
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "Arm Raise": {
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "Side Lean": {
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "Side Reach": {
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "last_epoch_validation": {
+    "samples": 4,
+    "correct": 2,
+    "accuracy": 0.5,
+    "macro_f1": 0.375,
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "class_order": [
+      "Arm Lower",
+      "Arm Raise",
+      "Side Lean",
+      "Side Reach"
+    ],
+    "per_class": {
+      "Arm Lower": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "Arm Raise": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "Side Lean": {
+        "support": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5
+      },
+      "Side Reach": {
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "checkpoint_reload_maximum_logit_error": 0.0,
+  "normalization_fit_clip_ids": [
+    "01_Arm_Raise",
+    "02_Arm_Lower",
+    "03_Arm_Raise",
+    "04_Arm_Lower",
+    "05_Arm_Raise",
+    "06_Arm_Lower",
+    "09_Side_Lean",
+    "10_Side_Lean",
+    "12_Side_Reach"
+  ],
+  "grid_extent_fit_clip_ids": [],
+  "candidate_probe_fit_clip_ids": [
+    "01_Arm_Raise",
+    "02_Arm_Lower",
+    "03_Arm_Raise",
+    "04_Arm_Lower",
+    "05_Arm_Raise",
+    "06_Arm_Lower",
+    "09_Side_Lean",
+    "10_Side_Lean",
+    "12_Side_Reach"
+  ],
+  "candidate_and_weight_learning_confirmed": true,
+  "dataset_sha256": "ae98a4ffa4e380bccdaf0a60b7f482bb1fa6f587842f39feaa1a05993395788f",
+  "checkpoint_selection": "lowest unweighted validation cross entropy",
+  "independent_test_set": false,
+  "limitations": [
+    "Only manually annotated intervals are classified; unlabelled frames are not background labels.",
+    "Latest segment of each class is held out; frames do not overlap, but nearby gestures from the same video are correlated.",
+    "Validation is used for early stopping/checkpoint selection and is not an independent test set.",
+    "One source video cannot measure generalization to new people, cameras, recordings or disability groups.",
+    "MediaPipe coordinates and visibility are estimates; no measured 3D ground truth is provided.",
+    "Segment shoulder-width normalization uses the whole interval; this implementation is offline.",
+    "Softmax scores are not calibrated probabilities of correctness.",
+    "One video and one fixed seed; validation is reused for checkpoint and architecture selection.",
+    "Classification-trained particles are feature sampling hypotheses, not calibrated pose probabilities or verified 3D corrections.",
+    "Nearest raw pose rasterization is fixed; candidate sampling coordinates and their weights are differentiable and learned.",
+    "The particle model adds parameters and a one-cell receptive-field halo; this is not a parameter/compute-matched ablation.",
+    "No particle filtering/resampling, molecular relationship model or motion refinement is implemented.",
+    "Stop adding architectures on this single-video split after this mechanism check; move to source-separated data evaluation."
+  ]
+}

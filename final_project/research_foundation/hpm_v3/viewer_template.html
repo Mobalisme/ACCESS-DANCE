@@ -1,0 +1,71 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCESS DANCE V3 좌표 탐색</title>
+<style>
+body{max-width:1060px;margin:28px auto;padding:0 16px;font:15px/1.6 "Malgun Gothic",sans-serif;color:#16364a}
+section{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}img,canvas{width:100%;border-radius:8px;border:1px solid #b9c9d6}
+canvas{touch-action:none;background:#f2f6fa}table{width:100%;border-collapse:collapse}td,th{padding:7px;border-bottom:1px solid #ccd8e0;text-align:right}
+label{display:inline-block;margin:6px 12px 10px 0}a{color:#1e649b}@media(max-width:670px){section{display:block}}
+</style>
+<h1>같은 프레임에서 V1·V2·V3 보기</h1>
+<p>캔버스를 드래그하거나 방향키를 눌러 회전합니다. 위치와 깊이 값은 학습에서 제외된 영상 구간의 실제 계산값입니다.</p>
+<label>동작 <select id="case"></select></label>
+<label><input type="checkbox" id="particles" checked> V3 입자 표시</label>
+<label>관절 <select id="joint"></select></label>
+<a href="START_HERE.html">비교 결과</a>
+<section>
+ <div><img id="photo" alt="선택 프레임의 MediaPipe 2D 관절"><p id="actual"></p><p id="pred"></p></div>
+ <canvas id="scene" width="590" height="460" tabindex="0" aria-label="V1 V2 V3 스켈레톤을 비교하는 3D 그림"></canvas>
+</section>
+<h2>선택 관절의 후보 깊이와 가중치</h2>
+<p id="depth"></p>
+<table><thead><tr><th>점수 순위</th><th>깊이 / 어깨너비</th><th>기존 후보 가중치</th><th>V3에서 선택된 가중치</th></tr></thead><tbody id="ranks"></tbody></table>
+<p id="xy"></p>
+<script>
+const study=__RESULT_DATA__;
+const edges=[[0,1],[0,2],[1,3],[2,4],[3,5],[0,6],[1,7],[6,7]];
+const joints=['왼쪽 어깨','오른쪽 어깨','왼쪽 팔꿈치','오른쪽 팔꿈치','왼쪽 손목','오른쪽 손목','왼쪽 골반','오른쪽 골반'];
+const labels=['MediaPipe','V1','V2','V3'];
+const colors=['#263d50','#b76730','#8357a4','#218066'];
+const E=id=>document.getElementById(id), scene=E('scene'), ctx=scene.getContext('2d');
+let yaw=.36,pitch=.06,last=null;
+study.forEach((row,i)=>E('case').appendChild(new Option(row.actual+' · '+row.frame,i)));
+joints.forEach((row,i)=>E('joint').appendChild(new Option(row,i)));
+E('joint').value='4';
+function project([x,y,z]){
+ const u=x*Math.cos(yaw)+z*Math.sin(yaw), v=z*Math.cos(yaw)-x*Math.sin(yaw);
+ return [scene.width/2+u*114,scene.height*.45-(y*Math.cos(pitch)-v*Math.sin(pitch))*114];
+}
+function draw(){
+ const row=study[+E('case').value], j=+E('joint').value;
+ ctx.clearRect(0,0,scene.width,scene.height);
+ ctx.fillStyle='#f2f6fa';ctx.fillRect(0,0,scene.width,scene.height);
+ ctx.font='15px sans-serif';
+ row.skeletons.forEach((data,k)=>{
+  ctx.fillStyle=ctx.strokeStyle=colors[k];ctx.fillText(labels[k],20+135*k,27);
+  ctx.lineWidth=1.8;const pts=data.map(project);
+  for(const [a,b] of edges){if(!row.valid[a]||!row.valid[b])continue;ctx.beginPath();ctx.moveTo(...pts[a]);ctx.lineTo(...pts[b]);ctx.stroke();}
+  pts.forEach((p,i)=>{if(row.valid[i]){ctx.beginPath();ctx.arc(...p,i===j?5:2.8,0,Math.PI*2);ctx.fill();}});
+ });
+ if(E('particles').checked&&row.valid[j]){
+  row.candidates[j].forEach((p,k)=>{const w=row.selected[j][k];ctx.fillStyle=w>0?'rgba(232,107,28,0.8)':'rgba(73,102,144,0.45)';
+    ctx.beginPath();ctx.arc(...project(p),3+8*w,0,Math.PI*2);ctx.fill();});
+ }
+ E('photo').src='../../hpm_v4/run/'+row.segment+'_overlay.jpg';
+ E('actual').textContent='프레임 '+row.frame+' · 정답 '+row.actual;
+ E('pred').textContent='관계 MLP '+row.main+' / V3 보완 '+row.final;
+ if(!row.valid[j]){E('depth').textContent='이 프레임에서는 가시성 기준을 통과하지 않은 관절입니다.';E('ranks').replaceChildren();E('xy').textContent='';return;}
+ E('depth').textContent='기존 가중 평균 '+row.average[j].toFixed(3)+' · V3 선택 후 '+row.skeletons[3][j][2].toFixed(3);
+ E('ranks').replaceChildren(...row.order[j].map((k,rank)=>{
+  const tr=document.createElement('tr');[rank+1,row.candidates[j][k][2].toFixed(3),row.weights[j][k].toFixed(3),row.selected[j][k].toFixed(3)].forEach(v=>{
+   const td=document.createElement('td');td.textContent=v;tr.appendChild(td);
+  });return tr;
+ }));
+ E('xy').textContent='가장 큰 셀 가중치 · Hard 1.000 · 연속 1.05 '+Math.max(...row.xy_coarse[j]).toFixed(3)+' · 연속 0.70 '+Math.max(...row.xy_fine[j]).toFixed(3);
+}
+['case','particles','joint'].forEach(id=>E(id).addEventListener('change',draw));
+scene.addEventListener('pointerdown',e=>{last=[e.clientX,e.clientY];scene.setPointerCapture(e.pointerId);});
+scene.addEventListener('pointermove',e=>{if(!last)return;yaw+=(e.clientX-last[0])*.009;pitch=Math.max(-1.5,Math.min(1.5,pitch+(e.clientY-last[1])*.009));last=[e.clientX,e.clientY];draw();});
+['pointerup','pointercancel'].forEach(event=>scene.addEventListener(event,()=>{last=null;}));
+scene.addEventListener('keydown',e=>{const move={ArrowLeft:[-.1,0],ArrowRight:[.1,0],ArrowUp:[0,-.1],ArrowDown:[0,.1]}[e.key];if(!move)return;e.preventDefault();yaw+=move[0];pitch+=move[1];draw();});
+draw();
+</script></html>

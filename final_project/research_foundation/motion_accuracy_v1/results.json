@@ -1,0 +1,270 @@
+{
+  "dataset_sha256": "ae98a4ffa4e380bccdaf0a60b7f482bb1fa6f587842f39feaa1a05993395788f",
+  "classes": [
+    "Arm Lower",
+    "Arm Raise",
+    "Side Lean",
+    "Side Reach"
+  ],
+  "selection": "Train-only leave-one-segment-out macro F1, then correct count, then fixed order",
+  "candidates": [
+    {
+      "style": "motion_summary",
+      "method": "centroid",
+      "correct": 5,
+      "total": 9,
+      "accuracy": 0.5555555555555556,
+      "macro_f1": 0.38095238095238093,
+      "confusion_true_rows": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "style": "motion_summary",
+      "method": "nearest",
+      "correct": 6,
+      "total": 9,
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.4642857142857143,
+      "confusion_true_rows": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "style": "motion_summary",
+      "method": "ridge",
+      "correct": 5,
+      "total": 9,
+      "accuracy": 0.5555555555555556,
+      "macro_f1": 0.38095238095238093,
+      "confusion_true_rows": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "style": "trajectory",
+      "method": "centroid",
+      "correct": 5,
+      "total": 9,
+      "accuracy": 0.5555555555555556,
+      "macro_f1": 0.38095238095238093,
+      "confusion_true_rows": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "style": "trajectory",
+      "method": "nearest",
+      "correct": 5,
+      "total": 9,
+      "accuracy": 0.5555555555555556,
+      "macro_f1": 0.3875,
+      "confusion_true_rows": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "style": "trajectory",
+      "method": "ridge",
+      "correct": 5,
+      "total": 9,
+      "accuracy": 0.5555555555555556,
+      "macro_f1": 0.38095238095238093,
+      "confusion_true_rows": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "selected": [
+    "motion_summary",
+    "nearest"
+  ],
+  "validation": {
+    "correct": 2,
+    "total": 4,
+    "accuracy": 0.5,
+    "macro_f1": 0.3333333333333333,
+    "confusion_true_rows": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "train_ids": [
+    "01_Arm_Raise",
+    "02_Arm_Lower",
+    "03_Arm_Raise",
+    "04_Arm_Lower",
+    "05_Arm_Raise",
+    "06_Arm_Lower",
+    "09_Side_Lean",
+    "10_Side_Lean",
+    "12_Side_Reach"
+  ],
+  "validation_ids": [
+    "07_Arm_Raise",
+    "08_Arm_Lower",
+    "11_Side_Lean",
+    "13_Side_Reach"
+  ],
+  "independent_test": false
+}

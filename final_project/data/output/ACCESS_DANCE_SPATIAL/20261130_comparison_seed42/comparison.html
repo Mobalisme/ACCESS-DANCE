@@ -1,0 +1,16 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>ACCESS DANCE 모델 비교</title>
+<style>body{font:16px/1.7 system-ui,sans-serif;max-width:1080px;margin:40px auto;padding:0 24px;color:#203040}table{border-collapse:collapse;width:100%;margin:20px 0}td,th{border:1px solid #d4dce2;padding:9px;text-align:left}th{background:#eef4f7}strong{color:#9c351d}code{background:#eef4f7;padding:3px}a{color:#086b90}</style>
+<h1>ACCESS DANCE · GRU / Square CNN / Hex7 비교</h1>
+<p>동일한 관절 데이터, 학습 9구간·검증 4구간을 사용했습니다. 실제 실행 seed: 42.
+모든 모델은 검증 손실이 가장 낮은 시점의 저장 모델로 평가했습니다.</p>
+<table><tr><th>모델</th><th>파라미터</th><th>선택 epoch</th><th>학습 정답</th><th>내부 검증 정답</th><th>검증 macro-F1</th></tr><tr><td>gru</td><td>10,308</td><td>1</td><td>4/9</td><td>2/4 (50%)</td><td>0.417</td></tr><tr><td>square_cnn_gru</td><td>12,124</td><td>1</td><td>3/9</td><td>1/4 (25%)</td><td>0.100</td></tr><tr><td>hex7_gru</td><td>11,724</td><td>19</td><td>9/9</td><td>2/4 (50%)</td><td>0.375</td></tr></table>
+<p>Square는 실제 3×3 Conv2d 두 층입니다. Hex7은 축 좌표 (q,r)의 중심+6이웃에 채널별 학습 가중치를 적용하는 두 층입니다.
+두 공간 모델은 같은 17개 입력 채널, 8개 출력 채널, 관절별 특징 추출 및 32 hidden GRU를 사용합니다.
+셀 면적은 동일하지만 커널 수와 총 파라미터 수는 다릅니다. Z는 특징 채널이며 깊이 슬라이싱은 아닙니다.</p>
+<p>격자 범위는 학습 관절에서만 정했습니다. 공통 XY 영역 밖의 검증 관절 30/675개는 공간 모델에서 제외했습니다.
+이 차이와 격자화·추가 파라미터가 함께 영향을 주므로 결과를 순수한 격자 모양의 효과로 해석하면 안 됩니다.</p>
+<p><strong>단일 영상의 내부 검증입니다.</strong> 같은 영상의 반복 안무가 양쪽에 포함됩니다. 클래스당 검증 구간이 하나라 정답 하나에 정확도가 25%p 변합니다.
+검증 자료는 모델 선택에도 사용했으며 독립 테스트는 없습니다. 다른 사람·영상에 대한 일반화나 육각 구조의 우월성을 입증하지 않습니다.
+입자 커널·관계 학습·3D 보정·연속 행동 탐지는 이번 구현에 포함되지 않습니다.</p>
+<h2>검증 4구간의 예측</h2><table><tr><th>모델</th><th>구간</th><th>수동 라벨</th><th>예측</th></tr><tr><td>gru</td><td>07_Arm_Raise</td><td>Arm Raise</td><td>Arm Raise</td></tr><tr><td>gru</td><td>08_Arm_Lower</td><td>Arm Lower</td><td>Side Reach</td></tr><tr><td>gru</td><td>11_Side_Lean</td><td>Side Lean</td><td>Side Lean</td></tr><tr><td>gru</td><td>13_Side_Reach</td><td>Side Reach</td><td>Side Lean</td></tr><tr><td>square_cnn_gru</td><td>07_Arm_Raise</td><td>Arm Raise</td><td>Side Lean</td></tr><tr><td>square_cnn_gru</td><td>08_Arm_Lower</td><td>Arm Lower</td><td>Side Lean</td></tr><tr><td>square_cnn_gru</td><td>11_Side_Lean</td><td>Side Lean</td><td>Side Lean</td></tr><tr><td>square_cnn_gru</td><td>13_Side_Reach</td><td>Side Reach</td><td>Side Lean</td></tr><tr><td>hex7_gru</td><td>07_Arm_Raise</td><td>Arm Raise</td><td>Arm Raise</td></tr><tr><td>hex7_gru</td><td>08_Arm_Lower</td><td>Arm Lower</td><td>Arm Raise</td></tr><tr><td>hex7_gru</td><td>11_Side_Lean</td><td>Side Lean</td><td>Side Lean</td></tr><tr><td>hex7_gru</td><td>13_Side_Reach</td><td>Side Reach</td><td>Arm Raise</td></tr></table>
+<p><a href="comparison.csv">비교 CSV</a> · <a href="predictions_all_models.csv">전체 예측 CSV</a> · <a href="comparison.json">설정·분할·한계 JSON</a></p></html>

@@ -1,0 +1,6 @@
+﻿run_id,model,evaluation_protocol,dataset_sha256,seed,best_epoch,parameters,train_correct,train_samples,validation_correct,validation_samples,validation_accuracy,validation_macro_f1,source_recording_groups,independent_test,label_review_status
+depth_gru,gru,legacy_v0_development_only,ae98a4ffa4e380bccdaf0a60b7f482bb1fa6f587842f39feaa1a05993395788f,42,1,10308,4,9,2,4,0.5,0.41666666666666663,1,false,pending_v1
+depth_square,square_cnn_gru,legacy_v0_development_only,ae98a4ffa4e380bccdaf0a60b7f482bb1fa6f587842f39feaa1a05993395788f,42,1,12124,3,9,1,4,0.25,0.1,1,false,pending_v1
+depth_hex7,hex7_gru,legacy_v0_development_only,ae98a4ffa4e380bccdaf0a60b7f482bb1fa6f587842f39feaa1a05993395788f,42,14,11724,8,9,1,4,0.25,0.1,1,false,pending_v1
+particle_control,hex_depth_gru,legacy_v0_development_only,ae98a4ffa4e380bccdaf0a60b7f482bb1fa6f587842f39feaa1a05993395788f,42,12,12124,6,9,2,4,0.5,0.375,1,false,pending_v1
+particle_adaptive,adaptive_particle_gru,legacy_v0_development_only,ae98a4ffa4e380bccdaf0a60b7f482bb1fa6f587842f39feaa1a05993395788f,42,14,12799,6,9,2,4,0.5,0.375,1,false,pending_v1

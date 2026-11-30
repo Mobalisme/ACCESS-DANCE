@@ -1,0 +1,17 @@
+{
+  "new_tests_passed": 10,
+  "exact_original_dataset_and_split_for_all_four_models": true,
+  "train_validation_shared_frames": 0,
+  "normalization_uses_training_only": true,
+  "no_grid_extent_fitted_on_training_or_validation": true,
+  "valid_training_observations_retained": 1616,
+  "valid_validation_observations_retained": 675,
+  "previous_outside_grid_omissions": 30,
+  "current_outside_grid_omissions": 0,
+  "shared_hex7_and_all_three_depth_offsets_receive_gradients_and_update_in_both_blocks": true,
+  "original_gru_state_reproduced_exactly": true,
+  "independent_process_predictions_identical_for_all_four_models": true,
+  "original_project_files_unchanged": 87,
+  "html_report_links_verified": true,
+  "independent_test_set": false
+}

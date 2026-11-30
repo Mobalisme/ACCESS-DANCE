@@ -1,0 +1,268 @@
+{
+  "legacy_replay": {
+    "standard": {
+      "joints": 3456,
+      "depth_unit": "assumed cm (shoulder width 31 cm)",
+      "raw_mae_cm": 3.768388032913208,
+      "candidate_bank_oracle_mae_cm": 2.5642333030700684,
+      "active_candidate_oracle_mae_cm": 2.5892531871795654,
+      "selected_top1_mae_cm": 5.166412830352783,
+      "mixture_mae_cm": 4.716222286224365,
+      "candidate_coverage_within_5cm": 0.9412615895271301,
+      "nearest_candidate_mean_rank": 1.4962384700775146,
+      "nearest_candidate_at_rank_1": 0.5833333134651184,
+      "sign_samples": 2853,
+      "raw_sign_accuracy": 0.8755695819854736,
+      "top1_sign_accuracy": 0.772520124912262,
+      "mixture_sign_accuracy": 0.8187872171401978
+    },
+    "stress": {
+      "joints": 175,
+      "depth_unit": "assumed cm (shoulder width 31 cm)",
+      "raw_mae_cm": 26.812763214111328,
+      "candidate_bank_oracle_mae_cm": 8.202411651611328,
+      "active_candidate_oracle_mae_cm": 8.231200218200684,
+      "selected_top1_mae_cm": 19.32159423828125,
+      "mixture_mae_cm": 25.756168365478516,
+      "candidate_coverage_within_5cm": 0.6571428775787354,
+      "nearest_candidate_mean_rank": 2.9485714435577393,
+      "nearest_candidate_at_rank_1": 0.3142857253551483,
+      "sign_samples": 160,
+      "raw_sign_accuracy": 0.19374999403953552,
+      "top1_sign_accuracy": 0.38749998807907104,
+      "mixture_sign_accuracy": 0.18125000596046448
+    }
+  },
+  "strategies": {
+    "uniform": {
+      "standard": {
+        "joints": 3456,
+        "depth_unit": "assumed cm (shoulder width 31 cm)",
+        "raw_mae_cm": 3.768388032913208,
+        "candidate_bank_oracle_mae_cm": 1.5755891799926758,
+        "active_candidate_oracle_mae_cm": 1.5755891799926758,
+        "selected_top1_mae_cm": 3.476484537124634,
+        "mixture_mae_cm": 2.9912045001983643,
+        "candidate_coverage_within_5cm": 0.9270833134651184,
+        "nearest_candidate_mean_rank": 2.4325809478759766,
+        "nearest_candidate_at_rank_1": 0.39554399251937866,
+        "sign_samples": 2853,
+        "raw_sign_accuracy": 0.8755695819854736,
+        "top1_sign_accuracy": 0.8741675615310669,
+        "mixture_sign_accuracy": 0.90045565366745
+      },
+      "stress": {
+        "joints": 175,
+        "depth_unit": "assumed cm (shoulder width 31 cm)",
+        "raw_mae_cm": 26.812763214111328,
+        "candidate_bank_oracle_mae_cm": 12.211687088012695,
+        "active_candidate_oracle_mae_cm": 12.211687088012695,
+        "selected_top1_mae_cm": 17.046192169189453,
+        "mixture_mae_cm": 18.25402069091797,
+        "candidate_coverage_within_5cm": 0.4171428680419922,
+        "nearest_candidate_mean_rank": 2.5714285373687744,
+        "nearest_candidate_at_rank_1": 0.5600000023841858,
+        "sign_samples": 160,
+        "raw_sign_accuracy": 0.19374999403953552,
+        "top1_sign_accuracy": 0.48124998807907104,
+        "mixture_sign_accuracy": 0.3687500059604645
+      }
+    },
+    "motion": {
+      "standard": {
+        "joints": 3456,
+        "depth_unit": "assumed cm (shoulder width 31 cm)",
+        "raw_mae_cm": 3.768388032913208,
+        "candidate_bank_oracle_mae_cm": 1.3607728481292725,
+        "active_candidate_oracle_mae_cm": 1.3607728481292725,
+        "selected_top1_mae_cm": 2.7675974369049072,
+        "mixture_mae_cm": 2.620135545730591,
+        "candidate_coverage_within_5cm": 0.9927662014961243,
+        "nearest_candidate_mean_rank": 1.969328761100769,
+        "nearest_candidate_at_rank_1": 0.49797454476356506,
+        "sign_samples": 2853,
+        "raw_sign_accuracy": 0.8755695819854736,
+        "top1_sign_accuracy": 0.91097092628479,
+        "mixture_sign_accuracy": 0.9190325736999512
+      },
+      "stress": {
+        "joints": 175,
+        "depth_unit": "assumed cm (shoulder width 31 cm)",
+        "raw_mae_cm": 26.812763214111328,
+        "candidate_bank_oracle_mae_cm": 11.856453895568848,
+        "active_candidate_oracle_mae_cm": 11.856453895568848,
+        "selected_top1_mae_cm": 19.24933433532715,
+        "mixture_mae_cm": 19.67536735534668,
+        "candidate_coverage_within_5cm": 0.5542857050895691,
+        "nearest_candidate_mean_rank": 3.594285726547241,
+        "nearest_candidate_at_rank_1": 0.1428571492433548,
+        "sign_samples": 160,
+        "raw_sign_accuracy": 0.19374999403953552,
+        "top1_sign_accuracy": 0.3062500059604645,
+        "mixture_sign_accuracy": 0.3062500059604645
+      }
+    },
+    "uncertainty": {
+      "standard": {
+        "joints": 3456,
+        "depth_unit": "assumed cm (shoulder width 31 cm)",
+        "raw_mae_cm": 3.768388032913208,
+        "candidate_bank_oracle_mae_cm": 1.6005903482437134,
+        "active_candidate_oracle_mae_cm": 1.6005903482437134,
+        "selected_top1_mae_cm": 2.812042713165283,
+        "mixture_mae_cm": 2.6513993740081787,
+        "candidate_coverage_within_5cm": 0.9895833134651184,
+        "nearest_candidate_mean_rank": 1.4716435670852661,
+        "nearest_candidate_at_rank_1": 0.6423611044883728,
+        "sign_samples": 2853,
+        "raw_sign_accuracy": 0.8755695819854736,
+        "top1_sign_accuracy": 0.9102699160575867,
+        "mixture_sign_accuracy": 0.9263932704925537
+      },
+      "stress": {
+        "joints": 175,
+        "depth_unit": "assumed cm (shoulder width 31 cm)",
+        "raw_mae_cm": 26.812763214111328,
+        "candidate_bank_oracle_mae_cm": 7.104121685028076,
+        "active_candidate_oracle_mae_cm": 7.104121685028076,
+        "selected_top1_mae_cm": 14.779253959655762,
+        "mixture_mae_cm": 14.913037300109863,
+        "candidate_coverage_within_5cm": 0.6628571152687073,
+        "nearest_candidate_mean_rank": 2.6342856884002686,
+        "nearest_candidate_at_rank_1": 0.2742857038974762,
+        "sign_samples": 160,
+        "raw_sign_accuracy": 0.19374999403953552,
+        "top1_sign_accuracy": 0.5562499761581421,
+        "mixture_sign_accuracy": 0.5375000238418579
+      }
+    },
+    "directional": {
+      "standard": {
+        "joints": 3456,
+        "depth_unit": "assumed cm (shoulder width 31 cm)",
+        "raw_mae_cm": 3.768388032913208,
+        "candidate_bank_oracle_mae_cm": 1.6205530166625977,
+        "active_candidate_oracle_mae_cm": 1.6205530166625977,
+        "selected_top1_mae_cm": 2.7886414527893066,
+        "mixture_mae_cm": 2.6290180683135986,
+        "candidate_coverage_within_5cm": 0.9979745149612427,
+        "nearest_candidate_mean_rank": 1.4010416269302368,
+        "nearest_candidate_at_rank_1": 0.6793981194496155,
+        "sign_samples": 2853,
+        "raw_sign_accuracy": 0.8755695819854736,
+        "top1_sign_accuracy": 0.9130739569664001,
+        "mixture_sign_accuracy": 0.9239397048950195
+      },
+      "stress": {
+        "joints": 175,
+        "depth_unit": "assumed cm (shoulder width 31 cm)",
+        "raw_mae_cm": 26.812763214111328,
+        "candidate_bank_oracle_mae_cm": 8.456624984741211,
+        "active_candidate_oracle_mae_cm": 8.456624984741211,
+        "selected_top1_mae_cm": 16.70322608947754,
+        "mixture_mae_cm": 17.18106460571289,
+        "candidate_coverage_within_5cm": 0.645714282989502,
+        "nearest_candidate_mean_rank": 2.8971428871154785,
+        "nearest_candidate_at_rank_1": 0.22285714745521545,
+        "sign_samples": 160,
+        "raw_sign_accuracy": 0.19374999403953552,
+        "top1_sign_accuracy": 0.4124999940395355,
+        "mixture_sign_accuracy": 0.40625
+      }
+    },
+    "multiple": {
+      "standard": {
+        "joints": 3456,
+        "depth_unit": "assumed cm (shoulder width 31 cm)",
+        "raw_mae_cm": 3.768388032913208,
+        "candidate_bank_oracle_mae_cm": 1.4039098024368286,
+        "active_candidate_oracle_mae_cm": 1.4039098024368286,
+        "selected_top1_mae_cm": 2.955876111984253,
+        "mixture_mae_cm": 2.620483160018921,
+        "candidate_coverage_within_5cm": 0.9832175970077515,
+        "nearest_candidate_mean_rank": 2.2161457538604736,
+        "nearest_candidate_at_rank_1": 0.36400464177131653,
+        "sign_samples": 2853,
+        "raw_sign_accuracy": 0.8755695819854736,
+        "top1_sign_accuracy": 0.9263932704925537,
+        "mixture_sign_accuracy": 0.9256922602653503
+      },
+      "stress": {
+        "joints": 175,
+        "depth_unit": "assumed cm (shoulder width 31 cm)",
+        "raw_mae_cm": 26.812763214111328,
+        "candidate_bank_oracle_mae_cm": 2.3677566051483154,
+        "active_candidate_oracle_mae_cm": 2.3677566051483154,
+        "selected_top1_mae_cm": 17.37505340576172,
+        "mixture_mae_cm": 14.030749320983887,
+        "candidate_coverage_within_5cm": 0.9200000166893005,
+        "nearest_candidate_mean_rank": 4.039999961853027,
+        "nearest_candidate_at_rank_1": 0.07999999821186066,
+        "sign_samples": 160,
+        "raw_sign_accuracy": 0.19374999403953552,
+        "top1_sign_accuracy": 0.36250001192092896,
+        "mixture_sign_accuracy": 0.581250011920929
+      }
+    }
+  },
+  "depth_unit": "cm assuming 31 cm shoulder width",
+  "stress": "Known synthetic wrist corruption frames only; no real-video depth ground truth.",
+  "depth_action_objectives": {
+    "A_no_depth": {
+      "standard": {
+        "action_accuracy": 1.0,
+        "test_sequences": 36,
+        "z_mae_cm": 3.700316905975342,
+        "z_samples": 1728
+      },
+      "stress": {
+        "action_accuracy": 0.9166666865348816,
+        "test_sequences": 36,
+        "z_mae_cm": 26.29277992248535,
+        "z_samples": 78
+      }
+    },
+    "B_frozen": {
+      "standard": {
+        "action_accuracy": 1.0,
+        "test_sequences": 36,
+        "z_mae_cm": 2.9837534427642822,
+        "z_samples": 1728
+      },
+      "stress": {
+        "action_accuracy": 1.0,
+        "test_sequences": 36,
+        "z_mae_cm": 15.783340454101562,
+        "z_samples": 78
+      }
+    },
+    "C_partial_finetune": {
+      "standard": {
+        "action_accuracy": 1.0,
+        "test_sequences": 36,
+        "z_mae_cm": 2.9822239875793457,
+        "z_samples": 1728
+      },
+      "stress": {
+        "action_accuracy": 1.0,
+        "test_sequences": 36,
+        "z_mae_cm": 15.859997749328613,
+        "z_samples": 78
+      }
+    },
+    "D_joint_depth_action": {
+      "standard": {
+        "action_accuracy": 1.0,
+        "test_sequences": 36,
+        "z_mae_cm": 2.99300479888916,
+        "z_samples": 1728
+      },
+      "stress": {
+        "action_accuracy": 1.0,
+        "test_sequences": 36,
+        "z_mae_cm": 21.06413459777832,
+        "z_samples": 78
+      }
+    }
+  }
+}

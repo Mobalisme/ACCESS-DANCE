@@ -1,0 +1,28 @@
+독립 영상 평가 입력
+
+기말에 모델을 조정하는 영상과 마지막 평가 영상을 각각 지정합니다.
+최종 평가의 영상과 포즈, 라벨 표는 모두 같은 프레임 번호를 사용합니다.
+라벨을 확인하고 고정한 다음 independent_eval.py를 실행합니다.
+
+독립 영상 JSON 예시
+{
+  "recording_group_id": "final_test_001",
+  "used_for_training_or_development": false,
+  "video": "final_test.mp4",
+  "raw_pose": "final_test_keypoints.npz",
+  "segments": "final_test_labels.csv"
+}
+
+라벨 CSV 열
+segment_id,study_id,start_frame,stop_frame_exclusive,review_status
+
+동작 번호는 기존 00–11을 따릅니다. 시작을 포함하고 종료는 제외합니다.
+review_status는 검토가 끝난 구간에 approved를 입력합니다.
+NPZ의 data는 기존 관절 원본과 같이 프레임, 관절 ID, x, y, z, 가시성 순서입니다.
+used_for_training_or_development는 사실에 맞게 기재합니다. 파일 해시 검사는
+같은 파일을 막지만 동일 녹화의 다른 인코딩이나 부분 복제는 원천 확인이 필요합니다.
+
+PyTorch 환경에서 실행
+python -B independent_eval.py <프로젝트경로> run/hpm_frozen.pt <독립영상JSON> <새결과폴더>
+
+고정 체크포인트에 학습되지 않은 동작은 평가에서 보류하며 그 구간 ID를 결과에 남깁니다.

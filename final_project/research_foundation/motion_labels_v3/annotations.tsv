@@ -1,0 +1,56 @@
+group	start	stop	id	phase	composite	use	evidence
+intro	180	251	10	holding	no	evaluate	180–250 중앙 수행자가 팔짱을 낀 채 안무 시작을 기다림
+verse_1	539	559	00	moving	no	evaluate	542→554 한 팔이 앞을 지나 머리 위로 상승
+verse_1	572	592	01	moving	no	evaluate	572→590 오른쪽 화면으로 팔이 내려감
+verse_1	600	620	00	moving	no	evaluate	602→620 반대 팔이 몸 앞에서 머리 위로 상승
+verse_1	629	648	01	moving	no	evaluate	632→644 오른팔이 화면 왼쪽을 지나 내려감
+verse_1	663	679	06	moving	no	evaluate	668–677 양쪽 팔꿈치가 먼저 올라가고 접힌 손목이 뒤이어 펴짐
+verse_1	697	712	06	moving	no	evaluate	700→708 양팔 팔꿈치 선행 후 손목 펴기 반복
+verse_1	747	775	10	holding	no	evaluate	748→769 팔이 낮고 몸통이 안정된 대기 구간
+build_1	1011	1023	00	moving	yes	evaluate	1014→1022 화면 왼쪽 팔이 머리 위로 상승하며 몸통도 일어남
+build_1	1037	1047	01	moving	yes	evaluate	1038→1046 위로 든 팔이 내려가고 손이 몸 앞으로 옴
+build_1	1166	1175	04	moving	unknown	review_only	양손이 겹쳐 팔뚝이 반대편까지 실제로 교차하는지 불명확
+stop_1	1240	1248	04	moving	no	evaluate	1243–1246 손목이 몸 중앙을 지나 반대편으로 향해 X자 형태
+stop_1	1248	1258	03	moving	no	evaluate	1249→1255 양손을 가슴 앞에서 카메라 쪽으로 밀며 팔꿈치를 폄. 정면 관찰
+stop_1	1303	1320	00	moving	yes	evaluate	1308→1317 한 팔 상승에 몸통 방향 변화가 동반됨
+stop_1	1347	1364	01	moving	yes	evaluate	1353→1362 높은 손이 옆으로 내려가며 상체가 정면으로 돌아옴
+stop_1	1352	1366	11	mixed	yes	review_only	앞 팔 하강 후 반대 팔 상승으로 이어지는 연결 구간. 주 평가에서 하강 구간과 겹침
+stop_1	1364	1380	00	moving	yes	evaluate	1367→1377 반대 팔이 머리 위로 상승
+stop_1	1364	1382	07	moving	yes	review_only	팔 상승과 가슴 방향 변화가 함께 보임. 골반 대비 독립 회전 확인 필요
+stop_1	1401	1419	01	moving	yes	evaluate	1405→1416 높은 팔이 화면 오른쪽을 지나 내려감
+stop_1	1426	1444	00	moving	yes	evaluate	1429→1443 한 팔이 대각선 위로 올라감
+stop_1	1470	1487	01	moving	yes	evaluate	1470→1488 위에 있던 팔이 내려가며 몸통이 정면으로 돌아옴
+stop_1	1555	1576	08	moving	yes	evaluate	1561→1575 골반에 비해 어깨 중심이 화면 왼쪽으로 기울어짐
+stop_1	1589	1605	08	moving	yes	evaluate	1589→1603 반대쪽으로 어깨 높이 차와 몸통 기울기가 커짐
+stop_1	1647	1662	08	moving	yes	evaluate	1652→1659 화면 오른쪽 기울기가 뚜렷함
+groove_1	1883	1892	00	moving	yes	evaluate	1885→1890 한 팔이 빠르게 대각선 위로 올라감
+groove_1	1892	1899	01	moving	yes	evaluate	1890 이후 위로 뻗은 팔이 1895 부근에서 내려감
+groove_1	1913	1922	00	moving	yes	evaluate	1915→1920 한 팔을 대각선 위로 뻗음
+groove_1	1922	1929	01	moving	yes	evaluate	1920 이후 대각선 위의 팔이 1925 부근에서 내려감
+groove_1	1985	2003	07	mixed	yes	review_only	상체 방향이 바뀌지만 팔 굴리기와 측면 이동이 함께 보임
+chorus_1	2321	2329	02	moving	yes	evaluate	2322→2328 화면 오른쪽 팔을 펴고 반대 손은 머리 옆으로 감
+chorus_1	2375	2384	09	moving	no	evaluate	2377→2380 손바닥을 모아 닿은 뒤 2383에 벌어짐
+chorus_1	2446	2455	02	moving	yes	evaluate	2447→2453 화면 왼쪽 팔을 옆으로 폄
+chorus_1	2504	2512	09	moving	no	evaluate	2506→2508 두 손바닥이 가까이 닿고 2510에 분리
+raise_2	2702	2714	00	moving	no	evaluate	2703→2711 양팔을 머리 위로 올림
+raise_2	2760	2776	01	moving	no	evaluate	2763→2775 양팔이 머리 위에서 허리 아래 방향으로 내려옴
+wave_2	2958	2976	06	moving	no	evaluate	2961–2974 팔꿈치가 먼저 올라가고 손목과 손이 뒤이어 펴짐
+wave_2	2989	3009	06	moving	no	evaluate	2992–3008 떨어진 손목이 팔꿈치 상승 후 펴지는 같은 웨이브 반복
+wave_2	3038	3053	10	holding	no	evaluate	3042→3052 낮은 팔과 정면 몸통이 안정된 쉼
+wave_2	3077	3087	04	moving	unknown	review_only	양손이 몸 앞에서 겹치지만 팔뚝이 반대편으로 넘어가는 범위를 확인하기 어려움
+wave_2	3086	3104	05	mixed	unknown	review_only	머리 위와 옆을 지나는 궤적이 있으나 한 바퀴가 닫히는지 확인 필요
+stop_2	3306	3314	00	moving	yes	evaluate	3307→3311 화면 왼쪽 팔이 머리 위로 올라감
+stop_2	3331	3339	01	moving	no	evaluate	3331→3335 위쪽에 있던 팔이 가슴 쪽으로 내려옴
+stop_2	3527	3535	04	moving	no	evaluate	3531–3533 각각의 손이 가슴 중심 반대편으로 이동해 팔뚝이 X자를 만듦
+stop_2	3536	3548	03	moving	no	evaluate	3536→3544 교차를 풀고 손바닥을 카메라 방향으로 밀어 팔꿈치를 폄. 정면 관찰
+lean_2	3845	3858	08	moving	yes	evaluate	3848→3858 화면 왼쪽으로 몸통 축이 기울어짐
+lean_2	3879	3891	08	moving	yes	evaluate	3883→3888 화면 오른쪽으로 몸통 축이 기울어짐
+lean_2	3908	3920	08	moving	yes	evaluate	3913→3918 다시 화면 왼쪽으로 몸통 축이 기울어짐
+chorus_2	4609	4616	02	moving	yes	evaluate	4610→4616 화면 오른쪽 팔이 옆을 향해 펴짐
+chorus_2	4729	4738	09	moving	no	evaluate	4734–4737 가슴 앞에서 손이 닿고 직후 분리됨
+chorus_2	4738	4744	02	moving	yes	evaluate	4738→4743 화면 왼쪽 팔을 펴고 반대 손을 머리 옆으로 이동
+chorus_2	4794	4805	09	moving	no	evaluate	4798→4802 양손이 얼굴 앞에서 가까워져 닿고 4804에 분리
+chorus_2	4805	4813	02	moving	yes	evaluate	4806→4812 화면 오른쪽 팔을 옆으로 뻗음
+chorus_2	4857	4866	09	moving	no	evaluate	4859→4863 양손이 가슴 앞에서 만나고 4865에 벌어짐
+chorus_2	4984	4993	09	moving	no	evaluate	4987→4991 양손이 가슴 앞에서 모여 닿고 4993 전후 분리
+chorus_2	4993	5000	02	moving	yes	evaluate	4993→4999 화면 왼쪽 팔이 옆으로 뻗음

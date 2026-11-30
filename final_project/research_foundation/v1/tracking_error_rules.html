@@ -1,0 +1,14 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>추적 오류 처리 규칙</title><style>body{font:16px/1.75 "Malgun Gothic",system-ui,sans-serif;max-width:1200px;margin:36px auto;padding:0 24px;color:#243b4b}table{border-collapse:collapse;width:100%;margin:20px 0}td,th{border:1px solid #d7e0e6;padding:9px;text-align:left;vertical-align:top}th{background:#eef4f7}a{color:#096b91}code{background:#f0f4f6;padding:2px 5px}strong{color:#8f341b}</style>
+<h1>추적 오류 처리 규칙 v1</h1><p>현재 자료는 이 규약으로 영상을 다시 검토하지 않았습니다. 추적 오류가 없다고 확인한 상태가 아닙니다.</p>
+<table><tr><th>ID</th><th>관측 상황</th><th>처리</th><th>판정 근거</th></tr><tr><td>Q01</td><td>다른 사람으로 추적 대상이 바뀐 것으로 의심됨</td><td>보류하고 같은 프레임의 영상·스켈레톤을 직접 확인</td><td>의심만으로 오류 확정·자동 삭제하지 않음</td></tr><tr><td>Q02</td><td>다른 사람으로 추적 대상이 바뀐 것이 확인됨</td><td>해당 프레임을 표시하고 재추출 또는 구간 분리·제외</td><td>확정 프레임 범위와 영상 근거 기록. 인물 전환 구간을 보간해 연결하지 않음</td></tr><tr><td>Q03</td><td>어깨·골반 등 기준 관절이 없어 동작을 판독하기 어려움</td><td>주 평가에서 보류하고 재검토·재추출</td><td>관측 불가와 실제 정지 동작을 구분</td></tr><tr><td>Q04</td><td>손목 등 일부 관절이 가려짐</td><td>가림 정도와 관절을 기록. 주요 동작이 명확하면 조건별 진단에 활용</td><td>visibility&lt;0.5는 기존 코드의 마스크 기준이며 수동 오류 확정 기준이 아님</td></tr><tr><td>Q05</td><td>관절 좌표가 튀거나 뼈 길이가 급변함</td><td>원본 영상과 연속 프레임을 확인한 뒤 판정</td><td>빠른 정상 동작도 같은 현상을 보일 수 있으므로 수치만으로 제거하지 않음</td></tr><tr><td>Q06</td><td>팔 동작과 몸통 기울임 등 여러 행동이 함께 나타남</td><td>composite=yes, evaluation_use=diagnostic으로 구분</td><td>한 가지 정답을 억지로 선택하지 않음. 기존 단일 라벨 모델의 주 평가에서 제외</td></tr><tr><td>Q07</td><td>구간 경계·행동 종류를 확신하기 어려움</td><td>미검토·보류 상태 유지 후 근거와 함께 재검토</td><td>모델 예측이 맞도록 라벨을 바꾸지 않음</td></tr><tr><td>Q08</td><td>라벨·경계·추적 대상을 새 기준으로 검토 완료</td><td>필수 기록을 채우고 approved로 전환</td><td>현재 기본 주 평가는 current 라벨·moving·단일 동작·clear 추적만 main으로 사용. 가림·유지·복귀는 진단으로 분리</td></tr><tr><td>Q09</td><td>기존 구간을 수정·분리하거나 새 영상을 추가함</td><td>새 파일에서 수정하고 원본·부모 구간·변경 이유 보존</td><td>파생 구간은 같은 recording_group/person 그룹 유지. 학습/평가에 겹쳐 넣지 않음</td></tr></table>
+<h2>검토 순서</h2><ol><li>video_registry.csv에서 영상과 프레임 기준을 확인합니다. 먼저 원본 영상의 행동을 판독하고 라벨·경계를 정합니다.</li>
+<li>같은 프레임의 2D 스켈레톤과 전후 프레임을 대조해 동일 인물이 추적되는지 확인합니다. 코 한 점·visibility·3D 좌표만으로 인물을 확정하지 않습니다.</li>
+<li>문제 범위를 tracking_issues.csv에 기록합니다. 의심(suspected)과 확인(confirmed)을 구분하고 프레임·영상 근거를 남깁니다.</li>
+<li>원본 NPZ·CSV는 보존합니다. 마스크·분리·제외·재추출은 별도 버전으로 수행하며 결과와 이유를 기록합니다. 인물 전환을 평활화·보간으로 메우지 않습니다.</li>
+<li>새로 분리한 구간도 같은 원본 녹화·수행자 그룹을 유지합니다. 변경 뒤 새 데이터셋과 분할 버전으로 재평가하며 과거 점수와 혼합하지 않습니다.</li></ol>
+<h2>시작·종료와 주 평가</h2><p>프레임은 0부터 시작하고 [시작 포함, 종료 제외)로 기록합니다. 움직임·유지·복귀의 경계가 불분명하면 보류합니다.
+현재 주 평가는 명확한 단일 moving 구간, clear 추적, current 라벨, 사람의 승인과 검토자·검토일·수행자 ID를 갖춘 경우로 한정합니다.
+가림·holding·returning·복합 동작은 diagnostic으로 따로 살펴봅니다. 이 기준은 새 규약이며 기존 13개 라벨을 소급해 바꾸지 않습니다.</p>
+<p>일부 가림이 있다고 모든 데이터를 삭제하지 않습니다. 가림과 추적 실패를 구분하고 조건별 정답 수와 표본 수를 함께 보고합니다.
+새 영상의 수동 정답은 가능한 한 예측을 보기 전에 확정합니다. 현재 영상은 이미 모델 개발에 사용했으므로 최종 독립 테스트로 승격하지 않습니다.</p>
+<p><a href="START_HERE.html">기본틀 안내</a> · <a href="tracking_issues.csv">오류 기록 양식</a></p></html>

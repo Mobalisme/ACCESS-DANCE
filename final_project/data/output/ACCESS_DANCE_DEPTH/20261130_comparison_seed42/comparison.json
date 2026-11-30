@@ -1,0 +1,552 @@
+{
+  "schema": "access_dance_local_depth_v1",
+  "seed": 42,
+  "dataset_sha256": "ae98a4ffa4e380bccdaf0a60b7f482bb1fa6f587842f39feaa1a05993395788f",
+  "frozen_segments": [
+    {
+      "clip_id": "01_Arm_Raise",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Raise",
+      "label_id": 1,
+      "start_frame": 539,
+      "stop_frame_exclusive": 560,
+      "recording_start_s": "38.038",
+      "recording_stop_s_exclusive": "38.739",
+      "length": 21,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.28401523142079615,
+        "detected_frames": 21,
+        "reliable_shoulder_frames": 21,
+        "usable_joint_fraction": 0.7248677248677249,
+        "usable_wrist_fraction": 0.2619047619047619
+      }
+    },
+    {
+      "clip_id": "02_Arm_Lower",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Lower",
+      "label_id": 0,
+      "start_frame": 571,
+      "stop_frame_exclusive": 591,
+      "recording_start_s": "39.106",
+      "recording_stop_s_exclusive": "39.773",
+      "length": 20,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.29112250559587316,
+        "detected_frames": 20,
+        "reliable_shoulder_frames": 20,
+        "usable_joint_fraction": 0.7777777777777778,
+        "usable_wrist_fraction": 0.5
+      }
+    },
+    {
+      "clip_id": "03_Arm_Raise",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Raise",
+      "label_id": 1,
+      "start_frame": 601,
+      "stop_frame_exclusive": 622,
+      "recording_start_s": "40.107",
+      "recording_stop_s_exclusive": "40.807",
+      "length": 21,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.31169412278390235,
+        "detected_frames": 21,
+        "reliable_shoulder_frames": 21,
+        "usable_joint_fraction": 0.8201058201058201,
+        "usable_wrist_fraction": 0.4523809523809524
+      }
+    },
+    {
+      "clip_id": "04_Arm_Lower",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Lower",
+      "label_id": 0,
+      "start_frame": 623,
+      "stop_frame_exclusive": 643,
+      "recording_start_s": "40.841",
+      "recording_stop_s_exclusive": "41.508",
+      "length": 20,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.3252915332661045,
+        "detected_frames": 20,
+        "reliable_shoulder_frames": 20,
+        "usable_joint_fraction": 0.8166666666666667,
+        "usable_wrist_fraction": 0.375
+      }
+    },
+    {
+      "clip_id": "05_Arm_Raise",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Raise",
+      "label_id": 1,
+      "start_frame": 1289,
+      "stop_frame_exclusive": 1311,
+      "recording_start_s": "63.08",
+      "recording_stop_s_exclusive": "63.814",
+      "length": 22,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.3218241546603542,
+        "detected_frames": 22,
+        "reliable_shoulder_frames": 22,
+        "usable_joint_fraction": 1.0,
+        "usable_wrist_fraction": 1.0
+      }
+    },
+    {
+      "clip_id": "06_Arm_Lower",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Lower",
+      "label_id": 0,
+      "start_frame": 1332,
+      "stop_frame_exclusive": 1352,
+      "recording_start_s": "64.514",
+      "recording_stop_s_exclusive": "65.182",
+      "length": 20,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.2966913390985813,
+        "detected_frames": 20,
+        "reliable_shoulder_frames": 20,
+        "usable_joint_fraction": 1.0,
+        "usable_wrist_fraction": 1.0
+      }
+    },
+    {
+      "clip_id": "07_Arm_Raise",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Raise",
+      "label_id": 1,
+      "start_frame": 1352,
+      "stop_frame_exclusive": 1372,
+      "recording_start_s": "65.182",
+      "recording_stop_s_exclusive": "65.849",
+      "length": 20,
+      "split": "validation",
+      "quality": {
+        "shoulder_width_m": 0.31956258621056477,
+        "detected_frames": 20,
+        "reliable_shoulder_frames": 20,
+        "usable_joint_fraction": 0.95,
+        "usable_wrist_fraction": 0.975
+      }
+    },
+    {
+      "clip_id": "08_Arm_Lower",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Lower",
+      "label_id": 0,
+      "start_frame": 1395,
+      "stop_frame_exclusive": 1415,
+      "recording_start_s": "66.616",
+      "recording_stop_s_exclusive": "67.284",
+      "length": 20,
+      "split": "validation",
+      "quality": {
+        "shoulder_width_m": 0.21801988525782534,
+        "detected_frames": 20,
+        "reliable_shoulder_frames": 20,
+        "usable_joint_fraction": 1.0,
+        "usable_wrist_fraction": 1.0
+      }
+    },
+    {
+      "clip_id": "09_Side_Lean",
+      "source_id": "4zww0h9cHu0",
+      "label": "Side Lean",
+      "label_id": 2,
+      "start_frame": 3809,
+      "stop_frame_exclusive": 3839,
+      "recording_start_s": "147.197",
+      "recording_stop_s_exclusive": "148.198",
+      "length": 30,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.3176093559387248,
+        "detected_frames": 30,
+        "reliable_shoulder_frames": 30,
+        "usable_joint_fraction": 1.0,
+        "usable_wrist_fraction": 1.0
+      }
+    },
+    {
+      "clip_id": "10_Side_Lean",
+      "source_id": "4zww0h9cHu0",
+      "label": "Side Lean",
+      "label_id": 2,
+      "start_frame": 3845,
+      "stop_frame_exclusive": 3869,
+      "recording_start_s": "148.398",
+      "recording_stop_s_exclusive": "149.199",
+      "length": 24,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.2938182588286803,
+        "detected_frames": 24,
+        "reliable_shoulder_frames": 24,
+        "usable_joint_fraction": 1.0,
+        "usable_wrist_fraction": 1.0
+      }
+    },
+    {
+      "clip_id": "11_Side_Lean",
+      "source_id": "4zww0h9cHu0",
+      "label": "Side Lean",
+      "label_id": 2,
+      "start_frame": 3884,
+      "stop_frame_exclusive": 3906,
+      "recording_start_s": "149.699",
+      "recording_stop_s_exclusive": "150.433",
+      "length": 22,
+      "split": "validation",
+      "quality": {
+        "shoulder_width_m": 0.2941647778818063,
+        "detected_frames": 22,
+        "reliable_shoulder_frames": 22,
+        "usable_joint_fraction": 1.0,
+        "usable_wrist_fraction": 1.0
+      }
+    },
+    {
+      "clip_id": "12_Side_Reach",
+      "source_id": "4zww0h9cHu0",
+      "label": "Side Reach",
+      "label_id": 3,
+      "start_frame": 4721,
+      "stop_frame_exclusive": 4743,
+      "recording_start_s": "177.627",
+      "recording_stop_s_exclusive": "178.361",
+      "length": 22,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.32637464945375133,
+        "detected_frames": 22,
+        "reliable_shoulder_frames": 22,
+        "usable_joint_fraction": 0.8737373737373737,
+        "usable_wrist_fraction": 0.6363636363636364
+      }
+    },
+    {
+      "clip_id": "13_Side_Reach",
+      "source_id": "4zww0h9cHu0",
+      "label": "Side Reach",
+      "label_id": 3,
+      "start_frame": 4817,
+      "stop_frame_exclusive": 4832,
+      "recording_start_s": "180.83",
+      "recording_stop_s_exclusive": "181.331",
+      "length": 15,
+      "split": "validation",
+      "quality": {
+        "shoulder_width_m": 0.3138330846816046,
+        "detected_frames": 15,
+        "reliable_shoulder_frames": 15,
+        "usable_joint_fraction": 0.9333333333333333,
+        "usable_wrist_fraction": 0.7
+      }
+    }
+  ],
+  "classes": [
+    "Arm Lower",
+    "Arm Raise",
+    "Side Lean",
+    "Side Reach"
+  ],
+  "comparison": [
+    {
+      "model": "gru",
+      "parameters": 10308,
+      "depth_parameters": 0,
+      "best_epoch": 1,
+      "train_correct": 4,
+      "train_samples": 9,
+      "train_accuracy": 0.4444444444444444,
+      "validation_correct": 2,
+      "validation_samples": 4,
+      "validation_accuracy": 0.5,
+      "validation_macro_f1": 0.41666666666666663,
+      "reload_error": 0.0
+    },
+    {
+      "model": "square_cnn_gru",
+      "parameters": 12124,
+      "depth_parameters": 0,
+      "best_epoch": 1,
+      "train_correct": 3,
+      "train_samples": 9,
+      "train_accuracy": 0.3333333333333333,
+      "validation_correct": 1,
+      "validation_samples": 4,
+      "validation_accuracy": 0.25,
+      "validation_macro_f1": 0.1,
+      "reload_error": 0.0
+    },
+    {
+      "model": "hex7_gru",
+      "parameters": 11724,
+      "depth_parameters": 0,
+      "best_epoch": 14,
+      "train_correct": 8,
+      "train_samples": 9,
+      "train_accuracy": 0.8888888888888888,
+      "validation_correct": 1,
+      "validation_samples": 4,
+      "validation_accuracy": 0.25,
+      "validation_macro_f1": 0.1,
+      "reload_error": 0.0
+    },
+    {
+      "model": "hex_depth_gru",
+      "parameters": 12124,
+      "depth_parameters": 400,
+      "best_epoch": 12,
+      "train_correct": 6,
+      "train_samples": 9,
+      "train_accuracy": 0.6666666666666666,
+      "validation_correct": 2,
+      "validation_samples": 4,
+      "validation_accuracy": 0.5,
+      "validation_macro_f1": 0.375,
+      "reload_error": 0.0
+    }
+  ],
+  "grid_config": {
+    "pitch": 0.5,
+    "depth_pitch": 0.5,
+    "theoretical_cell_area": 0.25,
+    "origin_xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "xy_radius": 2,
+    "depth_radius": 2,
+    "tile_side": 5,
+    "xy_extent": "unbounded integer lattice; local receptive fields only",
+    "depth_extent": "unbounded integer Z slices; five local slices per joint query",
+    "coordinate_fit": "no data-dependent extent fitting or clamping",
+    "hex_offset_order": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "depth_offsets": [
+      -1,
+      0,
+      1
+    ],
+    "depth_rule": "floor(Z / depth_pitch + 0.5)",
+    "feature_units": "shoulder widths; Z is shoulder-relative before feature standardization"
+  },
+  "coverage": {
+    "train": {
+      "valid_joint_observations": 1616,
+      "annotated_joint_observations": 1800,
+      "excluded_by_existing_visibility_or_missing_mask": 184,
+      "spatial_models": {
+        "square_cnn_gru": {
+          "retained_valid_observations": 1616,
+          "omitted_outside_domain": 0,
+          "tile_shape": [
+            17,
+            5,
+            5
+          ],
+          "local_cells_per_query": 25
+        },
+        "hex7_gru": {
+          "retained_valid_observations": 1616,
+          "omitted_outside_domain": 0,
+          "tile_shape": [
+            17,
+            5,
+            5
+          ],
+          "local_cells_per_query": 25
+        },
+        "hex_depth_gru": {
+          "retained_valid_observations": 1616,
+          "omitted_outside_domain": 0,
+          "tile_shape": [
+            17,
+            5,
+            5,
+            5
+          ],
+          "local_cells_per_query": 125,
+          "occupied_global_depth_indices": [
+            -3,
+            -2,
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "validation": {
+      "valid_joint_observations": 675,
+      "annotated_joint_observations": 693,
+      "excluded_by_existing_visibility_or_missing_mask": 18,
+      "spatial_models": {
+        "square_cnn_gru": {
+          "retained_valid_observations": 675,
+          "omitted_outside_domain": 0,
+          "tile_shape": [
+            17,
+            5,
+            5
+          ],
+          "local_cells_per_query": 25
+        },
+        "hex7_gru": {
+          "retained_valid_observations": 675,
+          "omitted_outside_domain": 0,
+          "tile_shape": [
+            17,
+            5,
+            5
+          ],
+          "local_cells_per_query": 25
+        },
+        "hex_depth_gru": {
+          "retained_valid_observations": 675,
+          "omitted_outside_domain": 0,
+          "tile_shape": [
+            17,
+            5,
+            5,
+            5
+          ],
+          "local_cells_per_query": 125,
+          "occupied_global_depth_indices": [
+            -3,
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    }
+  },
+  "historical_fixed_grid": {
+    "status": "same dataset and training settings; old spatial models omitted 30 validation observations",
+    "comparison": [
+      {
+        "model": "gru",
+        "parameters": 10308,
+        "kernel_weights": 0,
+        "best_epoch": 1,
+        "train_correct": 4,
+        "train_samples": 9,
+        "train_accuracy": 0.4444444444444444,
+        "validation_correct": 2,
+        "validation_samples": 4,
+        "validation_accuracy": 0.5,
+        "validation_macro_f1": 0.41666666666666663,
+        "reload_error": 0.0
+      },
+      {
+        "model": "square_cnn_gru",
+        "parameters": 12124,
+        "kernel_weights": 1800,
+        "best_epoch": 1,
+        "train_correct": 3,
+        "train_samples": 9,
+        "train_accuracy": 0.3333333333333333,
+        "validation_correct": 1,
+        "validation_samples": 4,
+        "validation_accuracy": 0.25,
+        "validation_macro_f1": 0.1,
+        "reload_error": 0.0
+      },
+      {
+        "model": "hex7_gru",
+        "parameters": 11724,
+        "kernel_weights": 1400,
+        "best_epoch": 19,
+        "train_correct": 9,
+        "train_samples": 9,
+        "train_accuracy": 1.0,
+        "validation_correct": 2,
+        "validation_samples": 4,
+        "validation_accuracy": 0.5,
+        "validation_macro_f1": 0.375,
+        "reload_error": 0.0
+      }
+    ],
+    "grid_diagnostics": {
+      "train": {
+        "valid_joint_observations": 1616,
+        "omitted_outside_domain": 0,
+        "retained_fraction": 1.0
+      },
+      "validation": {
+        "valid_joint_observations": 675,
+        "omitted_outside_domain": 30,
+        "retained_fraction": 0.9555555555555556
+      }
+    }
+  },
+  "training_settings": {
+    "requested_epochs": 200,
+    "patience": 40,
+    "learning_rate": 0.003,
+    "weight_decay": 0.001,
+    "model_config": {
+      "input_size": 72,
+      "hidden_size": 32,
+      "num_classes": 4
+    }
+  },
+  "independent_test_set": false,
+  "limitations": [
+    "Only manually annotated intervals are classified; unlabelled frames are not background labels.",
+    "Latest segment of each class is held out; frames do not overlap, but nearby gestures from the same video are correlated.",
+    "Validation is used for early stopping/checkpoint selection and is not an independent test set.",
+    "One source video cannot measure generalization to new people, cameras, recordings or disability groups.",
+    "MediaPipe coordinates and visibility are estimates; no measured 3D ground truth is provided.",
+    "Segment shoulder-width normalization uses the whole interval; this implementation is offline.",
+    "Softmax scores are not calibrated probabilities of correctness.",
+    "One seed, one video and four validation intervals; no independent test or statistical superiority claim.",
+    "Validation is reused for checkpoint selection and for comparisons across model architectures.",
+    "Equal-area XY cells and common GRU widths do not match all parameter counts, compute or representations.",
+    "Local tiles retain every valid query joint; visibility/missing-frame masks still apply.",
+    "Fixed nearest XY cells and Z slices are preprocessing; slice boundaries are not learned.",
+    "Z is an estimated MediaPipe coordinate, not measured depth ground truth.",
+    "Depth slicing adds shared within-slice Hex7 and learned adjacent-slice fusion, but no particles, relationship learning or pose refinement."
+  ]
+}

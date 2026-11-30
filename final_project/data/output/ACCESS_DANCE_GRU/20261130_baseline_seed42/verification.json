@@ -1,0 +1,20 @@
+{
+  "unit_tests_passed": 7,
+  "annotated_segments": 13,
+  "train_segments": 9,
+  "validation_segments": 4,
+  "variable_lengths_preserved": [
+    15,
+    30
+  ],
+  "train_validation_shared_frames": 0,
+  "feature_normalization_fitted_on_training_only": true,
+  "independent_process_prediction_csv_identical": true,
+  "original_project_files_unchanged": 48,
+  "validation_clip_ids": [
+    "07_Arm_Raise",
+    "08_Arm_Lower",
+    "11_Side_Lean",
+    "13_Side_Reach"
+  ]
+}

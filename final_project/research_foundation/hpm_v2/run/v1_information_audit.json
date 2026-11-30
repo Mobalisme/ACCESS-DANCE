@@ -1,0 +1,3113 @@
+{
+  "labels": [
+    "Arm Raise",
+    "Arm Lower",
+    "Side Reach",
+    "Forward Reach",
+    "Arm Cross",
+    "Arm Circle",
+    "Arm Wave",
+    "Torso Twist",
+    "Side Lean",
+    "Clap",
+    "Neutral",
+    "Transition"
+  ],
+  "explanation": "Frozen V1 features after fold training. Fixed class-balanced ridge. Separate probes are diagnostic, not single-module causal estimates.",
+  "stages": {
+    "original": {
+      "correct": 21,
+      "total": 49,
+      "accuracy": 0.42857142857142855,
+      "macro_f1": 0.4056758056758057,
+      "confusion_true_rows": [
+        [
+          4,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class": [
+        {
+          "study_id": "00",
+          "support": 10,
+          "precision": 0.6666666666666666,
+          "recall": 0.4,
+          "f1": 0.5
+        },
+        {
+          "study_id": "01",
+          "support": 10,
+          "precision": 0.375,
+          "recall": 0.3,
+          "f1": 0.3333333333333333
+        },
+        {
+          "study_id": "02",
+          "support": 6,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        {
+          "study_id": "03",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "04",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "05",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        {
+          "study_id": "06",
+          "support": 4,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        {
+          "study_id": "07",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        {
+          "study_id": "08",
+          "support": 6,
+          "precision": 0.8,
+          "recall": 0.6666666666666666,
+          "f1": 0.7272727272727273
+        },
+        {
+          "study_id": "09",
+          "support": 6,
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "f1": 0.4
+        },
+        {
+          "study_id": "10",
+          "support": 3,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1": 0.3333333333333333
+        },
+        {
+          "study_id": "11",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      ]
+    },
+    "hex_joint_context": {
+      "correct": 20,
+      "total": 49,
+      "accuracy": 0.40816326530612246,
+      "macro_f1": 0.3516174820096389,
+      "confusion_true_rows": [
+        [
+          3,
+          0,
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          7,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class": [
+        {
+          "study_id": "00",
+          "support": 10,
+          "precision": 0.25,
+          "recall": 0.3,
+          "f1": 0.2727272727272727
+        },
+        {
+          "study_id": "01",
+          "support": 10,
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1": 0.7777777777777778
+        },
+        {
+          "study_id": "02",
+          "support": 6,
+          "precision": 0.2727272727272727,
+          "recall": 0.5,
+          "f1": 0.35294117647058826
+        },
+        {
+          "study_id": "03",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "04",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "05",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        {
+          "study_id": "06",
+          "support": 4,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "study_id": "07",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        {
+          "study_id": "08",
+          "support": 6,
+          "precision": 0.5,
+          "recall": 0.16666666666666666,
+          "f1": 0.25
+        },
+        {
+          "study_id": "09",
+          "support": 6,
+          "precision": 0.6666666666666666,
+          "recall": 0.3333333333333333,
+          "f1": 0.4444444444444444
+        },
+        {
+          "study_id": "10",
+          "support": 3,
+          "precision": 0.2857142857142857,
+          "recall": 0.6666666666666666,
+          "f1": 0.4
+        },
+        {
+          "study_id": "11",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      ]
+    },
+    "hex_map_pooled": {
+      "correct": 18,
+      "total": 49,
+      "accuracy": 0.3673469387755102,
+      "macro_f1": 0.2978908518382203,
+      "confusion_true_rows": [
+        [
+          4,
+          0,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          3,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class": [
+        {
+          "study_id": "00",
+          "support": 10,
+          "precision": 0.4444444444444444,
+          "recall": 0.4,
+          "f1": 0.42105263157894735
+        },
+        {
+          "study_id": "01",
+          "support": 10,
+          "precision": 0.6666666666666666,
+          "recall": 0.2,
+          "f1": 0.3076923076923077
+        },
+        {
+          "study_id": "02",
+          "support": 6,
+          "precision": 0.2,
+          "recall": 0.16666666666666666,
+          "f1": 0.18181818181818182
+        },
+        {
+          "study_id": "03",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "04",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "05",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        {
+          "study_id": "06",
+          "support": 4,
+          "precision": 0.42857142857142855,
+          "recall": 0.75,
+          "f1": 0.5454545454545454
+        },
+        {
+          "study_id": "07",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        {
+          "study_id": "08",
+          "support": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "09",
+          "support": 6,
+          "precision": 0.5,
+          "recall": 0.8333333333333334,
+          "f1": 0.625
+        },
+        {
+          "study_id": "10",
+          "support": 3,
+          "precision": 0.42857142857142855,
+          "recall": 1.0,
+          "f1": 0.6
+        },
+        {
+          "study_id": "11",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      ]
+    },
+    "particle_before_molecular": {
+      "correct": 22,
+      "total": 49,
+      "accuracy": 0.4489795918367347,
+      "macro_f1": 0.3761025183020068,
+      "confusion_true_rows": [
+        [
+          5,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          5,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class": [
+        {
+          "study_id": "00",
+          "support": 10,
+          "precision": 0.38461538461538464,
+          "recall": 0.5,
+          "f1": 0.43478260869565216
+        },
+        {
+          "study_id": "01",
+          "support": 10,
+          "precision": 0.7142857142857143,
+          "recall": 0.5,
+          "f1": 0.5882352941176471
+        },
+        {
+          "study_id": "02",
+          "support": 6,
+          "precision": 0.5,
+          "recall": 0.6666666666666666,
+          "f1": 0.5714285714285714
+        },
+        {
+          "study_id": "03",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "04",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "05",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        {
+          "study_id": "06",
+          "support": 4,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        {
+          "study_id": "07",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        {
+          "study_id": "08",
+          "support": 6,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1": 0.3333333333333333
+        },
+        {
+          "study_id": "09",
+          "support": 6,
+          "precision": 0.75,
+          "recall": 0.5,
+          "f1": 0.6
+        },
+        {
+          "study_id": "10",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "11",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      ]
+    },
+    "particle_after_molecular": {
+      "correct": 23,
+      "total": 49,
+      "accuracy": 0.46938775510204084,
+      "macro_f1": 0.386988255409308,
+      "confusion_true_rows": [
+        [
+          5,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class": [
+        {
+          "study_id": "00",
+          "support": 10,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        {
+          "study_id": "01",
+          "support": 10,
+          "precision": 0.6666666666666666,
+          "recall": 0.6,
+          "f1": 0.631578947368421
+        },
+        {
+          "study_id": "02",
+          "support": 6,
+          "precision": 0.5714285714285714,
+          "recall": 0.6666666666666666,
+          "f1": 0.6153846153846154
+        },
+        {
+          "study_id": "03",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "04",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "05",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        {
+          "study_id": "06",
+          "support": 4,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        {
+          "study_id": "07",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        {
+          "study_id": "08",
+          "support": 6,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1": 0.3333333333333333
+        },
+        {
+          "study_id": "09",
+          "support": 6,
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454
+        },
+        {
+          "study_id": "10",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "study_id": "11",
+          "support": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      ]
+    }
+  },
+  "folds": [
+    {
+      "group": "build_1",
+      "samples": 2,
+      "valid_joint_count": 96,
+      "collided_joints": 50,
+      "same_xyz_cell_joint_pairs": 25,
+      "xy_quantization_mean_SW": 0.4439830482006073,
+      "xy_quantization_max_SW": 0.627362072467804,
+      "z_quantization_mean_SW": 0.18891115486621857,
+      "maximum_context_difference_in_same_cell": 0.0,
+      "grid_spatial_slots": [
+        5,
+        25
+      ],
+      "pooled_width": 8,
+      "occupancy_counts": 71,
+      "particle_before": {
+        "mean_top1": 0.29361215233802795,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.624924898147583
+      },
+      "particle_after": {
+        "mean_top1": 0.29299023747444153,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.6249678134918213
+      },
+      "cosine_before_molecular_same_weights": 0.9330192804336548,
+      "cosine_after_molecular_same_weights": 0.9497407078742981,
+      "particle_coordinate_shift_median_SW": 0.7079749703407288,
+      "molecular_message_rms": 0.07967399805784225,
+      "stages": {
+        "raw": {
+          "shape": [
+            2,
+            6,
+            8,
+            4
+          ],
+          "variance": 0.5275037884712219,
+          "rms": 0.7264923453330994,
+          "zero_fraction": 0.0
+        },
+        "raster_input": {
+          "shape": [
+            2,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.38870230317115784,
+          "rms": 0.6359778642654419,
+          "zero_fraction": 0.17957746982574463
+        },
+        "hex_encoded": {
+          "shape": [
+            2,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.013413072563707829,
+          "rms": 0.124906525015831,
+          "zero_fraction": 0.0
+        },
+        "pooled": {
+          "shape": [
+            2,
+            6,
+            8
+          ],
+          "variance": 0.003932563122361898,
+          "rms": 0.07839994132518768,
+          "zero_fraction": 0.0
+        },
+        "hex_joint": {
+          "shape": [
+            2,
+            6,
+            8,
+            8
+          ],
+          "variance": 0.012935313396155834,
+          "rms": 0.1221170425415039,
+          "zero_fraction": 0.0
+        },
+        "candidate_xyz": {
+          "shape": [
+            2,
+            6,
+            8,
+            7,
+            3
+          ],
+          "variance": 0.5363979935646057,
+          "rms": 0.8568499684333801,
+          "zero_fraction": 0.0
+        },
+        "particle_before_molecular": {
+          "shape": [
+            2,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.18936148285865784,
+          "rms": 0.44710105657577515,
+          "zero_fraction": 0.0
+        },
+        "particle_after_molecular": {
+          "shape": [
+            2,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.20212893187999725,
+          "rms": 0.45630064606666565,
+          "zero_fraction": 0.0
+        },
+        "molecular_message": {
+          "shape": [
+            2,
+            6,
+            8,
+            7,
+            8
+          ],
+          "variance": 0.005249437410384417,
+          "rms": 0.07967399805784225,
+          "zero_fraction": 0.0
+        },
+        "molecular_affinity": {
+          "shape": [
+            2,
+            6,
+            8,
+            7
+          ],
+          "variance": 9.045788465300575e-05,
+          "rms": 0.06507373601198196,
+          "zero_fraction": 0.0
+        }
+      },
+      "gradients": {
+        "grid.conv": 0.2817947853323943,
+        "grid.mix": 0.2612416915621902,
+        "particles.proposal.0": 0.4182941961226539,
+        "particles.proposal.2": 0.6213149180783988,
+        "particles.logit": 0.016236627858420068,
+        "particles.offset": 0.08961089294440003,
+        "molecular.relation.0": 0.03022065098221237,
+        "molecular.relation.2": 0.04531171309624376,
+        "molecular.message": 0.27587915943775543,
+        "molecular.update.0": 0.005753904069131693,
+        "molecular.update.2": 0.004759432233419576,
+        "gru": 1.8593055968595165,
+        "head.0": 0.7095112248627258,
+        "head.2": 1.7513620278878144
+      }
+    },
+    {
+      "group": "chorus_1",
+      "samples": 4,
+      "valid_joint_count": 189,
+      "collided_joints": 94,
+      "same_xyz_cell_joint_pairs": 47,
+      "xy_quantization_mean_SW": 0.44063010811805725,
+      "xy_quantization_max_SW": 0.5810866951942444,
+      "z_quantization_mean_SW": 0.1799444556236267,
+      "maximum_context_difference_in_same_cell": 0.0,
+      "grid_spatial_slots": [
+        5,
+        25
+      ],
+      "pooled_width": 8,
+      "occupancy_counts": 142,
+      "particle_before": {
+        "mean_top1": 0.28728795051574707,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.7407045364379883
+      },
+      "particle_after": {
+        "mean_top1": 0.28760385513305664,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.7407045364379883
+      },
+      "cosine_before_molecular_same_weights": 0.9411861300468445,
+      "cosine_after_molecular_same_weights": 0.952768087387085,
+      "particle_coordinate_shift_median_SW": 0.2627983093261719,
+      "molecular_message_rms": 0.07721112668514252,
+      "stages": {
+        "raw": {
+          "shape": [
+            4,
+            6,
+            8,
+            4
+          ],
+          "variance": 0.5457718968391418,
+          "rms": 0.7391318082809448,
+          "zero_fraction": 0.0
+        },
+        "raster_input": {
+          "shape": [
+            4,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.40623077750205994,
+          "rms": 0.6466553807258606,
+          "zero_fraction": 0.17165492475032806
+        },
+        "hex_encoded": {
+          "shape": [
+            4,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.010303471237421036,
+          "rms": 0.10478510707616806,
+          "zero_fraction": 0.0
+        },
+        "pooled": {
+          "shape": [
+            4,
+            6,
+            8
+          ],
+          "variance": 0.005412431433796883,
+          "rms": 0.0777687206864357,
+          "zero_fraction": 0.0
+        },
+        "hex_joint": {
+          "shape": [
+            4,
+            6,
+            8,
+            8
+          ],
+          "variance": 0.01069810800254345,
+          "rms": 0.1064058467745781,
+          "zero_fraction": 0.0
+        },
+        "candidate_xyz": {
+          "shape": [
+            4,
+            6,
+            8,
+            7,
+            3
+          ],
+          "variance": 0.6475350260734558,
+          "rms": 0.8612223863601685,
+          "zero_fraction": 0.0
+        },
+        "particle_before_molecular": {
+          "shape": [
+            4,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.1737346053123474,
+          "rms": 0.4234445095062256,
+          "zero_fraction": 0.0
+        },
+        "particle_after_molecular": {
+          "shape": [
+            4,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.1816726177930832,
+          "rms": 0.4287523031234741,
+          "zero_fraction": 0.0
+        },
+        "molecular_message": {
+          "shape": [
+            4,
+            6,
+            8,
+            7,
+            8
+          ],
+          "variance": 0.004515912849456072,
+          "rms": 0.07721112668514252,
+          "zero_fraction": 0.0
+        },
+        "molecular_affinity": {
+          "shape": [
+            4,
+            6,
+            8,
+            7
+          ],
+          "variance": 4.0176153561333194e-05,
+          "rms": 0.056811634451150894,
+          "zero_fraction": 0.0
+        }
+      },
+      "gradients": {
+        "grid.conv": 0.28509533244518287,
+        "grid.mix": 0.3511248937968565,
+        "particles.proposal.0": 0.8024747851085515,
+        "particles.proposal.2": 1.3516152046379266,
+        "particles.logit": 0.023594601681714192,
+        "particles.offset": 0.11640476443475667,
+        "molecular.relation.0": 0.09913090953237516,
+        "molecular.relation.2": 0.1330924047298878,
+        "molecular.message": 0.6302225246618105,
+        "molecular.update.0": 0.007483551027020132,
+        "molecular.update.2": 0.006586235291963101,
+        "gru": 3.1498501923678437,
+        "head.0": 0.9123989805388013,
+        "head.2": 1.5018192375441877
+      }
+    },
+    {
+      "group": "chorus_2",
+      "samples": 8,
+      "valid_joint_count": 325,
+      "collided_joints": 158,
+      "same_xyz_cell_joint_pairs": 79,
+      "xy_quantization_mean_SW": 0.41954270005226135,
+      "xy_quantization_max_SW": 0.6482599377632141,
+      "z_quantization_mean_SW": 0.19359993934631348,
+      "maximum_context_difference_in_same_cell": 0.0,
+      "grid_spatial_slots": [
+        5,
+        25
+      ],
+      "pooled_width": 8,
+      "occupancy_counts": 246,
+      "particle_before": {
+        "mean_top1": 0.2789897620677948,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.879946231842041
+      },
+      "particle_after": {
+        "mean_top1": 0.27938926219940186,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.8799452781677246
+      },
+      "cosine_before_molecular_same_weights": 0.9354971647262573,
+      "cosine_after_molecular_same_weights": 0.951668918132782,
+      "particle_coordinate_shift_median_SW": 0.251363068819046,
+      "molecular_message_rms": 0.08518251776695251,
+      "stages": {
+        "raw": {
+          "shape": [
+            8,
+            6,
+            8,
+            4
+          ],
+          "variance": 0.5743195414543152,
+          "rms": 0.7578387260437012,
+          "zero_fraction": 0.0
+        },
+        "raster_input": {
+          "shape": [
+            8,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.41599753499031067,
+          "rms": 0.6537625789642334,
+          "zero_fraction": 0.19969512522220612
+        },
+        "hex_encoded": {
+          "shape": [
+            8,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.013009774498641491,
+          "rms": 0.1301926225423813,
+          "zero_fraction": 0.0
+        },
+        "pooled": {
+          "shape": [
+            8,
+            6,
+            8
+          ],
+          "variance": 0.0075239017605781555,
+          "rms": 0.10288720577955246,
+          "zero_fraction": 0.0
+        },
+        "hex_joint": {
+          "shape": [
+            8,
+            6,
+            8,
+            8
+          ],
+          "variance": 0.01236556377261877,
+          "rms": 0.126695916056633,
+          "zero_fraction": 0.0
+        },
+        "candidate_xyz": {
+          "shape": [
+            8,
+            6,
+            8,
+            7,
+            3
+          ],
+          "variance": 0.6683242321014404,
+          "rms": 0.874409556388855,
+          "zero_fraction": 0.0
+        },
+        "particle_before_molecular": {
+          "shape": [
+            8,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.18694250285625458,
+          "rms": 0.4366019070148468,
+          "zero_fraction": 0.0
+        },
+        "particle_after_molecular": {
+          "shape": [
+            8,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.19877558946609497,
+          "rms": 0.4472905099391937,
+          "zero_fraction": 0.0
+        },
+        "molecular_message": {
+          "shape": [
+            8,
+            6,
+            8,
+            7,
+            8
+          ],
+          "variance": 0.006201908923685551,
+          "rms": 0.08518251776695251,
+          "zero_fraction": 0.0
+        },
+        "molecular_affinity": {
+          "shape": [
+            8,
+            6,
+            8,
+            7
+          ],
+          "variance": 9.897492418531328e-05,
+          "rms": 0.05366595461964607,
+          "zero_fraction": 0.0
+        }
+      },
+      "gradients": {
+        "grid.conv": 0.26278157395544643,
+        "grid.mix": 0.3855774636391056,
+        "particles.proposal.0": 1.043161867243334,
+        "particles.proposal.2": 1.38536285950806,
+        "particles.logit": 0.014145688566717315,
+        "particles.offset": 0.24837854318606487,
+        "molecular.relation.0": 0.07543471392464089,
+        "molecular.relation.2": 0.1145009374268468,
+        "molecular.message": 0.7321768795973879,
+        "molecular.update.0": 0.005313997526523937,
+        "molecular.update.2": 0.00444129804992087,
+        "gru": 6.910692607103537,
+        "head.0": 2.795199814258164,
+        "head.2": 4.893771649211678
+      }
+    },
+    {
+      "group": "groove_1",
+      "samples": 4,
+      "valid_joint_count": 192,
+      "collided_joints": 110,
+      "same_xyz_cell_joint_pairs": 58,
+      "xy_quantization_mean_SW": 0.4182489216327667,
+      "xy_quantization_max_SW": 0.5929218530654907,
+      "z_quantization_mean_SW": 0.2133864164352417,
+      "maximum_context_difference_in_same_cell": 0.0,
+      "grid_spatial_slots": [
+        5,
+        25
+      ],
+      "pooled_width": 8,
+      "occupancy_counts": 136,
+      "particle_before": {
+        "mean_top1": 0.28488603234291077,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.791489839553833
+      },
+      "particle_after": {
+        "mean_top1": 0.28477880358695984,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.791494131088257
+      },
+      "cosine_before_molecular_same_weights": 0.9253681898117065,
+      "cosine_after_molecular_same_weights": 0.9370970129966736,
+      "particle_coordinate_shift_median_SW": 0.7160953879356384,
+      "molecular_message_rms": 0.070377416908741,
+      "stages": {
+        "raw": {
+          "shape": [
+            4,
+            6,
+            8,
+            4
+          ],
+          "variance": 0.5869107842445374,
+          "rms": 0.7663417458534241,
+          "zero_fraction": 0.0
+        },
+        "raster_input": {
+          "shape": [
+            4,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.4153939187526703,
+          "rms": 0.6546939611434937,
+          "zero_fraction": 0.18474264442920685
+        },
+        "hex_encoded": {
+          "shape": [
+            4,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.01441627461463213,
+          "rms": 0.13379338383674622,
+          "zero_fraction": 0.0
+        },
+        "pooled": {
+          "shape": [
+            4,
+            6,
+            8
+          ],
+          "variance": 0.007387904915958643,
+          "rms": 0.10444063693284988,
+          "zero_fraction": 0.0
+        },
+        "hex_joint": {
+          "shape": [
+            4,
+            6,
+            8,
+            8
+          ],
+          "variance": 0.013589797541499138,
+          "rms": 0.12916621565818787,
+          "zero_fraction": 0.0
+        },
+        "candidate_xyz": {
+          "shape": [
+            4,
+            6,
+            8,
+            7,
+            3
+          ],
+          "variance": 0.5486830472946167,
+          "rms": 0.8713958859443665,
+          "zero_fraction": 0.0
+        },
+        "particle_before_molecular": {
+          "shape": [
+            4,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.19237510859966278,
+          "rms": 0.4557652175426483,
+          "zero_fraction": 0.0
+        },
+        "particle_after_molecular": {
+          "shape": [
+            4,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.20282316207885742,
+          "rms": 0.46180763840675354,
+          "zero_fraction": 0.0
+        },
+        "molecular_message": {
+          "shape": [
+            4,
+            6,
+            8,
+            7,
+            8
+          ],
+          "variance": 0.004103759303689003,
+          "rms": 0.070377416908741,
+          "zero_fraction": 0.0
+        },
+        "molecular_affinity": {
+          "shape": [
+            4,
+            6,
+            8,
+            7
+          ],
+          "variance": 2.383770333835855e-05,
+          "rms": 0.05612000823020935,
+          "zero_fraction": 0.0
+        }
+      },
+      "gradients": {
+        "grid.conv": 0.2731907650958197,
+        "grid.mix": 0.23439014505090927,
+        "particles.proposal.0": 0.5826891950201912,
+        "particles.proposal.2": 0.7680847398591163,
+        "particles.logit": 0.010759721339556043,
+        "particles.offset": 0.0811030792073009,
+        "molecular.relation.0": 0.03264262908225601,
+        "molecular.relation.2": 0.05003366589573242,
+        "molecular.message": 0.3191175676605473,
+        "molecular.update.0": 0.003710318080191058,
+        "molecular.update.2": 0.0031882198195351042,
+        "gru": 1.9473643607893232,
+        "head.0": 0.6690313826829942,
+        "head.2": 1.562213809506648
+      }
+    },
+    {
+      "group": "intro",
+      "samples": 1,
+      "valid_joint_count": 42,
+      "collided_joints": 28,
+      "same_xyz_cell_joint_pairs": 14,
+      "xy_quantization_mean_SW": 0.4380636215209961,
+      "xy_quantization_max_SW": 0.5854059457778931,
+      "z_quantization_mean_SW": 0.2727413475513458,
+      "maximum_context_difference_in_same_cell": 0.0,
+      "grid_spatial_slots": [
+        5,
+        25
+      ],
+      "pooled_width": 8,
+      "occupancy_counts": 28,
+      "particle_before": {
+        "mean_top1": 0.28461670875549316,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.7618088722229004
+      },
+      "particle_after": {
+        "mean_top1": 0.28474661707878113,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.761784076690674
+      },
+      "cosine_before_molecular_same_weights": 0.9642970561981201,
+      "cosine_after_molecular_same_weights": 0.9706667065620422,
+      "particle_coordinate_shift_median_SW": 0.37296122312545776,
+      "molecular_message_rms": 0.06889478117227554,
+      "stages": {
+        "raw": {
+          "shape": [
+            1,
+            6,
+            8,
+            4
+          ],
+          "variance": 0.4957764148712158,
+          "rms": 0.7051612734794617,
+          "zero_fraction": 0.0
+        },
+        "raster_input": {
+          "shape": [
+            1,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.3581845462322235,
+          "rms": 0.6039323210716248,
+          "zero_fraction": 0.2008928507566452
+        },
+        "hex_encoded": {
+          "shape": [
+            1,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.019417526200413704,
+          "rms": 0.15015222132205963,
+          "zero_fraction": 0.0
+        },
+        "pooled": {
+          "shape": [
+            1,
+            6,
+            8
+          ],
+          "variance": 0.014027443714439869,
+          "rms": 0.13037991523742676,
+          "zero_fraction": 0.0
+        },
+        "hex_joint": {
+          "shape": [
+            1,
+            6,
+            8,
+            8
+          ],
+          "variance": 0.019562002271413803,
+          "rms": 0.15067443251609802,
+          "zero_fraction": 0.0
+        },
+        "candidate_xyz": {
+          "shape": [
+            1,
+            6,
+            8,
+            7,
+            3
+          ],
+          "variance": 0.41958728432655334,
+          "rms": 0.7982881665229797,
+          "zero_fraction": 0.0
+        },
+        "particle_before_molecular": {
+          "shape": [
+            1,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.16516636312007904,
+          "rms": 0.42109131813049316,
+          "zero_fraction": 0.0
+        },
+        "particle_after_molecular": {
+          "shape": [
+            1,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.1781943291425705,
+          "rms": 0.4313873052597046,
+          "zero_fraction": 0.0
+        },
+        "molecular_message": {
+          "shape": [
+            1,
+            6,
+            8,
+            7,
+            8
+          ],
+          "variance": 0.003965465351939201,
+          "rms": 0.06889478117227554,
+          "zero_fraction": 0.0
+        },
+        "molecular_affinity": {
+          "shape": [
+            1,
+            6,
+            8,
+            7
+          ],
+          "variance": 0.0004291676450520754,
+          "rms": 0.06382983922958374,
+          "zero_fraction": 0.0
+        }
+      },
+      "gradients": {
+        "grid.conv": 0.575226438033164,
+        "grid.mix": 0.47624109717931234,
+        "particles.proposal.0": 0.5513039807079918,
+        "particles.proposal.2": 0.918881469843898,
+        "particles.logit": 0.025681435019287168,
+        "particles.offset": 0.14032085629050872,
+        "molecular.relation.0": 0.04075448101370222,
+        "molecular.relation.2": 0.06407620022546055,
+        "molecular.message": 0.4239271812881589,
+        "molecular.update.0": 0.010575346740612864,
+        "molecular.update.2": 0.008609796658414404,
+        "gru": 2.919416612268529,
+        "head.0": 0.7119796824726635,
+        "head.2": 1.5966083079023785
+      }
+    },
+    {
+      "group": "lean_2",
+      "samples": 3,
+      "valid_joint_count": 142,
+      "collided_joints": 74,
+      "same_xyz_cell_joint_pairs": 37,
+      "xy_quantization_mean_SW": 0.4270850121974945,
+      "xy_quantization_max_SW": 0.6427984237670898,
+      "z_quantization_mean_SW": 0.2006860375404358,
+      "maximum_context_difference_in_same_cell": 0.0,
+      "grid_spatial_slots": [
+        5,
+        25
+      ],
+      "pooled_width": 8,
+      "occupancy_counts": 105,
+      "particle_before": {
+        "mean_top1": 0.27848848700523376,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.943380117416382
+      },
+      "particle_after": {
+        "mean_top1": 0.27801936864852905,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.943436861038208
+      },
+      "cosine_before_molecular_same_weights": 0.9209030270576477,
+      "cosine_after_molecular_same_weights": 0.9268164038658142,
+      "particle_coordinate_shift_median_SW": 0.7151771783828735,
+      "molecular_message_rms": 0.06498641520738602,
+      "stages": {
+        "raw": {
+          "shape": [
+            3,
+            6,
+            8,
+            4
+          ],
+          "variance": 0.6011015176773071,
+          "rms": 0.7753896713256836,
+          "zero_fraction": 0.0
+        },
+        "raster_input": {
+          "shape": [
+            3,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.4222833216190338,
+          "rms": 0.6629528403282166,
+          "zero_fraction": 0.18928571045398712
+        },
+        "hex_encoded": {
+          "shape": [
+            3,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.008949722163379192,
+          "rms": 0.09747771918773651,
+          "zero_fraction": 0.0
+        },
+        "pooled": {
+          "shape": [
+            3,
+            6,
+            8
+          ],
+          "variance": 0.002583911642432213,
+          "rms": 0.055448565632104874,
+          "zero_fraction": 0.0
+        },
+        "hex_joint": {
+          "shape": [
+            3,
+            6,
+            8,
+            8
+          ],
+          "variance": 0.007904783822596073,
+          "rms": 0.09142627567052841,
+          "zero_fraction": 0.0
+        },
+        "candidate_xyz": {
+          "shape": [
+            3,
+            6,
+            8,
+            7,
+            3
+          ],
+          "variance": 0.5757733583450317,
+          "rms": 0.8846051096916199,
+          "zero_fraction": 0.0
+        },
+        "particle_before_molecular": {
+          "shape": [
+            3,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.20368024706840515,
+          "rms": 0.4634439945220947,
+          "zero_fraction": 0.0
+        },
+        "particle_after_molecular": {
+          "shape": [
+            3,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.2105158567428589,
+          "rms": 0.46648669242858887,
+          "zero_fraction": 0.0
+        },
+        "molecular_message": {
+          "shape": [
+            3,
+            6,
+            8,
+            7,
+            8
+          ],
+          "variance": 0.0034389321226626635,
+          "rms": 0.06498641520738602,
+          "zero_fraction": 0.0
+        },
+        "molecular_affinity": {
+          "shape": [
+            3,
+            6,
+            8,
+            7
+          ],
+          "variance": 2.8393757020239718e-05,
+          "rms": 0.03763353079557419,
+          "zero_fraction": 0.0
+        }
+      },
+      "gradients": {
+        "grid.conv": 0.22984226188398357,
+        "grid.mix": 0.23492845317065594,
+        "particles.proposal.0": 0.3258424340112968,
+        "particles.proposal.2": 0.5077913940151729,
+        "particles.logit": 0.015602570226227328,
+        "particles.offset": 0.1073493913463647,
+        "molecular.relation.0": 0.02594568497518701,
+        "molecular.relation.2": 0.03487169821296387,
+        "molecular.message": 0.19425536526960896,
+        "molecular.update.0": 0.0054467556949780605,
+        "molecular.update.2": 0.0046583291671298595,
+        "gru": 2.242110241080597,
+        "head.0": 0.7637230558391462,
+        "head.2": 1.4673171409637205
+      }
+    },
+    {
+      "group": "raise_2",
+      "samples": 2,
+      "valid_joint_count": 96,
+      "collided_joints": 67,
+      "same_xyz_cell_joint_pairs": 35,
+      "xy_quantization_mean_SW": 0.4246710240840912,
+      "xy_quantization_max_SW": 0.6141966581344604,
+      "z_quantization_mean_SW": 0.18826313316822052,
+      "maximum_context_difference_in_same_cell": 0.0,
+      "grid_spatial_slots": [
+        5,
+        25
+      ],
+      "pooled_width": 8,
+      "occupancy_counts": 62,
+      "particle_before": {
+        "mean_top1": 0.3022589683532715,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.520759344100952
+      },
+      "particle_after": {
+        "mean_top1": 0.30153051018714905,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.520803213119507
+      },
+      "cosine_before_molecular_same_weights": 0.9344295263290405,
+      "cosine_after_molecular_same_weights": 0.9534794092178345,
+      "particle_coordinate_shift_median_SW": 0.7050846219062805,
+      "molecular_message_rms": 0.08580471575260162,
+      "stages": {
+        "raw": {
+          "shape": [
+            2,
+            6,
+            8,
+            4
+          ],
+          "variance": 0.6220210790634155,
+          "rms": 0.790347695350647,
+          "zero_fraction": 0.0
+        },
+        "raster_input": {
+          "shape": [
+            2,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.4252782166004181,
+          "rms": 0.6693916916847229,
+          "zero_fraction": 0.21169355511665344
+        },
+        "hex_encoded": {
+          "shape": [
+            2,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.010980498045682907,
+          "rms": 0.11366629600524902,
+          "zero_fraction": 0.0
+        },
+        "pooled": {
+          "shape": [
+            2,
+            6,
+            8
+          ],
+          "variance": 0.005764832720160484,
+          "rms": 0.08759837597608566,
+          "zero_fraction": 0.0
+        },
+        "hex_joint": {
+          "shape": [
+            2,
+            6,
+            8,
+            8
+          ],
+          "variance": 0.010538987815380096,
+          "rms": 0.11152421683073044,
+          "zero_fraction": 0.0
+        },
+        "candidate_xyz": {
+          "shape": [
+            2,
+            6,
+            8,
+            7,
+            3
+          ],
+          "variance": 0.6921114325523376,
+          "rms": 0.9116710424423218,
+          "zero_fraction": 0.0
+        },
+        "particle_before_molecular": {
+          "shape": [
+            2,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.22456426918506622,
+          "rms": 0.4820426404476166,
+          "zero_fraction": 0.0
+        },
+        "particle_after_molecular": {
+          "shape": [
+            2,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.24427953362464905,
+          "rms": 0.4984831213951111,
+          "zero_fraction": 0.0
+        },
+        "molecular_message": {
+          "shape": [
+            2,
+            6,
+            8,
+            7,
+            8
+          ],
+          "variance": 0.006324047688394785,
+          "rms": 0.08580471575260162,
+          "zero_fraction": 0.0
+        },
+        "molecular_affinity": {
+          "shape": [
+            2,
+            6,
+            8,
+            7
+          ],
+          "variance": 0.00016484847583342344,
+          "rms": 0.07975606620311737,
+          "zero_fraction": 0.0
+        }
+      },
+      "gradients": {
+        "grid.conv": 0.5566020349878976,
+        "grid.mix": 0.44254096364217266,
+        "particles.proposal.0": 0.43444195255401014,
+        "particles.proposal.2": 0.6701107370615934,
+        "particles.logit": 0.019208998135887636,
+        "particles.offset": 0.1450734134719411,
+        "molecular.relation.0": 0.027811327274190546,
+        "molecular.relation.2": 0.02583643119884337,
+        "molecular.message": 0.297815486411645,
+        "molecular.update.0": 0.007133350715312127,
+        "molecular.update.2": 0.005675334045808216,
+        "gru": 3.7897321718831996,
+        "head.0": 1.065843031691603,
+        "head.2": 2.2616294421548364
+      }
+    },
+    {
+      "group": "stop_1",
+      "samples": 11,
+      "valid_joint_count": 488,
+      "collided_joints": 294,
+      "same_xyz_cell_joint_pairs": 153,
+      "xy_quantization_mean_SW": 0.4097445011138916,
+      "xy_quantization_max_SW": 0.8464629054069519,
+      "z_quantization_mean_SW": 0.21543337404727936,
+      "maximum_context_difference_in_same_cell": 0.0,
+      "grid_spatial_slots": [
+        5,
+        25
+      ],
+      "pooled_width": 8,
+      "occupancy_counts": 339,
+      "particle_before": {
+        "mean_top1": 0.285236120223999,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.8236961364746094
+      },
+      "particle_after": {
+        "mean_top1": 0.28668320178985596,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.8235392570495605
+      },
+      "cosine_before_molecular_same_weights": 0.933863639831543,
+      "cosine_after_molecular_same_weights": 0.9510623216629028,
+      "particle_coordinate_shift_median_SW": 0.37084951996803284,
+      "molecular_message_rms": 0.07418905198574066,
+      "stages": {
+        "raw": {
+          "shape": [
+            11,
+            6,
+            8,
+            4
+          ],
+          "variance": 0.626403272151947,
+          "rms": 0.792046308517456,
+          "zero_fraction": 0.0
+        },
+        "raster_input": {
+          "shape": [
+            11,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.44695162773132324,
+          "rms": 0.6823205947875977,
+          "zero_fraction": 0.19137167930603027
+        },
+        "hex_encoded": {
+          "shape": [
+            11,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.021777695044875145,
+          "rms": 0.1605120748281479,
+          "zero_fraction": 0.0
+        },
+        "pooled": {
+          "shape": [
+            11,
+            6,
+            8
+          ],
+          "variance": 0.015821000561118126,
+          "rms": 0.14115683734416962,
+          "zero_fraction": 0.0
+        },
+        "hex_joint": {
+          "shape": [
+            11,
+            6,
+            8,
+            8
+          ],
+          "variance": 0.023646235466003418,
+          "rms": 0.16776975989341736,
+          "zero_fraction": 0.0
+        },
+        "candidate_xyz": {
+          "shape": [
+            11,
+            6,
+            8,
+            7,
+            3
+          ],
+          "variance": 0.7109089493751526,
+          "rms": 0.8971936702728271,
+          "zero_fraction": 0.0
+        },
+        "particle_before_molecular": {
+          "shape": [
+            11,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.19809599220752716,
+          "rms": 0.45312222838401794,
+          "zero_fraction": 0.0
+        },
+        "particle_after_molecular": {
+          "shape": [
+            11,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.20963697135448456,
+          "rms": 0.462673157453537,
+          "zero_fraction": 0.0
+        },
+        "molecular_message": {
+          "shape": [
+            11,
+            6,
+            8,
+            7,
+            8
+          ],
+          "variance": 0.004939888138324022,
+          "rms": 0.07418905198574066,
+          "zero_fraction": 0.0
+        },
+        "molecular_affinity": {
+          "shape": [
+            11,
+            6,
+            8,
+            7
+          ],
+          "variance": 0.0005874148337170482,
+          "rms": 0.08732690662145615,
+          "zero_fraction": 0.0
+        }
+      },
+      "gradients": {
+        "grid.conv": 0.17112735947273863,
+        "grid.mix": 0.15394001296329385,
+        "particles.proposal.0": 0.2107194484325456,
+        "particles.proposal.2": 0.36277856965068433,
+        "particles.logit": 0.005391610715634392,
+        "particles.offset": 0.053974748926688035,
+        "molecular.relation.0": 0.018517321682906457,
+        "molecular.relation.2": 0.02882169899233573,
+        "molecular.message": 0.18449903302614487,
+        "molecular.update.0": 0.0023730151509133,
+        "molecular.update.2": 0.0019804819309427865,
+        "gru": 1.579229631579894,
+        "head.0": 0.8238892077233921,
+        "head.2": 1.5173831406945395
+      }
+    },
+    {
+      "group": "stop_2",
+      "samples": 4,
+      "valid_joint_count": 191,
+      "collided_joints": 98,
+      "same_xyz_cell_joint_pairs": 49,
+      "xy_quantization_mean_SW": 0.4521840214729309,
+      "xy_quantization_max_SW": 0.6356309652328491,
+      "z_quantization_mean_SW": 0.190988689661026,
+      "maximum_context_difference_in_same_cell": 0.0,
+      "grid_spatial_slots": [
+        5,
+        25
+      ],
+      "pooled_width": 8,
+      "occupancy_counts": 142,
+      "particle_before": {
+        "mean_top1": 0.28463077545166016,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.7852556705474854
+      },
+      "particle_after": {
+        "mean_top1": 0.2844851613044739,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.7852766513824463
+      },
+      "cosine_before_molecular_same_weights": 0.9404648542404175,
+      "cosine_after_molecular_same_weights": 0.9581509828567505,
+      "particle_coordinate_shift_median_SW": 0.38632476329803467,
+      "molecular_message_rms": 0.08917172253131866,
+      "stages": {
+        "raw": {
+          "shape": [
+            4,
+            6,
+            8,
+            4
+          ],
+          "variance": 0.5252090096473694,
+          "rms": 0.7250697016716003,
+          "zero_fraction": 0.0
+        },
+        "raster_input": {
+          "shape": [
+            4,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.38798120617866516,
+          "rms": 0.6313955783843994,
+          "zero_fraction": 0.17693662643432617
+        },
+        "hex_encoded": {
+          "shape": [
+            4,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.028052087873220444,
+          "rms": 0.17174816131591797,
+          "zero_fraction": 0.0
+        },
+        "pooled": {
+          "shape": [
+            4,
+            6,
+            8
+          ],
+          "variance": 0.01411254983395338,
+          "rms": 0.12463007867336273,
+          "zero_fraction": 0.0
+        },
+        "hex_joint": {
+          "shape": [
+            4,
+            6,
+            8,
+            8
+          ],
+          "variance": 0.027829794213175774,
+          "rms": 0.17053967714309692,
+          "zero_fraction": 0.0
+        },
+        "candidate_xyz": {
+          "shape": [
+            4,
+            6,
+            8,
+            7,
+            3
+          ],
+          "variance": 0.5731496810913086,
+          "rms": 0.8602370619773865,
+          "zero_fraction": 0.0
+        },
+        "particle_before_molecular": {
+          "shape": [
+            4,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.18857964873313904,
+          "rms": 0.44610461592674255,
+          "zero_fraction": 0.0
+        },
+        "particle_after_molecular": {
+          "shape": [
+            4,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.20793020725250244,
+          "rms": 0.461360901594162,
+          "zero_fraction": 0.0
+        },
+        "molecular_message": {
+          "shape": [
+            4,
+            6,
+            8,
+            7,
+            8
+          ],
+          "variance": 0.006063409615308046,
+          "rms": 0.08917172253131866,
+          "zero_fraction": 0.0
+        },
+        "molecular_affinity": {
+          "shape": [
+            4,
+            6,
+            8,
+            7
+          ],
+          "variance": 6.387156463460997e-05,
+          "rms": 0.03858089819550514,
+          "zero_fraction": 0.0
+        }
+      },
+      "gradients": {
+        "grid.conv": 0.2966012790828794,
+        "grid.mix": 0.3757731494308037,
+        "particles.proposal.0": 0.6310041043107266,
+        "particles.proposal.2": 0.9566097382263039,
+        "particles.logit": 0.032467085414509725,
+        "particles.offset": 0.11675342992532083,
+        "molecular.relation.0": 0.04218543575234611,
+        "molecular.relation.2": 0.07664087229143429,
+        "molecular.message": 0.47722339533216773,
+        "molecular.update.0": 0.010596747092184985,
+        "molecular.update.2": 0.008736078177232978,
+        "gru": 2.939764676740051,
+        "head.0": 0.9109058772138715,
+        "head.2": 2.2629153606051284
+      }
+    },
+    {
+      "group": "verse_1",
+      "samples": 7,
+      "valid_joint_count": 279,
+      "collided_joints": 152,
+      "same_xyz_cell_joint_pairs": 76,
+      "xy_quantization_mean_SW": 0.4276495575904846,
+      "xy_quantization_max_SW": 0.6021384000778198,
+      "z_quantization_mean_SW": 0.1682695597410202,
+      "maximum_context_difference_in_same_cell": 0.0,
+      "grid_spatial_slots": [
+        5,
+        25
+      ],
+      "pooled_width": 8,
+      "occupancy_counts": 203,
+      "particle_before": {
+        "mean_top1": 0.28885918855667114,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.7669079303741455
+      },
+      "particle_after": {
+        "mean_top1": 0.287025511264801,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.7670211791992188
+      },
+      "cosine_before_molecular_same_weights": 0.9433863162994385,
+      "cosine_after_molecular_same_weights": 0.9578070044517517,
+      "particle_coordinate_shift_median_SW": 0.7206306457519531,
+      "molecular_message_rms": 0.08142509311437607,
+      "stages": {
+        "raw": {
+          "shape": [
+            7,
+            6,
+            8,
+            4
+          ],
+          "variance": 0.579086184501648,
+          "rms": 0.7655341625213623,
+          "zero_fraction": 0.0
+        },
+        "raster_input": {
+          "shape": [
+            7,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.4125041663646698,
+          "rms": 0.6632018685340881,
+          "zero_fraction": 0.2068965584039688
+        },
+        "hex_encoded": {
+          "shape": [
+            7,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.007688955869525671,
+          "rms": 0.09232037514448166,
+          "zero_fraction": 0.0
+        },
+        "pooled": {
+          "shape": [
+            7,
+            6,
+            8
+          ],
+          "variance": 0.0046983505599200726,
+          "rms": 0.07476198673248291,
+          "zero_fraction": 0.0
+        },
+        "hex_joint": {
+          "shape": [
+            7,
+            6,
+            8,
+            8
+          ],
+          "variance": 0.008638420142233372,
+          "rms": 0.0985882580280304,
+          "zero_fraction": 0.0
+        },
+        "candidate_xyz": {
+          "shape": [
+            7,
+            6,
+            8,
+            7,
+            3
+          ],
+          "variance": 0.6113235354423523,
+          "rms": 0.8503895401954651,
+          "zero_fraction": 0.0
+        },
+        "particle_before_molecular": {
+          "shape": [
+            7,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.1958179622888565,
+          "rms": 0.4507032632827759,
+          "zero_fraction": 0.0
+        },
+        "particle_after_molecular": {
+          "shape": [
+            7,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.20974773168563843,
+          "rms": 0.4616127014160156,
+          "zero_fraction": 0.0
+        },
+        "molecular_message": {
+          "shape": [
+            7,
+            6,
+            8,
+            7,
+            8
+          ],
+          "variance": 0.005296638235449791,
+          "rms": 0.08142509311437607,
+          "zero_fraction": 0.0
+        },
+        "molecular_affinity": {
+          "shape": [
+            7,
+            6,
+            8,
+            7
+          ],
+          "variance": 0.0002406136190984398,
+          "rms": 0.10542590171098709,
+          "zero_fraction": 0.0
+        }
+      },
+      "gradients": {
+        "grid.conv": 0.2626560139243695,
+        "grid.mix": 0.1987698490199881,
+        "particles.proposal.0": 0.5100719839431316,
+        "particles.proposal.2": 0.7593365318067984,
+        "particles.logit": 0.004977775608469717,
+        "particles.offset": 0.11678065666613775,
+        "molecular.relation.0": 0.03189429305829203,
+        "molecular.relation.2": 0.04780403399429905,
+        "molecular.message": 0.32164799140924627,
+        "molecular.update.0": 0.002125758080996453,
+        "molecular.update.2": 0.0016666280674343256,
+        "gru": 3.5485949946213995,
+        "head.0": 1.529183267828957,
+        "head.2": 3.7732403468720843
+      }
+    },
+    {
+      "group": "wave_2",
+      "samples": 3,
+      "valid_joint_count": 130,
+      "collided_joints": 79,
+      "same_xyz_cell_joint_pairs": 44,
+      "xy_quantization_mean_SW": 0.41471555829048157,
+      "xy_quantization_max_SW": 0.6139140129089355,
+      "z_quantization_mean_SW": 0.17722870409488678,
+      "maximum_context_difference_in_same_cell": 0.0,
+      "grid_spatial_slots": [
+        5,
+        25
+      ],
+      "pooled_width": 8,
+      "occupancy_counts": 89,
+      "particle_before": {
+        "mean_top1": 0.28078562021255493,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.846107006072998
+      },
+      "particle_after": {
+        "mean_top1": 0.28040680289268494,
+        "top1_over_0_75": 0,
+        "mean_effective_k": 3.846123218536377
+      },
+      "cosine_before_molecular_same_weights": 0.9507617950439453,
+      "cosine_after_molecular_same_weights": 0.956912636756897,
+      "particle_coordinate_shift_median_SW": 0.37237653136253357,
+      "molecular_message_rms": 0.05923623591661453,
+      "stages": {
+        "raw": {
+          "shape": [
+            3,
+            6,
+            8,
+            4
+          ],
+          "variance": 0.5745159387588501,
+          "rms": 0.7613397240638733,
+          "zero_fraction": 0.0
+        },
+        "raster_input": {
+          "shape": [
+            3,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.41554659605026245,
+          "rms": 0.6635544300079346,
+          "zero_fraction": 0.20646066963672638
+        },
+        "hex_encoded": {
+          "shape": [
+            3,
+            6,
+            5,
+            25,
+            8
+          ],
+          "variance": 0.006905409973114729,
+          "rms": 0.08622283488512039,
+          "zero_fraction": 0.0
+        },
+        "pooled": {
+          "shape": [
+            3,
+            6,
+            8
+          ],
+          "variance": 0.0030577247962355614,
+          "rms": 0.05990217626094818,
+          "zero_fraction": 0.0
+        },
+        "hex_joint": {
+          "shape": [
+            3,
+            6,
+            8,
+            8
+          ],
+          "variance": 0.007075551897287369,
+          "rms": 0.08757473528385162,
+          "zero_fraction": 0.0
+        },
+        "candidate_xyz": {
+          "shape": [
+            3,
+            6,
+            8,
+            7,
+            3
+          ],
+          "variance": 0.6625849604606628,
+          "rms": 0.8640135526657104,
+          "zero_fraction": 0.0
+        },
+        "particle_before_molecular": {
+          "shape": [
+            3,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.18478669226169586,
+          "rms": 0.43511298298835754,
+          "zero_fraction": 0.0
+        },
+        "particle_after_molecular": {
+          "shape": [
+            3,
+            6,
+            8,
+            11
+          ],
+          "variance": 0.18973512947559357,
+          "rms": 0.4381057024002075,
+          "zero_fraction": 0.0
+        },
+        "molecular_message": {
+          "shape": [
+            3,
+            6,
+            8,
+            7,
+            8
+          ],
+          "variance": 0.0027691228315234184,
+          "rms": 0.05923623591661453,
+          "zero_fraction": 0.0
+        },
+        "molecular_affinity": {
+          "shape": [
+            3,
+            6,
+            8,
+            7
+          ],
+          "variance": 0.00010438751633046195,
+          "rms": 0.06672035902738571,
+          "zero_fraction": 0.0
+        }
+      },
+      "gradients": {
+        "grid.conv": 0.36543004256638484,
+        "grid.mix": 0.36651772428058466,
+        "particles.proposal.0": 0.39617683434621703,
+        "particles.proposal.2": 0.6642592895859287,
+        "particles.logit": 0.005192159630697898,
+        "particles.offset": 0.08326263233388735,
+        "molecular.relation.0": 0.03551382889033961,
+        "molecular.relation.2": 0.04844599085074346,
+        "molecular.message": 0.2662032229116647,
+        "molecular.update.0": 0.0020241581859485537,
+        "molecular.update.2": 0.0014695344519305104,
+        "gru": 1.9887784774582804,
+        "head.0": 0.7025980723385139,
+        "head.2": 1.3222214227948568
+      }
+    }
+  ]
+}

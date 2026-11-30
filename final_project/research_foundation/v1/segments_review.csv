@@ -1,0 +1,14 @@
+﻿segment_id,video_id,recording_group_id,person_id,start_frame,stop_frame_exclusive,legacy_label,reviewed_label,side,phase,composite,tracking_status,review_status,evaluation_use,reviewer,reviewed_at,notes
+01_Arm_Raise,clip_001,recording_001,,539,560,Arm Raise,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,single arm rises overhead
+02_Arm_Lower,clip_001,recording_001,,571,591,Arm Lower,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,single arm descends through side extension
+03_Arm_Raise,clip_001,recording_001,,601,622,Arm Raise,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,opposite arm rises
+04_Arm_Lower,clip_001,recording_001,,623,643,Arm Lower,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,arm returns toward lap
+05_Arm_Raise,clip_001,recording_001,,1289,1311,Arm Raise,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,upward reach with accompanying trunk motion
+06_Arm_Lower,clip_001,recording_001,,1332,1352,Arm Lower,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,arm descends and trunk returns
+07_Arm_Raise,clip_001,recording_001,,1352,1372,Arm Raise,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,opposite arm rises
+08_Arm_Lower,clip_001,recording_001,,1395,1415,Arm Lower,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,arm descends to the side
+09_Side_Lean,clip_001,recording_001,,3809,3839,Side Lean,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,trunk tilts to screen left
+10_Side_Lean,clip_001,recording_001,,3845,3869,Side Lean,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,trunk tilts to screen right
+11_Side_Lean,clip_001,recording_001,,3884,3906,Side Lean,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,trunk tilts to screen left
+12_Side_Reach,clip_001,recording_001,,4721,4743,Side Reach,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,side extension held on screen left
+13_Side_Reach,clip_001,recording_001,,4817,4832,Side Reach,,unknown,unknown,unknown,not_reviewed,pending_v1,pending,,,extends toward screen right

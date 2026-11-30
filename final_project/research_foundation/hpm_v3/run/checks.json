@@ -1,0 +1,7 @@
+{
+  "previous_hard_operator_matches_v2": true,
+  "hex_edges_share_apothem_boundary": true,
+  "xy_weights_sum_to_one_and_have_position_gradient": true,
+  "z_weights_sum_to_one": true,
+  "mirror_joint_exchange_involution": true
+}

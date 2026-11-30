@@ -1,0 +1,5 @@
+﻿segment_id,legacy_label,prediction,correct
+07_Arm_Raise,Arm Raise,Side Reach,0
+08_Arm_Lower,Arm Lower,Arm Lower,1
+11_Side_Lean,Side Lean,Arm Lower,0
+13_Side_Reach,Side Reach,Side Reach,1

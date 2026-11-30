@@ -1,0 +1,1045 @@
+[
+  {
+    "segment": "V3_12",
+    "label": "Arm Cross",
+    "composite_annotation": "no",
+    "frames": 8,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        -0.11416009112921872,
+        7.130909792196752
+      ],
+      "left_lateral_SW": null,
+      "right_lateral_SW": null,
+      "wrist_gap_SW": null,
+      "left_world_distance_SW": null,
+      "left_world_bone_sum_SW": null,
+      "left_image_distance_SW": null,
+      "left_image_bone_sum_SW": null,
+      "left_elbow_deg": null,
+      "left_wrist_depth_SW": null,
+      "right_world_distance_SW": null,
+      "right_world_bone_sum_SW": null,
+      "right_image_distance_SW": null,
+      "right_image_bone_sum_SW": null,
+      "right_elbow_deg": null,
+      "right_wrist_depth_SW": null
+    }
+  },
+  {
+    "segment": "V3_13",
+    "label": "Forward Reach",
+    "composite_annotation": "no",
+    "frames": 10,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        -0.017771627176645786,
+        4.915051431481293
+      ],
+      "left_lateral_SW": null,
+      "right_lateral_SW": null,
+      "wrist_gap_SW": null,
+      "left_world_distance_SW": null,
+      "left_world_bone_sum_SW": null,
+      "left_image_distance_SW": null,
+      "left_image_bone_sum_SW": null,
+      "left_elbow_deg": null,
+      "left_wrist_depth_SW": null,
+      "right_world_distance_SW": null,
+      "right_world_bone_sum_SW": null,
+      "right_image_distance_SW": null,
+      "right_image_bone_sum_SW": null,
+      "right_elbow_deg": null,
+      "right_wrist_depth_SW": null
+    }
+  },
+  {
+    "segment": "V3_22",
+    "label": "Side Lean",
+    "composite_annotation": "yes",
+    "frames": 21,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        -31.43163952974846,
+        12.892038066314594
+      ],
+      "left_lateral_SW": [
+        0.3272979186414765,
+        1.4307778595122067
+      ],
+      "right_lateral_SW": [
+        0.5062978039970136,
+        1.0003632786673986
+      ],
+      "wrist_gap_SW": [
+        2.1133285472433467,
+        2.9311556792408116
+      ],
+      "left_world_distance_SW": [
+        0.7968368064279414,
+        1.5215358344090149
+      ],
+      "left_world_bone_sum_SW": [
+        0.8776364040692916,
+        1.5295330031197243
+      ],
+      "left_image_distance_SW": [
+        0.216240065260708,
+        1.8406065375682539
+      ],
+      "left_image_bone_sum_SW": [
+        0.7238474224880178,
+        1.8664236554021234
+      ],
+      "left_elbow_deg": [
+        130.40641239235703,
+        173.22863627703595
+      ],
+      "left_wrist_depth_SW": [
+        -0.8143989690739609,
+        -0.03534126604423804
+      ],
+      "right_world_distance_SW": [
+        1.0642678125645246,
+        1.7176953017733414
+      ],
+      "right_world_bone_sum_SW": [
+        1.529212358039856,
+        1.7772277886080203
+      ],
+      "right_image_distance_SW": [
+        0.6957772375697211,
+        1.386693487730631
+      ],
+      "right_image_bone_sum_SW": [
+        1.286102926504441,
+        1.664760006125468
+      ],
+      "right_elbow_deg": [
+        83.3083903418552,
+        151.60421128657913
+      ],
+      "right_wrist_depth_SW": [
+        -0.9155349576644927,
+        -0.41885997725834634
+      ]
+    }
+  },
+  {
+    "segment": "V3_23",
+    "label": "Side Lean",
+    "composite_annotation": "yes",
+    "frames": 16,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        -10.687040766006092,
+        24.7900491279428
+      ],
+      "left_lateral_SW": [
+        0.010954772669099944,
+        0.8167451442848359
+      ],
+      "right_lateral_SW": [
+        0.8359712666416786,
+        1.3759326894394286
+      ],
+      "wrist_gap_SW": [
+        1.959506344296415,
+        2.7984745331102268
+      ],
+      "left_world_distance_SW": [
+        0.38861691676770665,
+        1.2088172200415523
+      ],
+      "left_world_bone_sum_SW": [
+        0.705747621954463,
+        1.2622718384604354
+      ],
+      "left_image_distance_SW": [
+        0.13059456938726083,
+        1.3175819236742359
+      ],
+      "left_image_bone_sum_SW": [
+        0.8678645614907614,
+        1.4968216191687596
+      ],
+      "left_elbow_deg": [
+        59.30235839690844,
+        146.3557029380069
+      ],
+      "left_wrist_depth_SW": [
+        -0.9158912666236405,
+        0.4922772663002125
+      ],
+      "right_world_distance_SW": [
+        1.341784887200361,
+        1.6360688997736565
+      ],
+      "right_world_bone_sum_SW": [
+        1.4254045741676373,
+        1.7486236041245824
+      ],
+      "right_image_distance_SW": [
+        1.0804229116306079,
+        1.6031838561156537
+      ],
+      "right_image_bone_sum_SW": [
+        1.163038927119203,
+        1.6733654616795173
+      ],
+      "right_elbow_deg": [
+        131.6602325320595,
+        142.26730993204882
+      ],
+      "right_wrist_depth_SW": [
+        -0.9043796055289677,
+        -0.31868674824330684
+      ]
+    }
+  },
+  {
+    "segment": "V3_24",
+    "label": "Side Lean",
+    "composite_annotation": "yes",
+    "frames": 15,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        -11.613989873747826,
+        22.90470800623669
+      ],
+      "left_lateral_SW": [
+        0.08696895731658727,
+        0.9118918813957599
+      ],
+      "right_lateral_SW": [
+        0.6428176735467837,
+        1.1669802501442572
+      ],
+      "wrist_gap_SW": [
+        2.133400788240687,
+        2.743804294935289
+      ],
+      "left_world_distance_SW": [
+        1.3401369907411655,
+        1.5323894430276621
+      ],
+      "left_world_bone_sum_SW": [
+        1.3516731903408359,
+        1.545136568819863
+      ],
+      "left_image_distance_SW": [
+        1.361790609920913,
+        1.6586132300325958
+      ],
+      "left_image_bone_sum_SW": [
+        1.3734235621150304,
+        1.6663361502644394
+      ],
+      "left_elbow_deg": [
+        164.64851321225248,
+        176.34379797897122
+      ],
+      "left_wrist_depth_SW": [
+        -0.07808687098215306,
+        0.16400032797452377
+      ],
+      "right_world_distance_SW": [
+        1.339941608807494,
+        1.8951452295182725
+      ],
+      "right_world_bone_sum_SW": [
+        1.4662672599155844,
+        1.9032584780901203
+      ],
+      "right_image_distance_SW": [
+        0.9843302121656077,
+        1.787400837701216
+      ],
+      "right_image_bone_sum_SW": [
+        0.9965527599541968,
+        1.787582868865508
+      ],
+      "right_elbow_deg": [
+        131.92943277401835,
+        173.80410840922883
+      ],
+      "right_wrist_depth_SW": [
+        -0.8381163313939783,
+        -0.2952105269578748
+      ]
+    }
+  },
+  {
+    "segment": "V3_30",
+    "label": "Side Reach",
+    "composite_annotation": "yes",
+    "frames": 8,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        -1.6905636227190044,
+        -0.21954614311949758
+      ],
+      "left_lateral_SW": [
+        0.5175876270535387,
+        1.2433379080460323
+      ],
+      "right_lateral_SW": [
+        0.05409859395204264,
+        0.13977685339052515
+      ],
+      "wrist_gap_SW": [
+        1.64527001282442,
+        2.6477989807503817
+      ],
+      "left_world_distance_SW": [
+        0.6610670585724019,
+        1.3615406729396633
+      ],
+      "left_world_bone_sum_SW": [
+        0.7991785763724284,
+        1.3970108132947463
+      ],
+      "left_image_distance_SW": [
+        0.6573417601015301,
+        1.3067739347713603
+      ],
+      "left_image_bone_sum_SW": [
+        0.857640769997678,
+        1.3671095468747225
+      ],
+      "left_elbow_deg": [
+        106.54451600995898,
+        157.07974032483756
+      ],
+      "left_wrist_depth_SW": [
+        -0.6053561603519582,
+        -0.11509119596095398
+      ],
+      "right_world_distance_SW": [
+        0.7679432049528107,
+        1.1540267224345393
+      ],
+      "right_world_bone_sum_SW": [
+        1.3060650854676163,
+        1.5014894972143424
+      ],
+      "right_image_distance_SW": [
+        0.5109986779174414,
+        0.7637958872103093
+      ],
+      "right_image_bone_sum_SW": [
+        0.8518746375887012,
+        1.586637700469592
+      ],
+      "right_elbow_deg": [
+        71.06487287612674,
+        104.77718437543675
+      ],
+      "right_wrist_depth_SW": [
+        -1.0728723188151579,
+        -0.6882672449275395
+      ]
+    }
+  },
+  {
+    "segment": "V3_32",
+    "label": "Side Reach",
+    "composite_annotation": "yes",
+    "frames": 9,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        6.303542106562172,
+        10.192725848863976
+      ],
+      "left_lateral_SW": [
+        0.1392107833148275,
+        0.6145594472592802
+      ],
+      "right_lateral_SW": [
+        1.4515932272687446,
+        1.4734624668312029
+      ],
+      "wrist_gap_SW": [
+        2.650692419018554,
+        2.8254898029318136
+      ],
+      "left_world_distance_SW": [
+        0.8098830495065432,
+        1.0880428356690368
+      ],
+      "left_world_bone_sum_SW": [
+        1.0688085626621735,
+        1.244951830932447
+      ],
+      "left_image_distance_SW": [
+        0.4269812892860954,
+        0.6191388846247553
+      ],
+      "left_image_bone_sum_SW": [
+        0.7953961518543664,
+        1.1505358230625515
+      ],
+      "left_elbow_deg": [
+        91.66874340450872,
+        134.70334782194013
+      ],
+      "left_wrist_depth_SW": [
+        -0.8986609875825193,
+        -0.6694082184314718
+      ],
+      "right_world_distance_SW": [
+        1.529750790672989,
+        1.5622835706402531
+      ],
+      "right_world_bone_sum_SW": [
+        1.595279686996463,
+        1.6558826473210626
+      ],
+      "right_image_distance_SW": [
+        1.3656356961737073,
+        1.3968230589556334
+      ],
+      "right_image_bone_sum_SW": [
+        1.3870532771105903,
+        1.4178202738795216
+      ],
+      "right_elbow_deg": [
+        141.1855100489539,
+        149.55550387072782
+      ],
+      "right_wrist_depth_SW": [
+        -0.46230531290155824,
+        -0.42667718493828866
+      ]
+    }
+  },
+  {
+    "segment": "V3_43",
+    "label": "Arm Cross",
+    "composite_annotation": "no",
+    "frames": 8,
+    "image_cross_frames": 4,
+    "world_cross_frames": 5,
+    "feature_spans": {
+      "torso_lean_deg": [
+        1.2075476897074986,
+        6.294392659927041
+      ],
+      "left_lateral_SW": [
+        0.08458035797265662,
+        0.5300253690329122
+      ],
+      "right_lateral_SW": [
+        0.017447955867953502,
+        0.8523661883834274
+      ],
+      "wrist_gap_SW": [
+        0.1269510154018012,
+        1.1132961541936583
+      ],
+      "left_world_distance_SW": [
+        0.9672924530951391,
+        1.264954774050242
+      ],
+      "left_world_bone_sum_SW": [
+        1.247480425089702,
+        1.4822788398421767
+      ],
+      "left_image_distance_SW": [
+        0.5380566921212109,
+        0.9668715923465617
+      ],
+      "left_image_bone_sum_SW": [
+        0.8869796217981576,
+        1.4739248908004012
+      ],
+      "left_elbow_deg": [
+        85.18419303997264,
+        145.87484923342967
+      ],
+      "left_wrist_depth_SW": [
+        -0.8565138058425188,
+        -0.7117976526738811
+      ],
+      "right_world_distance_SW": [
+        1.307035627605315,
+        1.3965493671998668
+      ],
+      "right_world_bone_sum_SW": [
+        1.7625755265685559,
+        1.9314983501814587
+      ],
+      "right_image_distance_SW": [
+        0.6727415907286038,
+        1.0237146039916005
+      ],
+      "right_image_bone_sum_SW": [
+        1.3207466928834912,
+        1.6529346942841259
+      ],
+      "right_elbow_deg": [
+        89.03554208699461,
+        94.71984250232528
+      ],
+      "right_wrist_depth_SW": [
+        -0.9713297821897137,
+        -0.765078350393152
+      ]
+    }
+  },
+  {
+    "segment": "V3_44",
+    "label": "Forward Reach",
+    "composite_annotation": "no",
+    "frames": 12,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        1.3192403205693337,
+        11.01146806667162
+      ],
+      "left_lateral_SW": [
+        0.008223324407141908,
+        0.31067588784355094
+      ],
+      "right_lateral_SW": [
+        0.01448449402926505,
+        0.8586805730121296
+      ],
+      "wrist_gap_SW": [
+        0.5800628058303408,
+        2.1720795399466115
+      ],
+      "left_world_distance_SW": [
+        0.8998291752598806,
+        1.1736350752844482
+      ],
+      "left_world_bone_sum_SW": [
+        1.0425299294709753,
+        1.3689029706359008
+      ],
+      "left_image_distance_SW": [
+        0.2307997934262891,
+        0.37579750938392165
+      ],
+      "left_image_bone_sum_SW": [
+        0.6029763316268186,
+        1.0441513559251463
+      ],
+      "left_elbow_deg": [
+        115.34309441522416,
+        129.07988809581008
+      ],
+      "left_wrist_depth_SW": [
+        -1.1074752821957303,
+        -0.8301666257458598
+      ],
+      "right_world_distance_SW": [
+        1.0983217417606104,
+        1.5008054592712294
+      ],
+      "right_world_bone_sum_SW": [
+        1.2874530106676336,
+        1.6828116738527208
+      ],
+      "right_image_distance_SW": [
+        0.31998275896693923,
+        0.7471458807631811
+      ],
+      "right_image_bone_sum_SW": [
+        0.5845684947347163,
+        1.0899622153090527
+      ],
+      "right_elbow_deg": [
+        111.33260144366261,
+        130.96379675971107
+      ],
+      "right_wrist_depth_SW": [
+        -1.3699801375823675,
+        -0.6931321082902968
+      ]
+    }
+  },
+  {
+    "segment": "V3_45",
+    "label": "Side Lean",
+    "composite_annotation": "yes",
+    "frames": 13,
+    "image_cross_frames": 0,
+    "world_cross_frames": 1,
+    "feature_spans": {
+      "torso_lean_deg": [
+        -22.33165435107519,
+        9.175047699514352
+      ],
+      "left_lateral_SW": [
+        0.22572424515683276,
+        0.8136664944066765
+      ],
+      "right_lateral_SW": [
+        0.01315536569451492,
+        0.7167965169301144
+      ],
+      "wrist_gap_SW": [
+        0.5153090687138927,
+        2.531953091852663
+      ],
+      "left_world_distance_SW": [
+        0.9523731187208571,
+        1.4896726922139085
+      ],
+      "left_world_bone_sum_SW": [
+        1.0752590724748967,
+        1.6534509759437603
+      ],
+      "left_image_distance_SW": [
+        0.25084122599782305,
+        0.9207663263257911
+      ],
+      "left_image_bone_sum_SW": [
+        0.46314819354602543,
+        0.9745185243102616
+      ],
+      "left_elbow_deg": [
+        118.32306137254346,
+        156.43680513177094
+      ],
+      "left_wrist_depth_SW": [
+        -1.2377447996010262,
+        -0.7147610667692902
+      ],
+      "right_world_distance_SW": [
+        1.3371274200882028,
+        1.9373915719204982
+      ],
+      "right_world_bone_sum_SW": [
+        1.4164577022495703,
+        2.110297403843266
+      ],
+      "right_image_distance_SW": [
+        0.6171549504050374,
+        1.16652561090773
+      ],
+      "right_image_bone_sum_SW": [
+        1.0353148180299963,
+        1.241550682742084
+      ],
+      "right_elbow_deg": [
+        98.6892414203653,
+        143.93033653015513
+      ],
+      "right_wrist_depth_SW": [
+        -1.5390313563495865,
+        -0.7306494356779075
+      ]
+    }
+  },
+  {
+    "segment": "V3_46",
+    "label": "Side Lean",
+    "composite_annotation": "yes",
+    "frames": 12,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        -11.155089372428579,
+        20.553125949654653
+      ],
+      "left_lateral_SW": [
+        0.01731499191555763,
+        0.6634464012404164
+      ],
+      "right_lateral_SW": [
+        0.6740777973690191,
+        1.1733211690687813
+      ],
+      "wrist_gap_SW": [
+        1.9337406919776556,
+        2.498627279731226
+      ],
+      "left_world_distance_SW": [
+        0.6416443513989307,
+        1.0896113682719282
+      ],
+      "left_world_bone_sum_SW": [
+        0.7680432073080512,
+        1.1731631596615335
+      ],
+      "left_image_distance_SW": [
+        0.10599762467085438,
+        0.9700848404776737
+      ],
+      "left_image_bone_sum_SW": [
+        0.5968381936953963,
+        1.0867637034834179
+      ],
+      "left_elbow_deg": [
+        104.35106237345964,
+        154.13792006830172
+      ],
+      "left_wrist_depth_SW": [
+        -0.9715345535311146,
+        -0.576459692317997
+      ],
+      "right_world_distance_SW": [
+        1.1655305109054885,
+        1.3854353994178716
+      ],
+      "right_world_bone_sum_SW": [
+        1.2296206886836143,
+        1.417814076154143
+      ],
+      "right_image_distance_SW": [
+        0.7704214100011458,
+        1.3469840388517718
+      ],
+      "right_image_bone_sum_SW": [
+        0.862088610801695,
+        1.3748668878315147
+      ],
+      "right_elbow_deg": [
+        117.70642720247264,
+        167.59293991517083
+      ],
+      "right_wrist_depth_SW": [
+        -1.0666215962616825,
+        -0.28035378159511903
+      ]
+    }
+  },
+  {
+    "segment": "V3_47",
+    "label": "Side Lean",
+    "composite_annotation": "yes",
+    "frames": 12,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        -19.73645502246441,
+        15.7775384605786
+      ],
+      "left_lateral_SW": [
+        0.02406558035774442,
+        0.7059911449098678
+      ],
+      "right_lateral_SW": [
+        0.03412256581060755,
+        0.8784893179668556
+      ],
+      "wrist_gap_SW": [
+        1.004569028828127,
+        1.7035382346279417
+      ],
+      "left_world_distance_SW": [
+        0.5974645982937862,
+        1.3632403573752638
+      ],
+      "left_world_bone_sum_SW": [
+        0.7442085524979212,
+        1.4387433858163705
+      ],
+      "left_image_distance_SW": [
+        0.19388673246615226,
+        0.7569295170676106
+      ],
+      "left_image_bone_sum_SW": [
+        0.4642346553696751,
+        1.0681320604989033
+      ],
+      "left_elbow_deg": [
+        106.29373204554724,
+        153.81619064259087
+      ],
+      "left_wrist_depth_SW": [
+        -1.2955032210282504,
+        -0.5617530291479571
+      ],
+      "right_world_distance_SW": [
+        1.574328191317389,
+        1.8875123507557903
+      ],
+      "right_world_bone_sum_SW": [
+        1.6938481520717041,
+        1.9908039270997473
+      ],
+      "right_image_distance_SW": [
+        0.699209675061557,
+        1.2031173608974952
+      ],
+      "right_image_bone_sum_SW": [
+        0.7707795676835958,
+        1.3886533432507218
+      ],
+      "right_elbow_deg": [
+        124.96899280458446,
+        142.22202876812247
+      ],
+      "right_wrist_depth_SW": [
+        -1.4009025389009802,
+        -0.7777721484596438
+      ]
+    }
+  },
+  {
+    "segment": "V3_48",
+    "label": "Side Reach",
+    "composite_annotation": "yes",
+    "frames": 7,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        -2.8776281116681344,
+        1.3265687451769714
+      ],
+      "left_lateral_SW": [
+        0.7363803168034748,
+        1.5490603477251488
+      ],
+      "right_lateral_SW": [
+        0.0806320585999411,
+        0.2917801308575778
+      ],
+      "wrist_gap_SW": [
+        1.8627566172989765,
+        3.035624189866844
+      ],
+      "left_world_distance_SW": [
+        1.024604408870118,
+        1.5577185114728882
+      ],
+      "left_world_bone_sum_SW": [
+        1.0920760318479021,
+        1.5700942460764036
+      ],
+      "left_image_distance_SW": [
+        1.0171902634871501,
+        1.5189911643351584
+      ],
+      "left_image_bone_sum_SW": [
+        1.0458558642179492,
+        1.532982039953111
+      ],
+      "left_elbow_deg": [
+        139.4122327459836,
+        165.70900045066827
+      ],
+      "left_wrist_depth_SW": [
+        -0.6663351841611574,
+        -0.1463348120464406
+      ],
+      "right_world_distance_SW": [
+        1.0901695009149857,
+        1.3444676949911911
+      ],
+      "right_world_bone_sum_SW": [
+        1.4835184194251003,
+        1.5101551611288313
+      ],
+      "right_image_distance_SW": [
+        0.6363127547966065,
+        0.7325612368179397
+      ],
+      "right_image_bone_sum_SW": [
+        0.7440824461397016,
+        1.5865403118824317
+      ],
+      "right_elbow_deg": [
+        93.00762903444465,
+        128.34079416663397
+      ],
+      "right_wrist_depth_SW": [
+        -1.0023942154638186,
+        -0.8858903000306664
+      ]
+    }
+  },
+  {
+    "segment": "V3_50",
+    "label": "Side Reach",
+    "composite_annotation": "yes",
+    "frames": 6,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        6.372827522516632,
+        7.35291358101192
+      ],
+      "left_lateral_SW": [
+        0.10586869707743574,
+        0.497353878610414
+      ],
+      "right_lateral_SW": null,
+      "wrist_gap_SW": null,
+      "left_world_distance_SW": [
+        0.8648439845205387,
+        1.040267237896073
+      ],
+      "left_world_bone_sum_SW": [
+        1.0615659891016795,
+        1.2524539393123395
+      ],
+      "left_image_distance_SW": [
+        0.2667198131895835,
+        0.5584026602142843
+      ],
+      "left_image_bone_sum_SW": [
+        0.8120324673550882,
+        1.163618317468431
+      ],
+      "left_elbow_deg": [
+        93.7353661016297,
+        128.58716793623373
+      ],
+      "left_wrist_depth_SW": [
+        -0.9413198724517162,
+        -0.6615853789685722
+      ],
+      "right_world_distance_SW": null,
+      "right_world_bone_sum_SW": null,
+      "right_image_distance_SW": [
+        0.7306953200893594,
+        0.7306953200893594
+      ],
+      "right_image_bone_sum_SW": [
+        0.8934698774414518,
+        0.8934698774414518
+      ],
+      "right_elbow_deg": null,
+      "right_wrist_depth_SW": null
+    }
+  },
+  {
+    "segment": "V3_52",
+    "label": "Side Reach",
+    "composite_annotation": "yes",
+    "frames": 8,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        -11.244186804190656,
+        4.1227376520567685
+      ],
+      "left_lateral_SW": [
+        0.1757252569365011,
+        1.353522490518399
+      ],
+      "right_lateral_SW": [
+        0.05842143731431926,
+        0.18749971097031393
+      ],
+      "wrist_gap_SW": [
+        1.3531757233384947,
+        2.543684983122225
+      ],
+      "left_world_distance_SW": [
+        0.5985280054598824,
+        1.405949784458911
+      ],
+      "left_world_bone_sum_SW": [
+        0.9678527914677149,
+        1.4108646815353283
+      ],
+      "left_image_distance_SW": [
+        0.32893276092710605,
+        1.0593021836693526
+      ],
+      "left_image_bone_sum_SW": [
+        0.7001462601382925,
+        1.0724058561605387
+      ],
+      "left_elbow_deg": [
+        56.310421037980376,
+        170.4316589325136
+      ],
+      "left_wrist_depth_SW": [
+        -0.8605876736580899,
+        -0.30408090993103276
+      ],
+      "right_world_distance_SW": [
+        1.1459265115447783,
+        1.2210321663364767
+      ],
+      "right_world_bone_sum_SW": [
+        1.5598426413603113,
+        1.806030744578957
+      ],
+      "right_image_distance_SW": [
+        0.07963871935575081,
+        0.40689483028729095
+      ],
+      "right_image_bone_sum_SW": [
+        1.1613689346572273,
+        1.5319250633833277
+      ],
+      "right_elbow_deg": [
+        81.29872513945881,
+        102.32810322240688
+      ],
+      "right_wrist_depth_SW": [
+        -1.1808566145269803,
+        -1.0566810353076477
+      ]
+    }
+  },
+  {
+    "segment": "V3_55",
+    "label": "Side Reach",
+    "composite_annotation": "yes",
+    "frames": 7,
+    "image_cross_frames": 0,
+    "world_cross_frames": 0,
+    "feature_spans": {
+      "torso_lean_deg": [
+        48.53895951599664,
+        50.17787150725284
+      ],
+      "left_lateral_SW": null,
+      "right_lateral_SW": null,
+      "wrist_gap_SW": null,
+      "left_world_distance_SW": null,
+      "left_world_bone_sum_SW": null,
+      "left_image_distance_SW": [
+        0.2615435541660459,
+        0.5727455149522989
+      ],
+      "left_image_bone_sum_SW": [
+        1.032592617446407,
+        1.2324509081200066
+      ],
+      "left_elbow_deg": null,
+      "left_wrist_depth_SW": null,
+      "right_world_distance_SW": null,
+      "right_world_bone_sum_SW": null,
+      "right_image_distance_SW": [
+        0.9484704589949313,
+        1.3336044983542616
+      ],
+      "right_image_bone_sum_SW": [
+        1.02932585754917,
+        1.3409451421644691
+      ],
+      "right_elbow_deg": null,
+      "right_wrist_depth_SW": null
+    }
+  }
+]

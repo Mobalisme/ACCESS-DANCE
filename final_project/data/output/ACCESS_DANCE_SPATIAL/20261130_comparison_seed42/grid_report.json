@@ -1,0 +1,83 @@
+{
+  "config": {
+    "pitch": 0.5,
+    "theoretical_cell_area": 0.25,
+    "bounds_xy": [
+      -1.9538565874099731,
+      2.083517551422119,
+      -2.1982345581054688,
+      1.9767590761184692
+    ],
+    "bound_rule": "training valid XY min/max plus half a cell; validation never used",
+    "halo_index_cells": 3,
+    "hex_offset_order": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "geometry": {
+      "square": {
+        "q_min": -7,
+        "r_min": -7,
+        "width": 15,
+        "height": 15,
+        "stored_cells": 225
+      },
+      "hex": {
+        "q_min": -9,
+        "r_min": -8,
+        "width": 19,
+        "height": 16,
+        "stored_cells": 304
+      }
+    }
+  },
+  "diagnostics": {
+    "train": {
+      "valid_joint_observations": 1616,
+      "omitted_outside_domain": 0,
+      "retained_fraction": 1.0
+    },
+    "validation": {
+      "valid_joint_observations": 675,
+      "omitted_outside_domain": 30,
+      "retained_fraction": 0.9555555555555556
+    }
+  },
+  "fit_clip_ids": [
+    "01_Arm_Raise",
+    "02_Arm_Lower",
+    "03_Arm_Raise",
+    "04_Arm_Lower",
+    "05_Arm_Raise",
+    "06_Arm_Lower",
+    "09_Side_Lean",
+    "10_Side_Lean",
+    "12_Side_Reach"
+  ]
+}

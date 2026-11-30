@@ -1,0 +1,12 @@
+{
+  "prediction_conditions": 23,
+  "segments": 49,
+  "trace_files": 12,
+  "same_candidate_bank_verified": true,
+  "transfer_media_files": 6,
+  "split_leakage_rejected": {
+    "same_person": true,
+    "same_recording": true,
+    "same_bytes": true
+  }
+}

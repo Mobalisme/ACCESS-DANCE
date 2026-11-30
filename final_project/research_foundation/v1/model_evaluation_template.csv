@@ -1,0 +1,1 @@
+﻿evaluation_id,run_id,model,checkpoint_reference,dataset_version,vocabulary_version,split_manifest_reference,seed,evaluation_protocol,source_groups,person_groups,class_count,samples,correct,accuracy,macro_f1,reviewer,evaluated_at,notes

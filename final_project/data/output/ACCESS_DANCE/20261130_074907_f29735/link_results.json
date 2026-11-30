@@ -1,0 +1,17 @@
+{
+  "4zww0h9cHu0": {
+    "source": "https://www.youtube.com/watch?v=4zww0h9cHu0",
+    "stage": "download",
+    "error": "BotDetection: 4zww0h9cHu0 This request was detected as a bot. DO NOT OPEN AN ISSUE! See more details at https://pytubefix.readthedocs.io/en/latest/user/po_token.html"
+  },
+  "vqMKja1ebP4": {
+    "source": "https://www.youtube.com/watch?v=vqMKja1ebP4",
+    "stage": "download",
+    "error": "VideoUnavailable: vqMKja1ebP4 is unavailable"
+  },
+  "RCN-rH9GrAY": {
+    "source": "https://www.youtube.com/watch?v=RCN-rH9GrAY",
+    "stage": "download",
+    "error": "BotDetection: RCN-rH9GrAY This request was detected as a bot. DO NOT OPEN AN ISSUE! See more details at https://pytubefix.readthedocs.io/en/latest/user/po_token.html"
+  }
+}

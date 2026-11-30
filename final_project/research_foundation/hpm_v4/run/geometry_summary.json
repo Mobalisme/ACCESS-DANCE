@@ -1,0 +1,361 @@
+[
+  {
+    "segment_id": "V3_12",
+    "label": "Arm Cross",
+    "old_predicted": "Side Reach",
+    "frames": 8,
+    "left_arm_reliable": 0,
+    "right_arm_reliable": 0,
+    "left_z_range": null,
+    "right_z_range": null,
+    "left_elbow_range": null,
+    "right_elbow_range": null,
+    "depth_change_first_to_last_SW": {
+      "left": null,
+      "right": null
+    },
+    "bilateral_midline_cross_frames": 0,
+    "projected_intersection_frames": 0,
+    "intersection_depth_range_m": null,
+    "detected_image_intersection_frames": 0,
+    "lean_range_deg": [
+      -0.11416,
+      7.13091
+    ],
+    "lean_origin_max_delta_deg": 8.881784197001252e-16,
+    "yaw_origin_max_delta_deg": 1.7763568394002505e-15
+  },
+  {
+    "segment_id": "V3_13",
+    "label": "Forward Reach",
+    "old_predicted": "Arm Lower",
+    "frames": 10,
+    "left_arm_reliable": 0,
+    "right_arm_reliable": 0,
+    "left_z_range": null,
+    "right_z_range": null,
+    "left_elbow_range": null,
+    "right_elbow_range": null,
+    "depth_change_first_to_last_SW": {
+      "left": null,
+      "right": null
+    },
+    "bilateral_midline_cross_frames": 0,
+    "projected_intersection_frames": 0,
+    "intersection_depth_range_m": null,
+    "detected_image_intersection_frames": 0,
+    "lean_range_deg": [
+      -0.01777,
+      4.91505
+    ],
+    "lean_origin_max_delta_deg": 8.881784197001252e-16,
+    "yaw_origin_max_delta_deg": 1.7763568394002505e-15
+  },
+  {
+    "segment_id": "V3_22",
+    "label": "Side Lean",
+    "old_predicted": "Arm Lower",
+    "frames": 21,
+    "left_arm_reliable": 21,
+    "right_arm_reliable": 19,
+    "left_z_range": [
+      -0.8144,
+      -0.03534
+    ],
+    "right_z_range": [
+      -0.91553,
+      -0.41886
+    ],
+    "left_elbow_range": [
+      130.40641,
+      173.22864
+    ],
+    "right_elbow_range": [
+      83.30839,
+      151.60421
+    ],
+    "depth_change_first_to_last_SW": {
+      "left": 0.6137,
+      "right": -0.49667
+    },
+    "bilateral_midline_cross_frames": 0,
+    "projected_intersection_frames": 0,
+    "intersection_depth_range_m": null,
+    "detected_image_intersection_frames": 0,
+    "lean_range_deg": [
+      -31.43164,
+      12.89204
+    ],
+    "lean_origin_max_delta_deg": 7.105427357601002e-15,
+    "yaw_origin_max_delta_deg": 1.7763568394002505e-15
+  },
+  {
+    "segment_id": "V3_23",
+    "label": "Side Lean",
+    "old_predicted": "Side Lean",
+    "frames": 16,
+    "left_arm_reliable": 16,
+    "right_arm_reliable": 15,
+    "left_z_range": [
+      -0.91589,
+      0.49228
+    ],
+    "right_z_range": [
+      -0.90438,
+      -0.31869
+    ],
+    "left_elbow_range": [
+      59.30236,
+      146.3557
+    ],
+    "right_elbow_range": [
+      131.66023,
+      142.26731
+    ],
+    "depth_change_first_to_last_SW": {
+      "left": 0.82581,
+      "right": 0.43285
+    },
+    "bilateral_midline_cross_frames": 0,
+    "projected_intersection_frames": 0,
+    "intersection_depth_range_m": null,
+    "detected_image_intersection_frames": 0,
+    "lean_range_deg": [
+      -10.68704,
+      24.79005
+    ],
+    "lean_origin_max_delta_deg": 3.552713678800501e-15,
+    "yaw_origin_max_delta_deg": 8.881784197001252e-16
+  },
+  {
+    "segment_id": "V3_24",
+    "label": "Side Lean",
+    "old_predicted": "Neutral",
+    "frames": 15,
+    "left_arm_reliable": 15,
+    "right_arm_reliable": 15,
+    "left_z_range": [
+      -0.07809,
+      0.164
+    ],
+    "right_z_range": [
+      -0.83812,
+      -0.29521
+    ],
+    "left_elbow_range": [
+      164.64851,
+      176.3438
+    ],
+    "right_elbow_range": [
+      131.92943,
+      173.80411
+    ],
+    "depth_change_first_to_last_SW": {
+      "left": 0.19234,
+      "right": 0.53137
+    },
+    "bilateral_midline_cross_frames": 0,
+    "projected_intersection_frames": 0,
+    "intersection_depth_range_m": null,
+    "detected_image_intersection_frames": 0,
+    "lean_range_deg": [
+      -11.61399,
+      22.90471
+    ],
+    "lean_origin_max_delta_deg": 1.3322676295501878e-15,
+    "yaw_origin_max_delta_deg": 1.7763568394002505e-15
+  },
+  {
+    "segment_id": "V3_43",
+    "label": "Arm Cross",
+    "old_predicted": "Clap",
+    "frames": 8,
+    "left_arm_reliable": 8,
+    "right_arm_reliable": 7,
+    "left_z_range": [
+      -0.85651,
+      -0.7118
+    ],
+    "right_z_range": [
+      -0.97133,
+      -0.76508
+    ],
+    "left_elbow_range": [
+      85.18419,
+      145.87485
+    ],
+    "right_elbow_range": [
+      89.03554,
+      94.71984
+    ],
+    "depth_change_first_to_last_SW": {
+      "left": -0.13253,
+      "right": 0.00968
+    },
+    "bilateral_midline_cross_frames": 0,
+    "projected_intersection_frames": 5,
+    "intersection_depth_range_m": [
+      0.04104,
+      0.10494
+    ],
+    "detected_image_intersection_frames": 4,
+    "lean_range_deg": [
+      1.20755,
+      6.29439
+    ],
+    "lean_origin_max_delta_deg": 8.881784197001252e-16,
+    "yaw_origin_max_delta_deg": 2.220446049250313e-16
+  },
+  {
+    "segment_id": "V3_44",
+    "label": "Forward Reach",
+    "old_predicted": "Arm Raise",
+    "frames": 12,
+    "left_arm_reliable": 12,
+    "right_arm_reliable": 12,
+    "left_z_range": [
+      -1.10748,
+      -0.83017
+    ],
+    "right_z_range": [
+      -1.36998,
+      -0.69313
+    ],
+    "left_elbow_range": [
+      115.34309,
+      129.07989
+    ],
+    "right_elbow_range": [
+      111.3326,
+      130.9638
+    ],
+    "depth_change_first_to_last_SW": {
+      "left": 0.25151,
+      "right": 0.18623
+    },
+    "bilateral_midline_cross_frames": 0,
+    "projected_intersection_frames": 0,
+    "intersection_depth_range_m": null,
+    "detected_image_intersection_frames": 0,
+    "lean_range_deg": [
+      1.31924,
+      11.01147
+    ],
+    "lean_origin_max_delta_deg": 3.552713678800501e-15,
+    "yaw_origin_max_delta_deg": 8.881784197001252e-16
+  },
+  {
+    "segment_id": "V3_45",
+    "label": "Side Lean",
+    "old_predicted": "Arm Raise",
+    "frames": 13,
+    "left_arm_reliable": 13,
+    "right_arm_reliable": 13,
+    "left_z_range": [
+      -1.23774,
+      -0.71476
+    ],
+    "right_z_range": [
+      -1.53903,
+      -0.73065
+    ],
+    "left_elbow_range": [
+      118.32306,
+      156.43681
+    ],
+    "right_elbow_range": [
+      98.68924,
+      143.93034
+    ],
+    "depth_change_first_to_last_SW": {
+      "left": 0.2137,
+      "right": -0.36761
+    },
+    "bilateral_midline_cross_frames": 0,
+    "projected_intersection_frames": 0,
+    "intersection_depth_range_m": null,
+    "detected_image_intersection_frames": 0,
+    "lean_range_deg": [
+      -22.33165,
+      9.17505
+    ],
+    "lean_origin_max_delta_deg": 3.552713678800501e-15,
+    "yaw_origin_max_delta_deg": 8.881784197001252e-16
+  },
+  {
+    "segment_id": "V3_46",
+    "label": "Side Lean",
+    "old_predicted": "Clap",
+    "frames": 12,
+    "left_arm_reliable": 12,
+    "right_arm_reliable": 12,
+    "left_z_range": [
+      -0.97153,
+      -0.57646
+    ],
+    "right_z_range": [
+      -1.06662,
+      -0.28035
+    ],
+    "left_elbow_range": [
+      104.35106,
+      154.13792
+    ],
+    "right_elbow_range": [
+      117.70643,
+      167.59294
+    ],
+    "depth_change_first_to_last_SW": {
+      "left": -0.11316,
+      "right": 0.47167
+    },
+    "bilateral_midline_cross_frames": 0,
+    "projected_intersection_frames": 0,
+    "intersection_depth_range_m": null,
+    "detected_image_intersection_frames": 0,
+    "lean_range_deg": [
+      -11.15509,
+      20.55313
+    ],
+    "lean_origin_max_delta_deg": 1.7763568394002505e-15,
+    "yaw_origin_max_delta_deg": 4.440892098500626e-16
+  },
+  {
+    "segment_id": "V3_47",
+    "label": "Side Lean",
+    "old_predicted": "Arm Raise",
+    "frames": 12,
+    "left_arm_reliable": 12,
+    "right_arm_reliable": 9,
+    "left_z_range": [
+      -1.2955,
+      -0.56175
+    ],
+    "right_z_range": [
+      -1.4009,
+      -0.77777
+    ],
+    "left_elbow_range": [
+      106.29373,
+      153.81619
+    ],
+    "right_elbow_range": [
+      124.96899,
+      142.22203
+    ],
+    "depth_change_first_to_last_SW": {
+      "left": 0.21177,
+      "right": 0.36069
+    },
+    "bilateral_midline_cross_frames": 0,
+    "projected_intersection_frames": 0,
+    "intersection_depth_range_m": null,
+    "detected_image_intersection_frames": 0,
+    "lean_range_deg": [
+      -19.73646,
+      15.77754
+    ],
+    "lean_origin_max_delta_deg": 1.7763568394002505e-15,
+    "yaw_origin_max_delta_deg": 1.7763568394002505e-15
+  }
+]

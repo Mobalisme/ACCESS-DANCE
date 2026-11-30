@@ -1,0 +1,323 @@
+{
+  "schema": "access_dance_segment_gru_v1",
+  "feature_config": {
+    "joints": [
+      0,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      23,
+      24
+    ],
+    "channels": [
+      "x",
+      "y",
+      "z",
+      "vx",
+      "vy",
+      "vz",
+      "visibility",
+      "valid"
+    ],
+    "visibility_threshold": 0.5,
+    "normalization": "per-segment median shoulder width; per-frame shoulder origin",
+    "velocity": "shoulder widths per second; zero across invalid/missing pairs"
+  },
+  "source": {
+    "source": "C:\\Users\\smsmv\\OneDrive\\文档\\ChatGPT\\인머러 2\\ACCESS_DANCE\\results\\sit_down_aj\\seated_choreo.mp4",
+    "video": "C:\\Users\\smsmv\\OneDrive\\文档\\ChatGPT\\인머러 2\\ACCESS_DANCE\\results\\sit_down_aj\\seated_choreo.mp4",
+    "fps": 29.692,
+    "container_frames": 5048,
+    "detected_frames": 5048,
+    "landmarks": 33,
+    "course": "C:\\Users\\smsmv\\AI_ML_UnityProject\\AI_ML_Python_Final\\final_project"
+  },
+  "source_ids": [
+    "4zww0h9cHu0"
+  ],
+  "provenance": {
+    "raw": {
+      "path": "C:\\Users\\smsmv\\AI_ML_UnityProject\\AI_ML_Python_Final\\final_project\\analysis\\raw_keypoints.npz",
+      "sha256": "280728f49ba70d13ebdcc5e6bc23af0f66c6672aad91b7bbaf321984977da208"
+    },
+    "annotations": {
+      "path": "C:\\Users\\smsmv\\AI_ML_UnityProject\\AI_ML_Python_Final\\final_project\\reviewed_segments.csv",
+      "sha256": "b36b2684bef0b7760a665cd7f25ec94ef1b3dac19662cf34db5e5ac86a75b5aa"
+    },
+    "source_metadata": {
+      "path": "C:\\Users\\smsmv\\AI_ML_UnityProject\\AI_ML_Python_Final\\final_project\\analysis\\source.json",
+      "sha256": "12484798f1a655db8440842e72e049c3417bbdbf88321d99a2217c23ba1d1a97"
+    }
+  },
+  "classes": [
+    "Arm Lower",
+    "Arm Raise",
+    "Side Lean",
+    "Side Reach"
+  ],
+  "segments": [
+    {
+      "clip_id": "01_Arm_Raise",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Raise",
+      "label_id": 1,
+      "start_frame": 539,
+      "stop_frame_exclusive": 560,
+      "recording_start_s": "38.038",
+      "recording_stop_s_exclusive": "38.739",
+      "length": 21,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.28401523142079615,
+        "detected_frames": 21,
+        "reliable_shoulder_frames": 21,
+        "usable_joint_fraction": 0.7248677248677249,
+        "usable_wrist_fraction": 0.2619047619047619
+      }
+    },
+    {
+      "clip_id": "02_Arm_Lower",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Lower",
+      "label_id": 0,
+      "start_frame": 571,
+      "stop_frame_exclusive": 591,
+      "recording_start_s": "39.106",
+      "recording_stop_s_exclusive": "39.773",
+      "length": 20,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.29112250559587316,
+        "detected_frames": 20,
+        "reliable_shoulder_frames": 20,
+        "usable_joint_fraction": 0.7777777777777778,
+        "usable_wrist_fraction": 0.5
+      }
+    },
+    {
+      "clip_id": "03_Arm_Raise",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Raise",
+      "label_id": 1,
+      "start_frame": 601,
+      "stop_frame_exclusive": 622,
+      "recording_start_s": "40.107",
+      "recording_stop_s_exclusive": "40.807",
+      "length": 21,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.31169412278390235,
+        "detected_frames": 21,
+        "reliable_shoulder_frames": 21,
+        "usable_joint_fraction": 0.8201058201058201,
+        "usable_wrist_fraction": 0.4523809523809524
+      }
+    },
+    {
+      "clip_id": "04_Arm_Lower",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Lower",
+      "label_id": 0,
+      "start_frame": 623,
+      "stop_frame_exclusive": 643,
+      "recording_start_s": "40.841",
+      "recording_stop_s_exclusive": "41.508",
+      "length": 20,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.3252915332661045,
+        "detected_frames": 20,
+        "reliable_shoulder_frames": 20,
+        "usable_joint_fraction": 0.8166666666666667,
+        "usable_wrist_fraction": 0.375
+      }
+    },
+    {
+      "clip_id": "05_Arm_Raise",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Raise",
+      "label_id": 1,
+      "start_frame": 1289,
+      "stop_frame_exclusive": 1311,
+      "recording_start_s": "63.08",
+      "recording_stop_s_exclusive": "63.814",
+      "length": 22,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.3218241546603542,
+        "detected_frames": 22,
+        "reliable_shoulder_frames": 22,
+        "usable_joint_fraction": 1.0,
+        "usable_wrist_fraction": 1.0
+      }
+    },
+    {
+      "clip_id": "06_Arm_Lower",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Lower",
+      "label_id": 0,
+      "start_frame": 1332,
+      "stop_frame_exclusive": 1352,
+      "recording_start_s": "64.514",
+      "recording_stop_s_exclusive": "65.182",
+      "length": 20,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.2966913390985813,
+        "detected_frames": 20,
+        "reliable_shoulder_frames": 20,
+        "usable_joint_fraction": 1.0,
+        "usable_wrist_fraction": 1.0
+      }
+    },
+    {
+      "clip_id": "07_Arm_Raise",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Raise",
+      "label_id": 1,
+      "start_frame": 1352,
+      "stop_frame_exclusive": 1372,
+      "recording_start_s": "65.182",
+      "recording_stop_s_exclusive": "65.849",
+      "length": 20,
+      "split": "validation",
+      "quality": {
+        "shoulder_width_m": 0.31956258621056477,
+        "detected_frames": 20,
+        "reliable_shoulder_frames": 20,
+        "usable_joint_fraction": 0.95,
+        "usable_wrist_fraction": 0.975
+      }
+    },
+    {
+      "clip_id": "08_Arm_Lower",
+      "source_id": "4zww0h9cHu0",
+      "label": "Arm Lower",
+      "label_id": 0,
+      "start_frame": 1395,
+      "stop_frame_exclusive": 1415,
+      "recording_start_s": "66.616",
+      "recording_stop_s_exclusive": "67.284",
+      "length": 20,
+      "split": "validation",
+      "quality": {
+        "shoulder_width_m": 0.21801988525782534,
+        "detected_frames": 20,
+        "reliable_shoulder_frames": 20,
+        "usable_joint_fraction": 1.0,
+        "usable_wrist_fraction": 1.0
+      }
+    },
+    {
+      "clip_id": "09_Side_Lean",
+      "source_id": "4zww0h9cHu0",
+      "label": "Side Lean",
+      "label_id": 2,
+      "start_frame": 3809,
+      "stop_frame_exclusive": 3839,
+      "recording_start_s": "147.197",
+      "recording_stop_s_exclusive": "148.198",
+      "length": 30,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.3176093559387248,
+        "detected_frames": 30,
+        "reliable_shoulder_frames": 30,
+        "usable_joint_fraction": 1.0,
+        "usable_wrist_fraction": 1.0
+      }
+    },
+    {
+      "clip_id": "10_Side_Lean",
+      "source_id": "4zww0h9cHu0",
+      "label": "Side Lean",
+      "label_id": 2,
+      "start_frame": 3845,
+      "stop_frame_exclusive": 3869,
+      "recording_start_s": "148.398",
+      "recording_stop_s_exclusive": "149.199",
+      "length": 24,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.2938182588286803,
+        "detected_frames": 24,
+        "reliable_shoulder_frames": 24,
+        "usable_joint_fraction": 1.0,
+        "usable_wrist_fraction": 1.0
+      }
+    },
+    {
+      "clip_id": "11_Side_Lean",
+      "source_id": "4zww0h9cHu0",
+      "label": "Side Lean",
+      "label_id": 2,
+      "start_frame": 3884,
+      "stop_frame_exclusive": 3906,
+      "recording_start_s": "149.699",
+      "recording_stop_s_exclusive": "150.433",
+      "length": 22,
+      "split": "validation",
+      "quality": {
+        "shoulder_width_m": 0.2941647778818063,
+        "detected_frames": 22,
+        "reliable_shoulder_frames": 22,
+        "usable_joint_fraction": 1.0,
+        "usable_wrist_fraction": 1.0
+      }
+    },
+    {
+      "clip_id": "12_Side_Reach",
+      "source_id": "4zww0h9cHu0",
+      "label": "Side Reach",
+      "label_id": 3,
+      "start_frame": 4721,
+      "stop_frame_exclusive": 4743,
+      "recording_start_s": "177.627",
+      "recording_stop_s_exclusive": "178.361",
+      "length": 22,
+      "split": "train",
+      "quality": {
+        "shoulder_width_m": 0.32637464945375133,
+        "detected_frames": 22,
+        "reliable_shoulder_frames": 22,
+        "usable_joint_fraction": 0.8737373737373737,
+        "usable_wrist_fraction": 0.6363636363636364
+      }
+    },
+    {
+      "clip_id": "13_Side_Reach",
+      "source_id": "4zww0h9cHu0",
+      "label": "Side Reach",
+      "label_id": 3,
+      "start_frame": 4817,
+      "stop_frame_exclusive": 4832,
+      "recording_start_s": "180.83",
+      "recording_stop_s_exclusive": "181.331",
+      "length": 15,
+      "split": "validation",
+      "quality": {
+        "shoulder_width_m": 0.3138330846816046,
+        "detected_frames": 15,
+        "reliable_shoulder_frames": 15,
+        "usable_joint_fraction": 0.9333333333333333,
+        "usable_wrist_fraction": 0.7
+      }
+    }
+  ],
+  "input_size": 72,
+  "split_policy": "latest annotated segment of each class -> validation; no shared frames",
+  "independent_test_set": false,
+  "limitations": [
+    "Only manually annotated intervals are classified; unlabelled frames are not background labels.",
+    "Latest segment of each class is held out; frames do not overlap, but nearby gestures from the same video are correlated.",
+    "Validation is used for early stopping/checkpoint selection and is not an independent test set.",
+    "One source video cannot measure generalization to new people, cameras, recordings or disability groups.",
+    "MediaPipe coordinates and visibility are estimates; no measured 3D ground truth is provided.",
+    "Segment shoulder-width normalization uses the whole interval; this implementation is offline.",
+    "Softmax scores are not calibrated probabilities of correctness."
+  ],
+  "dataset_sha256": "ae98a4ffa4e380bccdaf0a60b7f482bb1fa6f587842f39feaa1a05993395788f"
+}

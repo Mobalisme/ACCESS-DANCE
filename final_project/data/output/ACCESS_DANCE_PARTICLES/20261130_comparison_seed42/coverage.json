@@ -1,0 +1,12 @@
+{
+  "train": {
+    "valid_joint_observations": 1616,
+    "retained_valid_observations": 1616,
+    "omitted_outside_grid": 0
+  },
+  "validation": {
+    "valid_joint_observations": 675,
+    "retained_valid_observations": 675,
+    "omitted_outside_grid": 0
+  }
+}

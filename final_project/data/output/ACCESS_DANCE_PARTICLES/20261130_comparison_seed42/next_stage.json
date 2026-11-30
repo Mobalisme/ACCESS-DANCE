@@ -1,0 +1,25 @@
+{
+  "recommendation": "Finish the current single-video mechanism check, then freeze architectures.",
+  "current_stage_completion": [
+    "same frozen split",
+    "finite training and gradients",
+    "candidate and weight updates",
+    "checkpoint reload predictions match",
+    "candidate export and limitations recorded"
+  ],
+  "next_comparison_models": [
+    "gru",
+    "hex_depth_gru",
+    "adaptive_particle_gru"
+  ],
+  "next_seeds": [
+    42,
+    43,
+    44
+  ],
+  "maximum_training_runs_after_data_is_ready": 9,
+  "data_requirement": "New independent recordings with all four actions; split by recording/person before generating intervals.",
+  "evaluation_rule": "Set protocol before the new evaluation; keep final test recordings untouched during model selection.",
+  "stop_rule": "If gains are unclear across unseen recordings and seeds, keep the simpler model and finish the demo/report.",
+  "future_modules": "Relationship learning and refinement require a specific error to address and suitable labels; do not add automatically."
+}

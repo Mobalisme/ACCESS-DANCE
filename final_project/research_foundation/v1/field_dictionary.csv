@@ -1,0 +1,21 @@
+﻿field,meaning_ko,requirement,rule
+segment_id,구간 고유 ID,필수,기존 clip_id를 그대로 참조. 분리하면 새 ID와 부모 ID를 notes에 기록
+video_id,프레임 번호가 가리키는 영상,필수,현재 13개는 clip_001. 원본 녹화의 프레임 번호와 혼용하지 않음
+recording_group_id,같은 원본 녹화의 파생본 묶음,필수,원본·잘라낸 영상은 모두 recording_001이며 독립 영상 두 개가 아님
+person_id,검토로 확인한 수행자 가명 ID,승인 시 필수,동일 수행자는 다른 영상에서도 같은 ID. 현재는 확인하지 않아 빈칸
+start_frame,동작 시작 프레임,필수,"0부터 시작, 해당 프레임 포함"
+stop_frame_exclusive,동작 종료 경계 프레임,필수,"해당 프레임 제외. [시작,종료)이며 길이는 종료-시작"
+legacy_label,기존 수동 라벨,기존 13개 참조,원본 값 보존. 새 검토 결과는 reviewed_label에 기록
+reviewed_label,새 기준으로 사람이 검토한 라벨,승인 시 필수,current 라벨 중 선택. 아직 검토하지 않아 빈칸
+side,수행자의 해부학적 좌우,선택,left/right/both/unknown. 화면 좌우와 혼용하지 않으며 불분명하면 unknown
+phase,움직임 단계,필수,moving/holding/returning/mixed/unknown. 수직 하강 자체는 Arm Lower + moving
+composite,복합 행동 여부,필수,no/yes/unknown. yes는 기본 단일 행동 주 평가에서 제외
+tracking_status,영상 대조 후 추적 판정,필수,좌표 튐·visibility만으로 clear 또는 ID 전환 확정을 하지 않음
+review_status,새 규약 검토 상태,필수,pending_v1/in_review/approved/rejected
+evaluation_use,새 규약에서 사용할 범위,필수,pending/main/diagnostic/excluded. 미검토는 pending
+reviewer,검토자 이름 또는 가명,승인 시 필수,자동으로 기입하지 않음
+reviewed_at,실제 검토일,승인 시 필수,YYYY-MM-DD. 파일 생성일을 검토일로 쓰지 않음
+notes,근거·복합 동작·변경 이유,선택,기존 observed_motion을 초기 참고 문구로 보존
+error_category,예측 성공·실패의 검토 분류,진단용,unreviewed/label_ambiguity/tracking/occlusion/motion_confusion/other
+cause_status,오류 원인의 확인 수준,진단용,unreviewed/hypothesis/confirmed. 모델이 틀렸다는 것만으로 원인 확정하지 않음
+softmax_score,모델 출력 점수,참고,확률 보정이나 추적 신뢰도·입자 가중치와 동일한 값이 아님
