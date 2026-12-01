@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ACCESS DANCE · 행동 라벨링</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span aria-hidden="true" class="mark">AD</span><div><strong>ACCESS DANCE</strong><small>착석 댄스 · 행동 라벨링</small></div></div>
+    <div class="exports"><a href="/export/annotations.csv">CSV 내보내기</a><a href="/export/annotations.json">JSON 내보내기</a></div>
+  </header>
+  <main>
+    <div class="project-bar">
+      <div><h1>동작 구간 편집</h1><p id="video-meta"></p></div>
+      <label>등록 영상 <select id="video-select"></select></label>
+    </div>
+    <p id="message" class="message" role="status" hidden></p>
+
+    <div class="view-grid">
+      <section class="card viewer" aria-labelledby="video-heading">
+        <div class="card-heading">
+          <div><h2 id="video-heading">원본 영상</h2><p class="muted" id="frame-readout">영상 읽는 중</p></div>
+          <label class="toggle"><input id="show-plane" type="checkbox" checked> 2D 관절</label>
+        </div>
+        <div class="viewport" id="video-stage">
+          <video id="video" playsinline preload="auto" muted></video>
+          <canvas id="plane" aria-hidden="true"></canvas>
+        </div>
+        <div class="video-controls">
+          <button id="play" class="primary" type="button">재생</button>
+          <button id="prev" type="button" aria-label="이전 프레임">−1 프레임</button>
+          <button id="next" type="button" aria-label="다음 프레임">+1 프레임</button>
+          <label>속도 <select id="speed-control" aria-label="재생 속도"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
+          <span class="muted" id="plane-status"></span>
+        </div>
+      </section>
+      <section class="card viewer" aria-labelledby="skeleton-heading">
+        <div class="card-heading">
+          <div><h2 id="skeleton-heading">3D 스켈레톤</h2><p class="muted" id="pose-status">관절 읽는 중</p></div>
+          <button id="reset-view" type="button">시점 초기화</button>
+        </div>
+        <div class="viewport skeleton-stage">
+          <canvas id="skeleton" tabindex="0" aria-label="3D 스켈레톤. 마우스로 드래그하거나 방향키로 회전"></canvas>
+        </div>
+        <div class="skeleton-note"><span>드래그 또는 방향키로 회전</span><span class="joint-key">녹색 좌측 · 파란색 우측</span></div>
+      </section>
+    </div>
+
+    <section class="card timeline" aria-labelledby="timeline-heading">
+      <div class="card-heading"><div><h2 id="timeline-heading">타임라인</h2><p class="muted" id="selection-summary"></p></div><label>프레임 <input type="number" id="frame-jump" min="0" value="0"></label></div>
+      <div id="track" aria-hidden="true"></div>
+      <input id="seek" type="range" min="0" max="0" value="0" aria-label="영상 프레임 탐색">
+      <div class="track-key"><span><i class="reviewed"></i> 확인 구간</span><span><i class="review"></i> 검토 필요</span><span><i class="selected"></i> 편집 범위</span><span id="video-duration"></span></div>
+    </section>
+
+    <div class="edit-grid">
+      <section class="card editor" aria-labelledby="edit-heading">
+        <div class="card-heading"><div><h2 id="edit-heading">구간 기록</h2><p class="muted" id="editing">새 구간</p></div><button id="new-segment" type="button">새 구간</button></div>
+        <form id="annotation-form">
+          <div class="frame-fields">
+            <label>시작 프레임 <input name="start_frame" type="number" min="0" required></label>
+            <button id="mark-start" type="button">현재를 시작</button>
+            <label>종료 프레임 · 제외 <input name="end_frame" type="number" min="1" required></label>
+            <button id="mark-end" type="button">현재까지 포함</button>
+          </div>
+          <div class="form-grid actions">
+            <label>주 행동 <select name="primary_action_id" required></select></label>
+            <label>판독 상태 <select name="annotation_status"></select></label>
+          </div>
+          <p class="action-rule" id="action-rule"></p>
+          <details class="secondaries"><summary id="secondary-summary">보조 행동 선택</summary><div id="secondary-actions"></div></details>
+          <div id="attributes" class="form-grid"></div>
+          <label class="notes-label">메모 <textarea name="notes" rows="3" maxlength="4000"></textarea></label>
+          <div class="form-buttons"><button type="submit" class="primary">구간 저장</button><button id="delete" class="danger" type="button" disabled>구간 삭제</button></div>
+        </form>
+      </section>
+      <section class="card segments" aria-labelledby="segment-heading">
+        <div class="card-heading"><div><h2 id="segment-heading">현재 영상의 구간</h2><p class="muted" id="segment-total"></p></div><button id="reload" type="button">저장본 다시 열기</button></div>
+        <div class="table-scroll">
+          <table><thead><tr><th scope="col">프레임 [시작, 종료)</th><th scope="col">주 행동</th><th scope="col">상태</th></tr></thead><tbody id="segment-list"></tbody></table>
+        </div>
+      </section>
+    </div>
+    <section class="card coverage" aria-labelledby="coverage-heading">
+      <div class="card-heading"><div><h2 id="coverage-heading">라벨별 데이터 현황</h2><p class="muted" id="coverage-summary"></p></div><button id="expand-coverage" type="button" aria-expanded="false" aria-controls="coverage-list">30개 모두 보기</button></div>
+      <div class="coverage-scroll" id="coverage-list" hidden>
+        <table><thead><tr><th scope="col">행동</th><th scope="col">확인 구간</th><th scope="col">검토 구간</th><th scope="col">독립 녹화</th><th scope="col">목표까지 부족</th></tr></thead><tbody id="coverage-rows"></tbody></table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

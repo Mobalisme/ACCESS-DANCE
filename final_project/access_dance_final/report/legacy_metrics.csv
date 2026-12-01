@@ -1,0 +1,11 @@
+﻿model,archived_key,correct,total,accuracy,macro_f1
+Baseline MLP,A_baseline_mlp,21,49,0.42857142857142855,0.31522648891069943
+Joint Relationship MLP,C_relationship_mlp,26,49,0.5306122448979592,0.43049289891395154
+HPM-Net V1,v1_hpm_gru,12,49,0.24489795918367346,0.1570036201615149
+HPM-Net V2 ordered concat,v2_ordered_concat,21,49,0.42857142857142855,0.37672240613417085
+V3 Hard Hex residual frozen,v3_residual_hard_frozen,27,49,0.5510204081632653,0.4499202064991538
+V3 Continuous Hex residual frozen,v3_residual_continuous_frozen,27,49,0.5510204081632653,0.4453077137287663
+V3 integrated frozen,v3_integrated_frozen,26,49,0.5306122448979592,0.432319612505371
+V3 integrated joint training,v3_integrated_joint,24,49,0.4897959183673469,0.40170940170940167
+hpm_v4 folder HPM+GRU without mirror,I_hpm_gru__plain,12,49,0.24489795918367346,0.17015237848571182
+hpm_v4 folder HPM+GRU with mirror,I_hpm_gru__mirror,12,49,0.24489795918367346,0.1570036201615149

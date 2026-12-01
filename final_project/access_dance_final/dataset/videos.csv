@@ -1,0 +1,2 @@
+video_id,title,source_url,local_path,performer_id,recording_session,camera_angle,resolution,width,height,fps,total_frames,duration,dataset_split,source_license,pose_path,comparison_path,playback_conversion
+clip_001,Sit Down AJ · 착석 안무,https://www.youtube.com/watch?v=4zww0h9cHu0,data/raw_videos/seated_choreo.mp4,development_001,recording_001,front,624×540,624,540,29.692,5048,170.012,development,YouTube 원본 출처 기록 · 재배포 허가 미확인 · 로컬 연구용,research_foundation/motion_labels_v3/reextracted_pose.npz,analysis/comparison.npz,webm

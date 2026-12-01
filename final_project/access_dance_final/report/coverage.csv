@@ -1,0 +1,31 @@
+﻿action_id,action_name,confirmed_segments,review_segments,independent_recordings,held_out_recordings,recordings_needed
+00,Arm Raise,10,0,1,0,4
+01,Arm Lower,10,0,1,0,4
+02,Side Reach,6,0,1,0,4
+03,Forward Reach,2,0,1,0,4
+04,Arm Cross,2,2,1,0,4
+05,Arm Circle,0,1,0,0,5
+06,Arm Wave,4,0,1,0,4
+07,Torso Twist,0,2,0,0,5
+08,Side Lean,6,0,1,0,4
+09,Clap,6,0,1,0,4
+10,Neutral,3,0,1,0,4
+11,Transition,0,1,0,0,5
+12,Arm Sweep,0,0,0,0,5
+13,Diagonal Reach,0,0,0,0,5
+14,Backward Reach,0,0,0,0,5
+15,Elbow Flex,0,0,0,0,5
+16,Elbow Extend,0,0,0,0,5
+17,Forearm Roll,0,0,0,0,5
+18,Wrist Wave,0,0,0,0,5
+19,Shoulder Shrug,0,0,0,0,5
+20,Shoulder Roll,0,0,0,0,5
+21,Forward Lean,0,0,0,0,5
+22,Backward Lean,0,0,0,0,5
+23,Torso Bounce,0,0,0,0,5
+24,Head Nod,0,0,0,0,5
+25,Head Turn,0,0,0,0,5
+26,Head Tilt,0,0,0,0,5
+27,Hand Open,0,0,0,0,5
+28,Hand Close,0,0,0,0,5
+29,Finger Point,0,0,0,0,5
