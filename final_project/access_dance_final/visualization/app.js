@@ -18,13 +18,14 @@ const stateIds = ["10", "11"];
 const categories = {Arm:"팔", Elbow:"팔꿈치", Forearm:"전완", Wrist:"손목", Shoulder:"어깨", Torso:"몸통", Head:"머리", Hand:"손", State:"상태"};
 const descriptions = {
   body_side:["수행자 기준 좌우",{left:"왼쪽",right:"오른쪽",both:"양쪽"}],
-  direction:["방향",{up:"위",down:"아래",left:"왼쪽",right:"오른쪽",forward:"앞",backward:"뒤",diagonal:"대각",circular:"원형"}],
+  direction:["방향",{up:"위",down:"아래",left:"왼쪽",right:"오른쪽",forward:"앞",backward:"뒤",side:"옆",diagonal:"대각",circular:"원형"}],
   amplitude:["범위",{small:"작음",medium:"중간",large:"큼"}],
   speed:["동작 속도",{slow:"느림",normal:"보통",fast:"빠름"}],
   confidence:["판독 확신",{low:"낮음",medium:"중간",high:"높음"}],
   occlusion:["가림",{none:"없음",partial:"부분",severe:"심함"}],
   annotation_status:["판독 상태",{draft:"초안",review:"검토 필요",confirmed:"확인 완료",legacy_reviewed:"기존 검토 완료"}],
   tracking_quality:["관절 품질",{unchecked:"미확인",usable:"사용 가능",low_visibility:"낮은 신뢰도",missing:"관절 누락",person_mismatch:"대상 인물 바뀜"}],
+  motion_repetition:["반복",{single:"한 번",repeated:"반복"}],
 };
 
 let project;
@@ -88,10 +89,12 @@ function hasPose(channel) {
 }
 function paintJoints(ctx, points) {
   ctx.lineCap = "round";
-  ctx.lineWidth = 2.5;
+  const arm = byId("joint-side").value === "right" ? [12,14,16] : [11,13,15];
   for (const [a, b] of edges) {
     if (!points[a] || !points[b]) continue;
-    ctx.strokeStyle = "#f3fff9";
+    const selected = arm.includes(a) && arm.includes(b);
+    ctx.lineWidth = selected ? 3.5 : 2.5;
+    ctx.strokeStyle = selected ? "#ffd176" : "#f3fff9";
     ctx.beginPath();
     ctx.moveTo(...points[a]);
     ctx.lineTo(...points[b]);
@@ -100,7 +103,7 @@ function paintJoints(ctx, points) {
   for (const joint of dots) {
     if (!points[joint]) continue;
     ctx.beginPath();
-    ctx.arc(...points[joint], 3.7, 0, 2 * Math.PI);
+    ctx.arc(...points[joint], arm.includes(joint) ? 5 : 3.7, 0, 2 * Math.PI);
     ctx.fillStyle = left.has(joint) ? "#5bf0bb" : right.has(joint) ? "#78baff" : "#fbf8ce";
     ctx.fill();
     ctx.strokeStyle = "#17332e";
@@ -175,6 +178,7 @@ function drawFrame() {
   byId("pose-status").textContent = poseNote;
   drawPlane();
   drawSkeleton();
+  window.dispatchEvent(new CustomEvent("access-dance:frame", {detail:{video, current, rows:videoRows(), rawPose:hasPose(1), pairedPose:hasPose(0)}}));
 }
 function setFrame(index) {
   if (!video || !Number.isFinite(index)) return;
@@ -236,12 +240,13 @@ function initForm() {
     element("select", "", wrap).name = name;
     fillOptions(name);
   }
+  window.dispatchEvent(new CustomEvent("access-dance:options", {detail:project.options}));
 }
 const secondaryInputs = () => [...document.querySelectorAll("[data-secondary]")];
 function showRule() {
   const id = field("primary_action_id").value;
   const label = labelFor(id);
-  byId("action-rule").textContent = label ? label.annotation_rules : "행동을 고르면 구간 판독 기준을 표시합니다.";
+  byId("action-rule").textContent = label ? label.annotation_rules + " " + label.joint_review_rule : "행동을 고르면 구간 판독 기준을 표시합니다.";
   for (const input of secondaryInputs()) {
     input.disabled = input.value === id || stateIds.includes(id);
     if (input.disabled) input.checked = false;
@@ -262,6 +267,7 @@ function loadForm(row) {
   for (const key of Object.keys(descriptions)) {
     field(key).value = row?.[key] || (key === "annotation_status" ? "draft" : key === "tracking_quality" ? "unchecked" : "");
   }
+  window.dispatchEvent(new CustomEvent("access-dance:annotation", {detail:row}));
   const previousSecondaries = (row?.secondary_action_ids || "").split("|");
   for (const input of secondaryInputs()) input.checked = previousSecondaries.includes(input.value);
   const legacy = field("annotation_status").querySelector('[value="legacy_reviewed"]');
@@ -433,7 +439,7 @@ skeleton.addEventListener("keydown", (event) => {
 new ResizeObserver(drawFrame).observe(byId("video-stage"));
 new ResizeObserver(drawFrame).observe(skeleton);
 
-(async () => {
+window.addEventListener("DOMContentLoaded", async () => {
   try {
     project = await request("/api/project");
     initForm();
@@ -446,4 +452,4 @@ new ResizeObserver(drawFrame).observe(skeleton);
     showCoverage();
     await selectVideo(id, params.has("frame") ? Number(params.get("frame")) : undefined);
   } catch (error) {message(error.message, true);}
-})();
+});

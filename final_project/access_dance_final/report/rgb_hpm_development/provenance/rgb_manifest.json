@@ -1,0 +1,13 @@
+{
+  "video_sha256": "6363ecfce3e78369c6e0edcfe2f4fd42587734589a35782e3b85fba342f4c348",
+  "width": 624,
+  "height": 540,
+  "fps": 29.692,
+  "segments": 49,
+  "unique_sampled_frames": 294,
+  "cropped_visible_wrists": 494,
+  "visible_wrists": 497,
+  "source_video": "clip_001",
+  "mirror_pilot_used": false,
+  "crop": "Five-frame shoulder-center crop within each segment; extent includes reliable elbows/wrists; shared for RGB and depth."
+}

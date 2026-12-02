@@ -20,25 +20,39 @@ from uuid import uuid4
 
 import numpy as np
 
+from joint_geometry import SIDES, from_labeler, json_numeric, measured, rows_for_export
 from playback import browser_video
 
 
 HERE = Path(__file__).resolve().parents[1]
+MANUAL_JOINT_OPTIONS = {
+    "hand_height": ("", "low", "chest", "shoulder", "high"),
+    "elbow_configuration": ("", "bent", "semi_bent", "extended"),
+    "elbow_position": ("", "close", "open"),
+    "elbow_dynamics": ("", "flexing", "extending", "holding"),
+    "palm_direction": ("", "up", "down", "inward", "outward", "unknown"),
+    "finger_state": ("", "open", "closed", "point", "other", "unknown"),
+    "wrist_form": ("", "neutral", "flexed", "extended", "unknown"),
+    "joint_review": ("", "review", "confirmed"),
+}
+JOINT_FIELDS = {f"{side}_{key}": choices for side in SIDES for key, choices in MANUAL_JOINT_OPTIONS.items()}
 FIELDS = (
     "annotation_id", "video_id", "start_frame", "end_frame", "start_time", "end_time",
     "duration_s", "primary_action_id", "secondary_action_ids", "body_side", "direction",
     "amplitude", "speed", "confidence", "occlusion", "annotation_status", "tracking_quality",
-    "notes", "provenance",
+    "notes", "provenance", "motion_repetition", *JOINT_FIELDS,
 )
 OPTIONS = {
     "body_side": ("", "left", "right", "both"),
-    "direction": ("", "up", "down", "left", "right", "forward", "backward", "diagonal", "circular"),
+    "direction": ("", "up", "down", "left", "right", "forward", "backward", "side", "diagonal", "circular"),
     "amplitude": ("", "small", "medium", "large"),
     "speed": ("", "slow", "normal", "fast"),
     "confidence": ("", "low", "medium", "high"),
     "occlusion": ("", "none", "partial", "severe"),
     "annotation_status": ("draft", "review", "confirmed", "legacy_reviewed"),
     "tracking_quality": ("unchecked", "usable", "low_visibility", "missing", "person_mismatch"),
+    "motion_repetition": ("", "single", "repeated"),
+    **JOINT_FIELDS,
 }
 CONFIRMED = {"confirmed", "legacy_reviewed"}
 STATE_IDS = {"10", "11"}
@@ -80,6 +94,11 @@ class Dataset:
         self.label_ids = {r["action_id"] for r in self.labels}
         if [r["action_id"] for r in self.labels] != [f"{i:02d}" for i in range(30)]:
             raise ValueError("Action IDs must be ordered 00–29.")
+        rules = read_csv(HERE / "annotations/label_joint_rules.csv")
+        if [r["action_id"] for r in rules] != [r["action_id"] for r in self.labels]:
+            raise ValueError("Joint review rule IDs must match the action definitions.")
+        for label, rule in zip(self.labels, rules):
+            label["joint_review_rule"] = rule["joint_review_rule"]
         self.videos = {}
         for row in read_csv(registry_path):
             vid = row["video_id"]
@@ -94,6 +113,8 @@ class Dataset:
         self.guard = Lock()
         self.video_guard = Lock()
         self.pose_cache = {}
+        self.joint_guard = Lock()
+        self.joint_cache = {}
 
     def project_asset(self, name, video=False):
         root = self.video_root if video else self.project
@@ -239,9 +260,28 @@ class Dataset:
         with self.video_guard:
             return browser_video(self.project_asset(v["local_path"], video=True), v)
 
+    def joint_features(self, video_id):
+        v = self.videos[video_id]
+        with self.joint_guard:
+            if video_id in self.joint_cache:
+                return self.joint_cache[video_id]
+            pose = np.frombuffer(self.poses(video_id), dtype="<f4").reshape(-1, 2, 33, 4)
+            features = from_labeler(pose, v["width"], v["height"], v["fps"])
+            if v["comparison_path"]:
+                with np.load(self.project_asset(v["comparison_path"]), allow_pickle=False) as blob:
+                    idx, visibility = blob["frame"], blob["visibility"]
+                    for side, joints in SIDES.items():
+                        for name, key in (("course_raw_xyz_m", "A"), ("course_smoothed_xyz_m", "C")):
+                            coordinates = np.full((len(pose), 3, 3), np.nan)
+                            xyz = blob[key][:, joints]
+                            coordinates[idx] = measured(xyz, (visibility[:, joints] >= .5) & np.isfinite(xyz).all(axis=-1))
+                            features[side][name] = coordinates
+            self.joint_cache[video_id] = features
+            return features
+
 
 class App(BaseHTTPRequestHandler):
-    STATIC = {"/": "index.html", "/app.js": "app.js", "/style.css": "style.css"}
+    STATIC = {"/": "index.html", "/app.js": "app.js", "/joints.js": "joints.js", "/style.css": "style.css"}
 
     def content(self, data, kind, status=HTTPStatus.OK, download=None):
         self.send_response(status)
@@ -321,14 +361,31 @@ class App(BaseHTTPRequestHandler):
         elif path == "/api/project":
             self.json(dict(labels=data.labels, videos=list(data.videos.values()), target_videos=TARGET_VIDEOS,
                            options=OPTIONS, **data.state()))
-        elif path in {"/video", "/api/pose"}:
+        elif path in {"/video", "/api/pose", "/api/joints", "/export/joint_features.csv"}:
             vid = parse_qs(request.query).get("video", [""])[0]
             if vid not in data.videos:
                 raise ValueError("등록되지 않은 영상입니다.")
             if path == "/video":
                 self.stream_video(data.playback(vid))
-            else:
+            elif path == "/api/pose":
                 self.content(data.poses(vid), "application/octet-stream")
+            elif path == "/api/joints":
+                features = data.joint_features(vid)
+                self.json({side: {name: json_numeric(value) for name, value in values.items()
+                                  if name not in {"bend_normal_body", "elbow_cosine", "chain_length_m",
+                                                  "image_visibility", "projected_reach_sw", "projected_chain_sw"}}
+                           for side, values in features.items()})
+            else:
+                video = data.videos[vid]
+                times = np.arange(video["total_frames"]) / video["fps"]
+                rows = rows_for_export(data.joint_features(vid), times)
+                first = next(rows)
+                stream = io.StringIO(newline="")
+                writer = csv.DictWriter(stream, fieldnames=tuple(first))
+                writer.writeheader()
+                writer.writerow(first)
+                writer.writerows(rows)
+                self.content(stream.getvalue().encode("utf-8-sig"), "text/csv; charset=utf-8", download=f"{vid}_joint_features.csv")
         elif path == "/export/annotations.csv":
             self.content(data.path.read_bytes(), "text/csv; charset=utf-8", download="annotations.csv")
         elif path == "/export/annotations.json":

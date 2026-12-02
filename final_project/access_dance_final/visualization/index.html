@@ -6,6 +6,7 @@
   <title>ACCESS DANCE · 행동 라벨링</title>
   <link rel="stylesheet" href="/style.css">
   <script defer src="/app.js"></script>
+  <script defer src="/joints.js"></script>
 </head>
 <body>
   <header class="masthead">
@@ -56,6 +57,28 @@
       <div class="track-key"><span><i class="reviewed"></i> 확인 구간</span><span><i class="review"></i> 검토 필요</span><span><i class="selected"></i> 편집 범위</span><span id="video-duration"></span></div>
     </section>
 
+    <section class="card joint-panel" aria-labelledby="joint-heading">
+      <div class="card-heading">
+        <div><h2 id="joint-heading">팔 관절 분석</h2><p class="muted" id="joint-source">관절 수치 읽는 중</p></div>
+        <div class="joint-controls">
+          <label>분석할 팔 <select id="joint-side"><option value="left">왼팔</option><option value="right">오른팔</option></select></label>
+          <a id="joint-export" href="/export/joint_features.csv?video=clip_001">프레임 특징 CSV</a>
+        </div>
+      </div>
+      <div id="joint-summary" class="joint-summary"></div>
+      <div class="joint-analysis">
+        <div>
+          <h3>팔꿈치 각도 · 현재 프레임 주변 (°)</h3>
+          <canvas id="joint-trend" aria-label="팔꿈치 각도 시간 그래프"></canvas>
+        </div>
+        <div>
+          <h3 id="joint-side-title">왼팔 제어점</h3>
+          <dl id="joint-detail"></dl>
+        </div>
+      </div>
+      <details class="joint-xyz"><summary>어깨·팔꿈치·손목 좌표</summary><div id="joint-xyz"></div></details>
+    </section>
+
     <div class="edit-grid">
       <section class="card editor" aria-labelledby="edit-heading">
         <div class="card-heading"><div><h2 id="edit-heading">구간 기록</h2><p class="muted" id="editing">새 구간</p></div><button id="new-segment" type="button">새 구간</button></div>
@@ -73,6 +96,7 @@
           <p class="action-rule" id="action-rule"></p>
           <details class="secondaries"><summary id="secondary-summary">보조 행동 선택</summary><div id="secondary-actions"></div></details>
           <div id="attributes" class="form-grid"></div>
+          <details class="secondaries" id="manual-joints"><summary>팔·손 세부 속성 입력</summary><p class="muted">영상 확인 후 필요한 항목만 선택합니다. 자동 계산 수치는 별도 CSV에 있습니다.</p><div id="manual-joint-fields"></div></details>
           <label class="notes-label">메모 <textarea name="notes" rows="3" maxlength="4000"></textarea></label>
           <div class="form-buttons"><button type="submit" class="primary">구간 저장</button><button id="delete" class="danger" type="button" disabled>구간 삭제</button></div>
         </form>

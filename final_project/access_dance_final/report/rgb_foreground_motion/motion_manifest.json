@@ -1,0 +1,12 @@
+{
+  "source_video": "clip_001",
+  "video_sha256": "6363ecfce3e78369c6e0edcfe2f4fd42587734589a35782e3b85fba342f4c348",
+  "rgb_cache_sha256": "f994306b3182a35ea5be5621f99eb901b1d6d05bd0a17a5e1a05d2e9f440622a",
+  "mirror_pilot_used": false,
+  "segment_count": 49,
+  "sample_count": 294,
+  "motion": "Adjacent raw-frame Farneback flow magnitude, same current ROI for both frames, fixed .8 crop widths/s cap",
+  "motion_boundary": "Zero when the previous frame is outside the annotated segment",
+  "fps": 29.692,
+  "opencv_version": "4.11.0"
+}

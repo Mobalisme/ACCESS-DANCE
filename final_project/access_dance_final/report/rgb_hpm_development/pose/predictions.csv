@@ -1,0 +1,1716 @@
+﻿model,seed,segment_id,fold,actual,prediction,correct
+xyz_v,42,V3_01,intro,Neutral,Arm Cross,0
+xyz_v,42,V3_02,verse_1,Arm Raise,Side Reach,0
+xyz_v,42,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_v,42,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_v,42,V3_05,verse_1,Arm Lower,Clap,0
+xyz_v,42,V3_06,verse_1,Arm Wave,Side Reach,0
+xyz_v,42,V3_07,verse_1,Arm Wave,Arm Raise,0
+xyz_v,42,V3_08,verse_1,Neutral,Side Lean,0
+xyz_v,42,V3_09,build_1,Arm Raise,Arm Raise,1
+xyz_v,42,V3_10,build_1,Arm Lower,Clap,0
+xyz_v,42,V3_12,stop_1,Arm Cross,Neutral,0
+xyz_v,42,V3_13,stop_1,Forward Reach,Side Reach,0
+xyz_v,42,V3_14,stop_1,Arm Raise,Side Lean,0
+xyz_v,42,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_v,42,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_v,42,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_v,42,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_v,42,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_v,42,V3_22,stop_1,Side Lean,Side Reach,0
+xyz_v,42,V3_23,stop_1,Side Lean,Side Lean,1
+xyz_v,42,V3_24,stop_1,Side Lean,Neutral,0
+xyz_v,42,V3_25,groove_1,Arm Raise,Side Lean,0
+xyz_v,42,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_v,42,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_v,42,V3_28,groove_1,Arm Lower,Arm Lower,1
+xyz_v,42,V3_30,chorus_1,Side Reach,Arm Raise,0
+xyz_v,42,V3_31,chorus_1,Clap,Clap,1
+xyz_v,42,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_v,42,V3_33,chorus_1,Clap,Clap,1
+xyz_v,42,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_v,42,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_v,42,V3_36,wave_2,Arm Wave,Arm Wave,1
+xyz_v,42,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_v,42,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_v,42,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_v,42,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_v,42,V3_43,stop_2,Arm Cross,Clap,0
+xyz_v,42,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_v,42,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_v,42,V3_46,lean_2,Side Lean,Side Reach,0
+xyz_v,42,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_v,42,V3_48,chorus_2,Side Reach,Arm Raise,0
+xyz_v,42,V3_49,chorus_2,Clap,Clap,1
+xyz_v,42,V3_50,chorus_2,Side Reach,Arm Raise,0
+xyz_v,42,V3_51,chorus_2,Clap,Clap,1
+xyz_v,42,V3_52,chorus_2,Side Reach,Arm Raise,0
+xyz_v,42,V3_53,chorus_2,Clap,Arm Raise,0
+xyz_v,42,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_v,42,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_angle,42,V3_01,intro,Neutral,Arm Cross,0
+xyz_angle,42,V3_02,verse_1,Arm Raise,Arm Raise,1
+xyz_angle,42,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_angle,42,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_angle,42,V3_05,verse_1,Arm Lower,Forward Reach,0
+xyz_angle,42,V3_06,verse_1,Arm Wave,Arm Raise,0
+xyz_angle,42,V3_07,verse_1,Arm Wave,Arm Raise,0
+xyz_angle,42,V3_08,verse_1,Neutral,Side Lean,0
+xyz_angle,42,V3_09,build_1,Arm Raise,Side Reach,0
+xyz_angle,42,V3_10,build_1,Arm Lower,Arm Lower,1
+xyz_angle,42,V3_12,stop_1,Arm Cross,Neutral,0
+xyz_angle,42,V3_13,stop_1,Forward Reach,Side Reach,0
+xyz_angle,42,V3_14,stop_1,Arm Raise,Side Lean,0
+xyz_angle,42,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_angle,42,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_angle,42,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_angle,42,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_angle,42,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_angle,42,V3_22,stop_1,Side Lean,Side Lean,1
+xyz_angle,42,V3_23,stop_1,Side Lean,Side Lean,1
+xyz_angle,42,V3_24,stop_1,Side Lean,Neutral,0
+xyz_angle,42,V3_25,groove_1,Arm Raise,Side Lean,0
+xyz_angle,42,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_angle,42,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_angle,42,V3_28,groove_1,Arm Lower,Arm Lower,1
+xyz_angle,42,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_angle,42,V3_31,chorus_1,Clap,Clap,1
+xyz_angle,42,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_angle,42,V3_33,chorus_1,Clap,Clap,1
+xyz_angle,42,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_angle,42,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_angle,42,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_angle,42,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_angle,42,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_angle,42,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_angle,42,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_angle,42,V3_43,stop_2,Arm Cross,Clap,0
+xyz_angle,42,V3_44,stop_2,Forward Reach,Arm Raise,0
+xyz_angle,42,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_angle,42,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_angle,42,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_angle,42,V3_48,chorus_2,Side Reach,Arm Raise,0
+xyz_angle,42,V3_49,chorus_2,Clap,Clap,1
+xyz_angle,42,V3_50,chorus_2,Side Reach,Side Reach,1
+xyz_angle,42,V3_51,chorus_2,Clap,Clap,1
+xyz_angle,42,V3_52,chorus_2,Side Reach,Clap,0
+xyz_angle,42,V3_53,chorus_2,Clap,Arm Raise,0
+xyz_angle,42,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_angle,42,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_extension,42,V3_01,intro,Neutral,Arm Cross,0
+xyz_extension,42,V3_02,verse_1,Arm Raise,Arm Raise,1
+xyz_extension,42,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_extension,42,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_extension,42,V3_05,verse_1,Arm Lower,Forward Reach,0
+xyz_extension,42,V3_06,verse_1,Arm Wave,Arm Wave,1
+xyz_extension,42,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_extension,42,V3_08,verse_1,Neutral,Side Lean,0
+xyz_extension,42,V3_09,build_1,Arm Raise,Side Reach,0
+xyz_extension,42,V3_10,build_1,Arm Lower,Arm Lower,1
+xyz_extension,42,V3_12,stop_1,Arm Cross,Neutral,0
+xyz_extension,42,V3_13,stop_1,Forward Reach,Side Reach,0
+xyz_extension,42,V3_14,stop_1,Arm Raise,Side Lean,0
+xyz_extension,42,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_extension,42,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_extension,42,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_extension,42,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_extension,42,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_extension,42,V3_22,stop_1,Side Lean,Side Lean,1
+xyz_extension,42,V3_23,stop_1,Side Lean,Side Lean,1
+xyz_extension,42,V3_24,stop_1,Side Lean,Neutral,0
+xyz_extension,42,V3_25,groove_1,Arm Raise,Side Lean,0
+xyz_extension,42,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_extension,42,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_extension,42,V3_28,groove_1,Arm Lower,Arm Lower,1
+xyz_extension,42,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_extension,42,V3_31,chorus_1,Clap,Clap,1
+xyz_extension,42,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_extension,42,V3_33,chorus_1,Clap,Clap,1
+xyz_extension,42,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_extension,42,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_extension,42,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_extension,42,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_extension,42,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_extension,42,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_extension,42,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_extension,42,V3_43,stop_2,Arm Cross,Clap,0
+xyz_extension,42,V3_44,stop_2,Forward Reach,Arm Raise,0
+xyz_extension,42,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_extension,42,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_extension,42,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_extension,42,V3_48,chorus_2,Side Reach,Arm Raise,0
+xyz_extension,42,V3_49,chorus_2,Clap,Clap,1
+xyz_extension,42,V3_50,chorus_2,Side Reach,Arm Raise,0
+xyz_extension,42,V3_51,chorus_2,Clap,Clap,1
+xyz_extension,42,V3_52,chorus_2,Side Reach,Clap,0
+xyz_extension,42,V3_53,chorus_2,Clap,Arm Raise,0
+xyz_extension,42,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_extension,42,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_directions,42,V3_01,intro,Neutral,Arm Cross,0
+xyz_directions,42,V3_02,verse_1,Arm Raise,Side Reach,0
+xyz_directions,42,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_directions,42,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_directions,42,V3_05,verse_1,Arm Lower,Clap,0
+xyz_directions,42,V3_06,verse_1,Arm Wave,Side Reach,0
+xyz_directions,42,V3_07,verse_1,Arm Wave,Side Reach,0
+xyz_directions,42,V3_08,verse_1,Neutral,Side Lean,0
+xyz_directions,42,V3_09,build_1,Arm Raise,Arm Raise,1
+xyz_directions,42,V3_10,build_1,Arm Lower,Arm Lower,1
+xyz_directions,42,V3_12,stop_1,Arm Cross,Side Reach,0
+xyz_directions,42,V3_13,stop_1,Forward Reach,Side Reach,0
+xyz_directions,42,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,42,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_directions,42,V3_17,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,42,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_directions,42,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_directions,42,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_directions,42,V3_22,stop_1,Side Lean,Side Reach,0
+xyz_directions,42,V3_23,stop_1,Side Lean,Side Reach,0
+xyz_directions,42,V3_24,stop_1,Side Lean,Neutral,0
+xyz_directions,42,V3_25,groove_1,Arm Raise,Side Reach,0
+xyz_directions,42,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_directions,42,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_directions,42,V3_28,groove_1,Arm Lower,Arm Lower,1
+xyz_directions,42,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_directions,42,V3_31,chorus_1,Clap,Clap,1
+xyz_directions,42,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_directions,42,V3_33,chorus_1,Clap,Clap,1
+xyz_directions,42,V3_34,raise_2,Arm Raise,Arm Raise,1
+xyz_directions,42,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_directions,42,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_directions,42,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_directions,42,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_directions,42,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_directions,42,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_directions,42,V3_43,stop_2,Arm Cross,Clap,0
+xyz_directions,42,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_directions,42,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_directions,42,V3_46,lean_2,Side Lean,Side Reach,0
+xyz_directions,42,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_directions,42,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_directions,42,V3_49,chorus_2,Clap,Clap,1
+xyz_directions,42,V3_50,chorus_2,Side Reach,Side Reach,1
+xyz_directions,42,V3_51,chorus_2,Clap,Clap,1
+xyz_directions,42,V3_52,chorus_2,Side Reach,Side Lean,0
+xyz_directions,42,V3_53,chorus_2,Clap,Side Lean,0
+xyz_directions,42,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_directions,42,V3_55,chorus_2,Side Reach,Arm Lower,0
+d_without_extension,42,V3_01,intro,Neutral,Arm Cross,0
+d_without_extension,42,V3_02,verse_1,Arm Raise,Side Reach,0
+d_without_extension,42,V3_03,verse_1,Arm Lower,Arm Lower,1
+d_without_extension,42,V3_04,verse_1,Arm Raise,Arm Raise,1
+d_without_extension,42,V3_05,verse_1,Arm Lower,Clap,0
+d_without_extension,42,V3_06,verse_1,Arm Wave,Arm Raise,0
+d_without_extension,42,V3_07,verse_1,Arm Wave,Arm Raise,0
+d_without_extension,42,V3_08,verse_1,Neutral,Side Lean,0
+d_without_extension,42,V3_09,build_1,Arm Raise,Arm Raise,1
+d_without_extension,42,V3_10,build_1,Arm Lower,Arm Lower,1
+d_without_extension,42,V3_12,stop_1,Arm Cross,Side Reach,0
+d_without_extension,42,V3_13,stop_1,Forward Reach,Side Reach,0
+d_without_extension,42,V3_14,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,42,V3_15,stop_1,Arm Lower,Arm Lower,1
+d_without_extension,42,V3_17,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,42,V3_19,stop_1,Arm Lower,Arm Lower,1
+d_without_extension,42,V3_20,stop_1,Arm Raise,Neutral,0
+d_without_extension,42,V3_21,stop_1,Arm Lower,Neutral,0
+d_without_extension,42,V3_22,stop_1,Side Lean,Side Reach,0
+d_without_extension,42,V3_23,stop_1,Side Lean,Side Reach,0
+d_without_extension,42,V3_24,stop_1,Side Lean,Neutral,0
+d_without_extension,42,V3_25,groove_1,Arm Raise,Side Reach,0
+d_without_extension,42,V3_26,groove_1,Arm Lower,Arm Lower,1
+d_without_extension,42,V3_27,groove_1,Arm Raise,Side Lean,0
+d_without_extension,42,V3_28,groove_1,Arm Lower,Arm Lower,1
+d_without_extension,42,V3_30,chorus_1,Side Reach,Side Reach,1
+d_without_extension,42,V3_31,chorus_1,Clap,Clap,1
+d_without_extension,42,V3_32,chorus_1,Side Reach,Side Reach,1
+d_without_extension,42,V3_33,chorus_1,Clap,Clap,1
+d_without_extension,42,V3_34,raise_2,Arm Raise,Arm Raise,1
+d_without_extension,42,V3_35,raise_2,Arm Lower,Arm Lower,1
+d_without_extension,42,V3_36,wave_2,Arm Wave,Side Reach,0
+d_without_extension,42,V3_37,wave_2,Arm Wave,Arm Wave,1
+d_without_extension,42,V3_38,wave_2,Neutral,Neutral,1
+d_without_extension,42,V3_41,stop_2,Arm Raise,Arm Raise,1
+d_without_extension,42,V3_42,stop_2,Arm Lower,Arm Lower,1
+d_without_extension,42,V3_43,stop_2,Arm Cross,Clap,0
+d_without_extension,42,V3_44,stop_2,Forward Reach,Side Reach,0
+d_without_extension,42,V3_45,lean_2,Side Lean,Arm Raise,0
+d_without_extension,42,V3_46,lean_2,Side Lean,Side Lean,1
+d_without_extension,42,V3_47,lean_2,Side Lean,Arm Raise,0
+d_without_extension,42,V3_48,chorus_2,Side Reach,Arm Wave,0
+d_without_extension,42,V3_49,chorus_2,Clap,Clap,1
+d_without_extension,42,V3_50,chorus_2,Side Reach,Side Reach,1
+d_without_extension,42,V3_51,chorus_2,Clap,Clap,1
+d_without_extension,42,V3_52,chorus_2,Side Reach,Forward Reach,0
+d_without_extension,42,V3_53,chorus_2,Clap,Side Lean,0
+d_without_extension,42,V3_54,chorus_2,Clap,Forward Reach,0
+d_without_extension,42,V3_55,chorus_2,Side Reach,Arm Lower,0
+d_full,42,V3_01,intro,Neutral,Arm Cross,0
+d_full,42,V3_02,verse_1,Arm Raise,Arm Raise,1
+d_full,42,V3_03,verse_1,Arm Lower,Arm Lower,1
+d_full,42,V3_04,verse_1,Arm Raise,Arm Raise,1
+d_full,42,V3_05,verse_1,Arm Lower,Clap,0
+d_full,42,V3_06,verse_1,Arm Wave,Arm Raise,0
+d_full,42,V3_07,verse_1,Arm Wave,Arm Raise,0
+d_full,42,V3_08,verse_1,Neutral,Side Lean,0
+d_full,42,V3_09,build_1,Arm Raise,Arm Raise,1
+d_full,42,V3_10,build_1,Arm Lower,Arm Lower,1
+d_full,42,V3_12,stop_1,Arm Cross,Side Reach,0
+d_full,42,V3_13,stop_1,Forward Reach,Side Reach,0
+d_full,42,V3_14,stop_1,Arm Raise,Arm Raise,1
+d_full,42,V3_15,stop_1,Arm Lower,Arm Lower,1
+d_full,42,V3_17,stop_1,Arm Raise,Arm Raise,1
+d_full,42,V3_19,stop_1,Arm Lower,Arm Lower,1
+d_full,42,V3_20,stop_1,Arm Raise,Neutral,0
+d_full,42,V3_21,stop_1,Arm Lower,Neutral,0
+d_full,42,V3_22,stop_1,Side Lean,Side Reach,0
+d_full,42,V3_23,stop_1,Side Lean,Side Reach,0
+d_full,42,V3_24,stop_1,Side Lean,Neutral,0
+d_full,42,V3_25,groove_1,Arm Raise,Side Reach,0
+d_full,42,V3_26,groove_1,Arm Lower,Arm Lower,1
+d_full,42,V3_27,groove_1,Arm Raise,Side Lean,0
+d_full,42,V3_28,groove_1,Arm Lower,Arm Lower,1
+d_full,42,V3_30,chorus_1,Side Reach,Side Reach,1
+d_full,42,V3_31,chorus_1,Clap,Arm Lower,0
+d_full,42,V3_32,chorus_1,Side Reach,Side Reach,1
+d_full,42,V3_33,chorus_1,Clap,Clap,1
+d_full,42,V3_34,raise_2,Arm Raise,Arm Raise,1
+d_full,42,V3_35,raise_2,Arm Lower,Arm Lower,1
+d_full,42,V3_36,wave_2,Arm Wave,Side Reach,0
+d_full,42,V3_37,wave_2,Arm Wave,Arm Wave,1
+d_full,42,V3_38,wave_2,Neutral,Neutral,1
+d_full,42,V3_41,stop_2,Arm Raise,Arm Raise,1
+d_full,42,V3_42,stop_2,Arm Lower,Arm Lower,1
+d_full,42,V3_43,stop_2,Arm Cross,Clap,0
+d_full,42,V3_44,stop_2,Forward Reach,Side Lean,0
+d_full,42,V3_45,lean_2,Side Lean,Arm Raise,0
+d_full,42,V3_46,lean_2,Side Lean,Side Lean,1
+d_full,42,V3_47,lean_2,Side Lean,Arm Raise,0
+d_full,42,V3_48,chorus_2,Side Reach,Arm Wave,0
+d_full,42,V3_49,chorus_2,Clap,Clap,1
+d_full,42,V3_50,chorus_2,Side Reach,Side Reach,1
+d_full,42,V3_51,chorus_2,Clap,Clap,1
+d_full,42,V3_52,chorus_2,Side Reach,Clap,0
+d_full,42,V3_53,chorus_2,Clap,Arm Raise,0
+d_full,42,V3_54,chorus_2,Clap,Arm Cross,0
+d_full,42,V3_55,chorus_2,Side Reach,Arm Cross,0
+relationship_mlp,42,V3_01,intro,Neutral,Arm Cross,0
+relationship_mlp,42,V3_02,verse_1,Arm Raise,Side Reach,0
+relationship_mlp,42,V3_03,verse_1,Arm Lower,Side Reach,0
+relationship_mlp,42,V3_04,verse_1,Arm Raise,Arm Raise,1
+relationship_mlp,42,V3_05,verse_1,Arm Lower,Clap,0
+relationship_mlp,42,V3_06,verse_1,Arm Wave,Side Reach,0
+relationship_mlp,42,V3_07,verse_1,Arm Wave,Arm Wave,1
+relationship_mlp,42,V3_08,verse_1,Neutral,Side Lean,0
+relationship_mlp,42,V3_09,build_1,Arm Raise,Arm Raise,1
+relationship_mlp,42,V3_10,build_1,Arm Lower,Arm Lower,1
+relationship_mlp,42,V3_12,stop_1,Arm Cross,Side Reach,0
+relationship_mlp,42,V3_13,stop_1,Forward Reach,Neutral,0
+relationship_mlp,42,V3_14,stop_1,Arm Raise,Arm Raise,1
+relationship_mlp,42,V3_15,stop_1,Arm Lower,Arm Lower,1
+relationship_mlp,42,V3_17,stop_1,Arm Raise,Arm Raise,1
+relationship_mlp,42,V3_19,stop_1,Arm Lower,Arm Lower,1
+relationship_mlp,42,V3_20,stop_1,Arm Raise,Arm Raise,1
+relationship_mlp,42,V3_21,stop_1,Arm Lower,Neutral,0
+relationship_mlp,42,V3_22,stop_1,Side Lean,Side Lean,1
+relationship_mlp,42,V3_23,stop_1,Side Lean,Side Lean,1
+relationship_mlp,42,V3_24,stop_1,Side Lean,Neutral,0
+relationship_mlp,42,V3_25,groove_1,Arm Raise,Side Lean,0
+relationship_mlp,42,V3_26,groove_1,Arm Lower,Arm Lower,1
+relationship_mlp,42,V3_27,groove_1,Arm Raise,Side Lean,0
+relationship_mlp,42,V3_28,groove_1,Arm Lower,Arm Lower,1
+relationship_mlp,42,V3_30,chorus_1,Side Reach,Side Reach,1
+relationship_mlp,42,V3_31,chorus_1,Clap,Arm Lower,0
+relationship_mlp,42,V3_32,chorus_1,Side Reach,Side Reach,1
+relationship_mlp,42,V3_33,chorus_1,Clap,Clap,1
+relationship_mlp,42,V3_34,raise_2,Arm Raise,Side Reach,0
+relationship_mlp,42,V3_35,raise_2,Arm Lower,Arm Lower,1
+relationship_mlp,42,V3_36,wave_2,Arm Wave,Arm Wave,1
+relationship_mlp,42,V3_37,wave_2,Arm Wave,Arm Wave,1
+relationship_mlp,42,V3_38,wave_2,Neutral,Neutral,1
+relationship_mlp,42,V3_41,stop_2,Arm Raise,Arm Raise,1
+relationship_mlp,42,V3_42,stop_2,Arm Lower,Arm Lower,1
+relationship_mlp,42,V3_43,stop_2,Arm Cross,Clap,0
+relationship_mlp,42,V3_44,stop_2,Forward Reach,Side Reach,0
+relationship_mlp,42,V3_45,lean_2,Side Lean,Arm Raise,0
+relationship_mlp,42,V3_46,lean_2,Side Lean,Side Lean,1
+relationship_mlp,42,V3_47,lean_2,Side Lean,Clap,0
+relationship_mlp,42,V3_48,chorus_2,Side Reach,Arm Raise,0
+relationship_mlp,42,V3_49,chorus_2,Clap,Clap,1
+relationship_mlp,42,V3_50,chorus_2,Side Reach,Forward Reach,0
+relationship_mlp,42,V3_51,chorus_2,Clap,Clap,1
+relationship_mlp,42,V3_52,chorus_2,Side Reach,Side Reach,1
+relationship_mlp,42,V3_53,chorus_2,Clap,Arm Raise,0
+relationship_mlp,42,V3_54,chorus_2,Clap,Arm Lower,0
+relationship_mlp,42,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_v,7,V3_01,intro,Neutral,Arm Cross,0
+xyz_v,7,V3_02,verse_1,Arm Raise,Forward Reach,0
+xyz_v,7,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_v,7,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_v,7,V3_05,verse_1,Arm Lower,Clap,0
+xyz_v,7,V3_06,verse_1,Arm Wave,Side Reach,0
+xyz_v,7,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_v,7,V3_08,verse_1,Neutral,Arm Lower,0
+xyz_v,7,V3_09,build_1,Arm Raise,Arm Raise,1
+xyz_v,7,V3_10,build_1,Arm Lower,Clap,0
+xyz_v,7,V3_12,stop_1,Arm Cross,Neutral,0
+xyz_v,7,V3_13,stop_1,Forward Reach,Neutral,0
+xyz_v,7,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_v,7,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_v,7,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_v,7,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_v,7,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_v,7,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_v,7,V3_22,stop_1,Side Lean,Side Lean,1
+xyz_v,7,V3_23,stop_1,Side Lean,Side Lean,1
+xyz_v,7,V3_24,stop_1,Side Lean,Neutral,0
+xyz_v,7,V3_25,groove_1,Arm Raise,Side Reach,0
+xyz_v,7,V3_26,groove_1,Arm Lower,Arm Cross,0
+xyz_v,7,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_v,7,V3_28,groove_1,Arm Lower,Arm Cross,0
+xyz_v,7,V3_30,chorus_1,Side Reach,Arm Raise,0
+xyz_v,7,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_v,7,V3_32,chorus_1,Side Reach,Arm Wave,0
+xyz_v,7,V3_33,chorus_1,Clap,Clap,1
+xyz_v,7,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_v,7,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_v,7,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_v,7,V3_37,wave_2,Arm Wave,Side Reach,0
+xyz_v,7,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_v,7,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_v,7,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_v,7,V3_43,stop_2,Arm Cross,Neutral,0
+xyz_v,7,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_v,7,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_v,7,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_v,7,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_v,7,V3_48,chorus_2,Side Reach,Arm Raise,0
+xyz_v,7,V3_49,chorus_2,Clap,Clap,1
+xyz_v,7,V3_50,chorus_2,Side Reach,Arm Raise,0
+xyz_v,7,V3_51,chorus_2,Clap,Clap,1
+xyz_v,7,V3_52,chorus_2,Side Reach,Clap,0
+xyz_v,7,V3_53,chorus_2,Clap,Clap,1
+xyz_v,7,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_v,7,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_angle,7,V3_01,intro,Neutral,Arm Cross,0
+xyz_angle,7,V3_02,verse_1,Arm Raise,Side Reach,0
+xyz_angle,7,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_angle,7,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_angle,7,V3_05,verse_1,Arm Lower,Side Reach,0
+xyz_angle,7,V3_06,verse_1,Arm Wave,Arm Raise,0
+xyz_angle,7,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_angle,7,V3_08,verse_1,Neutral,Arm Lower,0
+xyz_angle,7,V3_09,build_1,Arm Raise,Side Reach,0
+xyz_angle,7,V3_10,build_1,Arm Lower,Clap,0
+xyz_angle,7,V3_12,stop_1,Arm Cross,Neutral,0
+xyz_angle,7,V3_13,stop_1,Forward Reach,Neutral,0
+xyz_angle,7,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_angle,7,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_angle,7,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_angle,7,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_angle,7,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_angle,7,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_angle,7,V3_22,stop_1,Side Lean,Side Lean,1
+xyz_angle,7,V3_23,stop_1,Side Lean,Side Lean,1
+xyz_angle,7,V3_24,stop_1,Side Lean,Neutral,0
+xyz_angle,7,V3_25,groove_1,Arm Raise,Side Reach,0
+xyz_angle,7,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_angle,7,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_angle,7,V3_28,groove_1,Arm Lower,Side Lean,0
+xyz_angle,7,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_angle,7,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_angle,7,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_angle,7,V3_33,chorus_1,Clap,Arm Cross,0
+xyz_angle,7,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_angle,7,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_angle,7,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_angle,7,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_angle,7,V3_38,wave_2,Neutral,Neutral,1
+xyz_angle,7,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_angle,7,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_angle,7,V3_43,stop_2,Arm Cross,Clap,0
+xyz_angle,7,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_angle,7,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_angle,7,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_angle,7,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_angle,7,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_angle,7,V3_49,chorus_2,Clap,Clap,1
+xyz_angle,7,V3_50,chorus_2,Side Reach,Forward Reach,0
+xyz_angle,7,V3_51,chorus_2,Clap,Clap,1
+xyz_angle,7,V3_52,chorus_2,Side Reach,Clap,0
+xyz_angle,7,V3_53,chorus_2,Clap,Arm Lower,0
+xyz_angle,7,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_angle,7,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_extension,7,V3_01,intro,Neutral,Arm Cross,0
+xyz_extension,7,V3_02,verse_1,Arm Raise,Arm Raise,1
+xyz_extension,7,V3_03,verse_1,Arm Lower,Arm Lower,1
+xyz_extension,7,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_extension,7,V3_05,verse_1,Arm Lower,Side Reach,0
+xyz_extension,7,V3_06,verse_1,Arm Wave,Arm Raise,0
+xyz_extension,7,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_extension,7,V3_08,verse_1,Neutral,Arm Lower,0
+xyz_extension,7,V3_09,build_1,Arm Raise,Side Reach,0
+xyz_extension,7,V3_10,build_1,Arm Lower,Clap,0
+xyz_extension,7,V3_12,stop_1,Arm Cross,Neutral,0
+xyz_extension,7,V3_13,stop_1,Forward Reach,Neutral,0
+xyz_extension,7,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_extension,7,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_extension,7,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_extension,7,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_extension,7,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_extension,7,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_extension,7,V3_22,stop_1,Side Lean,Side Lean,1
+xyz_extension,7,V3_23,stop_1,Side Lean,Side Lean,1
+xyz_extension,7,V3_24,stop_1,Side Lean,Neutral,0
+xyz_extension,7,V3_25,groove_1,Arm Raise,Side Reach,0
+xyz_extension,7,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_extension,7,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_extension,7,V3_28,groove_1,Arm Lower,Side Lean,0
+xyz_extension,7,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_extension,7,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_extension,7,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_extension,7,V3_33,chorus_1,Clap,Arm Cross,0
+xyz_extension,7,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_extension,7,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_extension,7,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_extension,7,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_extension,7,V3_38,wave_2,Neutral,Neutral,1
+xyz_extension,7,V3_41,stop_2,Arm Raise,Side Reach,0
+xyz_extension,7,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_extension,7,V3_43,stop_2,Arm Cross,Clap,0
+xyz_extension,7,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_extension,7,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_extension,7,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_extension,7,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_extension,7,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_extension,7,V3_49,chorus_2,Clap,Arm Lower,0
+xyz_extension,7,V3_50,chorus_2,Side Reach,Forward Reach,0
+xyz_extension,7,V3_51,chorus_2,Clap,Clap,1
+xyz_extension,7,V3_52,chorus_2,Side Reach,Clap,0
+xyz_extension,7,V3_53,chorus_2,Clap,Arm Lower,0
+xyz_extension,7,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_extension,7,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_directions,7,V3_01,intro,Neutral,Arm Cross,0
+xyz_directions,7,V3_02,verse_1,Arm Raise,Side Reach,0
+xyz_directions,7,V3_03,verse_1,Arm Lower,Arm Lower,1
+xyz_directions,7,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_directions,7,V3_05,verse_1,Arm Lower,Clap,0
+xyz_directions,7,V3_06,verse_1,Arm Wave,Side Reach,0
+xyz_directions,7,V3_07,verse_1,Arm Wave,Side Reach,0
+xyz_directions,7,V3_08,verse_1,Neutral,Side Lean,0
+xyz_directions,7,V3_09,build_1,Arm Raise,Arm Raise,1
+xyz_directions,7,V3_10,build_1,Arm Lower,Arm Lower,1
+xyz_directions,7,V3_12,stop_1,Arm Cross,Side Reach,0
+xyz_directions,7,V3_13,stop_1,Forward Reach,Side Reach,0
+xyz_directions,7,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,7,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_directions,7,V3_17,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,7,V3_19,stop_1,Arm Lower,Neutral,0
+xyz_directions,7,V3_20,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,7,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_directions,7,V3_22,stop_1,Side Lean,Side Reach,0
+xyz_directions,7,V3_23,stop_1,Side Lean,Side Reach,0
+xyz_directions,7,V3_24,stop_1,Side Lean,Neutral,0
+xyz_directions,7,V3_25,groove_1,Arm Raise,Side Reach,0
+xyz_directions,7,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_directions,7,V3_27,groove_1,Arm Raise,Neutral,0
+xyz_directions,7,V3_28,groove_1,Arm Lower,Arm Lower,1
+xyz_directions,7,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_directions,7,V3_31,chorus_1,Clap,Clap,1
+xyz_directions,7,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_directions,7,V3_33,chorus_1,Clap,Clap,1
+xyz_directions,7,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_directions,7,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_directions,7,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_directions,7,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_directions,7,V3_38,wave_2,Neutral,Neutral,1
+xyz_directions,7,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_directions,7,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_directions,7,V3_43,stop_2,Arm Cross,Neutral,0
+xyz_directions,7,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_directions,7,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_directions,7,V3_46,lean_2,Side Lean,Side Reach,0
+xyz_directions,7,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_directions,7,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_directions,7,V3_49,chorus_2,Clap,Clap,1
+xyz_directions,7,V3_50,chorus_2,Side Reach,Side Reach,1
+xyz_directions,7,V3_51,chorus_2,Clap,Clap,1
+xyz_directions,7,V3_52,chorus_2,Side Reach,Side Lean,0
+xyz_directions,7,V3_53,chorus_2,Clap,Forward Reach,0
+xyz_directions,7,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_directions,7,V3_55,chorus_2,Side Reach,Arm Lower,0
+d_without_extension,7,V3_01,intro,Neutral,Arm Cross,0
+d_without_extension,7,V3_02,verse_1,Arm Raise,Side Reach,0
+d_without_extension,7,V3_03,verse_1,Arm Lower,Arm Lower,1
+d_without_extension,7,V3_04,verse_1,Arm Raise,Arm Raise,1
+d_without_extension,7,V3_05,verse_1,Arm Lower,Clap,0
+d_without_extension,7,V3_06,verse_1,Arm Wave,Arm Raise,0
+d_without_extension,7,V3_07,verse_1,Arm Wave,Side Reach,0
+d_without_extension,7,V3_08,verse_1,Neutral,Side Lean,0
+d_without_extension,7,V3_09,build_1,Arm Raise,Arm Raise,1
+d_without_extension,7,V3_10,build_1,Arm Lower,Arm Lower,1
+d_without_extension,7,V3_12,stop_1,Arm Cross,Side Reach,0
+d_without_extension,7,V3_13,stop_1,Forward Reach,Side Reach,0
+d_without_extension,7,V3_14,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,7,V3_15,stop_1,Arm Lower,Arm Lower,1
+d_without_extension,7,V3_17,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,7,V3_19,stop_1,Arm Lower,Neutral,0
+d_without_extension,7,V3_20,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,7,V3_21,stop_1,Arm Lower,Neutral,0
+d_without_extension,7,V3_22,stop_1,Side Lean,Side Reach,0
+d_without_extension,7,V3_23,stop_1,Side Lean,Side Reach,0
+d_without_extension,7,V3_24,stop_1,Side Lean,Neutral,0
+d_without_extension,7,V3_25,groove_1,Arm Raise,Forward Reach,0
+d_without_extension,7,V3_26,groove_1,Arm Lower,Arm Lower,1
+d_without_extension,7,V3_27,groove_1,Arm Raise,Side Lean,0
+d_without_extension,7,V3_28,groove_1,Arm Lower,Arm Lower,1
+d_without_extension,7,V3_30,chorus_1,Side Reach,Side Reach,1
+d_without_extension,7,V3_31,chorus_1,Clap,Clap,1
+d_without_extension,7,V3_32,chorus_1,Side Reach,Side Reach,1
+d_without_extension,7,V3_33,chorus_1,Clap,Clap,1
+d_without_extension,7,V3_34,raise_2,Arm Raise,Arm Raise,1
+d_without_extension,7,V3_35,raise_2,Arm Lower,Arm Lower,1
+d_without_extension,7,V3_36,wave_2,Arm Wave,Side Reach,0
+d_without_extension,7,V3_37,wave_2,Arm Wave,Arm Wave,1
+d_without_extension,7,V3_38,wave_2,Neutral,Neutral,1
+d_without_extension,7,V3_41,stop_2,Arm Raise,Arm Raise,1
+d_without_extension,7,V3_42,stop_2,Arm Lower,Arm Lower,1
+d_without_extension,7,V3_43,stop_2,Arm Cross,Clap,0
+d_without_extension,7,V3_44,stop_2,Forward Reach,Side Reach,0
+d_without_extension,7,V3_45,lean_2,Side Lean,Arm Raise,0
+d_without_extension,7,V3_46,lean_2,Side Lean,Side Lean,1
+d_without_extension,7,V3_47,lean_2,Side Lean,Arm Raise,0
+d_without_extension,7,V3_48,chorus_2,Side Reach,Arm Wave,0
+d_without_extension,7,V3_49,chorus_2,Clap,Clap,1
+d_without_extension,7,V3_50,chorus_2,Side Reach,Side Reach,1
+d_without_extension,7,V3_51,chorus_2,Clap,Clap,1
+d_without_extension,7,V3_52,chorus_2,Side Reach,Clap,0
+d_without_extension,7,V3_53,chorus_2,Clap,Arm Raise,0
+d_without_extension,7,V3_54,chorus_2,Clap,Arm Lower,0
+d_without_extension,7,V3_55,chorus_2,Side Reach,Arm Lower,0
+d_full,7,V3_01,intro,Neutral,Arm Cross,0
+d_full,7,V3_02,verse_1,Arm Raise,Arm Raise,1
+d_full,7,V3_03,verse_1,Arm Lower,Arm Lower,1
+d_full,7,V3_04,verse_1,Arm Raise,Arm Raise,1
+d_full,7,V3_05,verse_1,Arm Lower,Clap,0
+d_full,7,V3_06,verse_1,Arm Wave,Arm Raise,0
+d_full,7,V3_07,verse_1,Arm Wave,Side Reach,0
+d_full,7,V3_08,verse_1,Neutral,Side Lean,0
+d_full,7,V3_09,build_1,Arm Raise,Arm Raise,1
+d_full,7,V3_10,build_1,Arm Lower,Arm Lower,1
+d_full,7,V3_12,stop_1,Arm Cross,Side Reach,0
+d_full,7,V3_13,stop_1,Forward Reach,Clap,0
+d_full,7,V3_14,stop_1,Arm Raise,Arm Raise,1
+d_full,7,V3_15,stop_1,Arm Lower,Arm Lower,1
+d_full,7,V3_17,stop_1,Arm Raise,Arm Raise,1
+d_full,7,V3_19,stop_1,Arm Lower,Neutral,0
+d_full,7,V3_20,stop_1,Arm Raise,Neutral,0
+d_full,7,V3_21,stop_1,Arm Lower,Neutral,0
+d_full,7,V3_22,stop_1,Side Lean,Side Reach,0
+d_full,7,V3_23,stop_1,Side Lean,Side Reach,0
+d_full,7,V3_24,stop_1,Side Lean,Neutral,0
+d_full,7,V3_25,groove_1,Arm Raise,Forward Reach,0
+d_full,7,V3_26,groove_1,Arm Lower,Arm Lower,1
+d_full,7,V3_27,groove_1,Arm Raise,Neutral,0
+d_full,7,V3_28,groove_1,Arm Lower,Arm Lower,1
+d_full,7,V3_30,chorus_1,Side Reach,Side Reach,1
+d_full,7,V3_31,chorus_1,Clap,Clap,1
+d_full,7,V3_32,chorus_1,Side Reach,Side Reach,1
+d_full,7,V3_33,chorus_1,Clap,Clap,1
+d_full,7,V3_34,raise_2,Arm Raise,Arm Raise,1
+d_full,7,V3_35,raise_2,Arm Lower,Arm Lower,1
+d_full,7,V3_36,wave_2,Arm Wave,Side Reach,0
+d_full,7,V3_37,wave_2,Arm Wave,Arm Wave,1
+d_full,7,V3_38,wave_2,Neutral,Neutral,1
+d_full,7,V3_41,stop_2,Arm Raise,Arm Raise,1
+d_full,7,V3_42,stop_2,Arm Lower,Arm Lower,1
+d_full,7,V3_43,stop_2,Arm Cross,Clap,0
+d_full,7,V3_44,stop_2,Forward Reach,Side Reach,0
+d_full,7,V3_45,lean_2,Side Lean,Arm Raise,0
+d_full,7,V3_46,lean_2,Side Lean,Side Lean,1
+d_full,7,V3_47,lean_2,Side Lean,Arm Raise,0
+d_full,7,V3_48,chorus_2,Side Reach,Arm Wave,0
+d_full,7,V3_49,chorus_2,Clap,Clap,1
+d_full,7,V3_50,chorus_2,Side Reach,Side Reach,1
+d_full,7,V3_51,chorus_2,Clap,Clap,1
+d_full,7,V3_52,chorus_2,Side Reach,Clap,0
+d_full,7,V3_53,chorus_2,Clap,Arm Raise,0
+d_full,7,V3_54,chorus_2,Clap,Arm Cross,0
+d_full,7,V3_55,chorus_2,Side Reach,Arm Cross,0
+relationship_mlp,7,V3_01,intro,Neutral,Arm Cross,0
+relationship_mlp,7,V3_02,verse_1,Arm Raise,Forward Reach,0
+relationship_mlp,7,V3_03,verse_1,Arm Lower,Side Reach,0
+relationship_mlp,7,V3_04,verse_1,Arm Raise,Arm Raise,1
+relationship_mlp,7,V3_05,verse_1,Arm Lower,Clap,0
+relationship_mlp,7,V3_06,verse_1,Arm Wave,Side Reach,0
+relationship_mlp,7,V3_07,verse_1,Arm Wave,Arm Raise,0
+relationship_mlp,7,V3_08,verse_1,Neutral,Side Lean,0
+relationship_mlp,7,V3_09,build_1,Arm Raise,Arm Raise,1
+relationship_mlp,7,V3_10,build_1,Arm Lower,Arm Lower,1
+relationship_mlp,7,V3_12,stop_1,Arm Cross,Neutral,0
+relationship_mlp,7,V3_13,stop_1,Forward Reach,Neutral,0
+relationship_mlp,7,V3_14,stop_1,Arm Raise,Arm Raise,1
+relationship_mlp,7,V3_15,stop_1,Arm Lower,Arm Lower,1
+relationship_mlp,7,V3_17,stop_1,Arm Raise,Side Lean,0
+relationship_mlp,7,V3_19,stop_1,Arm Lower,Arm Lower,1
+relationship_mlp,7,V3_20,stop_1,Arm Raise,Neutral,0
+relationship_mlp,7,V3_21,stop_1,Arm Lower,Neutral,0
+relationship_mlp,7,V3_22,stop_1,Side Lean,Side Reach,0
+relationship_mlp,7,V3_23,stop_1,Side Lean,Side Lean,1
+relationship_mlp,7,V3_24,stop_1,Side Lean,Neutral,0
+relationship_mlp,7,V3_25,groove_1,Arm Raise,Side Reach,0
+relationship_mlp,7,V3_26,groove_1,Arm Lower,Arm Lower,1
+relationship_mlp,7,V3_27,groove_1,Arm Raise,Neutral,0
+relationship_mlp,7,V3_28,groove_1,Arm Lower,Arm Lower,1
+relationship_mlp,7,V3_30,chorus_1,Side Reach,Side Reach,1
+relationship_mlp,7,V3_31,chorus_1,Clap,Clap,1
+relationship_mlp,7,V3_32,chorus_1,Side Reach,Side Reach,1
+relationship_mlp,7,V3_33,chorus_1,Clap,Clap,1
+relationship_mlp,7,V3_34,raise_2,Arm Raise,Arm Wave,0
+relationship_mlp,7,V3_35,raise_2,Arm Lower,Arm Lower,1
+relationship_mlp,7,V3_36,wave_2,Arm Wave,Arm Wave,1
+relationship_mlp,7,V3_37,wave_2,Arm Wave,Arm Wave,1
+relationship_mlp,7,V3_38,wave_2,Neutral,Neutral,1
+relationship_mlp,7,V3_41,stop_2,Arm Raise,Arm Raise,1
+relationship_mlp,7,V3_42,stop_2,Arm Lower,Arm Lower,1
+relationship_mlp,7,V3_43,stop_2,Arm Cross,Clap,0
+relationship_mlp,7,V3_44,stop_2,Forward Reach,Side Reach,0
+relationship_mlp,7,V3_45,lean_2,Side Lean,Arm Raise,0
+relationship_mlp,7,V3_46,lean_2,Side Lean,Arm Raise,0
+relationship_mlp,7,V3_47,lean_2,Side Lean,Arm Raise,0
+relationship_mlp,7,V3_48,chorus_2,Side Reach,Arm Raise,0
+relationship_mlp,7,V3_49,chorus_2,Clap,Clap,1
+relationship_mlp,7,V3_50,chorus_2,Side Reach,Arm Raise,0
+relationship_mlp,7,V3_51,chorus_2,Clap,Clap,1
+relationship_mlp,7,V3_52,chorus_2,Side Reach,Arm Raise,0
+relationship_mlp,7,V3_53,chorus_2,Clap,Arm Raise,0
+relationship_mlp,7,V3_54,chorus_2,Clap,Arm Cross,0
+relationship_mlp,7,V3_55,chorus_2,Side Reach,Arm Cross,0
+xyz_v,19,V3_01,intro,Neutral,Arm Cross,0
+xyz_v,19,V3_02,verse_1,Arm Raise,Forward Reach,0
+xyz_v,19,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_v,19,V3_04,verse_1,Arm Raise,Neutral,0
+xyz_v,19,V3_05,verse_1,Arm Lower,Neutral,0
+xyz_v,19,V3_06,verse_1,Arm Wave,Arm Wave,1
+xyz_v,19,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_v,19,V3_08,verse_1,Neutral,Arm Lower,0
+xyz_v,19,V3_09,build_1,Arm Raise,Arm Raise,1
+xyz_v,19,V3_10,build_1,Arm Lower,Clap,0
+xyz_v,19,V3_12,stop_1,Arm Cross,Neutral,0
+xyz_v,19,V3_13,stop_1,Forward Reach,Neutral,0
+xyz_v,19,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_v,19,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_v,19,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_v,19,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_v,19,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_v,19,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_v,19,V3_22,stop_1,Side Lean,Side Reach,0
+xyz_v,19,V3_23,stop_1,Side Lean,Side Reach,0
+xyz_v,19,V3_24,stop_1,Side Lean,Neutral,0
+xyz_v,19,V3_25,groove_1,Arm Raise,Side Lean,0
+xyz_v,19,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_v,19,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_v,19,V3_28,groove_1,Arm Lower,Side Lean,0
+xyz_v,19,V3_30,chorus_1,Side Reach,Arm Raise,0
+xyz_v,19,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_v,19,V3_32,chorus_1,Side Reach,Arm Wave,0
+xyz_v,19,V3_33,chorus_1,Clap,Arm Lower,0
+xyz_v,19,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_v,19,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_v,19,V3_36,wave_2,Arm Wave,Arm Wave,1
+xyz_v,19,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_v,19,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_v,19,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_v,19,V3_42,stop_2,Arm Lower,Clap,0
+xyz_v,19,V3_43,stop_2,Arm Cross,Clap,0
+xyz_v,19,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_v,19,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_v,19,V3_46,lean_2,Side Lean,Side Reach,0
+xyz_v,19,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_v,19,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_v,19,V3_49,chorus_2,Clap,Clap,1
+xyz_v,19,V3_50,chorus_2,Side Reach,Arm Raise,0
+xyz_v,19,V3_51,chorus_2,Clap,Arm Lower,0
+xyz_v,19,V3_52,chorus_2,Side Reach,Side Lean,0
+xyz_v,19,V3_53,chorus_2,Clap,Clap,1
+xyz_v,19,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_v,19,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_angle,19,V3_01,intro,Neutral,Arm Cross,0
+xyz_angle,19,V3_02,verse_1,Arm Raise,Forward Reach,0
+xyz_angle,19,V3_03,verse_1,Arm Lower,Arm Wave,0
+xyz_angle,19,V3_04,verse_1,Arm Raise,Neutral,0
+xyz_angle,19,V3_05,verse_1,Arm Lower,Arm Cross,0
+xyz_angle,19,V3_06,verse_1,Arm Wave,Arm Wave,1
+xyz_angle,19,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_angle,19,V3_08,verse_1,Neutral,Arm Lower,0
+xyz_angle,19,V3_09,build_1,Arm Raise,Side Reach,0
+xyz_angle,19,V3_10,build_1,Arm Lower,Clap,0
+xyz_angle,19,V3_12,stop_1,Arm Cross,Neutral,0
+xyz_angle,19,V3_13,stop_1,Forward Reach,Neutral,0
+xyz_angle,19,V3_14,stop_1,Arm Raise,Side Lean,0
+xyz_angle,19,V3_15,stop_1,Arm Lower,Neutral,0
+xyz_angle,19,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_angle,19,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_angle,19,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_angle,19,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_angle,19,V3_22,stop_1,Side Lean,Side Reach,0
+xyz_angle,19,V3_23,stop_1,Side Lean,Side Lean,1
+xyz_angle,19,V3_24,stop_1,Side Lean,Neutral,0
+xyz_angle,19,V3_25,groove_1,Arm Raise,Side Lean,0
+xyz_angle,19,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_angle,19,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_angle,19,V3_28,groove_1,Arm Lower,Side Lean,0
+xyz_angle,19,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_angle,19,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_angle,19,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_angle,19,V3_33,chorus_1,Clap,Clap,1
+xyz_angle,19,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_angle,19,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_angle,19,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_angle,19,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_angle,19,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_angle,19,V3_41,stop_2,Arm Raise,Side Reach,0
+xyz_angle,19,V3_42,stop_2,Arm Lower,Clap,0
+xyz_angle,19,V3_43,stop_2,Arm Cross,Clap,0
+xyz_angle,19,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_angle,19,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_angle,19,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_angle,19,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_angle,19,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_angle,19,V3_49,chorus_2,Clap,Clap,1
+xyz_angle,19,V3_50,chorus_2,Side Reach,Forward Reach,0
+xyz_angle,19,V3_51,chorus_2,Clap,Clap,1
+xyz_angle,19,V3_52,chorus_2,Side Reach,Clap,0
+xyz_angle,19,V3_53,chorus_2,Clap,Arm Lower,0
+xyz_angle,19,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_angle,19,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_extension,19,V3_01,intro,Neutral,Arm Cross,0
+xyz_extension,19,V3_02,verse_1,Arm Raise,Forward Reach,0
+xyz_extension,19,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_extension,19,V3_04,verse_1,Arm Raise,Neutral,0
+xyz_extension,19,V3_05,verse_1,Arm Lower,Neutral,0
+xyz_extension,19,V3_06,verse_1,Arm Wave,Arm Wave,1
+xyz_extension,19,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_extension,19,V3_08,verse_1,Neutral,Arm Lower,0
+xyz_extension,19,V3_09,build_1,Arm Raise,Side Reach,0
+xyz_extension,19,V3_10,build_1,Arm Lower,Clap,0
+xyz_extension,19,V3_12,stop_1,Arm Cross,Neutral,0
+xyz_extension,19,V3_13,stop_1,Forward Reach,Neutral,0
+xyz_extension,19,V3_14,stop_1,Arm Raise,Side Lean,0
+xyz_extension,19,V3_15,stop_1,Arm Lower,Neutral,0
+xyz_extension,19,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_extension,19,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_extension,19,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_extension,19,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_extension,19,V3_22,stop_1,Side Lean,Side Reach,0
+xyz_extension,19,V3_23,stop_1,Side Lean,Side Lean,1
+xyz_extension,19,V3_24,stop_1,Side Lean,Neutral,0
+xyz_extension,19,V3_25,groove_1,Arm Raise,Side Lean,0
+xyz_extension,19,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_extension,19,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_extension,19,V3_28,groove_1,Arm Lower,Side Lean,0
+xyz_extension,19,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_extension,19,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_extension,19,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_extension,19,V3_33,chorus_1,Clap,Clap,1
+xyz_extension,19,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_extension,19,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_extension,19,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_extension,19,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_extension,19,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_extension,19,V3_41,stop_2,Arm Raise,Side Reach,0
+xyz_extension,19,V3_42,stop_2,Arm Lower,Clap,0
+xyz_extension,19,V3_43,stop_2,Arm Cross,Clap,0
+xyz_extension,19,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_extension,19,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_extension,19,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_extension,19,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_extension,19,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_extension,19,V3_49,chorus_2,Clap,Clap,1
+xyz_extension,19,V3_50,chorus_2,Side Reach,Forward Reach,0
+xyz_extension,19,V3_51,chorus_2,Clap,Clap,1
+xyz_extension,19,V3_52,chorus_2,Side Reach,Clap,0
+xyz_extension,19,V3_53,chorus_2,Clap,Arm Lower,0
+xyz_extension,19,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_extension,19,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_directions,19,V3_01,intro,Neutral,Arm Cross,0
+xyz_directions,19,V3_02,verse_1,Arm Raise,Arm Raise,1
+xyz_directions,19,V3_03,verse_1,Arm Lower,Arm Lower,1
+xyz_directions,19,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_directions,19,V3_05,verse_1,Arm Lower,Clap,0
+xyz_directions,19,V3_06,verse_1,Arm Wave,Side Reach,0
+xyz_directions,19,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_directions,19,V3_08,verse_1,Neutral,Side Lean,0
+xyz_directions,19,V3_09,build_1,Arm Raise,Arm Raise,1
+xyz_directions,19,V3_10,build_1,Arm Lower,Arm Lower,1
+xyz_directions,19,V3_12,stop_1,Arm Cross,Side Reach,0
+xyz_directions,19,V3_13,stop_1,Forward Reach,Side Reach,0
+xyz_directions,19,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,19,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_directions,19,V3_17,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,19,V3_19,stop_1,Arm Lower,Neutral,0
+xyz_directions,19,V3_20,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,19,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_directions,19,V3_22,stop_1,Side Lean,Side Reach,0
+xyz_directions,19,V3_23,stop_1,Side Lean,Side Reach,0
+xyz_directions,19,V3_24,stop_1,Side Lean,Neutral,0
+xyz_directions,19,V3_25,groove_1,Arm Raise,Side Reach,0
+xyz_directions,19,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_directions,19,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_directions,19,V3_28,groove_1,Arm Lower,Arm Lower,1
+xyz_directions,19,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_directions,19,V3_31,chorus_1,Clap,Clap,1
+xyz_directions,19,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_directions,19,V3_33,chorus_1,Clap,Clap,1
+xyz_directions,19,V3_34,raise_2,Arm Raise,Side Reach,0
+xyz_directions,19,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_directions,19,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_directions,19,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_directions,19,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_directions,19,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_directions,19,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_directions,19,V3_43,stop_2,Arm Cross,Clap,0
+xyz_directions,19,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_directions,19,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_directions,19,V3_46,lean_2,Side Lean,Side Reach,0
+xyz_directions,19,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_directions,19,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_directions,19,V3_49,chorus_2,Clap,Clap,1
+xyz_directions,19,V3_50,chorus_2,Side Reach,Side Reach,1
+xyz_directions,19,V3_51,chorus_2,Clap,Clap,1
+xyz_directions,19,V3_52,chorus_2,Side Reach,Side Lean,0
+xyz_directions,19,V3_53,chorus_2,Clap,Arm Lower,0
+xyz_directions,19,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_directions,19,V3_55,chorus_2,Side Reach,Arm Lower,0
+d_without_extension,19,V3_01,intro,Neutral,Arm Cross,0
+d_without_extension,19,V3_02,verse_1,Arm Raise,Arm Raise,1
+d_without_extension,19,V3_03,verse_1,Arm Lower,Arm Lower,1
+d_without_extension,19,V3_04,verse_1,Arm Raise,Arm Raise,1
+d_without_extension,19,V3_05,verse_1,Arm Lower,Arm Cross,0
+d_without_extension,19,V3_06,verse_1,Arm Wave,Arm Raise,0
+d_without_extension,19,V3_07,verse_1,Arm Wave,Arm Wave,1
+d_without_extension,19,V3_08,verse_1,Neutral,Side Lean,0
+d_without_extension,19,V3_09,build_1,Arm Raise,Arm Raise,1
+d_without_extension,19,V3_10,build_1,Arm Lower,Clap,0
+d_without_extension,19,V3_12,stop_1,Arm Cross,Side Reach,0
+d_without_extension,19,V3_13,stop_1,Forward Reach,Side Reach,0
+d_without_extension,19,V3_14,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,19,V3_15,stop_1,Arm Lower,Arm Lower,1
+d_without_extension,19,V3_17,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,19,V3_19,stop_1,Arm Lower,Neutral,0
+d_without_extension,19,V3_20,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,19,V3_21,stop_1,Arm Lower,Neutral,0
+d_without_extension,19,V3_22,stop_1,Side Lean,Side Reach,0
+d_without_extension,19,V3_23,stop_1,Side Lean,Side Reach,0
+d_without_extension,19,V3_24,stop_1,Side Lean,Neutral,0
+d_without_extension,19,V3_25,groove_1,Arm Raise,Side Lean,0
+d_without_extension,19,V3_26,groove_1,Arm Lower,Arm Lower,1
+d_without_extension,19,V3_27,groove_1,Arm Raise,Side Lean,0
+d_without_extension,19,V3_28,groove_1,Arm Lower,Clap,0
+d_without_extension,19,V3_30,chorus_1,Side Reach,Side Reach,1
+d_without_extension,19,V3_31,chorus_1,Clap,Clap,1
+d_without_extension,19,V3_32,chorus_1,Side Reach,Side Reach,1
+d_without_extension,19,V3_33,chorus_1,Clap,Clap,1
+d_without_extension,19,V3_34,raise_2,Arm Raise,Arm Raise,1
+d_without_extension,19,V3_35,raise_2,Arm Lower,Arm Lower,1
+d_without_extension,19,V3_36,wave_2,Arm Wave,Side Reach,0
+d_without_extension,19,V3_37,wave_2,Arm Wave,Arm Wave,1
+d_without_extension,19,V3_38,wave_2,Neutral,Arm Raise,0
+d_without_extension,19,V3_41,stop_2,Arm Raise,Arm Raise,1
+d_without_extension,19,V3_42,stop_2,Arm Lower,Arm Lower,1
+d_without_extension,19,V3_43,stop_2,Arm Cross,Clap,0
+d_without_extension,19,V3_44,stop_2,Forward Reach,Side Reach,0
+d_without_extension,19,V3_45,lean_2,Side Lean,Arm Raise,0
+d_without_extension,19,V3_46,lean_2,Side Lean,Side Lean,1
+d_without_extension,19,V3_47,lean_2,Side Lean,Arm Raise,0
+d_without_extension,19,V3_48,chorus_2,Side Reach,Arm Wave,0
+d_without_extension,19,V3_49,chorus_2,Clap,Clap,1
+d_without_extension,19,V3_50,chorus_2,Side Reach,Side Reach,1
+d_without_extension,19,V3_51,chorus_2,Clap,Clap,1
+d_without_extension,19,V3_52,chorus_2,Side Reach,Forward Reach,0
+d_without_extension,19,V3_53,chorus_2,Clap,Side Lean,0
+d_without_extension,19,V3_54,chorus_2,Clap,Arm Lower,0
+d_without_extension,19,V3_55,chorus_2,Side Reach,Arm Lower,0
+d_full,19,V3_01,intro,Neutral,Arm Cross,0
+d_full,19,V3_02,verse_1,Arm Raise,Arm Raise,1
+d_full,19,V3_03,verse_1,Arm Lower,Arm Lower,1
+d_full,19,V3_04,verse_1,Arm Raise,Arm Raise,1
+d_full,19,V3_05,verse_1,Arm Lower,Arm Cross,0
+d_full,19,V3_06,verse_1,Arm Wave,Arm Raise,0
+d_full,19,V3_07,verse_1,Arm Wave,Arm Wave,1
+d_full,19,V3_08,verse_1,Neutral,Side Lean,0
+d_full,19,V3_09,build_1,Arm Raise,Side Reach,0
+d_full,19,V3_10,build_1,Arm Lower,Clap,0
+d_full,19,V3_12,stop_1,Arm Cross,Side Reach,0
+d_full,19,V3_13,stop_1,Forward Reach,Clap,0
+d_full,19,V3_14,stop_1,Arm Raise,Arm Raise,1
+d_full,19,V3_15,stop_1,Arm Lower,Arm Lower,1
+d_full,19,V3_17,stop_1,Arm Raise,Arm Raise,1
+d_full,19,V3_19,stop_1,Arm Lower,Neutral,0
+d_full,19,V3_20,stop_1,Arm Raise,Arm Raise,1
+d_full,19,V3_21,stop_1,Arm Lower,Neutral,0
+d_full,19,V3_22,stop_1,Side Lean,Side Reach,0
+d_full,19,V3_23,stop_1,Side Lean,Side Reach,0
+d_full,19,V3_24,stop_1,Side Lean,Neutral,0
+d_full,19,V3_25,groove_1,Arm Raise,Side Lean,0
+d_full,19,V3_26,groove_1,Arm Lower,Arm Lower,1
+d_full,19,V3_27,groove_1,Arm Raise,Side Lean,0
+d_full,19,V3_28,groove_1,Arm Lower,Clap,0
+d_full,19,V3_30,chorus_1,Side Reach,Side Reach,1
+d_full,19,V3_31,chorus_1,Clap,Clap,1
+d_full,19,V3_32,chorus_1,Side Reach,Side Reach,1
+d_full,19,V3_33,chorus_1,Clap,Clap,1
+d_full,19,V3_34,raise_2,Arm Raise,Arm Raise,1
+d_full,19,V3_35,raise_2,Arm Lower,Arm Lower,1
+d_full,19,V3_36,wave_2,Arm Wave,Side Reach,0
+d_full,19,V3_37,wave_2,Arm Wave,Arm Wave,1
+d_full,19,V3_38,wave_2,Neutral,Arm Raise,0
+d_full,19,V3_41,stop_2,Arm Raise,Arm Raise,1
+d_full,19,V3_42,stop_2,Arm Lower,Arm Lower,1
+d_full,19,V3_43,stop_2,Arm Cross,Clap,0
+d_full,19,V3_44,stop_2,Forward Reach,Side Reach,0
+d_full,19,V3_45,lean_2,Side Lean,Arm Raise,0
+d_full,19,V3_46,lean_2,Side Lean,Side Lean,1
+d_full,19,V3_47,lean_2,Side Lean,Arm Raise,0
+d_full,19,V3_48,chorus_2,Side Reach,Arm Wave,0
+d_full,19,V3_49,chorus_2,Clap,Clap,1
+d_full,19,V3_50,chorus_2,Side Reach,Side Reach,1
+d_full,19,V3_51,chorus_2,Clap,Clap,1
+d_full,19,V3_52,chorus_2,Side Reach,Clap,0
+d_full,19,V3_53,chorus_2,Clap,Side Lean,0
+d_full,19,V3_54,chorus_2,Clap,Arm Lower,0
+d_full,19,V3_55,chorus_2,Side Reach,Arm Lower,0
+relationship_mlp,19,V3_01,intro,Neutral,Arm Cross,0
+relationship_mlp,19,V3_02,verse_1,Arm Raise,Forward Reach,0
+relationship_mlp,19,V3_03,verse_1,Arm Lower,Side Reach,0
+relationship_mlp,19,V3_04,verse_1,Arm Raise,Forward Reach,0
+relationship_mlp,19,V3_05,verse_1,Arm Lower,Clap,0
+relationship_mlp,19,V3_06,verse_1,Arm Wave,Arm Raise,0
+relationship_mlp,19,V3_07,verse_1,Arm Wave,Arm Raise,0
+relationship_mlp,19,V3_08,verse_1,Neutral,Side Lean,0
+relationship_mlp,19,V3_09,build_1,Arm Raise,Arm Raise,1
+relationship_mlp,19,V3_10,build_1,Arm Lower,Arm Lower,1
+relationship_mlp,19,V3_12,stop_1,Arm Cross,Side Reach,0
+relationship_mlp,19,V3_13,stop_1,Forward Reach,Side Reach,0
+relationship_mlp,19,V3_14,stop_1,Arm Raise,Arm Raise,1
+relationship_mlp,19,V3_15,stop_1,Arm Lower,Arm Lower,1
+relationship_mlp,19,V3_17,stop_1,Arm Raise,Arm Raise,1
+relationship_mlp,19,V3_19,stop_1,Arm Lower,Arm Raise,0
+relationship_mlp,19,V3_20,stop_1,Arm Raise,Neutral,0
+relationship_mlp,19,V3_21,stop_1,Arm Lower,Arm Lower,1
+relationship_mlp,19,V3_22,stop_1,Side Lean,Side Reach,0
+relationship_mlp,19,V3_23,stop_1,Side Lean,Side Lean,1
+relationship_mlp,19,V3_24,stop_1,Side Lean,Neutral,0
+relationship_mlp,19,V3_25,groove_1,Arm Raise,Side Reach,0
+relationship_mlp,19,V3_26,groove_1,Arm Lower,Arm Lower,1
+relationship_mlp,19,V3_27,groove_1,Arm Raise,Side Lean,0
+relationship_mlp,19,V3_28,groove_1,Arm Lower,Clap,0
+relationship_mlp,19,V3_30,chorus_1,Side Reach,Arm Raise,0
+relationship_mlp,19,V3_31,chorus_1,Clap,Clap,1
+relationship_mlp,19,V3_32,chorus_1,Side Reach,Arm Wave,0
+relationship_mlp,19,V3_33,chorus_1,Clap,Clap,1
+relationship_mlp,19,V3_34,raise_2,Arm Raise,Side Reach,0
+relationship_mlp,19,V3_35,raise_2,Arm Lower,Arm Lower,1
+relationship_mlp,19,V3_36,wave_2,Arm Wave,Arm Wave,1
+relationship_mlp,19,V3_37,wave_2,Arm Wave,Arm Wave,1
+relationship_mlp,19,V3_38,wave_2,Neutral,Neutral,1
+relationship_mlp,19,V3_41,stop_2,Arm Raise,Arm Raise,1
+relationship_mlp,19,V3_42,stop_2,Arm Lower,Clap,0
+relationship_mlp,19,V3_43,stop_2,Arm Cross,Clap,0
+relationship_mlp,19,V3_44,stop_2,Forward Reach,Side Reach,0
+relationship_mlp,19,V3_45,lean_2,Side Lean,Arm Raise,0
+relationship_mlp,19,V3_46,lean_2,Side Lean,Arm Raise,0
+relationship_mlp,19,V3_47,lean_2,Side Lean,Arm Raise,0
+relationship_mlp,19,V3_48,chorus_2,Side Reach,Arm Raise,0
+relationship_mlp,19,V3_49,chorus_2,Clap,Clap,1
+relationship_mlp,19,V3_50,chorus_2,Side Reach,Forward Reach,0
+relationship_mlp,19,V3_51,chorus_2,Clap,Clap,1
+relationship_mlp,19,V3_52,chorus_2,Side Reach,Side Reach,1
+relationship_mlp,19,V3_53,chorus_2,Clap,Arm Raise,0
+relationship_mlp,19,V3_54,chorus_2,Clap,Arm Lower,0
+relationship_mlp,19,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_v,73,V3_01,intro,Neutral,Arm Cross,0
+xyz_v,73,V3_02,verse_1,Arm Raise,Side Reach,0
+xyz_v,73,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_v,73,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_v,73,V3_05,verse_1,Arm Lower,Arm Cross,0
+xyz_v,73,V3_06,verse_1,Arm Wave,Arm Wave,1
+xyz_v,73,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_v,73,V3_08,verse_1,Neutral,Side Lean,0
+xyz_v,73,V3_09,build_1,Arm Raise,Arm Raise,1
+xyz_v,73,V3_10,build_1,Arm Lower,Arm Lower,1
+xyz_v,73,V3_12,stop_1,Arm Cross,Neutral,0
+xyz_v,73,V3_13,stop_1,Forward Reach,Neutral,0
+xyz_v,73,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_v,73,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_v,73,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_v,73,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_v,73,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_v,73,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_v,73,V3_22,stop_1,Side Lean,Side Lean,1
+xyz_v,73,V3_23,stop_1,Side Lean,Side Lean,1
+xyz_v,73,V3_24,stop_1,Side Lean,Neutral,0
+xyz_v,73,V3_25,groove_1,Arm Raise,Side Lean,0
+xyz_v,73,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_v,73,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_v,73,V3_28,groove_1,Arm Lower,Arm Lower,1
+xyz_v,73,V3_30,chorus_1,Side Reach,Arm Raise,0
+xyz_v,73,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_v,73,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_v,73,V3_33,chorus_1,Clap,Clap,1
+xyz_v,73,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_v,73,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_v,73,V3_36,wave_2,Arm Wave,Arm Wave,1
+xyz_v,73,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_v,73,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_v,73,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_v,73,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_v,73,V3_43,stop_2,Arm Cross,Clap,0
+xyz_v,73,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_v,73,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_v,73,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_v,73,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_v,73,V3_48,chorus_2,Side Reach,Side Reach,1
+xyz_v,73,V3_49,chorus_2,Clap,Clap,1
+xyz_v,73,V3_50,chorus_2,Side Reach,Arm Raise,0
+xyz_v,73,V3_51,chorus_2,Clap,Clap,1
+xyz_v,73,V3_52,chorus_2,Side Reach,Side Lean,0
+xyz_v,73,V3_53,chorus_2,Clap,Clap,1
+xyz_v,73,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_v,73,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_angle,73,V3_01,intro,Neutral,Arm Cross,0
+xyz_angle,73,V3_02,verse_1,Arm Raise,Side Reach,0
+xyz_angle,73,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_angle,73,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_angle,73,V3_05,verse_1,Arm Lower,Side Reach,0
+xyz_angle,73,V3_06,verse_1,Arm Wave,Arm Wave,1
+xyz_angle,73,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_angle,73,V3_08,verse_1,Neutral,Side Lean,0
+xyz_angle,73,V3_09,build_1,Arm Raise,Side Reach,0
+xyz_angle,73,V3_10,build_1,Arm Lower,Arm Lower,1
+xyz_angle,73,V3_12,stop_1,Arm Cross,Arm Lower,0
+xyz_angle,73,V3_13,stop_1,Forward Reach,Neutral,0
+xyz_angle,73,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_angle,73,V3_15,stop_1,Arm Lower,Neutral,0
+xyz_angle,73,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_angle,73,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_angle,73,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_angle,73,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_angle,73,V3_22,stop_1,Side Lean,Side Lean,1
+xyz_angle,73,V3_23,stop_1,Side Lean,Side Lean,1
+xyz_angle,73,V3_24,stop_1,Side Lean,Neutral,0
+xyz_angle,73,V3_25,groove_1,Arm Raise,Side Lean,0
+xyz_angle,73,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_angle,73,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_angle,73,V3_28,groove_1,Arm Lower,Arm Lower,1
+xyz_angle,73,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_angle,73,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_angle,73,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_angle,73,V3_33,chorus_1,Clap,Clap,1
+xyz_angle,73,V3_34,raise_2,Arm Raise,Arm Raise,1
+xyz_angle,73,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_angle,73,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_angle,73,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_angle,73,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_angle,73,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_angle,73,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_angle,73,V3_43,stop_2,Arm Cross,Clap,0
+xyz_angle,73,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_angle,73,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_angle,73,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_angle,73,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_angle,73,V3_48,chorus_2,Side Reach,Side Reach,1
+xyz_angle,73,V3_49,chorus_2,Clap,Clap,1
+xyz_angle,73,V3_50,chorus_2,Side Reach,Side Reach,1
+xyz_angle,73,V3_51,chorus_2,Clap,Clap,1
+xyz_angle,73,V3_52,chorus_2,Side Reach,Clap,0
+xyz_angle,73,V3_53,chorus_2,Clap,Arm Raise,0
+xyz_angle,73,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_angle,73,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_extension,73,V3_01,intro,Neutral,Arm Cross,0
+xyz_extension,73,V3_02,verse_1,Arm Raise,Side Reach,0
+xyz_extension,73,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_extension,73,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_extension,73,V3_05,verse_1,Arm Lower,Side Reach,0
+xyz_extension,73,V3_06,verse_1,Arm Wave,Arm Wave,1
+xyz_extension,73,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_extension,73,V3_08,verse_1,Neutral,Side Lean,0
+xyz_extension,73,V3_09,build_1,Arm Raise,Side Reach,0
+xyz_extension,73,V3_10,build_1,Arm Lower,Arm Lower,1
+xyz_extension,73,V3_12,stop_1,Arm Cross,Arm Lower,0
+xyz_extension,73,V3_13,stop_1,Forward Reach,Neutral,0
+xyz_extension,73,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_extension,73,V3_15,stop_1,Arm Lower,Neutral,0
+xyz_extension,73,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_extension,73,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_extension,73,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_extension,73,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_extension,73,V3_22,stop_1,Side Lean,Side Lean,1
+xyz_extension,73,V3_23,stop_1,Side Lean,Side Lean,1
+xyz_extension,73,V3_24,stop_1,Side Lean,Neutral,0
+xyz_extension,73,V3_25,groove_1,Arm Raise,Side Lean,0
+xyz_extension,73,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_extension,73,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_extension,73,V3_28,groove_1,Arm Lower,Arm Lower,1
+xyz_extension,73,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_extension,73,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_extension,73,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_extension,73,V3_33,chorus_1,Clap,Clap,1
+xyz_extension,73,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_extension,73,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_extension,73,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_extension,73,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_extension,73,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_extension,73,V3_41,stop_2,Arm Raise,Side Reach,0
+xyz_extension,73,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_extension,73,V3_43,stop_2,Arm Cross,Clap,0
+xyz_extension,73,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_extension,73,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_extension,73,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_extension,73,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_extension,73,V3_48,chorus_2,Side Reach,Side Reach,1
+xyz_extension,73,V3_49,chorus_2,Clap,Clap,1
+xyz_extension,73,V3_50,chorus_2,Side Reach,Side Reach,1
+xyz_extension,73,V3_51,chorus_2,Clap,Clap,1
+xyz_extension,73,V3_52,chorus_2,Side Reach,Clap,0
+xyz_extension,73,V3_53,chorus_2,Clap,Arm Raise,0
+xyz_extension,73,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_extension,73,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_directions,73,V3_01,intro,Neutral,Arm Cross,0
+xyz_directions,73,V3_02,verse_1,Arm Raise,Side Reach,0
+xyz_directions,73,V3_03,verse_1,Arm Lower,Arm Lower,1
+xyz_directions,73,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_directions,73,V3_05,verse_1,Arm Lower,Arm Cross,0
+xyz_directions,73,V3_06,verse_1,Arm Wave,Side Reach,0
+xyz_directions,73,V3_07,verse_1,Arm Wave,Side Reach,0
+xyz_directions,73,V3_08,verse_1,Neutral,Side Lean,0
+xyz_directions,73,V3_09,build_1,Arm Raise,Arm Raise,1
+xyz_directions,73,V3_10,build_1,Arm Lower,Arm Lower,1
+xyz_directions,73,V3_12,stop_1,Arm Cross,Side Reach,0
+xyz_directions,73,V3_13,stop_1,Forward Reach,Side Reach,0
+xyz_directions,73,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,73,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_directions,73,V3_17,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,73,V3_19,stop_1,Arm Lower,Neutral,0
+xyz_directions,73,V3_20,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,73,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_directions,73,V3_22,stop_1,Side Lean,Side Reach,0
+xyz_directions,73,V3_23,stop_1,Side Lean,Side Reach,0
+xyz_directions,73,V3_24,stop_1,Side Lean,Neutral,0
+xyz_directions,73,V3_25,groove_1,Arm Raise,Side Lean,0
+xyz_directions,73,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_directions,73,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_directions,73,V3_28,groove_1,Arm Lower,Clap,0
+xyz_directions,73,V3_30,chorus_1,Side Reach,Arm Raise,0
+xyz_directions,73,V3_31,chorus_1,Clap,Clap,1
+xyz_directions,73,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_directions,73,V3_33,chorus_1,Clap,Clap,1
+xyz_directions,73,V3_34,raise_2,Arm Raise,Side Reach,0
+xyz_directions,73,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_directions,73,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_directions,73,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_directions,73,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_directions,73,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_directions,73,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_directions,73,V3_43,stop_2,Arm Cross,Clap,0
+xyz_directions,73,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_directions,73,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_directions,73,V3_46,lean_2,Side Lean,Side Lean,1
+xyz_directions,73,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_directions,73,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_directions,73,V3_49,chorus_2,Clap,Clap,1
+xyz_directions,73,V3_50,chorus_2,Side Reach,Side Reach,1
+xyz_directions,73,V3_51,chorus_2,Clap,Clap,1
+xyz_directions,73,V3_52,chorus_2,Side Reach,Side Lean,0
+xyz_directions,73,V3_53,chorus_2,Clap,Side Lean,0
+xyz_directions,73,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_directions,73,V3_55,chorus_2,Side Reach,Arm Lower,0
+d_without_extension,73,V3_01,intro,Neutral,Arm Cross,0
+d_without_extension,73,V3_02,verse_1,Arm Raise,Side Reach,0
+d_without_extension,73,V3_03,verse_1,Arm Lower,Arm Lower,1
+d_without_extension,73,V3_04,verse_1,Arm Raise,Arm Raise,1
+d_without_extension,73,V3_05,verse_1,Arm Lower,Arm Cross,0
+d_without_extension,73,V3_06,verse_1,Arm Wave,Side Reach,0
+d_without_extension,73,V3_07,verse_1,Arm Wave,Arm Wave,1
+d_without_extension,73,V3_08,verse_1,Neutral,Side Lean,0
+d_without_extension,73,V3_09,build_1,Arm Raise,Arm Raise,1
+d_without_extension,73,V3_10,build_1,Arm Lower,Arm Lower,1
+d_without_extension,73,V3_12,stop_1,Arm Cross,Side Reach,0
+d_without_extension,73,V3_13,stop_1,Forward Reach,Side Reach,0
+d_without_extension,73,V3_14,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,73,V3_15,stop_1,Arm Lower,Arm Lower,1
+d_without_extension,73,V3_17,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,73,V3_19,stop_1,Arm Lower,Neutral,0
+d_without_extension,73,V3_20,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,73,V3_21,stop_1,Arm Lower,Neutral,0
+d_without_extension,73,V3_22,stop_1,Side Lean,Side Reach,0
+d_without_extension,73,V3_23,stop_1,Side Lean,Side Reach,0
+d_without_extension,73,V3_24,stop_1,Side Lean,Neutral,0
+d_without_extension,73,V3_25,groove_1,Arm Raise,Side Lean,0
+d_without_extension,73,V3_26,groove_1,Arm Lower,Arm Lower,1
+d_without_extension,73,V3_27,groove_1,Arm Raise,Side Lean,0
+d_without_extension,73,V3_28,groove_1,Arm Lower,Clap,0
+d_without_extension,73,V3_30,chorus_1,Side Reach,Side Reach,1
+d_without_extension,73,V3_31,chorus_1,Clap,Arm Lower,0
+d_without_extension,73,V3_32,chorus_1,Side Reach,Side Reach,1
+d_without_extension,73,V3_33,chorus_1,Clap,Clap,1
+d_without_extension,73,V3_34,raise_2,Arm Raise,Arm Raise,1
+d_without_extension,73,V3_35,raise_2,Arm Lower,Arm Lower,1
+d_without_extension,73,V3_36,wave_2,Arm Wave,Side Reach,0
+d_without_extension,73,V3_37,wave_2,Arm Wave,Arm Wave,1
+d_without_extension,73,V3_38,wave_2,Neutral,Neutral,1
+d_without_extension,73,V3_41,stop_2,Arm Raise,Arm Raise,1
+d_without_extension,73,V3_42,stop_2,Arm Lower,Arm Lower,1
+d_without_extension,73,V3_43,stop_2,Arm Cross,Clap,0
+d_without_extension,73,V3_44,stop_2,Forward Reach,Side Reach,0
+d_without_extension,73,V3_45,lean_2,Side Lean,Arm Raise,0
+d_without_extension,73,V3_46,lean_2,Side Lean,Side Lean,1
+d_without_extension,73,V3_47,lean_2,Side Lean,Arm Raise,0
+d_without_extension,73,V3_48,chorus_2,Side Reach,Arm Wave,0
+d_without_extension,73,V3_49,chorus_2,Clap,Clap,1
+d_without_extension,73,V3_50,chorus_2,Side Reach,Side Reach,1
+d_without_extension,73,V3_51,chorus_2,Clap,Clap,1
+d_without_extension,73,V3_52,chorus_2,Side Reach,Clap,0
+d_without_extension,73,V3_53,chorus_2,Clap,Arm Lower,0
+d_without_extension,73,V3_54,chorus_2,Clap,Arm Lower,0
+d_without_extension,73,V3_55,chorus_2,Side Reach,Arm Lower,0
+d_full,73,V3_01,intro,Neutral,Arm Cross,0
+d_full,73,V3_02,verse_1,Arm Raise,Side Reach,0
+d_full,73,V3_03,verse_1,Arm Lower,Arm Lower,1
+d_full,73,V3_04,verse_1,Arm Raise,Arm Raise,1
+d_full,73,V3_05,verse_1,Arm Lower,Arm Cross,0
+d_full,73,V3_06,verse_1,Arm Wave,Arm Raise,0
+d_full,73,V3_07,verse_1,Arm Wave,Arm Wave,1
+d_full,73,V3_08,verse_1,Neutral,Side Lean,0
+d_full,73,V3_09,build_1,Arm Raise,Arm Raise,1
+d_full,73,V3_10,build_1,Arm Lower,Arm Lower,1
+d_full,73,V3_12,stop_1,Arm Cross,Side Reach,0
+d_full,73,V3_13,stop_1,Forward Reach,Side Reach,0
+d_full,73,V3_14,stop_1,Arm Raise,Arm Raise,1
+d_full,73,V3_15,stop_1,Arm Lower,Arm Lower,1
+d_full,73,V3_17,stop_1,Arm Raise,Arm Raise,1
+d_full,73,V3_19,stop_1,Arm Lower,Arm Lower,1
+d_full,73,V3_20,stop_1,Arm Raise,Arm Raise,1
+d_full,73,V3_21,stop_1,Arm Lower,Neutral,0
+d_full,73,V3_22,stop_1,Side Lean,Side Reach,0
+d_full,73,V3_23,stop_1,Side Lean,Side Reach,0
+d_full,73,V3_24,stop_1,Side Lean,Neutral,0
+d_full,73,V3_25,groove_1,Arm Raise,Side Lean,0
+d_full,73,V3_26,groove_1,Arm Lower,Arm Lower,1
+d_full,73,V3_27,groove_1,Arm Raise,Side Lean,0
+d_full,73,V3_28,groove_1,Arm Lower,Clap,0
+d_full,73,V3_30,chorus_1,Side Reach,Side Reach,1
+d_full,73,V3_31,chorus_1,Clap,Arm Lower,0
+d_full,73,V3_32,chorus_1,Side Reach,Side Reach,1
+d_full,73,V3_33,chorus_1,Clap,Clap,1
+d_full,73,V3_34,raise_2,Arm Raise,Arm Raise,1
+d_full,73,V3_35,raise_2,Arm Lower,Arm Lower,1
+d_full,73,V3_36,wave_2,Arm Wave,Side Reach,0
+d_full,73,V3_37,wave_2,Arm Wave,Arm Wave,1
+d_full,73,V3_38,wave_2,Neutral,Neutral,1
+d_full,73,V3_41,stop_2,Arm Raise,Arm Raise,1
+d_full,73,V3_42,stop_2,Arm Lower,Arm Lower,1
+d_full,73,V3_43,stop_2,Arm Cross,Clap,0
+d_full,73,V3_44,stop_2,Forward Reach,Side Reach,0
+d_full,73,V3_45,lean_2,Side Lean,Arm Raise,0
+d_full,73,V3_46,lean_2,Side Lean,Arm Lower,0
+d_full,73,V3_47,lean_2,Side Lean,Arm Raise,0
+d_full,73,V3_48,chorus_2,Side Reach,Arm Wave,0
+d_full,73,V3_49,chorus_2,Clap,Clap,1
+d_full,73,V3_50,chorus_2,Side Reach,Side Reach,1
+d_full,73,V3_51,chorus_2,Clap,Clap,1
+d_full,73,V3_52,chorus_2,Side Reach,Clap,0
+d_full,73,V3_53,chorus_2,Clap,Arm Lower,0
+d_full,73,V3_54,chorus_2,Clap,Arm Lower,0
+d_full,73,V3_55,chorus_2,Side Reach,Arm Lower,0
+relationship_mlp,73,V3_01,intro,Neutral,Arm Cross,0
+relationship_mlp,73,V3_02,verse_1,Arm Raise,Arm Cross,0
+relationship_mlp,73,V3_03,verse_1,Arm Lower,Forward Reach,0
+relationship_mlp,73,V3_04,verse_1,Arm Raise,Side Reach,0
+relationship_mlp,73,V3_05,verse_1,Arm Lower,Clap,0
+relationship_mlp,73,V3_06,verse_1,Arm Wave,Side Reach,0
+relationship_mlp,73,V3_07,verse_1,Arm Wave,Arm Raise,0
+relationship_mlp,73,V3_08,verse_1,Neutral,Side Lean,0
+relationship_mlp,73,V3_09,build_1,Arm Raise,Arm Raise,1
+relationship_mlp,73,V3_10,build_1,Arm Lower,Arm Lower,1
+relationship_mlp,73,V3_12,stop_1,Arm Cross,Neutral,0
+relationship_mlp,73,V3_13,stop_1,Forward Reach,Neutral,0
+relationship_mlp,73,V3_14,stop_1,Arm Raise,Side Lean,0
+relationship_mlp,73,V3_15,stop_1,Arm Lower,Arm Lower,1
+relationship_mlp,73,V3_17,stop_1,Arm Raise,Side Lean,0
+relationship_mlp,73,V3_19,stop_1,Arm Lower,Side Lean,0
+relationship_mlp,73,V3_20,stop_1,Arm Raise,Neutral,0
+relationship_mlp,73,V3_21,stop_1,Arm Lower,Arm Lower,1
+relationship_mlp,73,V3_22,stop_1,Side Lean,Side Lean,1
+relationship_mlp,73,V3_23,stop_1,Side Lean,Side Lean,1
+relationship_mlp,73,V3_24,stop_1,Side Lean,Neutral,0
+relationship_mlp,73,V3_25,groove_1,Arm Raise,Side Reach,0
+relationship_mlp,73,V3_26,groove_1,Arm Lower,Arm Lower,1
+relationship_mlp,73,V3_27,groove_1,Arm Raise,Neutral,0
+relationship_mlp,73,V3_28,groove_1,Arm Lower,Arm Lower,1
+relationship_mlp,73,V3_30,chorus_1,Side Reach,Arm Raise,0
+relationship_mlp,73,V3_31,chorus_1,Clap,Clap,1
+relationship_mlp,73,V3_32,chorus_1,Side Reach,Side Reach,1
+relationship_mlp,73,V3_33,chorus_1,Clap,Clap,1
+relationship_mlp,73,V3_34,raise_2,Arm Raise,Side Reach,0
+relationship_mlp,73,V3_35,raise_2,Arm Lower,Arm Lower,1
+relationship_mlp,73,V3_36,wave_2,Arm Wave,Arm Wave,1
+relationship_mlp,73,V3_37,wave_2,Arm Wave,Arm Wave,1
+relationship_mlp,73,V3_38,wave_2,Neutral,Arm Raise,0
+relationship_mlp,73,V3_41,stop_2,Arm Raise,Arm Raise,1
+relationship_mlp,73,V3_42,stop_2,Arm Lower,Arm Lower,1
+relationship_mlp,73,V3_43,stop_2,Arm Cross,Clap,0
+relationship_mlp,73,V3_44,stop_2,Forward Reach,Side Reach,0
+relationship_mlp,73,V3_45,lean_2,Side Lean,Arm Raise,0
+relationship_mlp,73,V3_46,lean_2,Side Lean,Side Reach,0
+relationship_mlp,73,V3_47,lean_2,Side Lean,Arm Lower,0
+relationship_mlp,73,V3_48,chorus_2,Side Reach,Side Reach,1
+relationship_mlp,73,V3_49,chorus_2,Clap,Clap,1
+relationship_mlp,73,V3_50,chorus_2,Side Reach,Forward Reach,0
+relationship_mlp,73,V3_51,chorus_2,Clap,Clap,1
+relationship_mlp,73,V3_52,chorus_2,Side Reach,Side Lean,0
+relationship_mlp,73,V3_53,chorus_2,Clap,Forward Reach,0
+relationship_mlp,73,V3_54,chorus_2,Clap,Arm Lower,0
+relationship_mlp,73,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_v,2026,V3_01,intro,Neutral,Arm Cross,0
+xyz_v,2026,V3_02,verse_1,Arm Raise,Side Reach,0
+xyz_v,2026,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_v,2026,V3_04,verse_1,Arm Raise,Forward Reach,0
+xyz_v,2026,V3_05,verse_1,Arm Lower,Forward Reach,0
+xyz_v,2026,V3_06,verse_1,Arm Wave,Side Reach,0
+xyz_v,2026,V3_07,verse_1,Arm Wave,Side Reach,0
+xyz_v,2026,V3_08,verse_1,Neutral,Side Lean,0
+xyz_v,2026,V3_09,build_1,Arm Raise,Arm Raise,1
+xyz_v,2026,V3_10,build_1,Arm Lower,Clap,0
+xyz_v,2026,V3_12,stop_1,Arm Cross,Neutral,0
+xyz_v,2026,V3_13,stop_1,Forward Reach,Neutral,0
+xyz_v,2026,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_v,2026,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_v,2026,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_v,2026,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_v,2026,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_v,2026,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_v,2026,V3_22,stop_1,Side Lean,Side Reach,0
+xyz_v,2026,V3_23,stop_1,Side Lean,Side Reach,0
+xyz_v,2026,V3_24,stop_1,Side Lean,Neutral,0
+xyz_v,2026,V3_25,groove_1,Arm Raise,Side Lean,0
+xyz_v,2026,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_v,2026,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_v,2026,V3_28,groove_1,Arm Lower,Arm Lower,1
+xyz_v,2026,V3_30,chorus_1,Side Reach,Side Lean,0
+xyz_v,2026,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_v,2026,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_v,2026,V3_33,chorus_1,Clap,Arm Lower,0
+xyz_v,2026,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_v,2026,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_v,2026,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_v,2026,V3_37,wave_2,Arm Wave,Side Reach,0
+xyz_v,2026,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_v,2026,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_v,2026,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_v,2026,V3_43,stop_2,Arm Cross,Clap,0
+xyz_v,2026,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_v,2026,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_v,2026,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_v,2026,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_v,2026,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_v,2026,V3_49,chorus_2,Clap,Clap,1
+xyz_v,2026,V3_50,chorus_2,Side Reach,Side Reach,1
+xyz_v,2026,V3_51,chorus_2,Clap,Clap,1
+xyz_v,2026,V3_52,chorus_2,Side Reach,Side Reach,1
+xyz_v,2026,V3_53,chorus_2,Clap,Clap,1
+xyz_v,2026,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_v,2026,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_angle,2026,V3_01,intro,Neutral,Arm Cross,0
+xyz_angle,2026,V3_02,verse_1,Arm Raise,Forward Reach,0
+xyz_angle,2026,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_angle,2026,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_angle,2026,V3_05,verse_1,Arm Lower,Forward Reach,0
+xyz_angle,2026,V3_06,verse_1,Arm Wave,Side Reach,0
+xyz_angle,2026,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_angle,2026,V3_08,verse_1,Neutral,Side Lean,0
+xyz_angle,2026,V3_09,build_1,Arm Raise,Side Reach,0
+xyz_angle,2026,V3_10,build_1,Arm Lower,Arm Lower,1
+xyz_angle,2026,V3_12,stop_1,Arm Cross,Neutral,0
+xyz_angle,2026,V3_13,stop_1,Forward Reach,Neutral,0
+xyz_angle,2026,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_angle,2026,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_angle,2026,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_angle,2026,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_angle,2026,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_angle,2026,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_angle,2026,V3_22,stop_1,Side Lean,Side Reach,0
+xyz_angle,2026,V3_23,stop_1,Side Lean,Arm Lower,0
+xyz_angle,2026,V3_24,stop_1,Side Lean,Neutral,0
+xyz_angle,2026,V3_25,groove_1,Arm Raise,Side Lean,0
+xyz_angle,2026,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_angle,2026,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_angle,2026,V3_28,groove_1,Arm Lower,Arm Lower,1
+xyz_angle,2026,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_angle,2026,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_angle,2026,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_angle,2026,V3_33,chorus_1,Clap,Clap,1
+xyz_angle,2026,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_angle,2026,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_angle,2026,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_angle,2026,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_angle,2026,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_angle,2026,V3_41,stop_2,Arm Raise,Side Reach,0
+xyz_angle,2026,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_angle,2026,V3_43,stop_2,Arm Cross,Clap,0
+xyz_angle,2026,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_angle,2026,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_angle,2026,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_angle,2026,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_angle,2026,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_angle,2026,V3_49,chorus_2,Clap,Arm Cross,0
+xyz_angle,2026,V3_50,chorus_2,Side Reach,Side Reach,1
+xyz_angle,2026,V3_51,chorus_2,Clap,Clap,1
+xyz_angle,2026,V3_52,chorus_2,Side Reach,Clap,0
+xyz_angle,2026,V3_53,chorus_2,Clap,Arm Raise,0
+xyz_angle,2026,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_angle,2026,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_extension,2026,V3_01,intro,Neutral,Arm Cross,0
+xyz_extension,2026,V3_02,verse_1,Arm Raise,Forward Reach,0
+xyz_extension,2026,V3_03,verse_1,Arm Lower,Side Reach,0
+xyz_extension,2026,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_extension,2026,V3_05,verse_1,Arm Lower,Forward Reach,0
+xyz_extension,2026,V3_06,verse_1,Arm Wave,Side Reach,0
+xyz_extension,2026,V3_07,verse_1,Arm Wave,Arm Wave,1
+xyz_extension,2026,V3_08,verse_1,Neutral,Side Lean,0
+xyz_extension,2026,V3_09,build_1,Arm Raise,Arm Raise,1
+xyz_extension,2026,V3_10,build_1,Arm Lower,Clap,0
+xyz_extension,2026,V3_12,stop_1,Arm Cross,Side Reach,0
+xyz_extension,2026,V3_13,stop_1,Forward Reach,Neutral,0
+xyz_extension,2026,V3_14,stop_1,Arm Raise,Side Lean,0
+xyz_extension,2026,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_extension,2026,V3_17,stop_1,Arm Raise,Side Lean,0
+xyz_extension,2026,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_extension,2026,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_extension,2026,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_extension,2026,V3_22,stop_1,Side Lean,Side Reach,0
+xyz_extension,2026,V3_23,stop_1,Side Lean,Arm Lower,0
+xyz_extension,2026,V3_24,stop_1,Side Lean,Neutral,0
+xyz_extension,2026,V3_25,groove_1,Arm Raise,Arm Lower,0
+xyz_extension,2026,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_extension,2026,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_extension,2026,V3_28,groove_1,Arm Lower,Arm Lower,1
+xyz_extension,2026,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_extension,2026,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_extension,2026,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_extension,2026,V3_33,chorus_1,Clap,Clap,1
+xyz_extension,2026,V3_34,raise_2,Arm Raise,Arm Wave,0
+xyz_extension,2026,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_extension,2026,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_extension,2026,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_extension,2026,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_extension,2026,V3_41,stop_2,Arm Raise,Side Reach,0
+xyz_extension,2026,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_extension,2026,V3_43,stop_2,Arm Cross,Clap,0
+xyz_extension,2026,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_extension,2026,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_extension,2026,V3_46,lean_2,Side Lean,Arm Raise,0
+xyz_extension,2026,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_extension,2026,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_extension,2026,V3_49,chorus_2,Clap,Arm Cross,0
+xyz_extension,2026,V3_50,chorus_2,Side Reach,Side Reach,1
+xyz_extension,2026,V3_51,chorus_2,Clap,Clap,1
+xyz_extension,2026,V3_52,chorus_2,Side Reach,Clap,0
+xyz_extension,2026,V3_53,chorus_2,Clap,Arm Raise,0
+xyz_extension,2026,V3_54,chorus_2,Clap,Arm Lower,0
+xyz_extension,2026,V3_55,chorus_2,Side Reach,Arm Lower,0
+xyz_directions,2026,V3_01,intro,Neutral,Arm Cross,0
+xyz_directions,2026,V3_02,verse_1,Arm Raise,Side Reach,0
+xyz_directions,2026,V3_03,verse_1,Arm Lower,Arm Lower,1
+xyz_directions,2026,V3_04,verse_1,Arm Raise,Arm Raise,1
+xyz_directions,2026,V3_05,verse_1,Arm Lower,Clap,0
+xyz_directions,2026,V3_06,verse_1,Arm Wave,Side Reach,0
+xyz_directions,2026,V3_07,verse_1,Arm Wave,Side Reach,0
+xyz_directions,2026,V3_08,verse_1,Neutral,Side Lean,0
+xyz_directions,2026,V3_09,build_1,Arm Raise,Arm Raise,1
+xyz_directions,2026,V3_10,build_1,Arm Lower,Arm Lower,1
+xyz_directions,2026,V3_12,stop_1,Arm Cross,Side Reach,0
+xyz_directions,2026,V3_13,stop_1,Forward Reach,Side Reach,0
+xyz_directions,2026,V3_14,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,2026,V3_15,stop_1,Arm Lower,Arm Lower,1
+xyz_directions,2026,V3_17,stop_1,Arm Raise,Arm Raise,1
+xyz_directions,2026,V3_19,stop_1,Arm Lower,Arm Lower,1
+xyz_directions,2026,V3_20,stop_1,Arm Raise,Neutral,0
+xyz_directions,2026,V3_21,stop_1,Arm Lower,Neutral,0
+xyz_directions,2026,V3_22,stop_1,Side Lean,Side Reach,0
+xyz_directions,2026,V3_23,stop_1,Side Lean,Side Reach,0
+xyz_directions,2026,V3_24,stop_1,Side Lean,Neutral,0
+xyz_directions,2026,V3_25,groove_1,Arm Raise,Side Reach,0
+xyz_directions,2026,V3_26,groove_1,Arm Lower,Arm Lower,1
+xyz_directions,2026,V3_27,groove_1,Arm Raise,Side Lean,0
+xyz_directions,2026,V3_28,groove_1,Arm Lower,Clap,0
+xyz_directions,2026,V3_30,chorus_1,Side Reach,Side Reach,1
+xyz_directions,2026,V3_31,chorus_1,Clap,Arm Lower,0
+xyz_directions,2026,V3_32,chorus_1,Side Reach,Side Reach,1
+xyz_directions,2026,V3_33,chorus_1,Clap,Clap,1
+xyz_directions,2026,V3_34,raise_2,Arm Raise,Side Reach,0
+xyz_directions,2026,V3_35,raise_2,Arm Lower,Arm Lower,1
+xyz_directions,2026,V3_36,wave_2,Arm Wave,Side Reach,0
+xyz_directions,2026,V3_37,wave_2,Arm Wave,Arm Wave,1
+xyz_directions,2026,V3_38,wave_2,Neutral,Arm Raise,0
+xyz_directions,2026,V3_41,stop_2,Arm Raise,Arm Raise,1
+xyz_directions,2026,V3_42,stop_2,Arm Lower,Arm Lower,1
+xyz_directions,2026,V3_43,stop_2,Arm Cross,Clap,0
+xyz_directions,2026,V3_44,stop_2,Forward Reach,Side Reach,0
+xyz_directions,2026,V3_45,lean_2,Side Lean,Arm Raise,0
+xyz_directions,2026,V3_46,lean_2,Side Lean,Side Reach,0
+xyz_directions,2026,V3_47,lean_2,Side Lean,Arm Raise,0
+xyz_directions,2026,V3_48,chorus_2,Side Reach,Arm Wave,0
+xyz_directions,2026,V3_49,chorus_2,Clap,Clap,1
+xyz_directions,2026,V3_50,chorus_2,Side Reach,Side Reach,1
+xyz_directions,2026,V3_51,chorus_2,Clap,Clap,1
+xyz_directions,2026,V3_52,chorus_2,Side Reach,Side Lean,0
+xyz_directions,2026,V3_53,chorus_2,Clap,Forward Reach,0
+xyz_directions,2026,V3_54,chorus_2,Clap,Arm Cross,0
+xyz_directions,2026,V3_55,chorus_2,Side Reach,Arm Cross,0
+d_without_extension,2026,V3_01,intro,Neutral,Arm Cross,0
+d_without_extension,2026,V3_02,verse_1,Arm Raise,Side Reach,0
+d_without_extension,2026,V3_03,verse_1,Arm Lower,Arm Lower,1
+d_without_extension,2026,V3_04,verse_1,Arm Raise,Arm Raise,1
+d_without_extension,2026,V3_05,verse_1,Arm Lower,Clap,0
+d_without_extension,2026,V3_06,verse_1,Arm Wave,Side Reach,0
+d_without_extension,2026,V3_07,verse_1,Arm Wave,Side Reach,0
+d_without_extension,2026,V3_08,verse_1,Neutral,Side Lean,0
+d_without_extension,2026,V3_09,build_1,Arm Raise,Arm Raise,1
+d_without_extension,2026,V3_10,build_1,Arm Lower,Arm Lower,1
+d_without_extension,2026,V3_12,stop_1,Arm Cross,Side Reach,0
+d_without_extension,2026,V3_13,stop_1,Forward Reach,Side Reach,0
+d_without_extension,2026,V3_14,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,2026,V3_15,stop_1,Arm Lower,Arm Lower,1
+d_without_extension,2026,V3_17,stop_1,Arm Raise,Arm Raise,1
+d_without_extension,2026,V3_19,stop_1,Arm Lower,Arm Lower,1
+d_without_extension,2026,V3_20,stop_1,Arm Raise,Neutral,0
+d_without_extension,2026,V3_21,stop_1,Arm Lower,Neutral,0
+d_without_extension,2026,V3_22,stop_1,Side Lean,Side Reach,0
+d_without_extension,2026,V3_23,stop_1,Side Lean,Side Reach,0
+d_without_extension,2026,V3_24,stop_1,Side Lean,Neutral,0
+d_without_extension,2026,V3_25,groove_1,Arm Raise,Side Reach,0
+d_without_extension,2026,V3_26,groove_1,Arm Lower,Arm Lower,1
+d_without_extension,2026,V3_27,groove_1,Arm Raise,Side Lean,0
+d_without_extension,2026,V3_28,groove_1,Arm Lower,Clap,0
+d_without_extension,2026,V3_30,chorus_1,Side Reach,Side Reach,1
+d_without_extension,2026,V3_31,chorus_1,Clap,Arm Lower,0
+d_without_extension,2026,V3_32,chorus_1,Side Reach,Side Reach,1
+d_without_extension,2026,V3_33,chorus_1,Clap,Clap,1
+d_without_extension,2026,V3_34,raise_2,Arm Raise,Arm Raise,1
+d_without_extension,2026,V3_35,raise_2,Arm Lower,Arm Lower,1
+d_without_extension,2026,V3_36,wave_2,Arm Wave,Side Reach,0
+d_without_extension,2026,V3_37,wave_2,Arm Wave,Arm Wave,1
+d_without_extension,2026,V3_38,wave_2,Neutral,Arm Raise,0
+d_without_extension,2026,V3_41,stop_2,Arm Raise,Arm Raise,1
+d_without_extension,2026,V3_42,stop_2,Arm Lower,Arm Lower,1
+d_without_extension,2026,V3_43,stop_2,Arm Cross,Clap,0
+d_without_extension,2026,V3_44,stop_2,Forward Reach,Arm Raise,0
+d_without_extension,2026,V3_45,lean_2,Side Lean,Arm Raise,0
+d_without_extension,2026,V3_46,lean_2,Side Lean,Side Lean,1
+d_without_extension,2026,V3_47,lean_2,Side Lean,Arm Raise,0
+d_without_extension,2026,V3_48,chorus_2,Side Reach,Arm Wave,0
+d_without_extension,2026,V3_49,chorus_2,Clap,Clap,1
+d_without_extension,2026,V3_50,chorus_2,Side Reach,Side Reach,1
+d_without_extension,2026,V3_51,chorus_2,Clap,Clap,1
+d_without_extension,2026,V3_52,chorus_2,Side Reach,Clap,0
+d_without_extension,2026,V3_53,chorus_2,Clap,Forward Reach,0
+d_without_extension,2026,V3_54,chorus_2,Clap,Arm Cross,0
+d_without_extension,2026,V3_55,chorus_2,Side Reach,Arm Cross,0
+d_full,2026,V3_01,intro,Neutral,Arm Cross,0
+d_full,2026,V3_02,verse_1,Arm Raise,Side Reach,0
+d_full,2026,V3_03,verse_1,Arm Lower,Arm Lower,1
+d_full,2026,V3_04,verse_1,Arm Raise,Arm Raise,1
+d_full,2026,V3_05,verse_1,Arm Lower,Clap,0
+d_full,2026,V3_06,verse_1,Arm Wave,Side Reach,0
+d_full,2026,V3_07,verse_1,Arm Wave,Arm Wave,1
+d_full,2026,V3_08,verse_1,Neutral,Side Lean,0
+d_full,2026,V3_09,build_1,Arm Raise,Arm Raise,1
+d_full,2026,V3_10,build_1,Arm Lower,Arm Lower,1
+d_full,2026,V3_12,stop_1,Arm Cross,Side Reach,0
+d_full,2026,V3_13,stop_1,Forward Reach,Side Reach,0
+d_full,2026,V3_14,stop_1,Arm Raise,Arm Raise,1
+d_full,2026,V3_15,stop_1,Arm Lower,Arm Lower,1
+d_full,2026,V3_17,stop_1,Arm Raise,Arm Raise,1
+d_full,2026,V3_19,stop_1,Arm Lower,Arm Lower,1
+d_full,2026,V3_20,stop_1,Arm Raise,Neutral,0
+d_full,2026,V3_21,stop_1,Arm Lower,Neutral,0
+d_full,2026,V3_22,stop_1,Side Lean,Side Reach,0
+d_full,2026,V3_23,stop_1,Side Lean,Side Reach,0
+d_full,2026,V3_24,stop_1,Side Lean,Neutral,0
+d_full,2026,V3_25,groove_1,Arm Raise,Forward Reach,0
+d_full,2026,V3_26,groove_1,Arm Lower,Arm Lower,1
+d_full,2026,V3_27,groove_1,Arm Raise,Side Lean,0
+d_full,2026,V3_28,groove_1,Arm Lower,Clap,0
+d_full,2026,V3_30,chorus_1,Side Reach,Side Reach,1
+d_full,2026,V3_31,chorus_1,Clap,Arm Lower,0
+d_full,2026,V3_32,chorus_1,Side Reach,Side Reach,1
+d_full,2026,V3_33,chorus_1,Clap,Clap,1
+d_full,2026,V3_34,raise_2,Arm Raise,Arm Raise,1
+d_full,2026,V3_35,raise_2,Arm Lower,Arm Lower,1
+d_full,2026,V3_36,wave_2,Arm Wave,Side Reach,0
+d_full,2026,V3_37,wave_2,Arm Wave,Arm Wave,1
+d_full,2026,V3_38,wave_2,Neutral,Arm Raise,0
+d_full,2026,V3_41,stop_2,Arm Raise,Arm Raise,1
+d_full,2026,V3_42,stop_2,Arm Lower,Arm Lower,1
+d_full,2026,V3_43,stop_2,Arm Cross,Clap,0
+d_full,2026,V3_44,stop_2,Forward Reach,Arm Raise,0
+d_full,2026,V3_45,lean_2,Side Lean,Arm Raise,0
+d_full,2026,V3_46,lean_2,Side Lean,Side Lean,1
+d_full,2026,V3_47,lean_2,Side Lean,Arm Raise,0
+d_full,2026,V3_48,chorus_2,Side Reach,Arm Wave,0
+d_full,2026,V3_49,chorus_2,Clap,Arm Cross,0
+d_full,2026,V3_50,chorus_2,Side Reach,Side Reach,1
+d_full,2026,V3_51,chorus_2,Clap,Clap,1
+d_full,2026,V3_52,chorus_2,Side Reach,Clap,0
+d_full,2026,V3_53,chorus_2,Clap,Arm Raise,0
+d_full,2026,V3_54,chorus_2,Clap,Arm Cross,0
+d_full,2026,V3_55,chorus_2,Side Reach,Arm Cross,0
+relationship_mlp,2026,V3_01,intro,Neutral,Arm Cross,0
+relationship_mlp,2026,V3_02,verse_1,Arm Raise,Arm Cross,0
+relationship_mlp,2026,V3_03,verse_1,Arm Lower,Clap,0
+relationship_mlp,2026,V3_04,verse_1,Arm Raise,Arm Raise,1
+relationship_mlp,2026,V3_05,verse_1,Arm Lower,Clap,0
+relationship_mlp,2026,V3_06,verse_1,Arm Wave,Side Reach,0
+relationship_mlp,2026,V3_07,verse_1,Arm Wave,Arm Raise,0
+relationship_mlp,2026,V3_08,verse_1,Neutral,Side Lean,0
+relationship_mlp,2026,V3_09,build_1,Arm Raise,Arm Raise,1
+relationship_mlp,2026,V3_10,build_1,Arm Lower,Arm Lower,1
+relationship_mlp,2026,V3_12,stop_1,Arm Cross,Side Reach,0
+relationship_mlp,2026,V3_13,stop_1,Forward Reach,Side Reach,0
+relationship_mlp,2026,V3_14,stop_1,Arm Raise,Arm Raise,1
+relationship_mlp,2026,V3_15,stop_1,Arm Lower,Arm Lower,1
+relationship_mlp,2026,V3_17,stop_1,Arm Raise,Side Lean,0
+relationship_mlp,2026,V3_19,stop_1,Arm Lower,Side Lean,0
+relationship_mlp,2026,V3_20,stop_1,Arm Raise,Neutral,0
+relationship_mlp,2026,V3_21,stop_1,Arm Lower,Neutral,0
+relationship_mlp,2026,V3_22,stop_1,Side Lean,Side Lean,1
+relationship_mlp,2026,V3_23,stop_1,Side Lean,Side Lean,1
+relationship_mlp,2026,V3_24,stop_1,Side Lean,Neutral,0
+relationship_mlp,2026,V3_25,groove_1,Arm Raise,Side Lean,0
+relationship_mlp,2026,V3_26,groove_1,Arm Lower,Arm Lower,1
+relationship_mlp,2026,V3_27,groove_1,Arm Raise,Side Lean,0
+relationship_mlp,2026,V3_28,groove_1,Arm Lower,Arm Lower,1
+relationship_mlp,2026,V3_30,chorus_1,Side Reach,Side Reach,1
+relationship_mlp,2026,V3_31,chorus_1,Clap,Clap,1
+relationship_mlp,2026,V3_32,chorus_1,Side Reach,Side Reach,1
+relationship_mlp,2026,V3_33,chorus_1,Clap,Clap,1
+relationship_mlp,2026,V3_34,raise_2,Arm Raise,Arm Wave,0
+relationship_mlp,2026,V3_35,raise_2,Arm Lower,Arm Lower,1
+relationship_mlp,2026,V3_36,wave_2,Arm Wave,Arm Wave,1
+relationship_mlp,2026,V3_37,wave_2,Arm Wave,Arm Wave,1
+relationship_mlp,2026,V3_38,wave_2,Neutral,Neutral,1
+relationship_mlp,2026,V3_41,stop_2,Arm Raise,Arm Raise,1
+relationship_mlp,2026,V3_42,stop_2,Arm Lower,Clap,0
+relationship_mlp,2026,V3_43,stop_2,Arm Cross,Clap,0
+relationship_mlp,2026,V3_44,stop_2,Forward Reach,Side Reach,0
+relationship_mlp,2026,V3_45,lean_2,Side Lean,Arm Raise,0
+relationship_mlp,2026,V3_46,lean_2,Side Lean,Side Lean,1
+relationship_mlp,2026,V3_47,lean_2,Side Lean,Arm Lower,0
+relationship_mlp,2026,V3_48,chorus_2,Side Reach,Arm Raise,0
+relationship_mlp,2026,V3_49,chorus_2,Clap,Clap,1
+relationship_mlp,2026,V3_50,chorus_2,Side Reach,Forward Reach,0
+relationship_mlp,2026,V3_51,chorus_2,Clap,Clap,1
+relationship_mlp,2026,V3_52,chorus_2,Side Reach,Arm Raise,0
+relationship_mlp,2026,V3_53,chorus_2,Clap,Clap,1
+relationship_mlp,2026,V3_54,chorus_2,Clap,Arm Lower,0
+relationship_mlp,2026,V3_55,chorus_2,Side Reach,Arm Lower,0

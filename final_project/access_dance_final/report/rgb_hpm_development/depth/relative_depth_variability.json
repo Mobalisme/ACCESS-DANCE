@@ -1,0 +1,7 @@
+{
+  "depth_range_ratio_segment_median": 1.0989132102228916,
+  "depth_range_ratio_segment_max": 1.217213512055381,
+  "midpoint_shift_segment_median": 0.01406407334918345,
+  "normalized_pixel_change_segment_median": 0.023464322090148926,
+  "caveat": "These statistics combine subject motion, changing ROI and estimator scale variation; no metric depth truth."
+}

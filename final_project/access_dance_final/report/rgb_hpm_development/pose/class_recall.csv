@@ -1,0 +1,421 @@
+﻿model,seed,label,study_id,support,precision,recall,f1
+xyz_v,42,Arm Raise,00,10,0.25,0.3,0.2727272727272727
+xyz_v,42,Arm Lower,01,10,0.75,0.6,0.6666666666666666
+xyz_v,42,Side Reach,02,6,0.125,0.16666666666666666,0.14285714285714285
+xyz_v,42,Forward Reach,03,2,0.0,0.0,0.0
+xyz_v,42,Arm Cross,04,2,0.0,0.0,0.0
+xyz_v,42,Arm Circle,05,0,,,
+xyz_v,42,Arm Wave,06,4,0.6666666666666666,0.5,0.5714285714285714
+xyz_v,42,Torso Twist,07,0,,,
+xyz_v,42,Side Lean,08,6,0.16666666666666666,0.16666666666666666,0.16666666666666666
+xyz_v,42,Clap,09,6,0.5714285714285714,0.6666666666666666,0.6153846153846154
+xyz_v,42,Neutral,10,3,0.0,0.0,0.0
+xyz_v,42,Transition,11,0,,,
+xyz_angle,42,Arm Raise,00,10,0.25,0.3,0.2727272727272727
+xyz_angle,42,Arm Lower,01,10,0.7777777777777778,0.7,0.7368421052631579
+xyz_angle,42,Side Reach,02,6,0.42857142857142855,0.5,0.46153846153846156
+xyz_angle,42,Forward Reach,03,2,0.0,0.0,0.0
+xyz_angle,42,Arm Cross,04,2,0.0,0.0,0.0
+xyz_angle,42,Arm Circle,05,0,,,
+xyz_angle,42,Arm Wave,06,4,0.5,0.25,0.3333333333333333
+xyz_angle,42,Torso Twist,07,0,,,
+xyz_angle,42,Side Lean,08,6,0.2857142857142857,0.3333333333333333,0.3076923076923077
+xyz_angle,42,Clap,09,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+xyz_angle,42,Neutral,10,3,0.0,0.0,0.0
+xyz_angle,42,Transition,11,0,,,
+xyz_extension,42,Arm Raise,00,10,0.2727272727272727,0.3,0.2857142857142857
+xyz_extension,42,Arm Lower,01,10,0.7777777777777778,0.7,0.7368421052631579
+xyz_extension,42,Side Reach,02,6,0.3333333333333333,0.3333333333333333,0.3333333333333333
+xyz_extension,42,Forward Reach,03,2,0.0,0.0,0.0
+xyz_extension,42,Arm Cross,04,2,0.0,0.0,0.0
+xyz_extension,42,Arm Circle,05,0,,,
+xyz_extension,42,Arm Wave,06,4,0.75,0.75,0.75
+xyz_extension,42,Torso Twist,07,0,,,
+xyz_extension,42,Side Lean,08,6,0.2857142857142857,0.3333333333333333,0.3076923076923077
+xyz_extension,42,Clap,09,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+xyz_extension,42,Neutral,10,3,0.0,0.0,0.0
+xyz_extension,42,Transition,11,0,,,
+xyz_directions,42,Arm Raise,00,10,0.6666666666666666,0.6,0.631578947368421
+xyz_directions,42,Arm Lower,01,10,0.7777777777777778,0.7,0.7368421052631579
+xyz_directions,42,Side Reach,02,6,0.2,0.5,0.2857142857142857
+xyz_directions,42,Forward Reach,03,2,0.0,0.0,0.0
+xyz_directions,42,Arm Cross,04,2,0.0,0.0,0.0
+xyz_directions,42,Arm Circle,05,0,,,
+xyz_directions,42,Arm Wave,06,4,0.5,0.25,0.3333333333333333
+xyz_directions,42,Torso Twist,07,0,,,
+xyz_directions,42,Side Lean,08,6,0.0,0.0,0.0
+xyz_directions,42,Clap,09,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+xyz_directions,42,Neutral,10,3,0.0,0.0,0.0
+xyz_directions,42,Transition,11,0,,,
+d_without_extension,42,Arm Raise,00,10,0.6,0.6,0.6
+d_without_extension,42,Arm Lower,01,10,0.8888888888888888,0.8,0.8421052631578947
+d_without_extension,42,Side Reach,02,6,0.2727272727272727,0.5,0.35294117647058826
+d_without_extension,42,Forward Reach,03,2,0.0,0.0,0.0
+d_without_extension,42,Arm Cross,04,2,0.0,0.0,0.0
+d_without_extension,42,Arm Circle,05,0,,,
+d_without_extension,42,Arm Wave,06,4,0.5,0.25,0.3333333333333333
+d_without_extension,42,Torso Twist,07,0,,,
+d_without_extension,42,Side Lean,08,6,0.25,0.16666666666666666,0.2
+d_without_extension,42,Clap,09,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+d_without_extension,42,Neutral,10,3,0.25,0.3333333333333333,0.2857142857142857
+d_without_extension,42,Transition,11,0,,,
+d_full,42,Arm Raise,00,10,0.5833333333333334,0.7,0.6363636363636364
+d_full,42,Arm Lower,01,10,0.8888888888888888,0.8,0.8421052631578947
+d_full,42,Side Reach,02,6,0.3333333333333333,0.5,0.4
+d_full,42,Forward Reach,03,2,0.0,0.0,0.0
+d_full,42,Arm Cross,04,2,0.0,0.0,0.0
+d_full,42,Arm Circle,05,0,,,
+d_full,42,Arm Wave,06,4,0.5,0.25,0.3333333333333333
+d_full,42,Torso Twist,07,0,,,
+d_full,42,Side Lean,08,6,0.25,0.16666666666666666,0.2
+d_full,42,Clap,09,6,0.5,0.5,0.5
+d_full,42,Neutral,10,3,0.25,0.3333333333333333,0.2857142857142857
+d_full,42,Transition,11,0,,,
+relationship_mlp,42,Arm Raise,00,10,0.6666666666666666,0.6,0.631578947368421
+relationship_mlp,42,Arm Lower,01,10,0.7,0.7,0.7
+relationship_mlp,42,Side Reach,02,6,0.3333333333333333,0.5,0.4
+relationship_mlp,42,Forward Reach,03,2,0.0,0.0,0.0
+relationship_mlp,42,Arm Cross,04,2,0.0,0.0,0.0
+relationship_mlp,42,Arm Circle,05,0,,,
+relationship_mlp,42,Arm Wave,06,4,1.0,0.75,0.8571428571428571
+relationship_mlp,42,Torso Twist,07,0,,,
+relationship_mlp,42,Side Lean,08,6,0.5,0.5,0.5
+relationship_mlp,42,Clap,09,6,0.5,0.5,0.5
+relationship_mlp,42,Neutral,10,3,0.25,0.3333333333333333,0.2857142857142857
+relationship_mlp,42,Transition,11,0,,,
+xyz_v,7,Arm Raise,00,10,0.36363636363636365,0.4,0.38095238095238093
+xyz_v,7,Arm Lower,01,10,0.5,0.4,0.4444444444444444
+xyz_v,7,Side Reach,02,6,0.0,0.0,0.0
+xyz_v,7,Forward Reach,03,2,0.0,0.0,0.0
+xyz_v,7,Arm Cross,04,2,0.0,0.0,0.0
+xyz_v,7,Arm Circle,05,0,,,
+xyz_v,7,Arm Wave,06,4,0.3333333333333333,0.25,0.2857142857142857
+xyz_v,7,Torso Twist,07,0,,,
+xyz_v,7,Side Lean,08,6,0.5,0.3333333333333333,0.4
+xyz_v,7,Clap,09,6,0.5714285714285714,0.6666666666666666,0.6153846153846154
+xyz_v,7,Neutral,10,3,0.0,0.0,0.0
+xyz_v,7,Transition,11,0,,,
+xyz_angle,7,Arm Raise,00,10,0.42857142857142855,0.3,0.35294117647058826
+xyz_angle,7,Arm Lower,01,10,0.5,0.5,0.5
+xyz_angle,7,Side Reach,02,6,0.2222222222222222,0.3333333333333333,0.26666666666666666
+xyz_angle,7,Forward Reach,03,2,0.0,0.0,0.0
+xyz_angle,7,Arm Cross,04,2,0.0,0.0,0.0
+xyz_angle,7,Arm Circle,05,0,,,
+xyz_angle,7,Arm Wave,06,4,0.5,0.5,0.5
+xyz_angle,7,Torso Twist,07,0,,,
+xyz_angle,7,Side Lean,08,6,0.4,0.3333333333333333,0.36363636363636365
+xyz_angle,7,Clap,09,6,0.4,0.3333333333333333,0.36363636363636365
+xyz_angle,7,Neutral,10,3,0.16666666666666666,0.3333333333333333,0.2222222222222222
+xyz_angle,7,Transition,11,0,,,
+xyz_extension,7,Arm Raise,00,10,0.42857142857142855,0.3,0.35294117647058826
+xyz_extension,7,Arm Lower,01,10,0.5,0.6,0.5454545454545454
+xyz_extension,7,Side Reach,02,6,0.25,0.3333333333333333,0.2857142857142857
+xyz_extension,7,Forward Reach,03,2,0.0,0.0,0.0
+xyz_extension,7,Arm Cross,04,2,0.0,0.0,0.0
+xyz_extension,7,Arm Circle,05,0,,,
+xyz_extension,7,Arm Wave,06,4,0.5,0.5,0.5
+xyz_extension,7,Torso Twist,07,0,,,
+xyz_extension,7,Side Lean,08,6,0.4,0.3333333333333333,0.36363636363636365
+xyz_extension,7,Clap,09,6,0.25,0.16666666666666666,0.2
+xyz_extension,7,Neutral,10,3,0.16666666666666666,0.3333333333333333,0.2222222222222222
+xyz_extension,7,Transition,11,0,,,
+xyz_directions,7,Arm Raise,00,10,0.75,0.6,0.6666666666666666
+xyz_directions,7,Arm Lower,01,10,0.7777777777777778,0.7,0.7368421052631579
+xyz_directions,7,Side Reach,02,6,0.21428571428571427,0.5,0.3
+xyz_directions,7,Forward Reach,03,2,0.0,0.0,0.0
+xyz_directions,7,Arm Cross,04,2,0.0,0.0,0.0
+xyz_directions,7,Arm Circle,05,0,,,
+xyz_directions,7,Arm Wave,06,4,0.3333333333333333,0.25,0.2857142857142857
+xyz_directions,7,Torso Twist,07,0,,,
+xyz_directions,7,Side Lean,08,6,0.0,0.0,0.0
+xyz_directions,7,Clap,09,6,0.8,0.6666666666666666,0.7272727272727273
+xyz_directions,7,Neutral,10,3,0.16666666666666666,0.3333333333333333,0.2222222222222222
+xyz_directions,7,Transition,11,0,,,
+d_without_extension,7,Arm Raise,00,10,0.6363636363636364,0.7,0.6666666666666666
+d_without_extension,7,Arm Lower,01,10,0.7777777777777778,0.7,0.7368421052631579
+d_without_extension,7,Side Reach,02,6,0.2727272727272727,0.5,0.35294117647058826
+d_without_extension,7,Forward Reach,03,2,0.0,0.0,0.0
+d_without_extension,7,Arm Cross,04,2,0.0,0.0,0.0
+d_without_extension,7,Arm Circle,05,0,,,
+d_without_extension,7,Arm Wave,06,4,0.5,0.25,0.3333333333333333
+d_without_extension,7,Torso Twist,07,0,,,
+d_without_extension,7,Side Lean,08,6,0.3333333333333333,0.16666666666666666,0.2222222222222222
+d_without_extension,7,Clap,09,6,0.5714285714285714,0.6666666666666666,0.6153846153846154
+d_without_extension,7,Neutral,10,3,0.25,0.3333333333333333,0.2857142857142857
+d_without_extension,7,Transition,11,0,,,
+d_full,7,Arm Raise,00,10,0.6363636363636364,0.7,0.6666666666666666
+d_full,7,Arm Lower,01,10,1.0,0.7,0.8235294117647058
+d_full,7,Side Reach,02,6,0.3333333333333333,0.5,0.4
+d_full,7,Forward Reach,03,2,0.0,0.0,0.0
+d_full,7,Arm Cross,04,2,0.0,0.0,0.0
+d_full,7,Arm Circle,05,0,,,
+d_full,7,Arm Wave,06,4,0.5,0.25,0.3333333333333333
+d_full,7,Torso Twist,07,0,,,
+d_full,7,Side Lean,08,6,0.5,0.16666666666666666,0.25
+d_full,7,Clap,09,6,0.5,0.6666666666666666,0.5714285714285714
+d_full,7,Neutral,10,3,0.16666666666666666,0.3333333333333333,0.2222222222222222
+d_full,7,Transition,11,0,,,
+relationship_mlp,7,Arm Raise,00,10,0.3333333333333333,0.4,0.36363636363636365
+relationship_mlp,7,Arm Lower,01,10,1.0,0.7,0.8235294117647058
+relationship_mlp,7,Side Reach,02,6,0.2857142857142857,0.3333333333333333,0.3076923076923077
+relationship_mlp,7,Forward Reach,03,2,0.0,0.0,0.0
+relationship_mlp,7,Arm Cross,04,2,0.0,0.0,0.0
+relationship_mlp,7,Arm Circle,05,0,,,
+relationship_mlp,7,Arm Wave,06,4,0.6666666666666666,0.5,0.5714285714285714
+relationship_mlp,7,Torso Twist,07,0,,,
+relationship_mlp,7,Side Lean,08,6,0.3333333333333333,0.16666666666666666,0.2222222222222222
+relationship_mlp,7,Clap,09,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+relationship_mlp,7,Neutral,10,3,0.14285714285714285,0.3333333333333333,0.2
+relationship_mlp,7,Transition,11,0,,,
+xyz_v,19,Arm Raise,00,10,0.375,0.3,0.3333333333333333
+xyz_v,19,Arm Lower,01,10,0.4,0.4,0.4
+xyz_v,19,Side Reach,02,6,0.0,0.0,0.0
+xyz_v,19,Forward Reach,03,2,0.0,0.0,0.0
+xyz_v,19,Arm Cross,04,2,0.0,0.0,0.0
+xyz_v,19,Arm Circle,05,0,,,
+xyz_v,19,Arm Wave,06,4,0.5714285714285714,1.0,0.7272727272727273
+xyz_v,19,Torso Twist,07,0,,,
+xyz_v,19,Side Lean,08,6,0.0,0.0,0.0
+xyz_v,19,Clap,09,6,0.4,0.3333333333333333,0.36363636363636365
+xyz_v,19,Neutral,10,3,0.0,0.0,0.0
+xyz_v,19,Transition,11,0,,,
+xyz_angle,19,Arm Raise,00,10,0.0,0.0,0.0
+xyz_angle,19,Arm Lower,01,10,0.375,0.3,0.3333333333333333
+xyz_angle,19,Side Reach,02,6,0.2857142857142857,0.3333333333333333,0.3076923076923077
+xyz_angle,19,Forward Reach,03,2,0.0,0.0,0.0
+xyz_angle,19,Arm Cross,04,2,0.0,0.0,0.0
+xyz_angle,19,Arm Circle,05,0,,,
+xyz_angle,19,Arm Wave,06,4,0.5,0.75,0.6
+xyz_angle,19,Torso Twist,07,0,,,
+xyz_angle,19,Side Lean,08,6,0.16666666666666666,0.16666666666666666,0.16666666666666666
+xyz_angle,19,Clap,09,6,0.42857142857142855,0.5,0.46153846153846156
+xyz_angle,19,Neutral,10,3,0.0,0.0,0.0
+xyz_angle,19,Transition,11,0,,,
+xyz_extension,19,Arm Raise,00,10,0.0,0.0,0.0
+xyz_extension,19,Arm Lower,01,10,0.375,0.3,0.3333333333333333
+xyz_extension,19,Side Reach,02,6,0.25,0.3333333333333333,0.2857142857142857
+xyz_extension,19,Forward Reach,03,2,0.0,0.0,0.0
+xyz_extension,19,Arm Cross,04,2,0.0,0.0,0.0
+xyz_extension,19,Arm Circle,05,0,,,
+xyz_extension,19,Arm Wave,06,4,0.6,0.75,0.6666666666666666
+xyz_extension,19,Torso Twist,07,0,,,
+xyz_extension,19,Side Lean,08,6,0.16666666666666666,0.16666666666666666,0.16666666666666666
+xyz_extension,19,Clap,09,6,0.42857142857142855,0.5,0.46153846153846156
+xyz_extension,19,Neutral,10,3,0.0,0.0,0.0
+xyz_extension,19,Transition,11,0,,,
+xyz_directions,19,Arm Raise,00,10,0.7,0.7,0.7
+xyz_directions,19,Arm Lower,01,10,0.7,0.7,0.7
+xyz_directions,19,Side Reach,02,6,0.23076923076923078,0.5,0.3157894736842105
+xyz_directions,19,Forward Reach,03,2,0.0,0.0,0.0
+xyz_directions,19,Arm Cross,04,2,0.0,0.0,0.0
+xyz_directions,19,Arm Circle,05,0,,,
+xyz_directions,19,Arm Wave,06,4,0.6666666666666666,0.5,0.5714285714285714
+xyz_directions,19,Torso Twist,07,0,,,
+xyz_directions,19,Side Lean,08,6,0.0,0.0,0.0
+xyz_directions,19,Clap,09,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+xyz_directions,19,Neutral,10,3,0.0,0.0,0.0
+xyz_directions,19,Transition,11,0,,,
+d_without_extension,19,Arm Raise,00,10,0.6666666666666666,0.8,0.7272727272727273
+d_without_extension,19,Arm Lower,01,10,0.7142857142857143,0.5,0.5882352941176471
+d_without_extension,19,Side Reach,02,6,0.3333333333333333,0.5,0.4
+d_without_extension,19,Forward Reach,03,2,0.0,0.0,0.0
+d_without_extension,19,Arm Cross,04,2,0.0,0.0,0.0
+d_without_extension,19,Arm Circle,05,0,,,
+d_without_extension,19,Arm Wave,06,4,0.6666666666666666,0.5,0.5714285714285714
+d_without_extension,19,Torso Twist,07,0,,,
+d_without_extension,19,Side Lean,08,6,0.2,0.16666666666666666,0.18181818181818182
+d_without_extension,19,Clap,09,6,0.5714285714285714,0.6666666666666666,0.6153846153846154
+d_without_extension,19,Neutral,10,3,0.0,0.0,0.0
+d_without_extension,19,Transition,11,0,,,
+d_full,19,Arm Raise,00,10,0.6363636363636364,0.7,0.6666666666666666
+d_full,19,Arm Lower,01,10,0.7142857142857143,0.5,0.5882352941176471
+d_full,19,Side Reach,02,6,0.3333333333333333,0.5,0.4
+d_full,19,Forward Reach,03,2,0.0,0.0,0.0
+d_full,19,Arm Cross,04,2,0.0,0.0,0.0
+d_full,19,Arm Circle,05,0,,,
+d_full,19,Arm Wave,06,4,0.6666666666666666,0.5,0.5714285714285714
+d_full,19,Torso Twist,07,0,,,
+d_full,19,Side Lean,08,6,0.2,0.16666666666666666,0.18181818181818182
+d_full,19,Clap,09,6,0.4444444444444444,0.6666666666666666,0.5333333333333333
+d_full,19,Neutral,10,3,0.0,0.0,0.0
+d_full,19,Transition,11,0,,,
+relationship_mlp,19,Arm Raise,00,10,0.3076923076923077,0.4,0.34782608695652173
+relationship_mlp,19,Arm Lower,01,10,0.7142857142857143,0.5,0.5882352941176471
+relationship_mlp,19,Side Reach,02,6,0.125,0.16666666666666666,0.14285714285714285
+relationship_mlp,19,Forward Reach,03,2,0.0,0.0,0.0
+relationship_mlp,19,Arm Cross,04,2,0.0,0.0,0.0
+relationship_mlp,19,Arm Circle,05,0,,,
+relationship_mlp,19,Arm Wave,06,4,0.6666666666666666,0.5,0.5714285714285714
+relationship_mlp,19,Torso Twist,07,0,,,
+relationship_mlp,19,Side Lean,08,6,0.3333333333333333,0.16666666666666666,0.2222222222222222
+relationship_mlp,19,Clap,09,6,0.5,0.6666666666666666,0.5714285714285714
+relationship_mlp,19,Neutral,10,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+relationship_mlp,19,Transition,11,0,,,
+xyz_v,73,Arm Raise,00,10,0.4,0.4,0.4
+xyz_v,73,Arm Lower,01,10,0.7,0.7,0.7
+xyz_v,73,Side Reach,02,6,0.4,0.3333333333333333,0.36363636363636365
+xyz_v,73,Forward Reach,03,2,0.0,0.0,0.0
+xyz_v,73,Arm Cross,04,2,0.0,0.0,0.0
+xyz_v,73,Arm Circle,05,0,,,
+xyz_v,73,Arm Wave,06,4,0.8,1.0,0.8888888888888888
+xyz_v,73,Torso Twist,07,0,,,
+xyz_v,73,Side Lean,08,6,0.2857142857142857,0.3333333333333333,0.3076923076923077
+xyz_v,73,Clap,09,6,0.8,0.6666666666666666,0.7272727272727273
+xyz_v,73,Neutral,10,3,0.0,0.0,0.0
+xyz_v,73,Transition,11,0,,,
+xyz_angle,73,Arm Raise,00,10,0.4444444444444444,0.4,0.42105263157894735
+xyz_angle,73,Arm Lower,01,10,0.6,0.6,0.6
+xyz_angle,73,Side Reach,02,6,0.4,0.6666666666666666,0.5
+xyz_angle,73,Forward Reach,03,2,0.0,0.0,0.0
+xyz_angle,73,Arm Cross,04,2,0.0,0.0,0.0
+xyz_angle,73,Arm Circle,05,0,,,
+xyz_angle,73,Arm Wave,06,4,1.0,0.75,0.8571428571428571
+xyz_angle,73,Torso Twist,07,0,,,
+xyz_angle,73,Side Lean,08,6,0.3333333333333333,0.3333333333333333,0.3333333333333333
+xyz_angle,73,Clap,09,6,0.6,0.5,0.5454545454545454
+xyz_angle,73,Neutral,10,3,0.0,0.0,0.0
+xyz_angle,73,Transition,11,0,,,
+xyz_extension,73,Arm Raise,00,10,0.2857142857142857,0.2,0.23529411764705882
+xyz_extension,73,Arm Lower,01,10,0.6,0.6,0.6
+xyz_extension,73,Side Reach,02,6,0.36363636363636365,0.6666666666666666,0.47058823529411764
+xyz_extension,73,Forward Reach,03,2,0.0,0.0,0.0
+xyz_extension,73,Arm Cross,04,2,0.0,0.0,0.0
+xyz_extension,73,Arm Circle,05,0,,,
+xyz_extension,73,Arm Wave,06,4,0.75,0.75,0.75
+xyz_extension,73,Torso Twist,07,0,,,
+xyz_extension,73,Side Lean,08,6,0.3333333333333333,0.3333333333333333,0.3333333333333333
+xyz_extension,73,Clap,09,6,0.6,0.5,0.5454545454545454
+xyz_extension,73,Neutral,10,3,0.0,0.0,0.0
+xyz_extension,73,Transition,11,0,,,
+xyz_directions,73,Arm Raise,00,10,0.6,0.6,0.6
+xyz_directions,73,Arm Lower,01,10,0.75,0.6,0.6666666666666666
+xyz_directions,73,Side Reach,02,6,0.16666666666666666,0.3333333333333333,0.2222222222222222
+xyz_directions,73,Forward Reach,03,2,0.0,0.0,0.0
+xyz_directions,73,Arm Cross,04,2,0.0,0.0,0.0
+xyz_directions,73,Arm Circle,05,0,,,
+xyz_directions,73,Arm Wave,06,4,0.5,0.25,0.3333333333333333
+xyz_directions,73,Torso Twist,07,0,,,
+xyz_directions,73,Side Lean,08,6,0.16666666666666666,0.16666666666666666,0.16666666666666666
+xyz_directions,73,Clap,09,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+xyz_directions,73,Neutral,10,3,0.0,0.0,0.0
+xyz_directions,73,Transition,11,0,,,
+d_without_extension,73,Arm Raise,00,10,0.7777777777777778,0.7,0.7368421052631579
+d_without_extension,73,Arm Lower,01,10,0.6,0.6,0.6
+d_without_extension,73,Side Reach,02,6,0.2727272727272727,0.5,0.35294117647058826
+d_without_extension,73,Forward Reach,03,2,0.0,0.0,0.0
+d_without_extension,73,Arm Cross,04,2,0.0,0.0,0.0
+d_without_extension,73,Arm Circle,05,0,,,
+d_without_extension,73,Arm Wave,06,4,0.6666666666666666,0.5,0.5714285714285714
+d_without_extension,73,Torso Twist,07,0,,,
+d_without_extension,73,Side Lean,08,6,0.25,0.16666666666666666,0.2
+d_without_extension,73,Clap,09,6,0.5,0.5,0.5
+d_without_extension,73,Neutral,10,3,0.25,0.3333333333333333,0.2857142857142857
+d_without_extension,73,Transition,11,0,,,
+d_full,73,Arm Raise,00,10,0.7,0.7,0.7
+d_full,73,Arm Lower,01,10,0.5833333333333334,0.7,0.6363636363636364
+d_full,73,Side Reach,02,6,0.3,0.5,0.375
+d_full,73,Forward Reach,03,2,0.0,0.0,0.0
+d_full,73,Arm Cross,04,2,0.0,0.0,0.0
+d_full,73,Arm Circle,05,0,,,
+d_full,73,Arm Wave,06,4,0.6666666666666666,0.5,0.5714285714285714
+d_full,73,Torso Twist,07,0,,,
+d_full,73,Side Lean,08,6,0.0,0.0,0.0
+d_full,73,Clap,09,6,0.5,0.5,0.5
+d_full,73,Neutral,10,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+d_full,73,Transition,11,0,,,
+relationship_mlp,73,Arm Raise,00,10,0.3333333333333333,0.2,0.25
+relationship_mlp,73,Arm Lower,01,10,0.7,0.7,0.7
+relationship_mlp,73,Side Reach,02,6,0.25,0.3333333333333333,0.2857142857142857
+relationship_mlp,73,Forward Reach,03,2,0.0,0.0,0.0
+relationship_mlp,73,Arm Cross,04,2,0.0,0.0,0.0
+relationship_mlp,73,Arm Circle,05,0,,,
+relationship_mlp,73,Arm Wave,06,4,1.0,0.5,0.6666666666666666
+relationship_mlp,73,Torso Twist,07,0,,,
+relationship_mlp,73,Side Lean,08,6,0.2857142857142857,0.3333333333333333,0.3076923076923077
+relationship_mlp,73,Clap,09,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+relationship_mlp,73,Neutral,10,3,0.0,0.0,0.0
+relationship_mlp,73,Transition,11,0,,,
+xyz_v,2026,Arm Raise,00,10,0.42857142857142855,0.3,0.35294117647058826
+xyz_v,2026,Arm Lower,01,10,0.6,0.6,0.6
+xyz_v,2026,Side Reach,02,6,0.25,0.5,0.3333333333333333
+xyz_v,2026,Forward Reach,03,2,0.0,0.0,0.0
+xyz_v,2026,Arm Cross,04,2,0.0,0.0,0.0
+xyz_v,2026,Arm Circle,05,0,,,
+xyz_v,2026,Arm Wave,06,4,0.0,0.0,0.0
+xyz_v,2026,Torso Twist,07,0,,,
+xyz_v,2026,Side Lean,08,6,0.0,0.0,0.0
+xyz_v,2026,Clap,09,6,0.6,0.5,0.5454545454545454
+xyz_v,2026,Neutral,10,3,0.0,0.0,0.0
+xyz_v,2026,Transition,11,0,,,
+xyz_angle,2026,Arm Raise,00,10,0.2857142857142857,0.2,0.23529411764705882
+xyz_angle,2026,Arm Lower,01,10,0.6363636363636364,0.7,0.6666666666666666
+xyz_angle,2026,Side Reach,02,6,0.3,0.5,0.375
+xyz_angle,2026,Forward Reach,03,2,0.0,0.0,0.0
+xyz_angle,2026,Arm Cross,04,2,0.0,0.0,0.0
+xyz_angle,2026,Arm Circle,05,0,,,
+xyz_angle,2026,Arm Wave,06,4,0.5,0.5,0.5
+xyz_angle,2026,Torso Twist,07,0,,,
+xyz_angle,2026,Side Lean,08,6,0.0,0.0,0.0
+xyz_angle,2026,Clap,09,6,0.5,0.3333333333333333,0.4
+xyz_angle,2026,Neutral,10,3,0.0,0.0,0.0
+xyz_angle,2026,Transition,11,0,,,
+xyz_extension,2026,Arm Raise,00,10,0.2857142857142857,0.2,0.23529411764705882
+xyz_extension,2026,Arm Lower,01,10,0.5454545454545454,0.6,0.5714285714285714
+xyz_extension,2026,Side Reach,02,6,0.3,0.5,0.375
+xyz_extension,2026,Forward Reach,03,2,0.0,0.0,0.0
+xyz_extension,2026,Arm Cross,04,2,0.0,0.0,0.0
+xyz_extension,2026,Arm Circle,05,0,,,
+xyz_extension,2026,Arm Wave,06,4,0.5,0.5,0.5
+xyz_extension,2026,Torso Twist,07,0,,,
+xyz_extension,2026,Side Lean,08,6,0.0,0.0,0.0
+xyz_extension,2026,Clap,09,6,0.4,0.3333333333333333,0.36363636363636365
+xyz_extension,2026,Neutral,10,3,0.0,0.0,0.0
+xyz_extension,2026,Transition,11,0,,,
+xyz_directions,2026,Arm Raise,00,10,0.625,0.5,0.5555555555555556
+xyz_directions,2026,Arm Lower,01,10,0.875,0.7,0.7777777777777778
+xyz_directions,2026,Side Reach,02,6,0.2,0.5,0.2857142857142857
+xyz_directions,2026,Forward Reach,03,2,0.0,0.0,0.0
+xyz_directions,2026,Arm Cross,04,2,0.0,0.0,0.0
+xyz_directions,2026,Arm Circle,05,0,,,
+xyz_directions,2026,Arm Wave,06,4,0.5,0.25,0.3333333333333333
+xyz_directions,2026,Torso Twist,07,0,,,
+xyz_directions,2026,Side Lean,08,6,0.0,0.0,0.0
+xyz_directions,2026,Clap,09,6,0.5,0.5,0.5
+xyz_directions,2026,Neutral,10,3,0.0,0.0,0.0
+xyz_directions,2026,Transition,11,0,,,
+d_without_extension,2026,Arm Raise,00,10,0.6,0.6,0.6
+d_without_extension,2026,Arm Lower,01,10,0.875,0.7,0.7777777777777778
+d_without_extension,2026,Side Reach,02,6,0.25,0.5,0.3333333333333333
+d_without_extension,2026,Forward Reach,03,2,0.0,0.0,0.0
+d_without_extension,2026,Arm Cross,04,2,0.0,0.0,0.0
+d_without_extension,2026,Arm Circle,05,0,,,
+d_without_extension,2026,Arm Wave,06,4,0.5,0.25,0.3333333333333333
+d_without_extension,2026,Torso Twist,07,0,,,
+d_without_extension,2026,Side Lean,08,6,0.3333333333333333,0.16666666666666666,0.2222222222222222
+d_without_extension,2026,Clap,09,6,0.42857142857142855,0.5,0.46153846153846156
+d_without_extension,2026,Neutral,10,3,0.0,0.0,0.0
+d_without_extension,2026,Transition,11,0,,,
+d_full,2026,Arm Raise,00,10,0.5454545454545454,0.6,0.5714285714285714
+d_full,2026,Arm Lower,01,10,0.875,0.7,0.7777777777777778
+d_full,2026,Side Reach,02,6,0.3,0.5,0.375
+d_full,2026,Forward Reach,03,2,0.0,0.0,0.0
+d_full,2026,Arm Cross,04,2,0.0,0.0,0.0
+d_full,2026,Arm Circle,05,0,,,
+d_full,2026,Arm Wave,06,4,0.6666666666666666,0.5,0.5714285714285714
+d_full,2026,Torso Twist,07,0,,,
+d_full,2026,Side Lean,08,6,0.3333333333333333,0.16666666666666666,0.2222222222222222
+d_full,2026,Clap,09,6,0.3333333333333333,0.3333333333333333,0.3333333333333333
+d_full,2026,Neutral,10,3,0.0,0.0,0.0
+d_full,2026,Transition,11,0,,,
+relationship_mlp,2026,Arm Raise,00,10,0.5,0.4,0.4444444444444444
+relationship_mlp,2026,Arm Lower,01,10,0.625,0.5,0.5555555555555556
+relationship_mlp,2026,Side Reach,02,6,0.3333333333333333,0.3333333333333333,0.3333333333333333
+relationship_mlp,2026,Forward Reach,03,2,0.0,0.0,0.0
+relationship_mlp,2026,Arm Cross,04,2,0.0,0.0,0.0
+relationship_mlp,2026,Arm Circle,05,0,,,
+relationship_mlp,2026,Arm Wave,06,4,0.6666666666666666,0.5,0.5714285714285714
+relationship_mlp,2026,Torso Twist,07,0,,,
+relationship_mlp,2026,Side Lean,08,6,0.375,0.5,0.42857142857142855
+relationship_mlp,2026,Clap,09,6,0.5555555555555556,0.8333333333333334,0.6666666666666666
+relationship_mlp,2026,Neutral,10,3,0.25,0.3333333333333333,0.2857142857142857
+relationship_mlp,2026,Transition,11,0,,,

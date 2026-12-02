@@ -1,0 +1,37 @@
+frame,joint,state,x_px,y_px,note
+558,left_shoulder,visible,343,212,raised arm origin
+558,left_elbow,uncertain,,,raised arm blends into upper edge of review crop
+558,left_wrist,uncertain,,,review crop does not show this joint
+558,right_shoulder,visible,249,235,lower arm origin
+558,right_elbow,uncertain,,,sleeve and forearm nearly aligned
+558,right_wrist,uncertain,,,review crop does not show this joint
+1244,left_shoulder,visible,355,226,performer shoulder
+1244,left_elbow,uncertain,,,subtitle and crossing overlap
+1244,left_wrist,occluded,,,subtitle and crossing overlap
+1244,right_shoulder,visible,253,225,performer shoulder
+1244,right_elbow,visible,260,307,bend below subtitle
+1244,right_wrist,occluded,,,subtitle and crossing overlap
+1253,left_shoulder,visible,387,229,upper arm origin
+1253,left_elbow,uncertain,,,foreshortened into the raised hand
+1253,left_wrist,uncertain,,,hand visible but precise wrist center ambiguous at subtitle edge
+1253,right_shoulder,visible,254,228,upper arm origin
+1253,right_elbow,uncertain,,,foreshortened and subtitle overlap
+1253,right_wrist,uncertain,,,hand visible but precise wrist center ambiguous at subtitle edge
+2328,left_shoulder,visible,366,215,extended arm origin
+2328,left_elbow,visible,442,216,nearly straight upper arm
+2328,left_wrist,uncertain,,,review crop does not show this joint
+2328,right_shoulder,visible,245,203,bent arm origin
+2328,right_elbow,visible,178,180,outer bend
+2328,right_wrist,visible,265,146,wrist next to temple
+3531,left_shoulder,visible,361,224,performer shoulder
+3531,left_elbow,visible,380,289,bend on screen right
+3531,left_wrist,uncertain,,,motion blur where left hand crosses body
+3531,right_shoulder,visible,251,227,performer shoulder
+3531,right_elbow,visible,260,294,bend on screen left
+3531,right_wrist,uncertain,,,motion blur where right hand crosses body
+3543,left_shoulder,visible,378,232,performer shoulder
+3543,left_elbow,uncertain,,,foreshortening and neighboring arm overlap
+3543,left_wrist,visible,419,255,base of palm on screen right
+3543,right_shoulder,visible,273,228,performer shoulder
+3543,right_elbow,uncertain,,,foreshortening and overlap
+3543,right_wrist,visible,218,260,base of palm on screen left

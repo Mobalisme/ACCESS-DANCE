@@ -1,0 +1,9 @@
+{
+  "resnet_weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "depth_weights_sha256": "715fade13be8f229f8a70cc02066f656f2423a59effd0579197bbf57860e1378",
+  "rgb_input_sha256": "f994306b3182a35ea5be5621f99eb901b1d6d05bd0a17a5e1a05d2e9f440622a",
+  "depth": "Depth Anything V2 Small relative score, 196x224 inference, not metric",
+  "stem": "Frozen ImageNet ResNet-18 through layer2, true pixels per frame, 128x14x14",
+  "crop_depth_normalization": "Per-crop 5th-95th percentile; raw maps preserved",
+  "relative_range_ratio_p95": 1.1012310051291618
+}

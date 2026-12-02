@@ -1,0 +1,730 @@
+[
+  {
+    "segment_id": "V3_12",
+    "action": "Arm Cross",
+    "group": "stop_1",
+    "frames": 8,
+    "min_interwrist_2d_shoulder_widths": null,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "unobserved",
+    "dominant_displacement_sector": "unobserved",
+    "left": {
+      "usable_wrist_frames": 0,
+      "displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ],
+      "reextracted_valid_wrist_frames": 0,
+      "reextracted_displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 0,
+      "displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ],
+      "reextracted_valid_wrist_frames": 0,
+      "reextracted_displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ]
+    },
+    "same_frame": 1244,
+    "two_dimensional_wrist_visibility": [
+      0.3822,
+      0.3037
+    ],
+    "train_wrist_visibility": [
+      0.3391,
+      0.3285
+    ],
+    "reextracted_wrist_visibility": [
+      0.3822,
+      0.3037
+    ],
+    "pose_d_predictions": [
+      "Side Reach",
+      "Side Reach",
+      "Side Reach",
+      "Side Reach",
+      "Side Reach"
+    ]
+  },
+  {
+    "segment_id": "V3_13",
+    "action": "Forward Reach",
+    "group": "stop_1",
+    "frames": 10,
+    "min_interwrist_2d_shoulder_widths": null,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "unobserved",
+    "dominant_displacement_sector": "unobserved",
+    "left": {
+      "usable_wrist_frames": 0,
+      "displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ],
+      "reextracted_valid_wrist_frames": 0,
+      "reextracted_displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 0,
+      "displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ],
+      "reextracted_valid_wrist_frames": 0,
+      "reextracted_displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ]
+    },
+    "same_frame": 1253,
+    "two_dimensional_wrist_visibility": [
+      0.2957,
+      0.2538
+    ],
+    "train_wrist_visibility": [
+      0.281,
+      0.2421
+    ],
+    "reextracted_wrist_visibility": [
+      0.2957,
+      0.2538
+    ],
+    "pose_d_predictions": [
+      "Side Reach",
+      "Clap",
+      "Clap",
+      "Side Reach",
+      "Side Reach"
+    ]
+  },
+  {
+    "segment_id": "V3_30",
+    "action": "Side Reach",
+    "group": "chorus_1",
+    "frames": 8,
+    "min_interwrist_2d_shoulder_widths": 1.6595,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "lateral",
+    "dominant_displacement_sector": "backward_diagonal",
+    "left": {
+      "usable_wrist_frames": 8,
+      "displacement_right_up_forward_sw": [
+        0.6268,
+        1.0401,
+        -0.5073
+      ],
+      "reextracted_valid_wrist_frames": 8,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.6628,
+        1.0663,
+        -0.5133
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 8,
+      "displacement_right_up_forward_sw": [
+        -0.0249,
+        -0.0258,
+        -0.4013
+      ],
+      "reextracted_valid_wrist_frames": 8,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.0104,
+        0.9993,
+        -0.1749
+      ]
+    },
+    "same_frame": 2328,
+    "two_dimensional_wrist_visibility": [
+      0.7462,
+      0.8328
+    ],
+    "train_wrist_visibility": [
+      0.6756,
+      0.8908
+    ],
+    "reextracted_wrist_visibility": [
+      0.7462,
+      0.8328
+    ],
+    "pose_d_predictions": [
+      "Side Reach",
+      "Side Reach",
+      "Side Reach",
+      "Side Reach",
+      "Side Reach"
+    ]
+  },
+  {
+    "segment_id": "V3_31",
+    "action": "Clap",
+    "group": "chorus_1",
+    "frames": 9,
+    "min_interwrist_2d_shoulder_widths": 0.3158,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "lateral",
+    "dominant_displacement_sector": "side",
+    "left": {
+      "usable_wrist_frames": 9,
+      "displacement_right_up_forward_sw": [
+        0.6413,
+        -1.1692,
+        0.2239
+      ],
+      "reextracted_valid_wrist_frames": 9,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.6345,
+        -1.1253,
+        0.1604
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 9,
+      "displacement_right_up_forward_sw": [
+        -0.7796,
+        -0.9573,
+        -0.3889
+      ],
+      "reextracted_valid_wrist_frames": 9,
+      "reextracted_displacement_right_up_forward_sw": [
+        -0.7811,
+        -1.027,
+        -0.2602
+      ]
+    },
+    "same_frame": 2380,
+    "two_dimensional_wrist_visibility": [
+      0.7506,
+      0.7073
+    ],
+    "train_wrist_visibility": [
+      0.7662,
+      0.6563
+    ],
+    "reextracted_wrist_visibility": [
+      0.7506,
+      0.7073
+    ],
+    "pose_d_predictions": [
+      "Arm Lower",
+      "Clap",
+      "Clap",
+      "Arm Lower",
+      "Arm Lower"
+    ]
+  },
+  {
+    "segment_id": "V3_32",
+    "action": "Side Reach",
+    "group": "chorus_1",
+    "frames": 9,
+    "min_interwrist_2d_shoulder_widths": 2.6667,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "lateral",
+    "dominant_displacement_sector": "side",
+    "left": {
+      "usable_wrist_frames": 9,
+      "displacement_right_up_forward_sw": [
+        0.192,
+        1.1381,
+        -0.0579
+      ],
+      "reextracted_valid_wrist_frames": 9,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.0163,
+        1.1346,
+        -0.2422
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 4,
+      "displacement_right_up_forward_sw": [
+        0.0423,
+        0.0414,
+        0.0049
+      ],
+      "reextracted_valid_wrist_frames": 4,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.0794,
+        0.0896,
+        -0.0656
+      ]
+    }
+  },
+  {
+    "segment_id": "V3_33",
+    "action": "Clap",
+    "group": "chorus_1",
+    "frames": 8,
+    "min_interwrist_2d_shoulder_widths": 0.1283,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "lateral",
+    "dominant_displacement_sector": "forward_diagonal",
+    "left": {
+      "usable_wrist_frames": 8,
+      "displacement_right_up_forward_sw": [
+        0.7703,
+        -0.776,
+        0.4642
+      ],
+      "reextracted_valid_wrist_frames": 8,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.4793,
+        -0.7466,
+        0.4696
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 8,
+      "displacement_right_up_forward_sw": [
+        -0.1219,
+        -0.5574,
+        -0.1115
+      ],
+      "reextracted_valid_wrist_frames": 8,
+      "reextracted_displacement_right_up_forward_sw": [
+        -0.2446,
+        -0.3928,
+        -0.1008
+      ]
+    }
+  },
+  {
+    "segment_id": "V3_43",
+    "action": "Arm Cross",
+    "group": "stop_2",
+    "frames": 8,
+    "min_interwrist_2d_shoulder_widths": 0.1205,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "lateral",
+    "dominant_displacement_sector": "side",
+    "left": {
+      "usable_wrist_frames": 8,
+      "displacement_right_up_forward_sw": [
+        0.742,
+        0.2171,
+        0.1422
+      ],
+      "reextracted_valid_wrist_frames": 8,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.8219,
+        0.1793,
+        0.2632
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 7,
+      "displacement_right_up_forward_sw": [
+        -0.5688,
+        0.2542,
+        0.0815
+      ],
+      "reextracted_valid_wrist_frames": 6,
+      "reextracted_displacement_right_up_forward_sw": [
+        -0.2428,
+        0.0884,
+        0.1412
+      ]
+    },
+    "same_frame": 3531,
+    "two_dimensional_wrist_visibility": [
+      0.57,
+      0.551
+    ],
+    "train_wrist_visibility": [
+      0.5833,
+      0.5761
+    ],
+    "reextracted_wrist_visibility": [
+      0.57,
+      0.551
+    ],
+    "pose_d_predictions": [
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap"
+    ]
+  },
+  {
+    "segment_id": "V3_44",
+    "action": "Forward Reach",
+    "group": "stop_2",
+    "frames": 12,
+    "min_interwrist_2d_shoulder_widths": 0.5849,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "lateral",
+    "dominant_displacement_sector": "side",
+    "left": {
+      "usable_wrist_frames": 12,
+      "displacement_right_up_forward_sw": [
+        -0.3551,
+        0.2997,
+        -0.2362
+      ],
+      "reextracted_valid_wrist_frames": 12,
+      "reextracted_displacement_right_up_forward_sw": [
+        -0.3383,
+        0.3744,
+        -0.263
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 12,
+      "displacement_right_up_forward_sw": [
+        1.0752,
+        0.0563,
+        -0.1721
+      ],
+      "reextracted_valid_wrist_frames": 12,
+      "reextracted_displacement_right_up_forward_sw": [
+        1.0782,
+        -0.0067,
+        -0.0896
+      ]
+    },
+    "same_frame": 3543,
+    "two_dimensional_wrist_visibility": [
+      0.6088,
+      0.6598
+    ],
+    "train_wrist_visibility": [
+      0.6673,
+      0.6746
+    ],
+    "reextracted_wrist_visibility": [
+      0.6088,
+      0.6598
+    ],
+    "pose_d_predictions": [
+      "Side Lean",
+      "Side Reach",
+      "Side Reach",
+      "Side Reach",
+      "Arm Raise"
+    ]
+  },
+  {
+    "segment_id": "V3_48",
+    "action": "Side Reach",
+    "group": "chorus_2",
+    "frames": 7,
+    "min_interwrist_2d_shoulder_widths": 2.0238,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "lateral",
+    "dominant_displacement_sector": "side",
+    "left": {
+      "usable_wrist_frames": 7,
+      "displacement_right_up_forward_sw": [
+        -0.5858,
+        0.5575,
+        -0.4136
+      ],
+      "reextracted_valid_wrist_frames": 5,
+      "reextracted_displacement_right_up_forward_sw": [
+        -0.3197,
+        0.486,
+        -0.2445
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 3,
+      "displacement_right_up_forward_sw": [
+        0.4864,
+        1.4058,
+        0.1218
+      ],
+      "reextracted_valid_wrist_frames": 7,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.4647,
+        1.4108,
+        0.2338
+      ]
+    }
+  },
+  {
+    "segment_id": "V3_49",
+    "action": "Clap",
+    "group": "chorus_2",
+    "frames": 9,
+    "min_interwrist_2d_shoulder_widths": 0.389,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "lateral",
+    "dominant_displacement_sector": "forward_diagonal",
+    "left": {
+      "usable_wrist_frames": 9,
+      "displacement_right_up_forward_sw": [
+        0.5965,
+        -0.8469,
+        0.4868
+      ],
+      "reextracted_valid_wrist_frames": 9,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.6494,
+        -0.892,
+        0.5841
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 5,
+      "displacement_right_up_forward_sw": [
+        -1.0669,
+        -0.1716,
+        -0.005
+      ],
+      "reextracted_valid_wrist_frames": 9,
+      "reextracted_displacement_right_up_forward_sw": [
+        -0.9603,
+        -0.4516,
+        0.0656
+      ]
+    }
+  },
+  {
+    "segment_id": "V3_50",
+    "action": "Side Reach",
+    "group": "chorus_2",
+    "frames": 6,
+    "min_interwrist_2d_shoulder_widths": 1.8173,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "back",
+    "dominant_displacement_sector": "backward",
+    "left": {
+      "usable_wrist_frames": 6,
+      "displacement_right_up_forward_sw": [
+        0.0243,
+        1.0859,
+        -0.1712
+      ],
+      "reextracted_valid_wrist_frames": 6,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.0662,
+        0.8851,
+        -0.1904
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 0,
+      "displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ],
+      "reextracted_valid_wrist_frames": 1,
+      "reextracted_displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "segment_id": "V3_51",
+    "action": "Clap",
+    "group": "chorus_2",
+    "frames": 11,
+    "min_interwrist_2d_shoulder_widths": 0.3946,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "lateral",
+    "dominant_displacement_sector": "side",
+    "left": {
+      "usable_wrist_frames": 11,
+      "displacement_right_up_forward_sw": [
+        0.2733,
+        -0.6847,
+        0.8575
+      ],
+      "reextracted_valid_wrist_frames": 11,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.2884,
+        -0.644,
+        0.5906
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 11,
+      "displacement_right_up_forward_sw": [
+        -1.3986,
+        -0.2778,
+        0.5395
+      ],
+      "reextracted_valid_wrist_frames": 11,
+      "reextracted_displacement_right_up_forward_sw": [
+        -1.432,
+        -0.2678,
+        0.5539
+      ]
+    }
+  },
+  {
+    "segment_id": "V3_52",
+    "action": "Side Reach",
+    "group": "chorus_2",
+    "frames": 8,
+    "min_interwrist_2d_shoulder_widths": 1.1281,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "back",
+    "dominant_displacement_sector": "backward_diagonal",
+    "left": {
+      "usable_wrist_frames": 8,
+      "displacement_right_up_forward_sw": [
+        -0.397,
+        -0.2089,
+        -0.4307
+      ],
+      "reextracted_valid_wrist_frames": 8,
+      "reextracted_displacement_right_up_forward_sw": [
+        -0.2941,
+        -0.1573,
+        -0.4163
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 8,
+      "displacement_right_up_forward_sw": [
+        0.1041,
+        -0.1376,
+        0.0872
+      ],
+      "reextracted_valid_wrist_frames": 8,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.1593,
+        0.0434,
+        0.1395
+      ]
+    }
+  },
+  {
+    "segment_id": "V3_53",
+    "action": "Clap",
+    "group": "chorus_2",
+    "frames": 9,
+    "min_interwrist_2d_shoulder_widths": 0.8345,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "front",
+    "dominant_displacement_sector": "forward_diagonal",
+    "left": {
+      "usable_wrist_frames": 9,
+      "displacement_right_up_forward_sw": [
+        -0.1071,
+        0.035,
+        0.0446
+      ],
+      "reextracted_valid_wrist_frames": 9,
+      "reextracted_displacement_right_up_forward_sw": [
+        -0.0848,
+        -0.0246,
+        -0.0444
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 9,
+      "displacement_right_up_forward_sw": [
+        -0.1277,
+        0.061,
+        0.1644
+      ],
+      "reextracted_valid_wrist_frames": 9,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.0123,
+        0.0416,
+        -0.0322
+      ]
+    }
+  },
+  {
+    "segment_id": "V3_54",
+    "action": "Clap",
+    "group": "chorus_2",
+    "frames": 9,
+    "min_interwrist_2d_shoulder_widths": 0.318,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "unobserved",
+    "dominant_displacement_sector": "unobserved",
+    "left": {
+      "usable_wrist_frames": 0,
+      "displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ],
+      "reextracted_valid_wrist_frames": 9,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.5461,
+        -0.7253,
+        0.2121
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 0,
+      "displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ],
+      "reextracted_valid_wrist_frames": 9,
+      "reextracted_displacement_right_up_forward_sw": [
+        -0.446,
+        -0.4909,
+        -0.195
+      ]
+    }
+  },
+  {
+    "segment_id": "V3_55",
+    "action": "Side Reach",
+    "group": "chorus_2",
+    "frames": 7,
+    "min_interwrist_2d_shoulder_widths": 2.0722,
+    "opposite_side_wrists_frames": 0,
+    "dominant_displacement": "unobserved",
+    "dominant_displacement_sector": "unobserved",
+    "left": {
+      "usable_wrist_frames": 0,
+      "displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ],
+      "reextracted_valid_wrist_frames": 7,
+      "reextracted_displacement_right_up_forward_sw": [
+        -0.0006,
+        0.6121,
+        -0.083
+      ]
+    },
+    "right": {
+      "usable_wrist_frames": 0,
+      "displacement_right_up_forward_sw": [
+        null,
+        null,
+        null
+      ],
+      "reextracted_valid_wrist_frames": 7,
+      "reextracted_displacement_right_up_forward_sw": [
+        0.6753,
+        0.1532,
+        -0.2276
+      ]
+    }
+  }
+]

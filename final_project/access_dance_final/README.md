@@ -73,3 +73,9 @@ Git 복제본은 영상 없이 관리한다. 분석용 MP4가 복제본의 `data
 - `report/coverage.csv`, `report/legacy_metrics.csv`, `report/legacy_audit.json`
 
 현황은 `python -B .\access_dance_final\tools\audit.py`로 현재 라벨에 맞춰 갱신한다. 이번 단계에서는 기존 학습 코드와 중간 PDF를 보존했다. 30개 라벨 재학습, 신규 영상 확보, 손·얼굴 관절 재추출과 대상 인물 추적, 모델 예측 자막, 독립 평가와 기말 보고서는 데이터 확보 이후에 수행한다.
+
+## 팔꿈치와 세부 관절
+
+[관절 분석 기록](report/joint_analysis.md)과 [30개 행동의 관절 판독 기준](annotations/label_joint_rules.csv)을 참고한다. 라벨링 화면의 **팔 관절 분석**에서 좌우 각도·펴짐 비율·각속도, 상완·전완 방향과 몸통 기준 위치를 확인할 수 있다. **어깨·팔꿈치·손목 좌표**를 펼치면 동기화한 2D, 화면에 표시한 3D, 기존 분석의 A와 C를 구분해 보여 준다. **프레임 특징 CSV**는 자동 계산 값과 가시성·유효 마스크를 내보낸다.
+
+구간 편집의 **팔·손 세부 속성**에 사람이 확인한 자세만 기록한다. 기존 CSV는 빈 새 항목을 자동으로 읽고 처음 저장할 때 새 열을 추가한다. 기존 행동 ID와 라벨 정의 파일은 보존한다. 개발 검토에 쓴 거울 영상과 그 분석 이미지는 로컬에서 따로 관리한다. 첨부 파일 검산은 `python -B tools/joint_pilot.py VIDEO OUTPUT --images PHOTO_A PHOTO_B --probe-hands`와 `python -B tools/render_joint_pilot.py VIDEO OUTPUT`로 실행할 수 있다.

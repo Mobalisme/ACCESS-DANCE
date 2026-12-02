@@ -1,0 +1,23 @@
+{
+  "method": "Mask R-CNN ResNet-50 FPN COCO, single target selected by archived visible torso landmarks",
+  "backgrounds": "ImageNet channel mean RGB fill; soft instance matte thresholds 0.3 to 0.7",
+  "detection": {
+    "input_wh": [
+      416,
+      360
+    ],
+    "confidence_floor": 0.25,
+    "minimum_target_torso_agreement": 0.35
+  },
+  "weights_sha256": "bf2d0c1efbc936eeee2bc95a48e80ebc86b891f61b0106485937fc29f9315fc0",
+  "rgb_sha256": "f994306b3182a35ea5be5621f99eb901b1d6d05bd0a17a5e1a05d2e9f440622a",
+  "full_frames_sha256": "35f61347c1ac8fcc4783b0d17c162709123262db101157f24ec73562bb6285d5",
+  "masks": 294,
+  "total_frames": 294,
+  "retained_shoulders": 539,
+  "in_crop_shoulders": 588,
+  "retained_wrists": 285,
+  "in_crop_wrists": 494,
+  "torch_version": "2.14.1+cpu",
+  "torchvision_version": "0.29.2+cpu"
+}

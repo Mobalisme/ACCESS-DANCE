@@ -1,0 +1,121 @@
+﻿grid,condition,seed,segment_id,fold,actual,rgb_prediction,prediction,correct
+square,rgb,42,V3_13,stop_1,Forward Reach,Side Lean,Side Lean,0
+square,rgb,42,V3_44,stop_2,Forward Reach,Side Lean,Side Lean,0
+square,rgb,42,V3_12,stop_1,Arm Cross,Clap,Clap,0
+square,rgb,42,V3_43,stop_2,Arm Cross,Arm Raise,Arm Raise,0
+square,foreground,42,V3_13,stop_1,Forward Reach,Side Lean,Clap,0
+square,foreground,42,V3_44,stop_2,Forward Reach,Side Lean,Arm Lower,0
+square,foreground,42,V3_12,stop_1,Arm Cross,Clap,Clap,0
+square,foreground,42,V3_43,stop_2,Arm Cross,Arm Raise,Arm Lower,0
+square,motion,42,V3_13,stop_1,Forward Reach,Side Lean,Neutral,0
+square,motion,42,V3_44,stop_2,Forward Reach,Side Lean,Neutral,0
+square,motion,42,V3_12,stop_1,Arm Cross,Clap,Neutral,0
+square,motion,42,V3_43,stop_2,Arm Cross,Arm Raise,Side Reach,0
+square,rgb,7,V3_13,stop_1,Forward Reach,Side Reach,Side Reach,0
+square,rgb,7,V3_44,stop_2,Forward Reach,Arm Raise,Arm Raise,0
+square,rgb,7,V3_12,stop_1,Arm Cross,Clap,Clap,0
+square,rgb,7,V3_43,stop_2,Arm Cross,Arm Lower,Arm Lower,0
+square,foreground,7,V3_13,stop_1,Forward Reach,Side Reach,Clap,0
+square,foreground,7,V3_44,stop_2,Forward Reach,Arm Raise,Side Reach,0
+square,foreground,7,V3_12,stop_1,Arm Cross,Clap,Arm Lower,0
+square,foreground,7,V3_43,stop_2,Arm Cross,Arm Lower,Clap,0
+square,motion,7,V3_13,stop_1,Forward Reach,Side Reach,Side Reach,0
+square,motion,7,V3_44,stop_2,Forward Reach,Arm Raise,Side Lean,0
+square,motion,7,V3_12,stop_1,Arm Cross,Clap,Side Reach,0
+square,motion,7,V3_43,stop_2,Arm Cross,Arm Lower,Arm Lower,0
+square,rgb,19,V3_13,stop_1,Forward Reach,Arm Wave,Arm Wave,0
+square,rgb,19,V3_44,stop_2,Forward Reach,Arm Raise,Arm Raise,0
+square,rgb,19,V3_12,stop_1,Arm Cross,Arm Raise,Arm Raise,0
+square,rgb,19,V3_43,stop_2,Arm Cross,Neutral,Neutral,0
+square,foreground,19,V3_13,stop_1,Forward Reach,Arm Wave,Clap,0
+square,foreground,19,V3_44,stop_2,Forward Reach,Arm Raise,Side Lean,0
+square,foreground,19,V3_12,stop_1,Arm Cross,Arm Raise,Neutral,0
+square,foreground,19,V3_43,stop_2,Arm Cross,Neutral,Clap,0
+square,motion,19,V3_13,stop_1,Forward Reach,Arm Wave,Arm Raise,0
+square,motion,19,V3_44,stop_2,Forward Reach,Arm Raise,Arm Raise,0
+square,motion,19,V3_12,stop_1,Arm Cross,Arm Raise,Neutral,0
+square,motion,19,V3_43,stop_2,Arm Cross,Neutral,Arm Lower,0
+square,rgb,73,V3_13,stop_1,Forward Reach,Neutral,Neutral,0
+square,rgb,73,V3_44,stop_2,Forward Reach,Clap,Clap,0
+square,rgb,73,V3_12,stop_1,Arm Cross,Neutral,Neutral,0
+square,rgb,73,V3_43,stop_2,Arm Cross,Clap,Clap,0
+square,foreground,73,V3_13,stop_1,Forward Reach,Neutral,Neutral,0
+square,foreground,73,V3_44,stop_2,Forward Reach,Clap,Side Reach,0
+square,foreground,73,V3_12,stop_1,Arm Cross,Neutral,Neutral,0
+square,foreground,73,V3_43,stop_2,Arm Cross,Clap,Clap,0
+square,motion,73,V3_13,stop_1,Forward Reach,Neutral,Neutral,0
+square,motion,73,V3_44,stop_2,Forward Reach,Clap,Clap,0
+square,motion,73,V3_12,stop_1,Arm Cross,Neutral,Neutral,0
+square,motion,73,V3_43,stop_2,Arm Cross,Clap,Clap,0
+square,rgb,2026,V3_13,stop_1,Forward Reach,Side Reach,Side Reach,0
+square,rgb,2026,V3_44,stop_2,Forward Reach,Side Lean,Side Lean,0
+square,rgb,2026,V3_12,stop_1,Arm Cross,Neutral,Neutral,0
+square,rgb,2026,V3_43,stop_2,Arm Cross,Arm Lower,Arm Lower,0
+square,foreground,2026,V3_13,stop_1,Forward Reach,Side Reach,Clap,0
+square,foreground,2026,V3_44,stop_2,Forward Reach,Side Lean,Side Reach,0
+square,foreground,2026,V3_12,stop_1,Arm Cross,Neutral,Arm Lower,0
+square,foreground,2026,V3_43,stop_2,Arm Cross,Arm Lower,Clap,0
+square,motion,2026,V3_13,stop_1,Forward Reach,Side Reach,Neutral,0
+square,motion,2026,V3_44,stop_2,Forward Reach,Side Lean,Arm Lower,0
+square,motion,2026,V3_12,stop_1,Arm Cross,Neutral,Neutral,0
+square,motion,2026,V3_43,stop_2,Arm Cross,Arm Lower,Side Lean,0
+hex,rgb,42,V3_13,stop_1,Forward Reach,Side Lean,Side Lean,0
+hex,rgb,42,V3_44,stop_2,Forward Reach,Side Lean,Side Lean,0
+hex,rgb,42,V3_12,stop_1,Arm Cross,Clap,Clap,0
+hex,rgb,42,V3_43,stop_2,Arm Cross,Arm Wave,Arm Wave,0
+hex,foreground,42,V3_13,stop_1,Forward Reach,Side Lean,Clap,0
+hex,foreground,42,V3_44,stop_2,Forward Reach,Side Lean,Arm Lower,0
+hex,foreground,42,V3_12,stop_1,Arm Cross,Clap,Clap,0
+hex,foreground,42,V3_43,stop_2,Arm Cross,Arm Wave,Clap,0
+hex,motion,42,V3_13,stop_1,Forward Reach,Side Lean,Neutral,0
+hex,motion,42,V3_44,stop_2,Forward Reach,Side Lean,Arm Cross,0
+hex,motion,42,V3_12,stop_1,Arm Cross,Clap,Neutral,0
+hex,motion,42,V3_43,stop_2,Arm Cross,Arm Wave,Neutral,0
+hex,rgb,7,V3_13,stop_1,Forward Reach,Side Reach,Side Reach,0
+hex,rgb,7,V3_44,stop_2,Forward Reach,Arm Raise,Arm Raise,0
+hex,rgb,7,V3_12,stop_1,Arm Cross,Arm Raise,Arm Raise,0
+hex,rgb,7,V3_43,stop_2,Arm Cross,Clap,Clap,0
+hex,foreground,7,V3_13,stop_1,Forward Reach,Side Reach,Clap,0
+hex,foreground,7,V3_44,stop_2,Forward Reach,Arm Raise,Side Reach,0
+hex,foreground,7,V3_12,stop_1,Arm Cross,Arm Raise,Arm Lower,0
+hex,foreground,7,V3_43,stop_2,Arm Cross,Clap,Clap,0
+hex,motion,7,V3_13,stop_1,Forward Reach,Side Reach,Side Reach,0
+hex,motion,7,V3_44,stop_2,Forward Reach,Arm Raise,Side Lean,0
+hex,motion,7,V3_12,stop_1,Arm Cross,Arm Raise,Side Reach,0
+hex,motion,7,V3_43,stop_2,Arm Cross,Clap,Clap,0
+hex,rgb,19,V3_13,stop_1,Forward Reach,Arm Wave,Arm Wave,0
+hex,rgb,19,V3_44,stop_2,Forward Reach,Arm Raise,Arm Raise,0
+hex,rgb,19,V3_12,stop_1,Arm Cross,Arm Raise,Arm Raise,0
+hex,rgb,19,V3_43,stop_2,Arm Cross,Arm Lower,Arm Lower,0
+hex,foreground,19,V3_13,stop_1,Forward Reach,Arm Wave,Clap,0
+hex,foreground,19,V3_44,stop_2,Forward Reach,Arm Raise,Side Lean,0
+hex,foreground,19,V3_12,stop_1,Arm Cross,Arm Raise,Arm Lower,0
+hex,foreground,19,V3_43,stop_2,Arm Cross,Arm Lower,Arm Lower,0
+hex,motion,19,V3_13,stop_1,Forward Reach,Arm Wave,Neutral,0
+hex,motion,19,V3_44,stop_2,Forward Reach,Arm Raise,Arm Raise,0
+hex,motion,19,V3_12,stop_1,Arm Cross,Arm Raise,Neutral,0
+hex,motion,19,V3_43,stop_2,Arm Cross,Arm Lower,Arm Lower,0
+hex,rgb,73,V3_13,stop_1,Forward Reach,Side Reach,Side Reach,0
+hex,rgb,73,V3_44,stop_2,Forward Reach,Clap,Clap,0
+hex,rgb,73,V3_12,stop_1,Arm Cross,Neutral,Neutral,0
+hex,rgb,73,V3_43,stop_2,Arm Cross,Clap,Clap,0
+hex,foreground,73,V3_13,stop_1,Forward Reach,Side Reach,Clap,0
+hex,foreground,73,V3_44,stop_2,Forward Reach,Clap,Side Lean,0
+hex,foreground,73,V3_12,stop_1,Arm Cross,Neutral,Neutral,0
+hex,foreground,73,V3_43,stop_2,Arm Cross,Clap,Arm Lower,0
+hex,motion,73,V3_13,stop_1,Forward Reach,Side Reach,Neutral,0
+hex,motion,73,V3_44,stop_2,Forward Reach,Clap,Clap,0
+hex,motion,73,V3_12,stop_1,Arm Cross,Neutral,Neutral,0
+hex,motion,73,V3_43,stop_2,Arm Cross,Clap,Clap,0
+hex,rgb,2026,V3_13,stop_1,Forward Reach,Side Reach,Side Reach,0
+hex,rgb,2026,V3_44,stop_2,Forward Reach,Side Reach,Side Reach,0
+hex,rgb,2026,V3_12,stop_1,Arm Cross,Neutral,Neutral,0
+hex,rgb,2026,V3_43,stop_2,Arm Cross,Arm Raise,Arm Raise,0
+hex,foreground,2026,V3_13,stop_1,Forward Reach,Side Reach,Clap,0
+hex,foreground,2026,V3_44,stop_2,Forward Reach,Side Reach,Side Reach,0
+hex,foreground,2026,V3_12,stop_1,Arm Cross,Neutral,Arm Lower,0
+hex,foreground,2026,V3_43,stop_2,Arm Cross,Arm Raise,Side Reach,0
+hex,motion,2026,V3_13,stop_1,Forward Reach,Side Reach,Neutral,0
+hex,motion,2026,V3_44,stop_2,Forward Reach,Side Reach,Arm Lower,0
+hex,motion,2026,V3_12,stop_1,Arm Cross,Neutral,Neutral,0
+hex,motion,2026,V3_43,stop_2,Arm Cross,Arm Raise,Arm Lower,0
