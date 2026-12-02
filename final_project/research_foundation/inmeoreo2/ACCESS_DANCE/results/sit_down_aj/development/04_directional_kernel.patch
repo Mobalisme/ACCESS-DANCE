@@ -1,0 +1,121 @@
+diff --git a/scripts/access_dance_02_postprocess.py b/scripts/access_dance_02_postprocess.py
+--- a/scripts/access_dance_02_postprocess.py
++++ b/scripts/access_dance_02_postprocess.py
+@@ -132,29 +132,50 @@
+             raise ValueError("A held-out cell occurs in the coarse features.")
+         return ids
+ 
++    @staticmethod
++    def edge_feature(left, right):
++        # Opposite cells of similar intensity provide a local directional cue.
++        # Fixed scale of 12 grey levels; the final shared coefficient is fitted.
++        weight = 1 / (12 / 255 + np.abs(left-right))
++        return (weight * (left+right) * .5).sum(axis=1) / weight.sum(axis=1)
++
+     def features(self, means):
+         sides = means[self.near]
++        half = sides.shape[1] // 2
++        edge = self.edge_feature(sides[:, :half], sides[:, half:])
+         if self.geometry == "hex":
+             pooled = means[self.coarse].mean(axis=(1, 2))
+             return {"hex6_tied": sides.mean(axis=1, keepdims=True), "hex6": sides,
+-                    "hex6_pool7": np.column_stack([sides, pooled])}
++                    "hex6_pool7": np.column_stack([sides, pooled]),
++                    "hex6_edge": np.column_stack([sides, edge]),
++                    "hex6_pool7_edge": np.column_stack([sides, pooled, edge])}
++        corners = means[self.diagonals]
++        edge8 = self.edge_feature(np.column_stack([sides[:, :2], corners[:, :2]]),
++                                  np.column_stack([sides[:, 2:], corners[:, 2:]]))
+         return {"square4_tied": sides.mean(axis=1, keepdims=True), "square4": sides,
+-                "square8": np.column_stack([sides, means[self.diagonals]])}
+-
+-    def frame_statistics(self, grey):
++                "square8": np.column_stack([sides, corners]), "square4_edge": np.column_stack([sides, edge]),
++                "square8_edge": np.column_stack([sides, corners, edge8])}
++
++    def frame_statistics(self, grey, previous):
+         # [X, 1, y]'[X, 1, y] is sufficient to fit a shared kernel and bias.
+         pixels = grey.ravel().astype(float) / 255
+         means = np.bincount(self.ids, weights=pixels) / self.count
+         labels = pixels[self.interior]
+         sums = np.bincount(self.target_ids, weights=labels, minlength=len(means))[self.active]
++        changed = np.zeros(labels.size, dtype=bool) if previous is None else (
++            np.abs(labels - previous.ravel()[self.interior].astype(float)/255) > 20.0/255 + 1e-12)
++        counts_changed = np.bincount(self.target_ids[changed], minlength=len(means))[self.active]
++        changed_sums = np.bincount(self.target_ids[changed], weights=labels[changed], minlength=len(means))[self.active]
+         moments = {}
+         for name, values in self.features(means).items():
+             design = np.column_stack([values, np.ones(len(values))])
+-            gram = np.empty((design.shape[1] + 1, design.shape[1] + 1))
+-            gram[:-1, :-1] = design.T @ (design * self.target_counts[:, None])
+-            gram[-1, :-1] = gram[:-1, -1] = design.T @ sums
+-            gram[-1, -1] = labels @ labels
+-            moments[name] = gram
++            for suffix, counts, total, target in [("", self.target_counts, sums, labels),
++                                                  ("_changed", counts_changed, changed_sums, labels[changed])]:
++                gram = np.empty((design.shape[1] + 1, design.shape[1] + 1))
++                gram[:-1, :-1] = design.T @ (design * counts[:, None])
++                gram[-1, :-1] = gram[:-1, -1] = design.T @ total
++                gram[-1, -1] = target @ target
++                moments[name + suffix] = gram
+         return moments
+ 
+ 
+diff --git a/scripts/access_dance_03_compare.py b/scripts/access_dance_03_compare.py
+--- a/scripts/access_dance_03_compare.py
++++ b/scripts/access_dance_03_compare.py
+@@ -410,7 +410,7 @@
+     width, height, step = 208, 180, 30
+     grids = {f"phase{phase}_{geometry}": ImageCellGrid(width, height, geometry, phase)
+              for phase in (0, 3) for geometry in ("square", "hex")}
+-    stats, frames = {}, []
++    stats, frames, previous = {}, [], None
+     with opencv_video(video) as readable:
+         cap = cv2.VideoCapture(str(readable))
+         try:
+@@ -426,9 +426,10 @@
+                     small = cv2.resize(frame, (width, height), interpolation=cv2.INTER_AREA)
+                     grey = cv2.cvtColor(small, cv2.COLOR_BGR2GRAY)
+                     for prefix, grid in grids.items():
+-                        for model, gram in grid.frame_statistics(grey).items():
++                        for model, gram in grid.frame_statistics(grey, previous).items():
+                             stats.setdefault(prefix.split("_")[0] + "_" + model, []).append(gram)
+                     frames.append(index)
++                    previous = grey
+                 index += 1
+         finally:
+             cap.release()
+@@ -451,7 +452,8 @@
+         n = int(archive["length"])
+         # Time blocks and a gap keep adjacent training/test frames apart.
+         train, test = frames < .60*n, frames >= .67*n
+-        for key in sorted(set(archive.files) - {"frame", "length"}):
++        keys = [k for k in archive.files if k not in {"frame", "length"} and not k.endswith("_changed")]
++        for key in sorted(keys):
+             all_grams = archive[key]
+             fit = all_grams[train].sum(axis=0)
+             weights = np.linalg.lstsq(fit[:-1, :-1], fit[:-1, -1], rcond=1e-12)[0]
+@@ -459,8 +461,13 @@
+             holdout = all_grams[test]
+             sse = np.maximum(0., np.einsum("i,tij,j->t", residual, holdout, residual))
+             counts = holdout[:, -2, -2]
++            changed = archive[key + "_changed"][test]
++            changed_count = int(changed[:, -2, -2].sum())
++            changed_sse = np.maximum(0., np.einsum("i,tij,j->t", residual, changed, residual)).sum()
+             rows.append(dict(grid=key, params=len(weights), weights=weights[:-1].tolist(), bias=float(weights[-1]),
+                              rmse=float(255*np.sqrt(sse.sum()/counts.sum())),
++                             changed_pixels=changed_count, all_pixels=int(counts.sum()),
++                             changed_rmse=float(255*np.sqrt(changed_sse/changed_count)) if changed_count else None,
+                              frame_rmse=(255*np.sqrt(sse/counts)).tolist()))
+     results = dict(train_frames=frames[train].tolist(), test_frames=frames[test].tolist(),
+                    omitted_frames=frames[~(train|test)].tolist(), conditions=rows)
+@@ -468,7 +475,8 @@
+     print(f"Image reconstruction: {train.sum()} training frames, {test.sum()} held-out, "
+           f"{(~(train|test)).sum()} buffer frames. Unit: grey level 0-255.")
+     for row in rows:
+-        print(f"{row['grid']:28} params={row['params']:2}  RMSE={row['rmse']:.3f}")
++        moving = "n/a" if row['changed_rmse'] is None else f"{row['changed_rmse']:.3f}"
++        print(f"{row['grid']:28} params={row['params']:2}  RMSE={row['rmse']:.3f}  changed={moving}")
+ 
+ 
+ def main(argv=None):

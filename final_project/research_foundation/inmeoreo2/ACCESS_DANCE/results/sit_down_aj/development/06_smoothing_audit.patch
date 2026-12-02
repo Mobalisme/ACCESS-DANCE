@@ -1,0 +1,146 @@
+diff --git a/scripts/access_dance_02_postprocess.py b/scripts/access_dance_02_postprocess.py
+--- a/scripts/access_dance_02_postprocess.py
++++ b/scripts/access_dance_02_postprocess.py
+@@ -1,6 +1,7 @@
+ """2. Apply the course height correction and compare upper-body processing methods."""
+ import argparse
+ import ast
++import csv
+ import json
+ from pathlib import Path
+ 
+@@ -185,12 +186,134 @@
+         return moments
+ 
+ 
++AUDIT_FILTERS = {"MA5": "mean", "SG5": "quadratic", "Coherence5": "coherence"}
++
++
++def measured_arm_ranges(out, frames, raw, centered, usable, scale):
++    """Use the same observed wrist and timestamps in every paired comparison."""
++    from access_dance_03_compare import arm_intervals
++
++    labels_path = out.parent / "reviewed_segments.csv"
++    with labels_path.open(encoding="utf-8-sig", newline="") as stream:
++        labels = {r["clip_id"]: r for r in csv.DictReader(stream)}
++    relative_cm = (raw - raw[:, SHOULDERS].mean(axis=1)[:, None]) * 100
++    selections = arm_intervals(labels_path, frames, usable, relative_cm)
++    trajectories = {}
++    for name, mode in AUDIT_FILTERS.items():
++        processed = smooth(centered, frames, usable, 5, mode)
++        trajectories[name] = ((processed[:, :, 1] - processed[:, SHOULDERS, 1].mean(axis=1)[:, None])
++                              * (100 * scale))
++    records = []
++    for clip_id, wrist, indices, extent in selections:
++        label = labels[clip_id]
++        start, stop = int(label["clip_start_frame_inclusive"]), int(label["clip_end_frame_exclusive"])
++        inside = (frames >= start) & (frames < stop)
++        coverage = {str(w): int((inside & usable[:, [*SHOULDERS, w]].all(axis=1)).sum()) for w in (15, 16)}
++        row = dict(clip_id=clip_id, label=label["manual_label"], annotated_frames=stop-start,
++                   recording_start_s=float(label["recording_start_s"]), valid_frames_by_wrist=coverage,
++                   selected_wrist=wrist, raw_range_cm=extent, methods={})
++        if wrist is not None:
++            for name, y in trajectories.items():
++                filtered = float(np.ptp(y[indices, wrist]))
++                row["methods"][name] = dict(range_cm=filtered, signed_difference_cm=filtered-extent)
++        records.append(row)
++    groups = {}
++    for label in ("Arm Raise", "Arm Lower"):
++        labelled = [r for r in records if r["label"] == label]
++        chosen = [r for r in labelled if r["selected_wrist"] is not None]
++        methods = {}
++        for name in AUDIT_FILTERS:
++            diffs = [r["methods"][name]["signed_difference_cm"] for r in chosen]
++            methods[name] = dict(median_signed_cm=float(np.median(diffs)) if diffs else None,
++                                 median_absolute_cm=float(np.median(np.abs(diffs))) if diffs else None)
++        groups[label] = dict(evaluated=len(chosen), annotated=len(labelled), methods=methods)
++    return records, groups
++
++
++def central_spike_test(frames, visibility, centered, scale):
++    """Compare paired perturbations against an observed reference, in shoulder widths."""
++    candidates = np.arange(0, len(frames)-4, 5)[:, None] + np.arange(5)
++    valid = (visibility[:, [*SHOULDERS, 16]] >= .8).all(axis=1) & np.isfinite(centered[:, 16]).all(axis=1)
++    good = valid[candidates].all(axis=1) & (np.diff(frames[candidates], axis=1) == 1).all(axis=1)
++    windows = candidates[good]
++    summary = dict(visibility_min=.8, wrist=16, nonoverlap_windows=len(windows), method_results=[])
++    if not len(windows):
++        return summary
++    observed = centered[windows, 16]
++    target = observed[:, 2, :]
++    directions = np.vstack((np.eye(3), -np.eye(3)))
++    for amplitude in (0., .1, .3):
++        axes = directions if amplitude else directions[:1]
++        inputs = np.repeat(observed[:, None], len(axes), axis=1)
++        inputs[:, :, 2] += amplitude * axes
++        # Each independent window/direction is a track with exactly five frames.
++        tracks = inputs.reshape(-1, 5, 3).transpose(1, 0, 2)
++        available = np.ones(tracks.shape[:2], dtype=bool)
++        base_cm = amplitude * scale * 100
++        for name, mode in AUDIT_FILTERS.items():
++            estimates = smooth(tracks, np.arange(5), available, 5, mode)[2].reshape(len(windows), len(axes), 3)
++            distances_cm = np.linalg.norm(estimates - target[:, None, :], axis=2) * (100*scale)
++            errors = np.sqrt(np.mean(distances_cm**2, axis=1))
++            summary["method_results"].append(dict(method=name, displacement_shoulder_widths=amplitude,
++                unfiltered_error_cm=base_cm, median_window_rmse_cm=float(np.median(errors)),
++                p90_window_rmse_cm=float(np.percentile(errors,90)), windows_below_unfiltered=int((errors < base_cm).sum())))
++    return summary
++
++
++def audit_smoothing(out):
++    frames, raw, visibility = read_raw(out / "raw_keypoints.npz")
++    with np.load(out / "comparison.npz", allow_pickle=False) as data:
++        if not np.array_equal(data["frame"], frames) or not np.array_equal(data["A"], raw, equal_nan=True):
++            raise ValueError("Raw and comparison data do not match.")
++        if not np.array_equal(data["visibility"], visibility, equal_nan=True):
++            raise ValueError("Visibility mismatch.")
++        threshold, centered = float(data["visibility_threshold"]), data["D"]
++        scale = float(data["shoulder_scale_m"])
++    vis_ok = np.isfinite(raw).all(axis=2) & (visibility >= threshold)
++    shoulder_width = np.linalg.norm(raw[:, 11] - raw[:, 12], axis=1)
++    valid = vis_ok[:, SHOULDERS].all(axis=1) & (shoulder_width > 1e-8)
++    widths = shoulder_width[valid]
++    if not len(widths) or not np.isclose(np.median(widths), scale):
++        raise ValueError("Saved scale does not match the valid shoulder-width median.")
++    midpoint = raw[:, SHOULDERS].mean(axis=1)
++    expected = (raw - midpoint[:, None]) / scale
++    expected[~valid] = np.nan
++    np.testing.assert_allclose(centered, expected, rtol=1e-6, atol=1e-6, equal_nan=True)
++    usable = vis_ok & np.isfinite(centered).all(axis=2)
++    records, groups = measured_arm_ranges(out, frames, raw, centered, usable, scale)
++    normalization = dict(visibility_min=threshold, reliable_frames=int(len(widths)),
++                        shoulder_width_p10_median_p90_cm=(100*np.percentile(widths,[10,50,90])).tolist(),
++                        roundtrip_max_abs_cm=float(np.nanmax(np.abs(centered[valid]*scale + midpoint[valid,None] - raw[valid]))*100))
++    spikes = central_spike_test(frames, visibility, centered, scale)
++    result = dict(normalization=normalization, minimum_segment_coverage=.8,
++                  arm_segments=records, grouped_ranges=groups, central_spike_test=spikes)
++    output = out / "smoothing_audit.json"
++    output.write_text(json.dumps(result, ensure_ascii=False, allow_nan=False, indent=2), encoding="utf-8")
++    print(f"Shoulder scale {100*scale:.2f} cm | {len(widths)} reliable frames")
++    for name, group in groups.items():
++        print(f"{name} {group['evaluated']}/{group['annotated']} clips | median absolute range differences (cm)")
++        for method, values in group["methods"].items():
++            error = values["median_absolute_cm"]
++            print(f"  {method}: {error:.2f}" if error is not None else f"  {method}: unavailable")
++    print(f"Known synthetic central spikes on measured right-wrist tracks: {spikes['nonoverlap_windows']} windows")
++    for row in spikes["method_results"]:
++        print(f"  {row['unfiltered_error_cm']:.2f} cm input | {row['method']} | "
++              f"window RMSE median {row['median_window_rmse_cm']:.2f} cm")
++    print(output.resolve())
++    return result
++
++
+ def main(argv=None):
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument("run_dir", type=Path)
++    parser.add_argument("--audit-smoothing", action="store_true",
++                        help="Measure normalization, per-action motion ranges and known central position spikes")
+     parser.add_argument("--visibility", type=float, default=0.5)
+     parser.add_argument("--window", type=int, default=5)
+     args = parser.parse_args(argv)
++    if args.audit_smoothing:
++        audit_smoothing(args.run_dir)
++        return
+     if not 0 <= args.visibility <= 1 or args.window < 5 or args.window % 2 != 1:
+         parser.error("Use visibility in [0, 1] and an odd smoothing window of at least 5.")
+     info = json.loads((args.run_dir / "source.json").read_text(encoding="utf-8"))

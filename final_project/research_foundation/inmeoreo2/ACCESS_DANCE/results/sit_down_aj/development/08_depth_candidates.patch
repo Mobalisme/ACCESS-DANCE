@@ -1,0 +1,170 @@
+diff --git a/scripts/access_dance_02_postprocess.py b/scripts/access_dance_02_postprocess.py
+--- a/scripts/access_dance_02_postprocess.py
++++ b/scripts/access_dance_02_postprocess.py
+@@ -6,7 +6,6 @@
+ from pathlib import Path
+ 
+ import numpy as np
+-from access_dance_01_extract import read_raw
+ 
+ SHOULDERS = [11, 12]
+ 
+@@ -261,6 +260,7 @@
+ 
+ 
+ def audit_smoothing(out):
++    from access_dance_01_extract import read_raw
+     frames, raw, visibility = read_raw(out / "raw_keypoints.npz")
+     with np.load(out / "comparison.npz", allow_pickle=False) as data:
+         if not np.array_equal(data["frame"], frames) or not np.array_equal(data["A"], raw, equal_nan=True):
+@@ -303,20 +303,149 @@
+     return result
+ 
+ 
++def depth_candidates(out):
++    """Test hidden wrist Z against its saved observation; XY is in the pose frame."""
++    from access_dance_01_extract import read_raw
++    frames, raw, visibility = read_raw(out / "raw_keypoints.npz")
++    # Subtract the shoulder midpoint, without rescaling MediaPipe metres.
++    points = raw - raw[:, SHOULDERS].mean(axis=1)[:, None, :]
++    usable = (visibility >= .8) & np.isfinite(points).all(axis=2)
++    span = int(frames[-1] - frames[0] + 1)
++    train = frames < frames[0] + .60 * span
++    test = frames >= frames[0] + .67 * span
++    rows, calibration = [], {}
++    names = ("previous", "temporal", "bone_nearest", "particle_relation")
++    for side, elbow, wrist in (("left",13,15), ("right",14,16)):
++        ok = usable[:, [11,12,elbow,wrist]].all(axis=1)
++        lengths = np.linalg.norm(points[:,wrist] - points[:,elbow], axis=1)
++        values = lengths[ok & train]
++        centers = np.flatnonzero(ok[1:-1] & ok[:-2] & ok[2:] &
++                                 (np.diff(frames)[:-1] == 1) & (np.diff(frames)[1:] == 1)) + 1
++        fit = centers[train[centers+1]]
++        if not len(values) or not len(fit):
++            continue
++        z = points[:,wrist,2]
++        bone = float(np.median(values))
++        # Use only calibration observations to choose both energy scales.
++        sigma_b = max(.005, float(1.4826*np.median(np.abs(values-bone))))
++        sigma_t = max(.005, float(1.4826*np.median(np.abs(z[fit]-(z[fit-1]+z[fit+1])*.5))))
++        calibration[side] = dict(bone_m=bone, sigma_bone_m=sigma_b, sigma_temporal_m=sigma_t,
++                                 fit_bones=int(values.size), fit_triplets=int(fit.size))
++        last_frame = -np.inf
++        for t in centers[test[centers-1]]:
++            if frames[t] - last_frame < 3:
++                continue
++            last_frame = frames[t]
++            # The centre wrist Z is hidden until scoring.  Both adjacent frames
++            # are available only in offline processing.
++            before, after = z[t-1], z[t+1]
++            temporal = (before+after)/2
++            radial = np.linalg.norm(points[t,wrist,:2]-points[t,elbow,:2])
++            ez = points[t,elbow,2]
++            feasible = bool(radial <= bone)
++            roots = ez + np.array([-1.,1.])*np.sqrt(max(0.,bone**2-radial**2))
++            inferred = roots[np.argmin(np.abs(roots-temporal))] if feasible else temporal
++            hypotheses = np.array([temporal-sigma_t, temporal, temporal+sigma_t])
++            if feasible:
++                hypotheses = np.unique(np.r_[hypotheses, roots])
++            residual = np.hypot(radial,hypotheses-ez)-bone
++            energy = .5*((hypotheses-temporal)/sigma_t)**2 + .5*(residual/sigma_b)**2
++            weights = np.exp(-(energy-energy.min()))
++            weights /= weights.sum()
++            estimate = dict(zip(names, map(float,(before,temporal,inferred,weights@hypotheses))))
++            rows.append(dict(wrist=side, frame=int(frames[t]), feasible=feasible,
++                             observed_z_m=float(z[t]), predicted_z_m=estimate,
++                             hypotheses_m=hypotheses.tolist(), normalized_scores=weights.tolist()))
++    if not rows:
++        raise ValueError("No separated calibration/test observations meet the visibility rule.")
++    metrics = {}
++    for group in ("both","left","right"):
++        group_rows = [r for r in rows if group == "both" or r["wrist"]==group]
++        if not group_rows:
++            continue
++        measures = {}
++        for name in names:
++            err = np.array([r["predicted_z_m"][name]-r["observed_z_m"] for r in group_rows])*100
++            measures[name] = dict(mae_cm=float(np.mean(np.abs(err))), rmse_cm=float(np.sqrt(np.mean(err**2))),
++                                  p90_abs_cm=float(np.percentile(np.abs(err),90)))
++        metrics[group] = dict(wrist_frames=len(group_rows), infeasible=sum(not r["feasible"] for r in group_rows),
++                              methods=measures)
++    result = dict(target="Artificially hidden MediaPipe shoulder-relative wrist Z in metres", visibility_min=.8,
++                  fit_fraction=.60, test_from_fraction=.67, calibration=calibration, groups=metrics, windows=rows)
++    (out/"depth_candidates.json").write_text(json.dumps(result,indent=2,allow_nan=False), encoding="utf-8")
++    print(f"Hidden observed wrist Z: {len(rows)} wrist/frame observations; units: cm")
++    for name,m in metrics["both"]["methods"].items():
++        print(f"{name:20} MAE={m['mae_cm']:.3f}   RMSE={m['rmse_cm']:.3f}   P90={m['p90_abs_cm']:.3f}")
++    print(out/"depth_candidates.json")
++
++
++def check_hex_backward(out):
++    """Synthetic operator check in a PyTorch environment, independent of OpenCV."""
++    import torch
++    class HexConv(torch.nn.Module):
++        def __init__(self):
++            super().__init__()
++            self.weight = torch.nn.Parameter(torch.zeros(7, dtype=torch.float64))
++            self.bias = torch.nn.Parameter(torch.zeros((), dtype=torch.float64))
++
++        def forward(self, cells, neighbours):
++            # Dimension 0 indexes actual axial cells. Dimension 1 is centre + six neighbours.
++            return (cells[neighbours] * self.weight).sum(dim=-1) + self.bias
++
++    coords = [(q,r) for q in range(-5,6) for r in range(-5,6) if abs(q+r)<=5]
++    ids = {qr:i for i,qr in enumerate(coords)}
++    offsets = ((0,0), *HEX_RING)
++    centres = [(q,r) for q,r in coords if all((q+dq,r+dr) in ids for dq,dr in offsets)]
++    lookup = torch.tensor([[ids[q+dq,r+dr] for dq,dr in offsets] for q,r in centres])
++    xy = np.array([(np.sqrt(3)*(q+r/2),1.5*r) for q,r in offsets[1:]])
++    np.testing.assert_allclose(np.linalg.norm(xy,axis=1),np.sqrt(3))
++    generator = torch.Generator().manual_seed(42)
++    data = torch.randn(len(coords), dtype=torch.float64, generator=generator)
++    true_kernel = torch.tensor([.25,-.15,.30,.07,-.09,.18,.05], dtype=torch.float64)
++    target = data[lookup] @ true_kernel + .11
++    layer = HexConv()
++    optimizer = torch.optim.SGD(layer.parameters(), lr=.12)
++    initial = float(torch.mean((layer(data,lookup)-target)**2).detach())
++    for step in range(160):
++        optimizer.zero_grad()
++        loss = torch.mean((layer(data,lookup)-target)**2)
++        loss.backward()
++        if step==0:
++            gradients = [*layer.weight.grad.tolist(),float(layer.bias.grad)]
++        optimizer.step()
++    final = float(torch.mean((layer(data,lookup)-target)**2).detach())
++    assert final < initial*1e-7 and all(abs(v)>1e-10 for v in gradients)
++    result = dict(input="synthetic axial lattice, one channel", seed=42, valid_centres=len(centres),
++                  torch_version=str(torch.__version__), initial_mse=initial, final_mse=final,
++                  first_gradients=gradients, fitted_weights=layer.weight.detach().tolist(), bias=float(layer.bias.detach()))
++    (out/"hex_backward_check.json").write_text(json.dumps(result,indent=2),encoding="utf-8")
++    print(f"Synthetic 7 weights + bias: {len(centres)} centres; MSE {initial:.6g} -> {final:.6g}")
++
++
+ def main(argv=None):
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument("run_dir", type=Path)
+-    parser.add_argument("--audit-smoothing", action="store_true",
++    mode = parser.add_mutually_exclusive_group()
++    mode.add_argument("--audit-smoothing", action="store_true",
+                         help="Measure normalization, per-action motion ranges and known central position spikes")
++    mode.add_argument("--depth-candidates", action="store_true", help="Hide observed wrist Z and score temporal and anatomical candidates")
++    mode.add_argument("--hex-backward", action="store_true", help="Run a synthetic PyTorch axial-kernel gradient test")
+     parser.add_argument("--visibility", type=float, default=0.5)
+     parser.add_argument("--window", type=int, default=5)
+     args = parser.parse_args(argv)
++    if args.depth_candidates:
++        depth_candidates(args.run_dir)
++        return
++    if args.hex_backward:
++        check_hex_backward(args.run_dir)
++        return
+     if args.audit_smoothing:
+         audit_smoothing(args.run_dir)
+         return
+     if not 0 <= args.visibility <= 1 or args.window < 5 or args.window % 2 != 1:
+         parser.error("Use visibility in [0, 1] and an odd smoothing window of at least 5.")
+     info = json.loads((args.run_dir / "source.json").read_text(encoding="utf-8"))
++    from access_dance_01_extract import read_raw
+     frames, raw, vis = read_raw(args.run_dir / "raw_keypoints.npz")
+     methods, usable, scale = conditions(Path(info["course"]), frames, raw, vis, args.visibility, args.window)
+     np.savez_compressed(args.run_dir / "comparison.npz", frame=frames, **methods,

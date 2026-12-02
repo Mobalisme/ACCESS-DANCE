@@ -1,0 +1,10 @@
+{
+  "verified_imported_files": 846,
+  "imported_checkpoints": 31,
+  "verified_new_checkpoints": 30,
+  "joint_prediction_rows_replayed": 990,
+  "maximum_coordinate_replay_delta_px": 5.492410309670959e-05,
+  "action_labels": 30,
+  "archived_video_sha256": "6363ecfce3e78369c6e0edcfe2f4fd42587734589a35782e3b85fba342f4c348",
+  "baseline_onnx_sha256": "5c0a4bf67953e6d2ac43ce15e77dc9d5d354ae18430a47d2c5963a7bc5683e3c"
+}

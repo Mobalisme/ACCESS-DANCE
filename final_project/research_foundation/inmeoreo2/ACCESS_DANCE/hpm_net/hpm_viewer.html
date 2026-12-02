@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HPM-Net · 3D 모션 실험</title>
+<style>
+:root{color-scheme:dark;--bg:#101923;--panel:#182735;--ink:#eaf3fa;--soft:#a8bfd1;--mint:#70e8c5;--gold:#ffc87b;--rule:#344d60}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Malgun Gothic",system-ui,sans-serif}
+main{max-width:1500px;margin:auto;padding:26px 28px}header{display:flex;align-items:end;justify-content:space-between;border-bottom:1px solid var(--rule);margin-bottom:14px;gap:16px}
+h1{font-size:clamp(1.55rem,3vw,2.6rem);letter-spacing:-.045em;margin:0 0 10px}h2{font-size:1rem;margin:0 0 10px}p{margin:6px 0;color:var(--soft)}
+header p{margin:0 0 13px}button,select{border:1px solid var(--rule);background:#203344;color:var(--ink);padding:8px 12px;border-radius:5px;font:inherit}button{cursor:pointer}button:hover{border-color:var(--mint)}
+#interface{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:0 0 18px}input[type=range]{accent-color:var(--mint);width:min(26vw,360px)}#clock{font-variant-numeric:tabular-nums;color:var(--mint)}
+.grid{display:grid;grid-template-columns:minmax(160px,.68fr) minmax(245px,1fr) minmax(330px,1.7fr);gap:14px}
+.pane{background:var(--panel);border:1px solid var(--rule);padding:13px;border-radius:8px;min-width:0}
+.bar{display:flex;gap:8px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.pane img{width:100%;height:395px;display:block;object-fit:contain;background:#101923;border-radius:5px}
+canvas{width:100%;display:block;border-radius:6px;background:#101923}#scene{touch-action:none;cursor:grab}#scene:active{cursor:grabbing}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.controls button{padding:4px 10px}
+table{width:100%;border-collapse:collapse;font-size:.9rem}th,td{text-align:left;padding:6px;border-bottom:1px solid var(--rule)}td:last-child{text-align:right}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.mint{color:var(--mint)}.gold{color:var(--gold)}
+.meter{height:5px;background:#314858;display:block;margin-top:3px}.meter i{height:100%;background:var(--mint);display:block}
+@media(max-width:1000px){.grid{grid-template-columns:1fr 1.3fr}.grid section:last-child{grid-column:1/-1}}
+@media(max-width:590px){main{padding:13px}.grid,.details{display:block}.pane{margin-bottom:12px}header{display:block}}
+</style>
+<main>
+<header><h1>HPM-Net <span class="mint">3D 모션 실험</span></h1><p>실제 입력 Pexels 8527465 · 합성 데이터로 학습한 모델</p></header>
+<div id="interface">
+ <label>입력 구간 <select id="win"></select></label>
+ <label>프레임 <input id="frame" type="range" min="0" max="11" value="5"></label>
+ <button type="button" id="play">재생</button><output id="clock"></output>
+</div>
+<div class="grid">
+ <section class="pane">
+  <div class="bar"><h2>원본 영상</h2><label><input type="checkbox" id="marks" checked> 2D 관절</label></div>
+  <img id="source" alt="프레임에 정렬된 휠체어 영상">
+ </section>
+ <section class="pane">
+  <div class="bar"><h2>육각 커널 출력</h2><label>채널 <select id="channel"></select></label></div>
+  <canvas id="hex" width="480" height="520" aria-label="Axial 육각 특징 맵"></canvas>
+  <p id="cellinfo">셀을 선택하면 axial 좌표와 활성값을 표시합니다.</p>
+ </section>
+ <section class="pane">
+  <div class="bar"><h2>깊이 단면과 3D 관계</h2>
+   <select id="mode" aria-label="3D 표시 방법"><option value="particles">깊이 단면 · 입자 · 관계</option>
+   <option value="skeleton">초기 · 보정 스켈레톤</option><option value="height">교수님 높이 보정</option><option value="trajectory">3D 관절 궤적</option></select>
+  </div>
+  <canvas id="scene" width="760" height="525" aria-label="회전 가능한 3차원 좌표"></canvas>
+  <div class="controls">
+   <button type="button" id="front">정면</button><button type="button" id="side">측면</button><button type="button" id="iso">사선</button>
+   <label>관절 <select id="joint"></select></label>
+   <label><input type="checkbox" checked id="links"> 관계 선</label>
+  </div>
+  <p id="description"></p>
+ </section>
+</div>
+<div class="details">
+ <section class="pane"><h2>모델의 구간별 행동 예측</h2><p id="prediction"></p><table id="probs" aria-label="행동 점수"></table></section>
+ <section class="pane"><h2>입자 후보와 관계 가중치</h2><p id="jointinfo"></p><table id="particles" aria-label="선택 관절의 후보"></table><p id="relationinfo"></p></section>
+</div>
+</main>
+<script id="dataset" type="application/json">__HPM_DATA__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.querySelector("#dataset").textContent);
+const find=id=>document.getElementById(id);
+const state={w:0,t:5,channel:0,joint:5,yaw:.62,pitch:.35,cell:null};
+const palette={gold:"#ffc87b",mint:"#70e8c5",white:"#eaf3fa",blue:"#73b4ef"};
+const controls={win:find("win"),frame:find("frame"),channel:find("channel"),joint:find("joint"),mode:find("mode")};
+function opt(select,label,i){select.add(new Option(label,String(i)))}
+data.windows.forEach((win,i)=>opt(controls.win,"f"+win.info.start+" – f"+(win.info.end-1),i));
+data.joints.forEach((joint,i)=>opt(controls.joint,joint,i));
+for(let i=0;i<16;i++)opt(controls.channel,i,i);
+controls.joint.value=5;
+const hex=find("hex"), scene=find("scene"), hx=hex.getContext("2d"), cx=scene.getContext("2d");
+let cellScreen=[];
+function line(c,a,b,color,width=1){c.strokeStyle=color;c.lineWidth=width;c.beginPath();c.moveTo(a[0],a[1]);c.lineTo(b[0],b[1]);c.stroke()}
+function circle(c,x,y,rad,fill){c.beginPath();c.arc(x,y,rad,0,2*Math.PI);c.fillStyle=fill;c.fill()}
+function text(c,label,x,y,color=palette.white,size=13){c.font=size+"px system-ui";c.fillStyle=color;c.fillText(label,x,y)}
+function current(){return data.windows[state.w].data[state.t]}
+function renderHex(f){
+ hx.clearRect(0,0,hex.width,hex.height);
+ const field=f.feature.map(row=>row[state.channel]),extent=Math.max(.0001,...field.map(Math.abs));
+ const visible=data.cells.map((c,i)=>f.valid[i]?c:null).filter(Boolean);
+ const xmin=Math.min(-2.15,...visible.map(p=>p[0])),xmax=Math.max(2.15,...visible.map(p=>p[0]));
+ const ymin=Math.min(-1.70,...visible.map(p=>p[1])),ymax=Math.max(.65,...visible.map(p=>p[1]));
+ const z=Math.min(414/(xmax-xmin),405/(ymax-ymin));
+ cellScreen=data.cells.map(([x,y])=>[43+(x-xmin)*z,45+(ymax-y)*z]);
+ const radius=z*.42*Math.sqrt(2/Math.sqrt(3))/Math.sqrt(3);
+ cellScreen.forEach(([x,y],i)=>{
+  if(!f.valid[i])return;
+  const value=field[i],a=Math.abs(value)/extent;
+  hx.beginPath();
+  for(let j=0;j<6;j++){const angle=Math.PI*(j/3+1/6),u=x+radius*Math.cos(angle),v=y+radius*Math.sin(angle);
+   if(j===0)hx.moveTo(u,v);else hx.lineTo(u,v)}
+  hx.closePath();
+  hx.fillStyle=value<0?"rgba(243,144,169,"+(.17+.77*a)+")":"rgba(72,226,193,"+(.17+.77*a)+")";hx.fill();
+  hx.strokeStyle=i===state.cell?palette.white:"#456071";hx.lineWidth=i===state.cell?2.8:1;hx.stroke();
+ });
+ const p=cellScreen[f.joint_cells[state.joint]];
+ circle(hx,p[0],p[1],5,palette.gold);
+ text(hx,"−"+extent.toFixed(3)+"     0     +"+extent.toFixed(3),38,485);
+ text(hx,"● "+data.joints[state.joint],38,510,palette.gold);
+ const id=state.cell??f.joint_cells[state.joint];
+ find("cellinfo").textContent="셀 "+id+" · (q, r) = ("+data.axial[id].join(", ")+") · 활성값 "+field[id].toFixed(4);
+}
+function project(p){
+ const cy=Math.cos(state.yaw),sy=Math.sin(state.yaw),cp=Math.cos(state.pitch),sp=Math.sin(state.pitch);
+ const x=p[0]*cy-p[2]*sy, z=p[0]*sy+p[2]*cy, y=p[1]*cp-z*sp;
+ return [scene.width*.50 + x*158,scene.height*.40-y*158,p[1]*sp+z*cp];
+}
+function worldLine(a,b,color,width){line(cx,project(a),project(b),color,width)}
+function skeleton(points,color){
+ data.bones.forEach(([a,b])=>worldLine(points[a],points[b],color,3));
+ points.forEach(p=>{const q=project(p);circle(cx,q[0],q[1],3.4,color)});
+}
+function sceneDraw(f){
+ cx.clearRect(0,0,scene.width,scene.height);
+ const mode=controls.mode.value, unit=data.scale_m;
+ const origin=[-1.6,-1.22,0];
+ [[1,0,0],[0,1,0],[0,0,1]].forEach((axis,i)=>{const end=origin.map((v,k)=>v+axis[k]*.38);
+  worldLine(origin,end,palette.blue,2);const p=project(end);text(cx,"XYZ"[i],p[0]+5,p[1],palette.blue)});
+ if(mode==="height"){
+  const y0=(f.raw_m[0][1]+f.raw_m[1][1])*.5;
+  const relative=rows=>rows.map(p=>[p[0]/unit,(p[1]-y0)/unit,p[2]/unit]);
+  skeleton(relative(f.raw_m),palette.gold);skeleton(relative(f.height_m),palette.mint);
+  const lift=(f.height_m[0][1]-f.raw_m[0][1])*100;
+  text(cx,"A raw   /   B foot-height adjustment   •   "+lift.toFixed(2)+" cm",19,28);
+ }else{
+  skeleton(f.xyz_raw,palette.gold);skeleton(f.xyz_out,palette.mint);
+  text(cx,"MediaPipe prior   /   HPM output     •     1 unit = "+(100*unit).toFixed(1)+" cm",19,28);
+ }
+ if(mode==="trajectory"){
+  const win=data.windows[state.w];
+  win.track.forEach((tr,i)=>{for(let t=1;t<tr.length;t++)
+   worldLine(tr[t-1][state.joint],tr[t][state.joint],i?palette.mint:palette.gold,2.4)});
+ }else if(mode==="particles"){
+  const anchor=f.xyz_raw[state.joint];
+  data.slices.forEach((dz,i)=>{
+   const z=anchor[2]+dz, x=anchor[0], y=anchor[1];
+   const poly=[[x-.34,y-.27,z],[x+.34,y-.27,z],[x+.34,y+.27,z],[x-.34,y+.27,z]];
+   for(let j=0;j<4;j++)worldLine(poly[j],poly[(j+1)%4],"#38566c",1);
+   const pos=project(poly[2]);text(cx,String(i),pos[0]+3,pos[1],palette.blue,10);
+  });
+  if(find("links").checked)f.links.filter(l=>l.joint===state.joint).forEach(l=>{
+   const color=l.kind===0?"#efaa64":l.kind===1?"#81a8e6":"#d390ed";
+   worldLine(l.from,l.to,color,1+6*l.w);
+  });
+  f.particles.map(p=>({...p,pos:project(p.xyz)})).sort((a,b)=>b.pos[2]-a.pos[2]).forEach(p=>{
+    const focus=p.j===state.joint;
+    circle(cx,p.pos[0],p.pos[1],focus?4+11*p.w:2+4*p.w,focus?"#fcce83":"#829bce80");
+  });
+ }
+ const desc={particles:"드래그해 회전합니다. 회색 평면은 선택 관절의 깊이층입니다. 점 크기는 후보 확률, 선 굵기는 저장된 관계 가중치입니다.",
+  skeleton:"황색은 MediaPipe 어깨 정규화 좌표, 청록은 HPM 출력입니다.",
+  height:"황색은 원래 XYZ, 청록은 수업 코드의 발끝 높이 보정입니다. 이 뷰는 같은 카메라 기준으로 그렸습니다.",
+  trajectory:"선택 관절의 12개 시점 궤적입니다. 프레임을 움직이면 현재 자세가 바뀝니다."};
+ find("description").textContent=desc[mode];
+}
+function renderDetails(f){
+ const info=data.windows[state.w].info, cls=[];
+ for(const [name,p] of Object.entries(info.probability))cls.push("<tr><td>"+name+
+  '<span class="meter"><i style="width:'+100*p+'%"></i></span></td><td>'+p.toFixed(3)+"</td></tr>");
+ find("prediction").textContent="영상 판독 "+info.reference+" · 예측 "+info.predicted+" · 구간 전체로 계산";
+ find("probs").innerHTML=cls.join("");
+ const rows=f.particles.filter(x=>x.j===state.joint).sort((a,b)=>b.w-a.w);
+ find("jointinfo").textContent=data.joints[state.joint]+" · 후보 "+rows.length+"개 · 셀 "+f.joint_cells[state.joint]+" · 단위 cm";
+ find("particles").innerHTML="<tr><th>층</th><th>XYZ</th><th>확률</th></tr>"+rows.map(r=>"<tr><td>"+r.slice+"</td><td>"+
+ r.xyz.map(x=>(100*data.scale_m*x).toFixed(1)).join(" / ")+"</td><td>"+r.w.toFixed(3)+"</td></tr>").join("");
+ const links=f.links.filter(x=>x.joint===state.joint).sort((a,b)=>b.w-a.w);
+ find("relationinfo").textContent=links.map(l=>data.joints[l.source]+(l.dt<0?" (이전)":l.dt>0?" (이후)":"")+" "+l.w.toFixed(3)).join(" · ");
+}
+function refresh(){
+ const f=current();find("source").src=find("marks").checked?f.image:f.video;
+ find("clock").textContent="f"+f.f+" · "+f.time.toFixed(2)+"초";
+ renderHex(f);sceneDraw(f);renderDetails(f);
+}
+controls.win.onchange=()=>{state.w=Number(controls.win.value);state.cell=null;refresh()};
+controls.frame.oninput=()=>{state.t=Number(controls.frame.value);refresh()};
+controls.joint.onchange=()=>{state.joint=Number(controls.joint.value);state.cell=null;refresh()};
+controls.channel.onchange=()=>{state.channel=Number(controls.channel.value);renderHex(current())};
+controls.mode.onchange=find("links").onchange=()=>sceneDraw(current());
+find("marks").onchange=refresh;
+let timer=null;
+find("play").onclick=()=>{if(timer){clearInterval(timer);timer=null;find("play").textContent="재생"}
+ else {find("play").textContent="정지";timer=setInterval(()=>{state.t=(state.t+1)%12;controls.frame.value=state.t;refresh()},105)}};
+for(const [id,yaw,pitch] of [["front",0,0],["side",Math.PI/2,0],["iso",.62,.35]])find(id).onclick=()=>{
+ state.yaw=yaw;state.pitch=pitch;sceneDraw(current())};
+let drag=null;
+scene.onpointerdown=e=>{scene.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]};
+scene.onpointerup=scene.onpointercancel=()=>{drag=null};
+scene.onpointermove=e=>{if(!drag)return;state.yaw+=(e.clientX-drag[0])*.012;
+ state.pitch=Math.min(1.30,Math.max(-1.30,state.pitch+(e.clientY-drag[1])*.01));drag=[e.clientX,e.clientY];sceneDraw(current())};
+hex.onclick=e=>{const r=hex.getBoundingClientRect(),x=(e.clientX-r.left)*hex.width/r.width,y=(e.clientY-r.top)*hex.height/r.height;
+ let best=Infinity;cellScreen.forEach((p,i)=>{if(!current().valid[i])return;const d=(p[0]-x)**2+(p[1]-y)**2;
+  if(d<best){best=d;state.cell=i}});renderHex(current())};
+refresh();
+</script>
+</html>

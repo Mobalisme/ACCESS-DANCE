@@ -1,0 +1,9 @@
+﻿joint,mediapipe_pose_id,rtmpose_coco17_id
+left_shoulder,11,5
+right_shoulder,12,6
+left_elbow,13,7
+right_elbow,14,8
+left_wrist,15,9
+right_wrist,16,10
+left_hip,23,11
+right_hip,24,12

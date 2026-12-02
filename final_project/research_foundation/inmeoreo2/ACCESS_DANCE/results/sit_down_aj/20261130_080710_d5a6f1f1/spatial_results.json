@@ -1,0 +1,382 @@
+{
+  "calibration_frames": 758,
+  "test_frames": 4038,
+  "calibration_length_cm": [
+    [
+      22.592712579380777,
+      18.714853500884598
+    ],
+    [
+      25.117077095352315,
+      25.482086974388796
+    ]
+  ],
+  "methods": {
+    "A": {
+      "bone_mae_cm": 3.545557229399544,
+      "bone_samples": 14485,
+      "wrists": {
+        "15": {
+          "valid_frames": 3529,
+          "pairs": 3507,
+          "axis_extent_cm": [
+            75.96369683742523,
+            114.59918469190599,
+            74.93705535307528
+          ],
+          "peak_speed_cm_s": 1985.0568955264582,
+          "p95_step_change_cm": 27.44373332621015,
+          "median_turn_deg": 55.57440672915926,
+          "p95_z_step_cm": 8.718246035277836
+        },
+        "16": {
+          "valid_frames": 3404,
+          "pairs": 3369,
+          "axis_extent_cm": [
+            86.2773697823286,
+            118.09639632701874,
+            72.29418414644897
+          ],
+          "peak_speed_cm_s": 2164.018638252306,
+          "p95_step_change_cm": 30.355780381156872,
+          "median_turn_deg": 52.30519462913368,
+          "p95_z_step_cm": 10.522785452194508
+        }
+      }
+    },
+    "B": {
+      "bone_mae_cm": 3.545557229399544,
+      "bone_samples": 14485,
+      "wrists": {
+        "15": {
+          "valid_frames": 3529,
+          "pairs": 3507,
+          "axis_extent_cm": [
+            75.96369683742523,
+            114.59918469190599,
+            74.93705535307528
+          ],
+          "peak_speed_cm_s": 1985.0568955264582,
+          "p95_step_change_cm": 27.44373332621015,
+          "median_turn_deg": 55.57440672915926,
+          "p95_z_step_cm": 8.718246035277836
+        },
+        "16": {
+          "valid_frames": 3404,
+          "pairs": 3369,
+          "axis_extent_cm": [
+            86.2773697823286,
+            118.09639632701874,
+            72.29418414644897
+          ],
+          "peak_speed_cm_s": 2164.018638252306,
+          "p95_step_change_cm": 30.355780381156872,
+          "median_turn_deg": 52.30519462913368,
+          "p95_z_step_cm": 10.522785452194508
+        }
+      }
+    },
+    "C": {
+      "bone_mae_cm": 3.7718304951853723,
+      "bone_samples": 14485,
+      "wrists": {
+        "15": {
+          "valid_frames": 3529,
+          "pairs": 3507,
+          "axis_extent_cm": [
+            72.78917476534843,
+            112.76145458221437,
+            63.16425886936485
+          ],
+          "peak_speed_cm_s": 1600.0280353118997,
+          "p95_step_change_cm": 5.876626917613318,
+          "median_turn_deg": 20.811956579085365,
+          "p95_z_step_cm": 4.093102483078838
+        },
+        "16": {
+          "valid_frames": 3404,
+          "pairs": 3369,
+          "axis_extent_cm": [
+            81.3130908459425,
+            116.07188224792479,
+            64.13356957957149
+          ],
+          "peak_speed_cm_s": 1353.4751548549682,
+          "p95_step_change_cm": 6.7526297253803085,
+          "median_turn_deg": 20.94232107939366,
+          "p95_z_step_cm": 4.24432586785406
+        }
+      }
+    },
+    "D": {
+      "bone_mae_cm": 3.545557229399544,
+      "bone_samples": 14485,
+      "wrists": {
+        "15": {
+          "valid_frames": 3529,
+          "pairs": 3507,
+          "axis_extent_cm": [
+            75.96369683742523,
+            114.59918469190599,
+            74.93705535307528
+          ],
+          "peak_speed_cm_s": 1985.0568955264582,
+          "p95_step_change_cm": 27.44373332621015,
+          "median_turn_deg": 55.57440672915926,
+          "p95_z_step_cm": 8.718246035277836
+        },
+        "16": {
+          "valid_frames": 3404,
+          "pairs": 3369,
+          "axis_extent_cm": [
+            86.2773697823286,
+            118.09639632701874,
+            72.29418414644897
+          ],
+          "peak_speed_cm_s": 2164.018638252306,
+          "p95_step_change_cm": 30.355780381156872,
+          "median_turn_deg": 52.30519462913368,
+          "p95_z_step_cm": 10.522785452194508
+        }
+      }
+    },
+    "E": {
+      "bone_mae_cm": 3.766265611445117,
+      "bone_samples": 14485,
+      "wrists": {
+        "15": {
+          "valid_frames": 3529,
+          "pairs": 3507,
+          "axis_extent_cm": [
+            72.86013826727869,
+            112.76145458221437,
+            63.029313103179454
+          ],
+          "peak_speed_cm_s": 1577.9854596388834,
+          "p95_step_change_cm": 5.836302637052889,
+          "median_turn_deg": 20.781928439803696,
+          "p95_z_step_cm": 4.081806357018644
+        },
+        "16": {
+          "valid_frames": 3404,
+          "pairs": 3369,
+          "axis_extent_cm": [
+            81.45023815333843,
+            116.13614559173584,
+            65.78974425792694
+          ],
+          "peak_speed_cm_s": 1308.3257481406856,
+          "p95_step_change_cm": 6.684498806183397,
+          "median_turn_deg": 20.910686947046127,
+          "p95_z_step_cm": 4.233332389965651
+        }
+      }
+    },
+    "F": {
+      "bone_mae_cm": 3.686809463729599,
+      "bone_samples": 14485,
+      "wrists": {
+        "15": {
+          "valid_frames": 3529,
+          "pairs": 3507,
+          "axis_extent_cm": [
+            73.14843269057978,
+            113.40465624773086,
+            65.0498814937124
+          ],
+          "peak_speed_cm_s": 1577.9854596388834,
+          "p95_step_change_cm": 9.829532731100958,
+          "median_turn_deg": 35.95420287770109,
+          "p95_z_step_cm": 5.1412728192589086
+        },
+        "16": {
+          "valid_frames": 3404,
+          "pairs": 3369,
+          "axis_extent_cm": [
+            81.45309963226502,
+            116.25549249103868,
+            66.6482736368184
+          ],
+          "peak_speed_cm_s": 1308.3257481406856,
+          "p95_step_change_cm": 10.07821490267593,
+          "median_turn_deg": 31.005803510861195,
+          "p95_z_step_cm": 5.346523387153951
+        }
+      }
+    },
+    "G": {
+      "bone_mae_cm": 1.3222901365215303,
+      "bone_samples": 14485,
+      "wrists": {
+        "15": {
+          "valid_frames": 3529,
+          "pairs": 3507,
+          "axis_extent_cm": [
+            80.20286440327924,
+            103.40266218493569,
+            76.79267505045756
+          ],
+          "peak_speed_cm_s": 2109.6322462268827,
+          "p95_step_change_cm": 29.65917703633045,
+          "median_turn_deg": 52.38829676178933,
+          "p95_z_step_cm": 8.979288469746164
+        },
+        "16": {
+          "valid_frames": 3404,
+          "pairs": 3369,
+          "axis_extent_cm": [
+            87.84906157689865,
+            113.66479657749635,
+            73.54550095301828
+          ],
+          "peak_speed_cm_s": 2153.1535202975615,
+          "p95_step_change_cm": 33.945992638305334,
+          "median_turn_deg": 49.14501039177205,
+          "p95_z_step_cm": 9.941818537676225
+        }
+      }
+    },
+    "H": {
+      "bone_mae_cm": 1.3697994250980934,
+      "bone_samples": 14485,
+      "wrists": {
+        "15": {
+          "valid_frames": 3529,
+          "pairs": 3507,
+          "axis_extent_cm": [
+            70.28985657394485,
+            102.89070048305129,
+            70.24349734145655
+          ],
+          "peak_speed_cm_s": 1520.562439981249,
+          "p95_step_change_cm": 11.372104602393762,
+          "median_turn_deg": 34.3185453125529,
+          "p95_z_step_cm": 5.502230143065809
+        },
+        "16": {
+          "valid_frames": 3404,
+          "pairs": 3369,
+          "axis_extent_cm": [
+            80.05889182680477,
+            113.08093823016912,
+            69.00337265535127
+          ],
+          "peak_speed_cm_s": 1249.1216081157045,
+          "p95_step_change_cm": 11.656418441683945,
+          "median_turn_deg": 29.741830358506302,
+          "p95_z_step_cm": 5.308621005548594
+        }
+      }
+    },
+    "I": {
+      "bone_mae_cm": 3.3462653777851434,
+      "bone_samples": 14485,
+      "wrists": {
+        "15": {
+          "valid_frames": 3529,
+          "pairs": 3507,
+          "axis_extent_cm": [
+            75.96369683742523,
+            114.59918469190599,
+            68.7721321824938
+          ],
+          "peak_speed_cm_s": 1985.0568955264582,
+          "p95_step_change_cm": 26.542636061978385,
+          "median_turn_deg": 46.80965237095987,
+          "p95_z_step_cm": 7.332939053885636
+        },
+        "16": {
+          "valid_frames": 3404,
+          "pairs": 3369,
+          "axis_extent_cm": [
+            86.2773697823286,
+            118.09639632701874,
+            71.17496747523546
+          ],
+          "peak_speed_cm_s": 2164.018638252306,
+          "p95_step_change_cm": 27.512989786013563,
+          "median_turn_deg": 41.43939469825171,
+          "p95_z_step_cm": 7.313058832660315
+        }
+      }
+    },
+    "J": {
+      "bone_mae_cm": 3.2593499732628275,
+      "bone_samples": 14485,
+      "wrists": {
+        "15": {
+          "valid_frames": 3529,
+          "pairs": 3507,
+          "axis_extent_cm": [
+            75.96369683742523,
+            114.59918469190599,
+            70.0
+          ],
+          "peak_speed_cm_s": 1956.4895637667319,
+          "p95_step_change_cm": 25.810551295778684,
+          "median_turn_deg": 48.70007819661677,
+          "p95_z_step_cm": 6.914902739295292
+        },
+        "16": {
+          "valid_frames": 3404,
+          "pairs": 3369,
+          "axis_extent_cm": [
+            86.2773697823286,
+            118.09639632701874,
+            70.0
+          ],
+          "peak_speed_cm_s": 2164.018638252306,
+          "p95_step_change_cm": 27.33299717222577,
+          "median_turn_deg": 45.88045962295121,
+          "p95_z_step_cm": 7.065103873610498
+        }
+      }
+    }
+  },
+  "synthetic_depth": {
+    "assumptions": "known arm arc, exact XY and elbow, Gaussian wrist Z sigma 3 cm + 9-frame sign reversal",
+    "seeds": [
+      {
+        "seed": 11,
+        "initial_mae_cm": 4.323369412984049,
+        "candidate_mae_cm": 2.9766237091426735,
+        "hex_slice_mae_cm": 3.170268636760117,
+        "sign_flip_initial_mae_cm": 42.5532262376375,
+        "sign_flip_candidate_mae_cm": 42.10130674217393
+      },
+      {
+        "seed": 29,
+        "initial_mae_cm": 4.445499694755477,
+        "candidate_mae_cm": 3.1041547607159368,
+        "hex_slice_mae_cm": 3.278480698834628,
+        "sign_flip_initial_mae_cm": 42.63631659973317,
+        "sign_flip_candidate_mae_cm": 42.517953140394056
+      },
+      {
+        "seed": 47,
+        "initial_mae_cm": 4.353550131183465,
+        "candidate_mae_cm": 3.003537581281142,
+        "hex_slice_mae_cm": 3.1224405641517334,
+        "sign_flip_initial_mae_cm": 42.64539418162674,
+        "sign_flip_candidate_mae_cm": 42.347288600299805
+      }
+    ]
+  },
+  "hex_prisms": {
+    "depth_layer_cm": 5,
+    "xy_equal_area_cm2": 25,
+    "right_wrist_points": 3404,
+    "occupied_cells": 864
+  },
+  "height_audit": {
+    "frames": 5048,
+    "any_wrist_below_05": 1332,
+    "any_toe_below_05": 15,
+    "shoulder_shift_p10_p50_p90_cm": [
+      52.62398004531861,
+      55.11685311794281,
+      57.70241916179657
+    ],
+    "upper_shape_change_frames_gt_1mm": 0
+  }
+}

@@ -1,0 +1,50 @@
+﻿segment,group,split,action
+V3_01,intro,train,Neutral
+V3_02,verse_1,test,Arm Raise
+V3_03,verse_1,test,Arm Lower
+V3_04,verse_1,test,Arm Raise
+V3_05,verse_1,test,Arm Lower
+V3_06,verse_1,test,Arm Wave
+V3_07,verse_1,test,Arm Wave
+V3_08,verse_1,test,Neutral
+V3_09,build_1,train,Arm Raise
+V3_10,build_1,train,Arm Lower
+V3_12,stop_1,test,Arm Cross
+V3_13,stop_1,test,Forward Reach
+V3_14,stop_1,test,Arm Raise
+V3_15,stop_1,test,Arm Lower
+V3_17,stop_1,test,Arm Raise
+V3_19,stop_1,test,Arm Lower
+V3_20,stop_1,test,Arm Raise
+V3_21,stop_1,test,Arm Lower
+V3_22,stop_1,test,Side Lean
+V3_23,stop_1,test,Side Lean
+V3_24,stop_1,test,Side Lean
+V3_25,groove_1,train,Arm Raise
+V3_26,groove_1,train,Arm Lower
+V3_27,groove_1,train,Arm Raise
+V3_28,groove_1,train,Arm Lower
+V3_30,chorus_1,test,Side Reach
+V3_31,chorus_1,test,Clap
+V3_32,chorus_1,test,Side Reach
+V3_33,chorus_1,test,Clap
+V3_34,raise_2,train,Arm Raise
+V3_35,raise_2,train,Arm Lower
+V3_36,wave_2,train,Arm Wave
+V3_37,wave_2,train,Arm Wave
+V3_38,wave_2,train,Neutral
+V3_41,stop_2,test,Arm Raise
+V3_42,stop_2,test,Arm Lower
+V3_43,stop_2,test,Arm Cross
+V3_44,stop_2,test,Forward Reach
+V3_45,lean_2,train,Side Lean
+V3_46,lean_2,train,Side Lean
+V3_47,lean_2,train,Side Lean
+V3_48,chorus_2,train,Side Reach
+V3_49,chorus_2,train,Clap
+V3_50,chorus_2,train,Side Reach
+V3_51,chorus_2,train,Clap
+V3_52,chorus_2,train,Side Reach
+V3_53,chorus_2,train,Clap
+V3_54,chorus_2,train,Clap
+V3_55,chorus_2,train,Side Reach

@@ -1,0 +1,72 @@
+diff --git a/scripts/access_dance_02_postprocess.py b/scripts/access_dance_02_postprocess.py
+--- a/scripts/access_dance_02_postprocess.py
++++ b/scripts/access_dance_02_postprocess.py
+@@ -66,6 +66,20 @@
+ 
+ SQUARE_EDGES = ((1, 0), (0, 1), (-1, 0), (0, -1))
+ SQUARE_CORNERS = ((1, 1), (-1, 1), (-1, -1), (1, -1))
++HEX_RING = ((1, 0), (0, 1), (-1, 1), (-1, 0), (0, -1), (1, -1))
++
++
++def hex_pixel_cells(px, py, pitch):
++    # Equal theoretical area: spacing**2 * sqrt(3)/2 == pitch**2.
++    spacing = pitch * np.sqrt(2 / np.sqrt(3))
++    r = 2 * py / (np.sqrt(3) * spacing)
++    q = px / spacing - r/2
++    cube = np.stack([q, r, -q-r], axis=-1)
++    rounded = np.rint(cube).astype(int)
++    adjust = np.argmax(np.abs(rounded - cube), axis=-1)[..., None]
++    correction = np.take_along_axis(rounded, adjust, axis=-1) - rounded.sum(axis=-1, keepdims=True)
++    np.put_along_axis(rounded, adjust, correction, axis=-1)
++    return rounded[..., :2]
+ 
+ 
+ class ImageCellGrid:
+@@ -78,9 +92,12 @@
+         if not self.interior.any():
+             raise ValueError("Image has no interior pixels for this experiment.")
+         px, py = x + 0.5 - phase, y + 0.5 - phase
+-        if geometry != "square":
++        if geometry == "square":
++            coords = np.stack([np.floor(px / pitch + .5), np.floor(py / pitch + .5)], axis=-1)
++        elif geometry == "hex":
++            coords = hex_pixel_cells(px, py, pitch)
++        else:
+             raise ValueError(f"Unsupported image grid: {geometry}")
+-        coords = np.stack([np.floor(px / pitch + .5), np.floor(py / pitch + .5)], axis=-1)
+         self.geometry = geometry
+         self.cells, flat_ids, self.count = np.unique(coords.astype(int).reshape(-1, 2), axis=0,
+                                                       return_inverse=True, return_counts=True)
+@@ -90,8 +107,9 @@
+         counts = np.bincount(self.target_ids, minlength=len(self.cells))
+         self.active = np.flatnonzero(counts)
+         self.target_counts = counts[self.active]
+-        self.near = self.neighbours(SQUARE_EDGES)
+-        self.diagonals = self.neighbours(SQUARE_CORNERS)
++        self.near = self.neighbours(HEX_RING if geometry == "hex" else SQUARE_EDGES)
++        if geometry == "square":
++            self.diagonals = self.neighbours(SQUARE_CORNERS)
+ 
+     def neighbours(self, offsets):
+         return np.array([[self.lookup[tuple(cell + offset)] for offset in offsets]
+@@ -99,6 +117,8 @@
+ 
+     def features(self, means):
+         sides = means[self.near]
++        if self.geometry == "hex":
++            return {"hex6_tied": sides.mean(axis=1, keepdims=True), "hex6": sides}
+         return {"square4_tied": sides.mean(axis=1, keepdims=True), "square4": sides,
+                 "square8": np.column_stack([sides, means[self.diagonals]])}
+ 
+diff --git a/scripts/access_dance_03_compare.py b/scripts/access_dance_03_compare.py
+--- a/scripts/access_dance_03_compare.py
++++ b/scripts/access_dance_03_compare.py
+@@ -409,7 +409,7 @@
+ 
+     width, height, step = 208, 180, 30
+     grids = {f"phase{phase}_{geometry}": ImageCellGrid(width, height, geometry, phase)
+-             for phase in (0, 3) for geometry in ("square",)}
++             for phase in (0, 3) for geometry in ("square", "hex")}
+     stats, frames = {}, []
+     with opencv_video(video) as readable:
+         cap = cv2.VideoCapture(str(readable))

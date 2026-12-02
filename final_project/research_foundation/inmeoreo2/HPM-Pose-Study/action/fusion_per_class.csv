@@ -1,0 +1,568 @@
+﻿model,path,seed,label,support,precision,recall,f1
+mediapipe_archive,P1,42,Arm Raise,6,0.8571428571428571,1.0,0.9230769230769231
+mediapipe_archive,P1,42,Arm Lower,6,0.8,0.6666666666666666,0.7272727272727273
+mediapipe_archive,P1,42,Side Reach,2,0.2857142857142857,1.0,0.4444444444444444
+mediapipe_archive,P1,42,Forward Reach,2,0.0,0.0,0.0
+mediapipe_archive,P1,42,Arm Cross,2,0.0,0.0,0.0
+mediapipe_archive,P1,42,Arm Wave,2,0.0,0.0,0.0
+mediapipe_archive,P1,42,Side Lean,3,1.0,0.6666666666666666,0.8
+mediapipe_archive,P1,42,Clap,2,1.0,1.0,1.0
+mediapipe_archive,P1,42,Neutral,1,0.3333333333333333,1.0,0.5
+shared_rgb,P2,42,Arm Raise,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+shared_rgb,P2,42,Arm Lower,6,0.6666666666666666,1.0,0.8
+shared_rgb,P2,42,Side Reach,2,0.5,1.0,0.6666666666666666
+shared_rgb,P2,42,Forward Reach,2,0.0,0.0,0.0
+shared_rgb,P2,42,Arm Cross,2,0.0,0.0,0.0
+shared_rgb,P2,42,Arm Wave,2,0.0,0.0,0.0
+shared_rgb,P2,42,Side Lean,3,0.5,0.6666666666666666,0.5714285714285714
+shared_rgb,P2,42,Clap,2,0.0,0.0,0.0
+shared_rgb,P2,42,Neutral,1,1.0,1.0,1.0
+mediapipe_archive,P3,42,Arm Raise,6,0.6,1.0,0.75
+mediapipe_archive,P3,42,Arm Lower,6,1.0,0.16666666666666666,0.2857142857142857
+mediapipe_archive,P3,42,Side Reach,2,0.6666666666666666,1.0,0.8
+mediapipe_archive,P3,42,Forward Reach,2,0.0,0.0,0.0
+mediapipe_archive,P3,42,Arm Cross,2,0.0,0.0,0.0
+mediapipe_archive,P3,42,Arm Wave,2,0.6666666666666666,1.0,0.8
+mediapipe_archive,P3,42,Side Lean,3,1.0,0.6666666666666666,0.8
+mediapipe_archive,P3,42,Clap,2,0.5,1.0,0.6666666666666666
+mediapipe_archive,P3,42,Neutral,1,0.3333333333333333,1.0,0.5
+mediapipe_archive,P1+P3,42,Arm Raise,6,0.8571428571428571,1.0,0.9230769230769231
+mediapipe_archive,P1+P3,42,Arm Lower,6,0.8,0.6666666666666666,0.7272727272727273
+mediapipe_archive,P1+P3,42,Side Reach,2,0.4,1.0,0.5714285714285714
+mediapipe_archive,P1+P3,42,Forward Reach,2,0.0,0.0,0.0
+mediapipe_archive,P1+P3,42,Arm Cross,2,0.0,0.0,0.0
+mediapipe_archive,P1+P3,42,Arm Wave,2,0.0,0.0,0.0
+mediapipe_archive,P1+P3,42,Side Lean,3,1.0,0.6666666666666666,0.8
+mediapipe_archive,P1+P3,42,Clap,2,1.0,1.0,1.0
+mediapipe_archive,P1+P3,42,Neutral,1,0.25,1.0,0.4
+mediapipe_archive,P1+P2+P3,42,Arm Raise,6,0.6,1.0,0.75
+mediapipe_archive,P1+P2+P3,42,Arm Lower,6,0.8,0.6666666666666666,0.7272727272727273
+mediapipe_archive,P1+P2+P3,42,Side Reach,2,0.5,1.0,0.6666666666666666
+mediapipe_archive,P1+P2+P3,42,Forward Reach,2,0.0,0.0,0.0
+mediapipe_archive,P1+P2+P3,42,Arm Cross,2,0.0,0.0,0.0
+mediapipe_archive,P1+P2+P3,42,Arm Wave,2,0.0,0.0,0.0
+mediapipe_archive,P1+P2+P3,42,Side Lean,3,1.0,0.6666666666666666,0.8
+mediapipe_archive,P1+P2+P3,42,Clap,2,0.6666666666666666,1.0,0.8
+mediapipe_archive,P1+P2+P3,42,Neutral,1,0.5,1.0,0.6666666666666666
+rtmpose,P1,42,Arm Raise,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+rtmpose,P1,42,Arm Lower,6,0.5,0.3333333333333333,0.4
+rtmpose,P1,42,Side Reach,2,0.5,1.0,0.6666666666666666
+rtmpose,P1,42,Forward Reach,2,0.0,0.0,0.0
+rtmpose,P1,42,Arm Cross,2,0.0,0.0,0.0
+rtmpose,P1,42,Arm Wave,2,0.0,0.0,0.0
+rtmpose,P1,42,Side Lean,3,0.4,0.6666666666666666,0.5
+rtmpose,P1,42,Clap,2,0.4,1.0,0.5714285714285714
+rtmpose,P1,42,Neutral,1,0.5,1.0,0.6666666666666666
+rtmpose,P3,42,Arm Raise,6,0.6,1.0,0.75
+rtmpose,P3,42,Arm Lower,6,1.0,0.3333333333333333,0.5
+rtmpose,P3,42,Side Reach,2,1.0,0.5,0.6666666666666666
+rtmpose,P3,42,Forward Reach,2,0.0,0.0,0.0
+rtmpose,P3,42,Arm Cross,2,0.0,0.0,0.0
+rtmpose,P3,42,Arm Wave,2,0.0,0.0,0.0
+rtmpose,P3,42,Side Lean,3,0.0,0.0,0.0
+rtmpose,P3,42,Clap,2,0.3333333333333333,1.0,0.5
+rtmpose,P3,42,Neutral,1,0.2,1.0,0.3333333333333333
+rtmpose,P1+P3,42,Arm Raise,6,0.75,1.0,0.8571428571428571
+rtmpose,P1+P3,42,Arm Lower,6,1.0,0.5,0.6666666666666666
+rtmpose,P1+P3,42,Side Reach,2,0.5,1.0,0.6666666666666666
+rtmpose,P1+P3,42,Forward Reach,2,0.0,0.0,0.0
+rtmpose,P1+P3,42,Arm Cross,2,0.0,0.0,0.0
+rtmpose,P1+P3,42,Arm Wave,2,0.0,0.0,0.0
+rtmpose,P1+P3,42,Side Lean,3,1.0,0.3333333333333333,0.5
+rtmpose,P1+P3,42,Clap,2,0.4,1.0,0.5714285714285714
+rtmpose,P1+P3,42,Neutral,1,0.25,1.0,0.4
+rtmpose,P1+P2+P3,42,Arm Raise,6,0.6666666666666666,1.0,0.8
+rtmpose,P1+P2+P3,42,Arm Lower,6,0.75,0.5,0.6
+rtmpose,P1+P2+P3,42,Side Reach,2,0.6666666666666666,1.0,0.8
+rtmpose,P1+P2+P3,42,Forward Reach,2,0.0,0.0,0.0
+rtmpose,P1+P2+P3,42,Arm Cross,2,0.0,0.0,0.0
+rtmpose,P1+P2+P3,42,Arm Wave,2,0.0,0.0,0.0
+rtmpose,P1+P2+P3,42,Side Lean,3,1.0,0.6666666666666666,0.8
+rtmpose,P1+P2+P3,42,Clap,2,0.5,1.0,0.6666666666666666
+rtmpose,P1+P2+P3,42,Neutral,1,0.25,1.0,0.4
+square,P1,42,Arm Raise,6,1.0,0.6666666666666666,0.8
+square,P1,42,Arm Lower,6,0.42857142857142855,0.5,0.46153846153846156
+square,P1,42,Side Reach,2,0.25,1.0,0.4
+square,P1,42,Forward Reach,2,0.0,0.0,0.0
+square,P1,42,Arm Cross,2,0.0,0.0,0.0
+square,P1,42,Arm Wave,2,0.0,0.0,0.0
+square,P1,42,Side Lean,3,1.0,0.3333333333333333,0.5
+square,P1,42,Clap,2,0.3333333333333333,0.5,0.4
+square,P1,42,Neutral,1,0.3333333333333333,1.0,0.5
+square,P3,42,Arm Raise,6,0.625,0.8333333333333334,0.7142857142857143
+square,P3,42,Arm Lower,6,0.25,0.16666666666666666,0.2
+square,P3,42,Side Reach,2,1.0,1.0,1.0
+square,P3,42,Forward Reach,2,0.0,0.0,0.0
+square,P3,42,Arm Cross,2,0.0,0.0,0.0
+square,P3,42,Arm Wave,2,0.0,0.0,0.0
+square,P3,42,Side Lean,3,0.5,0.3333333333333333,0.4
+square,P3,42,Clap,2,0.2,0.5,0.2857142857142857
+square,P3,42,Neutral,1,0.2,1.0,0.3333333333333333
+square,P1+P3,42,Arm Raise,6,0.75,1.0,0.8571428571428571
+square,P1+P3,42,Arm Lower,6,0.5,0.3333333333333333,0.4
+square,P1+P3,42,Side Reach,2,0.5,1.0,0.6666666666666666
+square,P1+P3,42,Forward Reach,2,0.0,0.0,0.0
+square,P1+P3,42,Arm Cross,2,0.0,0.0,0.0
+square,P1+P3,42,Arm Wave,2,0.0,0.0,0.0
+square,P1+P3,42,Side Lean,3,0.5,0.3333333333333333,0.4
+square,P1+P3,42,Clap,2,0.6666666666666666,1.0,0.8
+square,P1+P3,42,Neutral,1,0.2,1.0,0.3333333333333333
+square,P1+P2+P3,42,Arm Raise,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+square,P1+P2+P3,42,Arm Lower,6,0.42857142857142855,0.5,0.46153846153846156
+square,P1+P2+P3,42,Side Reach,2,0.2857142857142857,1.0,0.4444444444444444
+square,P1+P2+P3,42,Forward Reach,2,0.0,0.0,0.0
+square,P1+P2+P3,42,Arm Cross,2,0.0,0.0,0.0
+square,P1+P2+P3,42,Arm Wave,2,0.0,0.0,0.0
+square,P1+P2+P3,42,Side Lean,3,1.0,0.6666666666666666,0.8
+square,P1+P2+P3,42,Clap,2,0.0,0.0,0.0
+square,P1+P2+P3,42,Neutral,1,0.3333333333333333,1.0,0.5
+hex,P1,42,Arm Raise,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+hex,P1,42,Arm Lower,6,0.5714285714285714,0.6666666666666666,0.6153846153846154
+hex,P1,42,Side Reach,2,0.5,1.0,0.6666666666666666
+hex,P1,42,Forward Reach,2,0.0,0.0,0.0
+hex,P1,42,Arm Cross,2,0.0,0.0,0.0
+hex,P1,42,Arm Wave,2,0.0,0.0,0.0
+hex,P1,42,Side Lean,3,0.0,0.0,0.0
+hex,P1,42,Clap,2,0.6666666666666666,1.0,0.8
+hex,P1,42,Neutral,1,0.0,0.0,0.0
+hex,P3,42,Arm Raise,6,0.75,1.0,0.8571428571428571
+hex,P3,42,Arm Lower,6,1.0,0.3333333333333333,0.5
+hex,P3,42,Side Reach,2,0.5,1.0,0.6666666666666666
+hex,P3,42,Forward Reach,2,0.0,0.0,0.0
+hex,P3,42,Arm Cross,2,0.0,0.0,0.0
+hex,P3,42,Arm Wave,2,0.0,0.0,0.0
+hex,P3,42,Side Lean,3,0.5,0.3333333333333333,0.4
+hex,P3,42,Clap,2,0.6666666666666666,1.0,0.8
+hex,P3,42,Neutral,1,0.2,1.0,0.3333333333333333
+hex,P1+P3,42,Arm Raise,6,0.75,1.0,0.8571428571428571
+hex,P1+P3,42,Arm Lower,6,1.0,0.3333333333333333,0.5
+hex,P1+P3,42,Side Reach,2,0.5,1.0,0.6666666666666666
+hex,P1+P3,42,Forward Reach,2,0.0,0.0,0.0
+hex,P1+P3,42,Arm Cross,2,0.0,0.0,0.0
+hex,P1+P3,42,Arm Wave,2,0.0,0.0,0.0
+hex,P1+P3,42,Side Lean,3,0.5,0.3333333333333333,0.4
+hex,P1+P3,42,Clap,2,0.6666666666666666,1.0,0.8
+hex,P1+P3,42,Neutral,1,0.2,1.0,0.3333333333333333
+hex,P1+P2+P3,42,Arm Raise,6,0.7142857142857143,0.8333333333333334,0.7692307692307693
+hex,P1+P2+P3,42,Arm Lower,6,0.8,0.6666666666666666,0.7272727272727273
+hex,P1+P2+P3,42,Side Reach,2,0.5,1.0,0.6666666666666666
+hex,P1+P2+P3,42,Forward Reach,2,0.0,0.0,0.0
+hex,P1+P2+P3,42,Arm Cross,2,0.0,0.0,0.0
+hex,P1+P2+P3,42,Arm Wave,2,0.0,0.0,0.0
+hex,P1+P2+P3,42,Side Lean,3,1.0,0.3333333333333333,0.5
+hex,P1+P2+P3,42,Clap,2,0.6666666666666666,1.0,0.8
+hex,P1+P2+P3,42,Neutral,1,0.25,1.0,0.4
+transfer,P1,42,Arm Raise,6,1.0,0.3333333333333333,0.5
+transfer,P1,42,Arm Lower,6,0.5,0.5,0.5
+transfer,P1,42,Side Reach,2,0.2857142857142857,1.0,0.4444444444444444
+transfer,P1,42,Forward Reach,2,0.0,0.0,0.0
+transfer,P1,42,Arm Cross,2,0.0,0.0,0.0
+transfer,P1,42,Arm Wave,2,0.0,0.0,0.0
+transfer,P1,42,Side Lean,3,0.5,0.3333333333333333,0.4
+transfer,P1,42,Clap,2,0.4,1.0,0.5714285714285714
+transfer,P1,42,Neutral,1,0.0,0.0,0.0
+transfer,P3,42,Arm Raise,6,0.3333333333333333,0.16666666666666666,0.2222222222222222
+transfer,P3,42,Arm Lower,6,0.4,0.3333333333333333,0.36363636363636365
+transfer,P3,42,Side Reach,2,1.0,1.0,1.0
+transfer,P3,42,Forward Reach,2,0.0,0.0,0.0
+transfer,P3,42,Arm Cross,2,0.0,0.0,0.0
+transfer,P3,42,Arm Wave,2,0.0,0.0,0.0
+transfer,P3,42,Side Lean,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+transfer,P3,42,Clap,2,0.3333333333333333,1.0,0.5
+transfer,P3,42,Neutral,1,0.14285714285714285,1.0,0.25
+transfer,P1+P3,42,Arm Raise,6,1.0,0.3333333333333333,0.5
+transfer,P1+P3,42,Arm Lower,6,0.5,0.3333333333333333,0.4
+transfer,P1+P3,42,Side Reach,2,0.3333333333333333,1.0,0.5
+transfer,P1+P3,42,Forward Reach,2,0.0,0.0,0.0
+transfer,P1+P3,42,Arm Cross,2,0.0,0.0,0.0
+transfer,P1+P3,42,Arm Wave,2,0.0,0.0,0.0
+transfer,P1+P3,42,Side Lean,3,0.5,0.6666666666666666,0.5714285714285714
+transfer,P1+P3,42,Clap,2,0.4,1.0,0.5714285714285714
+transfer,P1+P3,42,Neutral,1,0.25,1.0,0.4
+transfer,P1+P2+P3,42,Arm Raise,6,0.6,0.5,0.5454545454545454
+transfer,P1+P2+P3,42,Arm Lower,6,0.5,0.6666666666666666,0.5714285714285714
+transfer,P1+P2+P3,42,Side Reach,2,0.6666666666666666,1.0,0.8
+transfer,P1+P2+P3,42,Forward Reach,2,0.0,0.0,0.0
+transfer,P1+P2+P3,42,Arm Cross,2,0.0,0.0,0.0
+transfer,P1+P2+P3,42,Arm Wave,2,0.0,0.0,0.0
+transfer,P1+P2+P3,42,Side Lean,3,0.75,1.0,0.8571428571428571
+transfer,P1+P2+P3,42,Clap,2,0.5,1.0,0.6666666666666666
+transfer,P1+P2+P3,42,Neutral,1,1.0,1.0,1.0
+mediapipe_archive,P1,7,Arm Raise,6,0.8,0.6666666666666666,0.7272727272727273
+mediapipe_archive,P1,7,Arm Lower,6,1.0,0.5,0.6666666666666666
+mediapipe_archive,P1,7,Side Reach,2,0.3333333333333333,1.0,0.5
+mediapipe_archive,P1,7,Forward Reach,2,0.0,0.0,0.0
+mediapipe_archive,P1,7,Arm Cross,2,0.0,0.0,0.0
+mediapipe_archive,P1,7,Arm Wave,2,0.0,0.0,0.0
+mediapipe_archive,P1,7,Side Lean,3,0.6,1.0,0.75
+mediapipe_archive,P1,7,Clap,2,1.0,1.0,1.0
+mediapipe_archive,P1,7,Neutral,1,0.2,1.0,0.3333333333333333
+shared_rgb,P2,7,Arm Raise,6,0.2222222222222222,0.3333333333333333,0.26666666666666666
+shared_rgb,P2,7,Arm Lower,6,0.25,0.16666666666666666,0.2
+shared_rgb,P2,7,Side Reach,2,0.0,0.0,0.0
+shared_rgb,P2,7,Forward Reach,2,0.0,0.0,0.0
+shared_rgb,P2,7,Arm Cross,2,0.0,0.0,0.0
+shared_rgb,P2,7,Arm Wave,2,0.0,0.0,0.0
+shared_rgb,P2,7,Side Lean,3,0.2,0.3333333333333333,0.25
+shared_rgb,P2,7,Clap,2,0.0,0.0,0.0
+shared_rgb,P2,7,Neutral,1,0.16666666666666666,1.0,0.2857142857142857
+mediapipe_archive,P3,7,Arm Raise,6,0.6666666666666666,0.3333333333333333,0.4444444444444444
+mediapipe_archive,P3,7,Arm Lower,6,0.25,0.16666666666666666,0.2
+mediapipe_archive,P3,7,Side Reach,2,0.6666666666666666,1.0,0.8
+mediapipe_archive,P3,7,Forward Reach,2,0.0,0.0,0.0
+mediapipe_archive,P3,7,Arm Cross,2,0.0,0.0,0.0
+mediapipe_archive,P3,7,Arm Wave,2,0.4,1.0,0.5714285714285714
+mediapipe_archive,P3,7,Side Lean,3,0.0,0.0,0.0
+mediapipe_archive,P3,7,Clap,2,0.6666666666666666,1.0,0.8
+mediapipe_archive,P3,7,Neutral,1,0.125,1.0,0.2222222222222222
+mediapipe_archive,P1+P3,7,Arm Raise,6,0.75,0.5,0.6
+mediapipe_archive,P1+P3,7,Arm Lower,6,0.75,0.5,0.6
+mediapipe_archive,P1+P3,7,Side Reach,2,0.5,1.0,0.6666666666666666
+mediapipe_archive,P1+P3,7,Forward Reach,2,0.0,0.0,0.0
+mediapipe_archive,P1+P3,7,Arm Cross,2,0.0,0.0,0.0
+mediapipe_archive,P1+P3,7,Arm Wave,2,0.5,0.5,0.5
+mediapipe_archive,P1+P3,7,Side Lean,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+mediapipe_archive,P1+P3,7,Clap,2,1.0,1.0,1.0
+mediapipe_archive,P1+P3,7,Neutral,1,0.14285714285714285,1.0,0.25
+mediapipe_archive,P1+P2+P3,7,Arm Raise,6,0.3333333333333333,0.3333333333333333,0.3333333333333333
+mediapipe_archive,P1+P2+P3,7,Arm Lower,6,0.6666666666666666,0.3333333333333333,0.4444444444444444
+mediapipe_archive,P1+P2+P3,7,Side Reach,2,0.5,1.0,0.6666666666666666
+mediapipe_archive,P1+P2+P3,7,Forward Reach,2,0.0,0.0,0.0
+mediapipe_archive,P1+P2+P3,7,Arm Cross,2,0.0,0.0,0.0
+mediapipe_archive,P1+P2+P3,7,Arm Wave,2,0.0,0.0,0.0
+mediapipe_archive,P1+P2+P3,7,Side Lean,3,1.0,1.0,1.0
+mediapipe_archive,P1+P2+P3,7,Clap,2,1.0,1.0,1.0
+mediapipe_archive,P1+P2+P3,7,Neutral,1,0.125,1.0,0.2222222222222222
+rtmpose,P1,7,Arm Raise,6,0.5,0.3333333333333333,0.4
+rtmpose,P1,7,Arm Lower,6,0.4,0.3333333333333333,0.36363636363636365
+rtmpose,P1,7,Side Reach,2,0.6666666666666666,1.0,0.8
+rtmpose,P1,7,Forward Reach,2,0.0,0.0,0.0
+rtmpose,P1,7,Arm Cross,2,0.0,0.0,0.0
+rtmpose,P1,7,Arm Wave,2,0.0,0.0,0.0
+rtmpose,P1,7,Side Lean,3,0.6,1.0,0.75
+rtmpose,P1,7,Clap,2,0.6666666666666666,1.0,0.8
+rtmpose,P1,7,Neutral,1,0.0,0.0,0.0
+rtmpose,P3,7,Arm Raise,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+rtmpose,P3,7,Arm Lower,6,1.0,0.16666666666666666,0.2857142857142857
+rtmpose,P3,7,Side Reach,2,1.0,1.0,1.0
+rtmpose,P3,7,Forward Reach,2,0.0,0.0,0.0
+rtmpose,P3,7,Arm Cross,2,0.0,0.0,0.0
+rtmpose,P3,7,Arm Wave,2,0.4,1.0,0.5714285714285714
+rtmpose,P3,7,Side Lean,3,0.0,0.0,0.0
+rtmpose,P3,7,Clap,2,0.3333333333333333,1.0,0.5
+rtmpose,P3,7,Neutral,1,0.16666666666666666,1.0,0.2857142857142857
+rtmpose,P1+P3,7,Arm Raise,6,1.0,0.8333333333333334,0.9090909090909091
+rtmpose,P1+P3,7,Arm Lower,6,1.0,0.16666666666666666,0.2857142857142857
+rtmpose,P1+P3,7,Side Reach,2,0.5,1.0,0.6666666666666666
+rtmpose,P1+P3,7,Forward Reach,2,0.0,0.0,0.0
+rtmpose,P1+P3,7,Arm Cross,2,0.0,0.0,0.0
+rtmpose,P1+P3,7,Arm Wave,2,0.4,1.0,0.5714285714285714
+rtmpose,P1+P3,7,Side Lean,3,0.0,0.0,0.0
+rtmpose,P1+P3,7,Clap,2,0.4,1.0,0.5714285714285714
+rtmpose,P1+P3,7,Neutral,1,0.16666666666666666,1.0,0.2857142857142857
+rtmpose,P1+P2+P3,7,Arm Raise,6,0.625,0.8333333333333334,0.7142857142857143
+rtmpose,P1+P2+P3,7,Arm Lower,6,0.5,0.3333333333333333,0.4
+rtmpose,P1+P2+P3,7,Side Reach,2,1.0,1.0,1.0
+rtmpose,P1+P2+P3,7,Forward Reach,2,0.0,0.0,0.0
+rtmpose,P1+P2+P3,7,Arm Cross,2,0.0,0.0,0.0
+rtmpose,P1+P2+P3,7,Arm Wave,2,0.0,0.0,0.0
+rtmpose,P1+P2+P3,7,Side Lean,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+rtmpose,P1+P2+P3,7,Clap,2,0.5,1.0,0.6666666666666666
+rtmpose,P1+P2+P3,7,Neutral,1,0.3333333333333333,1.0,0.5
+square,P1,7,Arm Raise,6,0.6666666666666666,0.3333333333333333,0.4444444444444444
+square,P1,7,Arm Lower,6,0.4,0.3333333333333333,0.36363636363636365
+square,P1,7,Side Reach,2,0.2857142857142857,1.0,0.4444444444444444
+square,P1,7,Forward Reach,2,0.0,0.0,0.0
+square,P1,7,Arm Cross,2,0.0,0.0,0.0
+square,P1,7,Arm Wave,2,0.0,0.0,0.0
+square,P1,7,Side Lean,3,0.0,0.0,0.0
+square,P1,7,Clap,2,0.6666666666666666,1.0,0.8
+square,P1,7,Neutral,1,0.2,1.0,0.3333333333333333
+square,P3,7,Arm Raise,6,0.7142857142857143,0.8333333333333334,0.7692307692307693
+square,P3,7,Arm Lower,6,1.0,0.16666666666666666,0.2857142857142857
+square,P3,7,Side Reach,2,0.5,1.0,0.6666666666666666
+square,P3,7,Forward Reach,2,0.0,0.0,0.0
+square,P3,7,Arm Cross,2,0.0,0.0,0.0
+square,P3,7,Arm Wave,2,0.0,0.0,0.0
+square,P3,7,Side Lean,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+square,P3,7,Clap,2,0.25,0.5,0.3333333333333333
+square,P3,7,Neutral,1,0.16666666666666666,1.0,0.2857142857142857
+square,P1+P3,7,Arm Raise,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+square,P1+P3,7,Arm Lower,6,0.5,0.16666666666666666,0.25
+square,P1+P3,7,Side Reach,2,0.4,1.0,0.5714285714285714
+square,P1+P3,7,Forward Reach,2,0.0,0.0,0.0
+square,P1+P3,7,Arm Cross,2,0.0,0.0,0.0
+square,P1+P3,7,Arm Wave,2,0.0,0.0,0.0
+square,P1+P3,7,Side Lean,3,0.4,0.6666666666666666,0.5
+square,P1+P3,7,Clap,2,1.0,1.0,1.0
+square,P1+P3,7,Neutral,1,0.16666666666666666,1.0,0.2857142857142857
+square,P1+P2+P3,7,Arm Raise,6,0.7142857142857143,0.8333333333333334,0.7692307692307693
+square,P1+P2+P3,7,Arm Lower,6,0.3333333333333333,0.16666666666666666,0.2222222222222222
+square,P1+P2+P3,7,Side Reach,2,0.5,1.0,0.6666666666666666
+square,P1+P2+P3,7,Forward Reach,2,0.0,0.0,0.0
+square,P1+P2+P3,7,Arm Cross,2,0.0,0.0,0.0
+square,P1+P2+P3,7,Arm Wave,2,0.0,0.0,0.0
+square,P1+P2+P3,7,Side Lean,3,0.4,0.6666666666666666,0.5
+square,P1+P2+P3,7,Clap,2,1.0,0.5,0.6666666666666666
+square,P1+P2+P3,7,Neutral,1,0.16666666666666666,1.0,0.2857142857142857
+hex,P1,7,Arm Raise,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+hex,P1,7,Arm Lower,6,0.3333333333333333,0.16666666666666666,0.2222222222222222
+hex,P1,7,Side Reach,2,0.4,1.0,0.5714285714285714
+hex,P1,7,Forward Reach,2,0.0,0.0,0.0
+hex,P1,7,Arm Cross,2,0.0,0.0,0.0
+hex,P1,7,Arm Wave,2,0.0,0.0,0.0
+hex,P1,7,Side Lean,3,0.0,0.0,0.0
+hex,P1,7,Clap,2,0.16666666666666666,0.5,0.25
+hex,P1,7,Neutral,1,0.25,1.0,0.4
+hex,P3,7,Arm Raise,6,0.7142857142857143,0.8333333333333334,0.7692307692307693
+hex,P3,7,Arm Lower,6,0.5,0.3333333333333333,0.4
+hex,P3,7,Side Reach,2,0.5,1.0,0.6666666666666666
+hex,P3,7,Forward Reach,2,0.0,0.0,0.0
+hex,P3,7,Arm Cross,2,0.0,0.0,0.0
+hex,P3,7,Arm Wave,2,0.0,0.0,0.0
+hex,P3,7,Side Lean,3,0.5,0.3333333333333333,0.4
+hex,P3,7,Clap,2,0.2,0.5,0.2857142857142857
+hex,P3,7,Neutral,1,0.3333333333333333,1.0,0.5
+hex,P1+P3,7,Arm Raise,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+hex,P1+P3,7,Arm Lower,6,0.75,0.5,0.6
+hex,P1+P3,7,Side Reach,2,0.5,1.0,0.6666666666666666
+hex,P1+P3,7,Forward Reach,2,0.0,0.0,0.0
+hex,P1+P3,7,Arm Cross,2,0.0,0.0,0.0
+hex,P1+P3,7,Arm Wave,2,0.0,0.0,0.0
+hex,P1+P3,7,Side Lean,3,0.5,0.3333333333333333,0.4
+hex,P1+P3,7,Clap,2,0.3333333333333333,1.0,0.5
+hex,P1+P3,7,Neutral,1,0.3333333333333333,1.0,0.5
+hex,P1+P2+P3,7,Arm Raise,6,0.7142857142857143,0.8333333333333334,0.7692307692307693
+hex,P1+P2+P3,7,Arm Lower,6,0.5,0.3333333333333333,0.4
+hex,P1+P2+P3,7,Side Reach,2,0.6666666666666666,1.0,0.8
+hex,P1+P2+P3,7,Forward Reach,2,0.0,0.0,0.0
+hex,P1+P2+P3,7,Arm Cross,2,0.0,0.0,0.0
+hex,P1+P2+P3,7,Arm Wave,2,0.0,0.0,0.0
+hex,P1+P2+P3,7,Side Lean,3,0.5,0.3333333333333333,0.4
+hex,P1+P2+P3,7,Clap,2,0.3333333333333333,0.5,0.4
+hex,P1+P2+P3,7,Neutral,1,0.2,1.0,0.3333333333333333
+transfer,P1,7,Arm Raise,6,0.0,0.0,0.0
+transfer,P1,7,Arm Lower,6,0.42857142857142855,0.5,0.46153846153846156
+transfer,P1,7,Side Reach,2,0.5,1.0,0.6666666666666666
+transfer,P1,7,Forward Reach,2,0.0,0.0,0.0
+transfer,P1,7,Arm Cross,2,0.0,0.0,0.0
+transfer,P1,7,Arm Wave,2,0.0,0.0,0.0
+transfer,P1,7,Side Lean,3,0.0,0.0,0.0
+transfer,P1,7,Clap,2,0.5,1.0,0.6666666666666666
+transfer,P1,7,Neutral,1,0.16666666666666666,1.0,0.2857142857142857
+transfer,P3,7,Arm Raise,6,1.0,0.16666666666666666,0.2857142857142857
+transfer,P3,7,Arm Lower,6,0.3333333333333333,0.16666666666666666,0.2222222222222222
+transfer,P3,7,Side Reach,2,1.0,0.5,0.6666666666666666
+transfer,P3,7,Forward Reach,2,0.0,0.0,0.0
+transfer,P3,7,Arm Cross,2,0.0,0.0,0.0
+transfer,P3,7,Arm Wave,2,0.6666666666666666,1.0,0.8
+transfer,P3,7,Side Lean,3,1.0,0.3333333333333333,0.5
+transfer,P3,7,Clap,2,0.4,1.0,0.5714285714285714
+transfer,P3,7,Neutral,1,0.08333333333333333,1.0,0.15384615384615385
+transfer,P1+P3,7,Arm Raise,6,1.0,0.16666666666666666,0.2857142857142857
+transfer,P1+P3,7,Arm Lower,6,0.4,0.3333333333333333,0.36363636363636365
+transfer,P1+P3,7,Side Reach,2,0.6666666666666666,1.0,0.8
+transfer,P1+P3,7,Forward Reach,2,0.0,0.0,0.0
+transfer,P1+P3,7,Arm Cross,2,0.0,0.0,0.0
+transfer,P1+P3,7,Arm Wave,2,0.6666666666666666,1.0,0.8
+transfer,P1+P3,7,Side Lean,3,0.5,0.3333333333333333,0.4
+transfer,P1+P3,7,Clap,2,0.5,1.0,0.6666666666666666
+transfer,P1+P3,7,Neutral,1,0.125,1.0,0.2222222222222222
+transfer,P1+P2+P3,7,Arm Raise,6,0.6,0.5,0.5454545454545454
+transfer,P1+P2+P3,7,Arm Lower,6,0.6666666666666666,0.3333333333333333,0.4444444444444444
+transfer,P1+P2+P3,7,Side Reach,2,0.6666666666666666,1.0,0.8
+transfer,P1+P2+P3,7,Forward Reach,2,0.0,0.0,0.0
+transfer,P1+P2+P3,7,Arm Cross,2,0.0,0.0,0.0
+transfer,P1+P2+P3,7,Arm Wave,2,0.0,0.0,0.0
+transfer,P1+P2+P3,7,Side Lean,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+transfer,P1+P2+P3,7,Clap,2,0.5,1.0,0.6666666666666666
+transfer,P1+P2+P3,7,Neutral,1,0.14285714285714285,1.0,0.25
+mediapipe_archive,P1,19,Arm Raise,6,0.8,0.6666666666666666,0.7272727272727273
+mediapipe_archive,P1,19,Arm Lower,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+mediapipe_archive,P1,19,Side Reach,2,0.3333333333333333,1.0,0.5
+mediapipe_archive,P1,19,Forward Reach,2,0.0,0.0,0.0
+mediapipe_archive,P1,19,Arm Cross,2,0.0,0.0,0.0
+mediapipe_archive,P1,19,Arm Wave,2,0.0,0.0,0.0
+mediapipe_archive,P1,19,Side Lean,3,1.0,0.6666666666666666,0.8
+mediapipe_archive,P1,19,Clap,2,0.5,1.0,0.6666666666666666
+mediapipe_archive,P1,19,Neutral,1,0.3333333333333333,1.0,0.5
+shared_rgb,P2,19,Arm Raise,6,0.125,0.16666666666666666,0.14285714285714285
+shared_rgb,P2,19,Arm Lower,6,0.375,0.5,0.42857142857142855
+shared_rgb,P2,19,Side Reach,2,0.5,0.5,0.5
+shared_rgb,P2,19,Forward Reach,2,0.0,0.0,0.0
+shared_rgb,P2,19,Arm Cross,2,0.0,0.0,0.0
+shared_rgb,P2,19,Arm Wave,2,0.0,0.0,0.0
+shared_rgb,P2,19,Side Lean,3,0.0,0.0,0.0
+shared_rgb,P2,19,Clap,2,0.16666666666666666,0.5,0.25
+shared_rgb,P2,19,Neutral,1,1.0,1.0,1.0
+mediapipe_archive,P3,19,Arm Raise,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+mediapipe_archive,P3,19,Arm Lower,6,0.5,0.16666666666666666,0.25
+mediapipe_archive,P3,19,Side Reach,2,0.5,1.0,0.6666666666666666
+mediapipe_archive,P3,19,Forward Reach,2,0.0,0.0,0.0
+mediapipe_archive,P3,19,Arm Cross,2,0.0,0.0,0.0
+mediapipe_archive,P3,19,Arm Wave,2,1.0,1.0,1.0
+mediapipe_archive,P3,19,Side Lean,3,1.0,0.3333333333333333,0.5
+mediapipe_archive,P3,19,Clap,2,0.6666666666666666,1.0,0.8
+mediapipe_archive,P3,19,Neutral,1,0.125,1.0,0.2222222222222222
+mediapipe_archive,P1+P3,19,Arm Raise,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+mediapipe_archive,P1+P3,19,Arm Lower,6,0.8,0.6666666666666666,0.7272727272727273
+mediapipe_archive,P1+P3,19,Side Reach,2,0.4,1.0,0.5714285714285714
+mediapipe_archive,P1+P3,19,Forward Reach,2,0.0,0.0,0.0
+mediapipe_archive,P1+P3,19,Arm Cross,2,0.0,0.0,0.0
+mediapipe_archive,P1+P3,19,Arm Wave,2,0.0,0.0,0.0
+mediapipe_archive,P1+P3,19,Side Lean,3,1.0,0.6666666666666666,0.8
+mediapipe_archive,P1+P3,19,Clap,2,0.6666666666666666,1.0,0.8
+mediapipe_archive,P1+P3,19,Neutral,1,0.25,1.0,0.4
+mediapipe_archive,P1+P2+P3,19,Arm Raise,6,0.75,1.0,0.8571428571428571
+mediapipe_archive,P1+P2+P3,19,Arm Lower,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+mediapipe_archive,P1+P2+P3,19,Side Reach,2,0.6666666666666666,1.0,0.8
+mediapipe_archive,P1+P2+P3,19,Forward Reach,2,0.0,0.0,0.0
+mediapipe_archive,P1+P2+P3,19,Arm Cross,2,0.0,0.0,0.0
+mediapipe_archive,P1+P2+P3,19,Arm Wave,2,1.0,0.5,0.6666666666666666
+mediapipe_archive,P1+P2+P3,19,Side Lean,3,1.0,0.6666666666666666,0.8
+mediapipe_archive,P1+P2+P3,19,Clap,2,0.5,1.0,0.6666666666666666
+mediapipe_archive,P1+P2+P3,19,Neutral,1,0.5,1.0,0.6666666666666666
+rtmpose,P1,19,Arm Raise,6,0.7142857142857143,0.8333333333333334,0.7692307692307693
+rtmpose,P1,19,Arm Lower,6,0.5,0.5,0.5
+rtmpose,P1,19,Side Reach,2,0.5,1.0,0.6666666666666666
+rtmpose,P1,19,Forward Reach,2,0.0,0.0,0.0
+rtmpose,P1,19,Arm Cross,2,0.0,0.0,0.0
+rtmpose,P1,19,Arm Wave,2,0.0,0.0,0.0
+rtmpose,P1,19,Side Lean,3,1.0,1.0,1.0
+rtmpose,P1,19,Clap,2,0.5,1.0,0.6666666666666666
+rtmpose,P1,19,Neutral,1,0.5,1.0,0.6666666666666666
+rtmpose,P3,19,Arm Raise,6,0.8571428571428571,1.0,0.9230769230769231
+rtmpose,P3,19,Arm Lower,6,1.0,0.16666666666666666,0.2857142857142857
+rtmpose,P3,19,Side Reach,2,1.0,1.0,1.0
+rtmpose,P3,19,Forward Reach,2,0.0,0.0,0.0
+rtmpose,P3,19,Arm Cross,2,0.0,0.0,0.0
+rtmpose,P3,19,Arm Wave,2,0.4,1.0,0.5714285714285714
+rtmpose,P3,19,Side Lean,3,0.0,0.0,0.0
+rtmpose,P3,19,Clap,2,0.3333333333333333,1.0,0.5
+rtmpose,P3,19,Neutral,1,0.2,1.0,0.3333333333333333
+rtmpose,P1+P3,19,Arm Raise,6,0.75,1.0,0.8571428571428571
+rtmpose,P1+P3,19,Arm Lower,6,1.0,0.3333333333333333,0.5
+rtmpose,P1+P3,19,Side Reach,2,0.5,1.0,0.6666666666666666
+rtmpose,P1+P3,19,Forward Reach,2,0.0,0.0,0.0
+rtmpose,P1+P3,19,Arm Cross,2,0.0,0.0,0.0
+rtmpose,P1+P3,19,Arm Wave,2,0.0,0.0,0.0
+rtmpose,P1+P3,19,Side Lean,3,1.0,0.3333333333333333,0.5
+rtmpose,P1+P3,19,Clap,2,0.3333333333333333,1.0,0.5
+rtmpose,P1+P3,19,Neutral,1,0.25,1.0,0.4
+rtmpose,P1+P2+P3,19,Arm Raise,6,0.6666666666666666,1.0,0.8
+rtmpose,P1+P2+P3,19,Arm Lower,6,1.0,0.6666666666666666,0.8
+rtmpose,P1+P2+P3,19,Side Reach,2,1.0,1.0,1.0
+rtmpose,P1+P2+P3,19,Forward Reach,2,0.0,0.0,0.0
+rtmpose,P1+P2+P3,19,Arm Cross,2,0.0,0.0,0.0
+rtmpose,P1+P2+P3,19,Arm Wave,2,0.0,0.0,0.0
+rtmpose,P1+P2+P3,19,Side Lean,3,1.0,1.0,1.0
+rtmpose,P1+P2+P3,19,Clap,2,0.3333333333333333,1.0,0.5
+rtmpose,P1+P2+P3,19,Neutral,1,0.5,1.0,0.6666666666666666
+square,P1,19,Arm Raise,6,0.8,0.6666666666666666,0.7272727272727273
+square,P1,19,Arm Lower,6,0.5,0.5,0.5
+square,P1,19,Side Reach,2,0.4,1.0,0.5714285714285714
+square,P1,19,Forward Reach,2,0.0,0.0,0.0
+square,P1,19,Arm Cross,2,0.0,0.0,0.0
+square,P1,19,Arm Wave,2,0.0,0.0,0.0
+square,P1,19,Side Lean,3,0.0,0.0,0.0
+square,P1,19,Clap,2,0.2,0.5,0.2857142857142857
+square,P1,19,Neutral,1,0.25,1.0,0.4
+square,P3,19,Arm Raise,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+square,P3,19,Arm Lower,6,0.5,0.3333333333333333,0.4
+square,P3,19,Side Reach,2,0.5,1.0,0.6666666666666666
+square,P3,19,Forward Reach,2,0.0,0.0,0.0
+square,P3,19,Arm Cross,2,0.0,0.0,0.0
+square,P3,19,Arm Wave,2,0.0,0.0,0.0
+square,P3,19,Side Lean,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+square,P3,19,Clap,2,0.4,1.0,0.5714285714285714
+square,P3,19,Neutral,1,0.25,1.0,0.4
+square,P1+P3,19,Arm Raise,6,0.8571428571428571,1.0,0.9230769230769231
+square,P1+P3,19,Arm Lower,6,0.5,0.3333333333333333,0.4
+square,P1+P3,19,Side Reach,2,0.3333333333333333,1.0,0.5
+square,P1+P3,19,Forward Reach,2,0.0,0.0,0.0
+square,P1+P3,19,Arm Cross,2,0.0,0.0,0.0
+square,P1+P3,19,Arm Wave,2,0.0,0.0,0.0
+square,P1+P3,19,Side Lean,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+square,P1+P3,19,Clap,2,1.0,1.0,1.0
+square,P1+P3,19,Neutral,1,0.25,1.0,0.4
+square,P1+P2+P3,19,Arm Raise,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+square,P1+P2+P3,19,Arm Lower,6,0.6,0.5,0.5454545454545454
+square,P1+P2+P3,19,Side Reach,2,0.3333333333333333,1.0,0.5
+square,P1+P2+P3,19,Forward Reach,2,0.0,0.0,0.0
+square,P1+P2+P3,19,Arm Cross,2,0.0,0.0,0.0
+square,P1+P2+P3,19,Arm Wave,2,0.0,0.0,0.0
+square,P1+P2+P3,19,Side Lean,3,1.0,0.6666666666666666,0.8
+square,P1+P2+P3,19,Clap,2,0.5,1.0,0.6666666666666666
+square,P1+P2+P3,19,Neutral,1,0.3333333333333333,1.0,0.5
+hex,P1,19,Arm Raise,6,0.5555555555555556,0.8333333333333334,0.6666666666666666
+hex,P1,19,Arm Lower,6,0.6,0.5,0.5454545454545454
+hex,P1,19,Side Reach,2,1.0,1.0,1.0
+hex,P1,19,Forward Reach,2,0.0,0.0,0.0
+hex,P1,19,Arm Cross,2,0.0,0.0,0.0
+hex,P1,19,Arm Wave,2,0.0,0.0,0.0
+hex,P1,19,Side Lean,3,0.0,0.0,0.0
+hex,P1,19,Clap,2,0.25,0.5,0.3333333333333333
+hex,P1,19,Neutral,1,0.2,1.0,0.3333333333333333
+hex,P3,19,Arm Raise,6,0.7142857142857143,0.8333333333333334,0.7692307692307693
+hex,P3,19,Arm Lower,6,0.5,0.16666666666666666,0.25
+hex,P3,19,Side Reach,2,0.6666666666666666,1.0,0.8
+hex,P3,19,Forward Reach,2,0.0,0.0,0.0
+hex,P3,19,Arm Cross,2,0.0,0.0,0.0
+hex,P3,19,Arm Wave,2,0.0,0.0,0.0
+hex,P3,19,Side Lean,3,1.0,0.3333333333333333,0.5
+hex,P3,19,Clap,2,0.14285714285714285,0.5,0.2222222222222222
+hex,P3,19,Neutral,1,0.25,1.0,0.4
+hex,P1+P3,19,Arm Raise,6,0.6666666666666666,1.0,0.8
+hex,P1+P3,19,Arm Lower,6,1.0,0.5,0.6666666666666666
+hex,P1+P3,19,Side Reach,2,0.6666666666666666,1.0,0.8
+hex,P1+P3,19,Forward Reach,2,0.0,0.0,0.0
+hex,P1+P3,19,Arm Cross,2,0.0,0.0,0.0
+hex,P1+P3,19,Arm Wave,2,0.0,0.0,0.0
+hex,P1+P3,19,Side Lean,3,1.0,0.3333333333333333,0.5
+hex,P1+P3,19,Clap,2,0.5,1.0,0.6666666666666666
+hex,P1+P3,19,Neutral,1,0.25,1.0,0.4
+hex,P1+P2+P3,19,Arm Raise,6,0.625,0.8333333333333334,0.7142857142857143
+hex,P1+P2+P3,19,Arm Lower,6,0.6666666666666666,0.6666666666666666,0.6666666666666666
+hex,P1+P2+P3,19,Side Reach,2,0.6666666666666666,1.0,0.8
+hex,P1+P2+P3,19,Forward Reach,2,0.0,0.0,0.0
+hex,P1+P2+P3,19,Arm Cross,2,0.0,0.0,0.0
+hex,P1+P2+P3,19,Arm Wave,2,0.0,0.0,0.0
+hex,P1+P2+P3,19,Side Lean,3,1.0,0.3333333333333333,0.5
+hex,P1+P2+P3,19,Clap,2,0.2,0.5,0.2857142857142857
+hex,P1+P2+P3,19,Neutral,1,0.5,1.0,0.6666666666666666
+transfer,P1,19,Arm Raise,6,0.0,0.0,0.0
+transfer,P1,19,Arm Lower,6,0.75,0.5,0.6
+transfer,P1,19,Side Reach,2,0.6666666666666666,1.0,0.8
+transfer,P1,19,Forward Reach,2,0.0,0.0,0.0
+transfer,P1,19,Arm Cross,2,0.0,0.0,0.0
+transfer,P1,19,Arm Wave,2,0.0,0.0,0.0
+transfer,P1,19,Side Lean,3,0.5,0.3333333333333333,0.4
+transfer,P1,19,Clap,2,0.2857142857142857,1.0,0.4444444444444444
+transfer,P1,19,Neutral,1,0.125,1.0,0.2222222222222222
+transfer,P3,19,Arm Raise,6,1.0,0.16666666666666666,0.2857142857142857
+transfer,P3,19,Arm Lower,6,0.5,0.16666666666666666,0.25
+transfer,P3,19,Side Reach,2,1.0,1.0,1.0
+transfer,P3,19,Forward Reach,2,0.0,0.0,0.0
+transfer,P3,19,Arm Cross,2,0.0,0.0,0.0
+transfer,P3,19,Arm Wave,2,1.0,1.0,1.0
+transfer,P3,19,Side Lean,3,0.75,1.0,0.8571428571428571
+transfer,P3,19,Clap,2,0.3333333333333333,1.0,0.5
+transfer,P3,19,Neutral,1,0.1111111111111111,1.0,0.2
+transfer,P1+P3,19,Arm Raise,6,0.5,0.3333333333333333,0.4
+transfer,P1+P3,19,Arm Lower,6,0.5,0.16666666666666666,0.25
+transfer,P1+P3,19,Side Reach,2,1.0,1.0,1.0
+transfer,P1+P3,19,Forward Reach,2,0.0,0.0,0.0
+transfer,P1+P3,19,Arm Cross,2,0.0,0.0,0.0
+transfer,P1+P3,19,Arm Wave,2,0.0,0.0,0.0
+transfer,P1+P3,19,Side Lean,3,0.6,1.0,0.75
+transfer,P1+P3,19,Clap,2,0.4,1.0,0.5714285714285714
+transfer,P1+P3,19,Neutral,1,0.14285714285714285,1.0,0.25
+transfer,P1+P2+P3,19,Arm Raise,6,0.2,0.16666666666666666,0.18181818181818182
+transfer,P1+P2+P3,19,Arm Lower,6,0.6,0.5,0.5454545454545454
+transfer,P1+P2+P3,19,Side Reach,2,1.0,1.0,1.0
+transfer,P1+P2+P3,19,Forward Reach,2,0.0,0.0,0.0
+transfer,P1+P2+P3,19,Arm Cross,2,0.0,0.0,0.0
+transfer,P1+P2+P3,19,Arm Wave,2,0.0,0.0,0.0
+transfer,P1+P2+P3,19,Side Lean,3,1.0,0.6666666666666666,0.8
+transfer,P1+P2+P3,19,Clap,2,0.2857142857142857,1.0,0.4444444444444444
+transfer,P1+P2+P3,19,Neutral,1,0.2,1.0,0.3333333333333333

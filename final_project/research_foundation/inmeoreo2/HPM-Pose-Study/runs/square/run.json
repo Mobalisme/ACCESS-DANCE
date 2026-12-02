@@ -1,0 +1,110 @@
+{
+  "kind": "square",
+  "seed": 416,
+  "batch": 12,
+  "epochs": 14,
+  "torch": "2.14.1+cpu",
+  "device": "cpu",
+  "manifest_sha256": "53bf7320f1cba100e9b9f22a245d82ac03fdf667321f542dbf62965f059abfcc",
+  "parameters": 133376,
+  "torch_threads": 4,
+  "parameter_shapes": {
+    "stem.0.weight": [
+      24,
+      3,
+      3,
+      3
+    ],
+    "stem.1.weight": [
+      24
+    ],
+    "stem.1.bias": [
+      24
+    ],
+    "layers.0.0.weight": [
+      24,
+      24,
+      3,
+      3
+    ],
+    "layers.0.1.weight": [
+      24
+    ],
+    "layers.0.1.bias": [
+      24
+    ],
+    "layers.1.0.weight": [
+      24,
+      24,
+      3,
+      3
+    ],
+    "layers.1.1.weight": [
+      24
+    ],
+    "layers.1.1.bias": [
+      24
+    ],
+    "layers.2.0.weight": [
+      24,
+      24,
+      3,
+      3
+    ],
+    "layers.2.1.weight": [
+      24
+    ],
+    "layers.2.1.bias": [
+      24
+    ],
+    "layers.3.0.weight": [
+      24,
+      24,
+      3,
+      3
+    ],
+    "layers.3.1.weight": [
+      24
+    ],
+    "layers.3.1.bias": [
+      24
+    ],
+    "context.2.weight": [
+      96,
+      384
+    ],
+    "context.2.bias": [
+      96
+    ],
+    "context.4.weight": [
+      768,
+      96
+    ],
+    "context.4.bias": [
+      768
+    ],
+    "head.weight": [
+      8,
+      36,
+      1,
+      1
+    ],
+    "head.bias": [
+      8
+    ]
+  },
+  "transfer_source_sha256": null,
+  "initialization": "random",
+  "optimizer": "AdamW lr=.001 weight_decay=.01",
+  "loss": "Gaussian spatial cross-entropy, weighted by valid joints",
+  "first_gradient_l2": 4.709917068481445,
+  "wall_seconds": 3.5288694999180734,
+  "cpu_process_seconds": 3.890625,
+  "peak_cuda_bytes": null,
+  "checkpoint_bytes": 540826,
+  "training_loss_first_last": [
+    5.80566778050694,
+    3.863282841450433
+  ],
+  "batch1_forward_median_ms": 1.316149951890111
+}

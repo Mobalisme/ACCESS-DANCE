@@ -1,0 +1,2349 @@
+{
+  "labels": {
+    "Arm Raise": "00",
+    "Arm Lower": "01",
+    "Side Reach": "02",
+    "Side Lean": "08"
+  },
+  "train": [
+    {
+      "clip_id": "01_Arm_Raise",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Arm Raise",
+      "recording_start_s": "38.038",
+      "recording_end_s_exclusive": "38.739",
+      "recording_start_frame": "1133",
+      "recording_end_frame_exclusive": "1154",
+      "clip_start_frame_inclusive": "539",
+      "clip_end_frame_exclusive": "560",
+      "observed_motion": "single arm rises overhead",
+      "start": 539,
+      "end": 560
+    },
+    {
+      "clip_id": "02_Arm_Lower",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Arm Lower",
+      "recording_start_s": "39.106",
+      "recording_end_s_exclusive": "39.773",
+      "recording_start_frame": "1165",
+      "recording_end_frame_exclusive": "1185",
+      "clip_start_frame_inclusive": "571",
+      "clip_end_frame_exclusive": "591",
+      "observed_motion": "single arm descends through side extension",
+      "start": 571,
+      "end": 591
+    },
+    {
+      "clip_id": "03_Arm_Raise",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Arm Raise",
+      "recording_start_s": "40.107",
+      "recording_end_s_exclusive": "40.807",
+      "recording_start_frame": "1195",
+      "recording_end_frame_exclusive": "1216",
+      "clip_start_frame_inclusive": "601",
+      "clip_end_frame_exclusive": "622",
+      "observed_motion": "opposite arm rises",
+      "start": 601,
+      "end": 622
+    },
+    {
+      "clip_id": "04_Arm_Lower",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Arm Lower",
+      "recording_start_s": "40.841",
+      "recording_end_s_exclusive": "41.508",
+      "recording_start_frame": "1217",
+      "recording_end_frame_exclusive": "1237",
+      "clip_start_frame_inclusive": "623",
+      "clip_end_frame_exclusive": "643",
+      "observed_motion": "arm returns toward lap",
+      "start": 623,
+      "end": 643
+    },
+    {
+      "clip_id": "05_Arm_Raise",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Arm Raise",
+      "recording_start_s": "63.08",
+      "recording_end_s_exclusive": "63.814",
+      "recording_start_frame": "1883",
+      "recording_end_frame_exclusive": "1905",
+      "clip_start_frame_inclusive": "1289",
+      "clip_end_frame_exclusive": "1311",
+      "observed_motion": "upward reach with accompanying trunk motion",
+      "start": 1289,
+      "end": 1311
+    },
+    {
+      "clip_id": "06_Arm_Lower",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Arm Lower",
+      "recording_start_s": "64.514",
+      "recording_end_s_exclusive": "65.182",
+      "recording_start_frame": "1926",
+      "recording_end_frame_exclusive": "1946",
+      "clip_start_frame_inclusive": "1332",
+      "clip_end_frame_exclusive": "1352",
+      "observed_motion": "arm descends and trunk returns",
+      "start": 1332,
+      "end": 1352
+    },
+    {
+      "clip_id": "07_Arm_Raise",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Arm Raise",
+      "recording_start_s": "65.182",
+      "recording_end_s_exclusive": "65.849",
+      "recording_start_frame": "1946",
+      "recording_end_frame_exclusive": "1966",
+      "clip_start_frame_inclusive": "1352",
+      "clip_end_frame_exclusive": "1372",
+      "observed_motion": "opposite arm rises",
+      "start": 1352,
+      "end": 1372
+    },
+    {
+      "clip_id": "08_Arm_Lower",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Arm Lower",
+      "recording_start_s": "66.616",
+      "recording_end_s_exclusive": "67.284",
+      "recording_start_frame": "1989",
+      "recording_end_frame_exclusive": "2009",
+      "clip_start_frame_inclusive": "1395",
+      "clip_end_frame_exclusive": "1415",
+      "observed_motion": "arm descends to the side",
+      "start": 1395,
+      "end": 1415
+    },
+    {
+      "clip_id": "09_Side_Lean",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Side Lean",
+      "recording_start_s": "147.197",
+      "recording_end_s_exclusive": "148.198",
+      "recording_start_frame": "4403",
+      "recording_end_frame_exclusive": "4433",
+      "clip_start_frame_inclusive": "3809",
+      "clip_end_frame_exclusive": "3839",
+      "observed_motion": "trunk tilts to screen left",
+      "start": 3809,
+      "end": 3839
+    },
+    {
+      "clip_id": "10_Side_Lean",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Side Lean",
+      "recording_start_s": "148.398",
+      "recording_end_s_exclusive": "149.199",
+      "recording_start_frame": "4439",
+      "recording_end_frame_exclusive": "4463",
+      "clip_start_frame_inclusive": "3845",
+      "clip_end_frame_exclusive": "3869",
+      "observed_motion": "trunk tilts to screen right",
+      "start": 3845,
+      "end": 3869
+    },
+    {
+      "clip_id": "11_Side_Lean",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Side Lean",
+      "recording_start_s": "149.699",
+      "recording_end_s_exclusive": "150.433",
+      "recording_start_frame": "4478",
+      "recording_end_frame_exclusive": "4500",
+      "clip_start_frame_inclusive": "3884",
+      "clip_end_frame_exclusive": "3906",
+      "observed_motion": "trunk tilts to screen left",
+      "start": 3884,
+      "end": 3906
+    },
+    {
+      "clip_id": "12_Side_Reach",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Side Reach",
+      "recording_start_s": "177.627",
+      "recording_end_s_exclusive": "178.361",
+      "recording_start_frame": "5315",
+      "recording_end_frame_exclusive": "5337",
+      "clip_start_frame_inclusive": "4721",
+      "clip_end_frame_exclusive": "4743",
+      "observed_motion": "side extension held on screen left",
+      "start": 4721,
+      "end": 4743
+    },
+    {
+      "clip_id": "13_Side_Reach",
+      "source_id": "4zww0h9cHu0",
+      "manual_label": "Side Reach",
+      "recording_start_s": "180.83",
+      "recording_end_s_exclusive": "181.331",
+      "recording_start_frame": "5411",
+      "recording_end_frame_exclusive": "5426",
+      "clip_start_frame_inclusive": "4817",
+      "clip_end_frame_exclusive": "4832",
+      "observed_motion": "extends toward screen right",
+      "start": 4817,
+      "end": 4832
+    }
+  ],
+  "review": [
+    {
+      "clip_id": "wheel_01",
+      "source_id": "8527465",
+      "manual_label": "Side Lean",
+      "clip_start_frame_inclusive": "50",
+      "clip_end_frame_exclusive": "68",
+      "review_type": "single visual review by assistant before training",
+      "observed_motion": "foreground dancer inclines head and torso laterally; hands stay near lap",
+      "start": 50,
+      "end": 68
+    },
+    {
+      "clip_id": "wheel_02",
+      "source_id": "8527465",
+      "manual_label": "Side Lean",
+      "clip_start_frame_inclusive": "100",
+      "clip_end_frame_exclusive": "118",
+      "review_type": "single visual review by assistant before training",
+      "observed_motion": "foreground dancer inclines head and torso laterally; hands stay near lap",
+      "start": 100,
+      "end": 118
+    },
+    {
+      "clip_id": "wheel_03",
+      "source_id": "8527465",
+      "manual_label": "Side Lean",
+      "clip_start_frame_inclusive": "155",
+      "clip_end_frame_exclusive": "173",
+      "review_type": "single visual review by assistant before training",
+      "observed_motion": "foreground dancer inclines head and torso laterally; hands stay near lap",
+      "start": 155,
+      "end": 173
+    },
+    {
+      "clip_id": "wheel_04",
+      "source_id": "8527465",
+      "manual_label": "Side Lean",
+      "clip_start_frame_inclusive": "205",
+      "clip_end_frame_exclusive": "223",
+      "review_type": "single visual review by assistant before training",
+      "observed_motion": "foreground dancer inclines head and torso laterally; hands stay near lap",
+      "start": 205,
+      "end": 223
+    },
+    {
+      "clip_id": "wheel_05",
+      "source_id": "8527465",
+      "manual_label": "Side Lean",
+      "clip_start_frame_inclusive": "265",
+      "clip_end_frame_exclusive": "283",
+      "review_type": "single visual review by assistant before training",
+      "observed_motion": "foreground dancer inclines head and torso laterally; hands stay near lap",
+      "start": 265,
+      "end": 283
+    },
+    {
+      "clip_id": "wheel_06",
+      "source_id": "8527465",
+      "manual_label": "Side Lean",
+      "clip_start_frame_inclusive": "315",
+      "clip_end_frame_exclusive": "333",
+      "review_type": "single visual review by assistant before training",
+      "observed_motion": "foreground dancer inclines head and torso laterally; hands stay near lap",
+      "start": 315,
+      "end": 333
+    },
+    {
+      "clip_id": "wheel_07",
+      "source_id": "8527465",
+      "manual_label": "Side Lean",
+      "clip_start_frame_inclusive": "375",
+      "clip_end_frame_exclusive": "393",
+      "review_type": "single visual review by assistant before training",
+      "observed_motion": "foreground dancer inclines head and torso laterally; hands stay near lap",
+      "start": 375,
+      "end": 393
+    },
+    {
+      "clip_id": "wheel_08",
+      "source_id": "8527465",
+      "manual_label": "Side Lean",
+      "clip_start_frame_inclusive": "430",
+      "clip_end_frame_exclusive": "448",
+      "review_type": "single visual review by assistant before training",
+      "observed_motion": "foreground dancer inclines head and torso laterally; hands stay near lap",
+      "start": 430,
+      "end": 448
+    },
+    {
+      "clip_id": "wheel_09",
+      "source_id": "8527465",
+      "manual_label": "Side Lean",
+      "clip_start_frame_inclusive": "495",
+      "clip_end_frame_exclusive": "513",
+      "review_type": "single visual review by assistant before training",
+      "observed_motion": "foreground dancer inclines head and torso laterally; hands stay near lap",
+      "start": 495,
+      "end": 513
+    },
+    {
+      "clip_id": "wheel_10",
+      "source_id": "8527465",
+      "manual_label": "Side Lean",
+      "clip_start_frame_inclusive": "545",
+      "clip_end_frame_exclusive": "563",
+      "review_type": "single visual review by assistant before training",
+      "observed_motion": "foreground dancer inclines head and torso laterally; hands stay near lap",
+      "start": 545,
+      "end": 563
+    }
+  ],
+  "experiments": [
+    {
+      "method": "D",
+      "representation": "pose",
+      "seed": 11,
+      "same_source_loo": [
+        {
+          "clip": "01_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9719321131706238
+        },
+        {
+          "clip": "02_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9048678278923035
+        },
+        {
+          "clip": "03_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9661584496498108
+        },
+        {
+          "clip": "04_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9778123497962952
+        },
+        {
+          "clip": "05_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Side Reach",
+          "score": 0.5437547564506531
+        },
+        {
+          "clip": "06_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.874932587146759
+        },
+        {
+          "clip": "07_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Lower",
+          "score": 0.7707580327987671
+        },
+        {
+          "clip": "08_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9986360669136047
+        },
+        {
+          "clip": "09_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Lean",
+          "score": 0.5243000984191895
+        },
+        {
+          "clip": "10_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Raise",
+          "score": 0.49708637595176697
+        },
+        {
+          "clip": "11_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Lean",
+          "score": 0.5966219902038574
+        },
+        {
+          "clip": "12_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Side Lean",
+          "score": 0.56214839220047
+        },
+        {
+          "clip": "13_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Arm Raise",
+          "score": 0.4407430589199066
+        }
+      ],
+      "unseen_review": [
+        {
+          "start": 50,
+          "end": 68,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9355099201202393,
+          "probabilities": {
+            "Arm Raise": 0.9355099201202393,
+            "Arm Lower": 0.0009760078391991556,
+            "Side Reach": 0.06330039352178574,
+            "Side Lean": 0.00021369436581153423
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 100,
+          "end": 118,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9228267669677734,
+          "probabilities": {
+            "Arm Raise": 0.9228267669677734,
+            "Arm Lower": 0.000516310625243932,
+            "Side Reach": 0.07654678821563721,
+            "Side Lean": 0.00011016659118467942
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 155,
+          "end": 173,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9376015663146973,
+          "probabilities": {
+            "Arm Raise": 0.9376015663146973,
+            "Arm Lower": 0.0005039458046667278,
+            "Side Reach": 0.06181614100933075,
+            "Side Lean": 7.825649663573131e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 205,
+          "end": 223,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8121377229690552,
+          "probabilities": {
+            "Arm Raise": 0.8121377229690552,
+            "Arm Lower": 0.0013515480095520616,
+            "Side Reach": 0.18537414073944092,
+            "Side Lean": 0.0011366098187863827
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 265,
+          "end": 283,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9573584198951721,
+          "probabilities": {
+            "Arm Raise": 0.9573584198951721,
+            "Arm Lower": 0.0021093825343996286,
+            "Side Reach": 0.04041813313961029,
+            "Side Lean": 0.0001139570158557035
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 315,
+          "end": 333,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8066504597663879,
+          "probabilities": {
+            "Arm Raise": 0.8066504597663879,
+            "Arm Lower": 0.0005655225249938667,
+            "Side Reach": 0.191789910197258,
+            "Side Lean": 0.0009941087337210774
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 375,
+          "end": 393,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9851375818252563,
+          "probabilities": {
+            "Arm Raise": 0.9851375818252563,
+            "Arm Lower": 0.0019702212885022163,
+            "Side Reach": 0.01287427544593811,
+            "Side Lean": 1.7890657545649447e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 430,
+          "end": 448,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.7537210583686829,
+          "probabilities": {
+            "Arm Raise": 0.7537210583686829,
+            "Arm Lower": 0.0014354025479406118,
+            "Side Reach": 0.24329201877117157,
+            "Side Lean": 0.0015515090199187398
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 495,
+          "end": 513,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9311723113059998,
+          "probabilities": {
+            "Arm Raise": 0.9311723113059998,
+            "Arm Lower": 0.00390925956889987,
+            "Side Reach": 0.0648263618350029,
+            "Side Lean": 9.20947059057653e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 545,
+          "end": 563,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8317124843597412,
+          "probabilities": {
+            "Arm Raise": 0.8317124843597412,
+            "Arm Lower": 0.0007306735496968031,
+            "Side Reach": 0.16630859673023224,
+            "Side Lean": 0.0012481422163546085
+          },
+          "reference": "Side Lean"
+        }
+      ]
+    },
+    {
+      "method": "D",
+      "representation": "pose",
+      "seed": 29,
+      "same_source_loo": [
+        {
+          "clip": "01_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9543832540512085
+        },
+        {
+          "clip": "02_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9439713358879089
+        },
+        {
+          "clip": "03_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9344481229782104
+        },
+        {
+          "clip": "04_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9677631855010986
+        },
+        {
+          "clip": "05_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Side Reach",
+          "score": 0.5995249152183533
+        },
+        {
+          "clip": "06_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.8942506909370422
+        },
+        {
+          "clip": "07_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Lower",
+          "score": 0.9636738896369934
+        },
+        {
+          "clip": "08_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9993904829025269
+        },
+        {
+          "clip": "09_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Lean",
+          "score": 0.40943893790245056
+        },
+        {
+          "clip": "10_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Raise",
+          "score": 0.5094807744026184
+        },
+        {
+          "clip": "11_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Lean",
+          "score": 0.7185777425765991
+        },
+        {
+          "clip": "12_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Side Lean",
+          "score": 0.5035566091537476
+        },
+        {
+          "clip": "13_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Arm Raise",
+          "score": 0.6044372320175171
+        }
+      ],
+      "unseen_review": [
+        {
+          "start": 50,
+          "end": 68,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9554762840270996,
+          "probabilities": {
+            "Arm Raise": 0.9554762840270996,
+            "Arm Lower": 0.0016272731591016054,
+            "Side Reach": 0.042564354836940765,
+            "Side Lean": 0.00033196891308762133
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 100,
+          "end": 118,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9729619026184082,
+          "probabilities": {
+            "Arm Raise": 0.9729619026184082,
+            "Arm Lower": 0.0010195380309596658,
+            "Side Reach": 0.02586338296532631,
+            "Side Lean": 0.00015514825645368546
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 155,
+          "end": 173,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9606538414955139,
+          "probabilities": {
+            "Arm Raise": 0.9606538414955139,
+            "Arm Lower": 0.001358909998089075,
+            "Side Reach": 0.03778092563152313,
+            "Side Lean": 0.00020641232549678534
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 205,
+          "end": 223,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8691784143447876,
+          "probabilities": {
+            "Arm Raise": 0.8691784143447876,
+            "Arm Lower": 0.0026373008731752634,
+            "Side Reach": 0.12644502520561218,
+            "Side Lean": 0.0017392372246831656
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 265,
+          "end": 283,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9713094234466553,
+          "probabilities": {
+            "Arm Raise": 0.9713094234466553,
+            "Arm Lower": 0.004709899425506592,
+            "Side Reach": 0.02372663840651512,
+            "Side Lean": 0.00025394881959073246
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 315,
+          "end": 333,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8835675716400146,
+          "probabilities": {
+            "Arm Raise": 0.8835675716400146,
+            "Arm Lower": 0.001110254554077983,
+            "Side Reach": 0.11359010636806488,
+            "Side Lean": 0.001732058241032064
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 375,
+          "end": 393,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9880484938621521,
+          "probabilities": {
+            "Arm Raise": 0.9880484938621521,
+            "Arm Lower": 0.005173168610781431,
+            "Side Reach": 0.006737461779266596,
+            "Side Lean": 4.07181832997594e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 430,
+          "end": 448,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.811320424079895,
+          "probabilities": {
+            "Arm Raise": 0.811320424079895,
+            "Arm Lower": 0.003501980332657695,
+            "Side Reach": 0.18217498064041138,
+            "Side Lean": 0.0030025772284716368
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 495,
+          "end": 513,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9447103142738342,
+          "probabilities": {
+            "Arm Raise": 0.9447103142738342,
+            "Arm Lower": 0.011051441542804241,
+            "Side Reach": 0.04402058571577072,
+            "Side Lean": 0.00021771654428448528
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 545,
+          "end": 563,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8865931034088135,
+          "probabilities": {
+            "Arm Raise": 0.8865931034088135,
+            "Arm Lower": 0.0014407001435756683,
+            "Side Reach": 0.10990814864635468,
+            "Side Lean": 0.0020581483840942383
+          },
+          "reference": "Side Lean"
+        }
+      ]
+    },
+    {
+      "method": "D",
+      "representation": "pose",
+      "seed": 47,
+      "same_source_loo": [
+        {
+          "clip": "01_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9770438075065613
+        },
+        {
+          "clip": "02_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.8986107707023621
+        },
+        {
+          "clip": "03_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9658262133598328
+        },
+        {
+          "clip": "04_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9799597263336182
+        },
+        {
+          "clip": "05_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Side Reach",
+          "score": 0.4954105317592621
+        },
+        {
+          "clip": "06_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9149917960166931
+        },
+        {
+          "clip": "07_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Lower",
+          "score": 0.9184897541999817
+        },
+        {
+          "clip": "08_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9991793036460876
+        },
+        {
+          "clip": "09_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Reach",
+          "score": 0.49333277344703674
+        },
+        {
+          "clip": "10_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Raise",
+          "score": 0.7147051095962524
+        },
+        {
+          "clip": "11_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Lean",
+          "score": 0.5905563831329346
+        },
+        {
+          "clip": "12_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Side Lean",
+          "score": 0.6425849199295044
+        },
+        {
+          "clip": "13_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Side Lean",
+          "score": 0.42725154757499695
+        }
+      ],
+      "unseen_review": [
+        {
+          "start": 50,
+          "end": 68,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9387577772140503,
+          "probabilities": {
+            "Arm Raise": 0.9387577772140503,
+            "Arm Lower": 0.003067359095439315,
+            "Side Reach": 0.05794944614171982,
+            "Side Lean": 0.0002254536811960861
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 100,
+          "end": 118,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9606024622917175,
+          "probabilities": {
+            "Arm Raise": 0.9606024622917175,
+            "Arm Lower": 0.001460099359974265,
+            "Side Reach": 0.03787411376833916,
+            "Side Lean": 6.332129123620689e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 155,
+          "end": 173,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9499354362487793,
+          "probabilities": {
+            "Arm Raise": 0.9499354362487793,
+            "Arm Lower": 0.0016098872292786837,
+            "Side Reach": 0.04837717115879059,
+            "Side Lean": 7.756282138871029e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 205,
+          "end": 223,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8359531164169312,
+          "probabilities": {
+            "Arm Raise": 0.8359531164169312,
+            "Arm Lower": 0.00355346268042922,
+            "Side Reach": 0.1596803367137909,
+            "Side Lean": 0.00081303232582286
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 265,
+          "end": 283,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9553423523902893,
+          "probabilities": {
+            "Arm Raise": 0.9553423523902893,
+            "Arm Lower": 0.005860843695700169,
+            "Side Reach": 0.03870837762951851,
+            "Side Lean": 8.838479698169976e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 315,
+          "end": 333,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8553745150566101,
+          "probabilities": {
+            "Arm Raise": 0.8553745150566101,
+            "Arm Lower": 0.001503665465861559,
+            "Side Reach": 0.14232856035232544,
+            "Side Lean": 0.0007933597080409527
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 375,
+          "end": 393,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9728747010231018,
+          "probabilities": {
+            "Arm Raise": 0.9728747010231018,
+            "Arm Lower": 0.007221059873700142,
+            "Side Reach": 0.01987358368933201,
+            "Side Lean": 3.0643586796941236e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 430,
+          "end": 448,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.7873114943504333,
+          "probabilities": {
+            "Arm Raise": 0.7873114943504333,
+            "Arm Lower": 0.004310033284127712,
+            "Side Reach": 0.20718349516391754,
+            "Side Lean": 0.001195046934299171
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 495,
+          "end": 513,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9201338291168213,
+          "probabilities": {
+            "Arm Raise": 0.9201338291168213,
+            "Arm Lower": 0.014116388745605946,
+            "Side Reach": 0.06565829366445541,
+            "Side Lean": 9.151306585408747e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 545,
+          "end": 563,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8696595430374146,
+          "probabilities": {
+            "Arm Raise": 0.8696595430374146,
+            "Arm Lower": 0.0019326622132211924,
+            "Side Reach": 0.12741602957248688,
+            "Side Lean": 0.0009917913703247905
+          },
+          "reference": "Side Lean"
+        }
+      ]
+    },
+    {
+      "method": "J",
+      "representation": "pose",
+      "seed": 11,
+      "same_source_loo": [
+        {
+          "clip": "01_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9750930070877075
+        },
+        {
+          "clip": "02_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9198091626167297
+        },
+        {
+          "clip": "03_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9609259963035583
+        },
+        {
+          "clip": "04_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.970676064491272
+        },
+        {
+          "clip": "05_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Side Reach",
+          "score": 0.5303928852081299
+        },
+        {
+          "clip": "06_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.8350688219070435
+        },
+        {
+          "clip": "07_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Lower",
+          "score": 0.7560369372367859
+        },
+        {
+          "clip": "08_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9990103244781494
+        },
+        {
+          "clip": "09_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Lean",
+          "score": 0.5636104345321655
+        },
+        {
+          "clip": "10_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Raise",
+          "score": 0.4886319637298584
+        },
+        {
+          "clip": "11_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Lean",
+          "score": 0.6139862537384033
+        },
+        {
+          "clip": "12_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Side Lean",
+          "score": 0.5481775999069214
+        },
+        {
+          "clip": "13_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Arm Raise",
+          "score": 0.44162464141845703
+        }
+      ],
+      "unseen_review": [
+        {
+          "start": 50,
+          "end": 68,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9361392259597778,
+          "probabilities": {
+            "Arm Raise": 0.9361392259597778,
+            "Arm Lower": 0.0010604574345052242,
+            "Side Reach": 0.06260346621274948,
+            "Side Lean": 0.00019678659737110138
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 100,
+          "end": 118,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.929404079914093,
+          "probabilities": {
+            "Arm Raise": 0.929404079914093,
+            "Arm Lower": 0.0005013712798245251,
+            "Side Reach": 0.06998419761657715,
+            "Side Lean": 0.0001103086251532659
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 155,
+          "end": 173,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9400186538696289,
+          "probabilities": {
+            "Arm Raise": 0.9400186538696289,
+            "Arm Lower": 0.0005032907356508076,
+            "Side Reach": 0.05940624698996544,
+            "Side Lean": 7.181053661042824e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 205,
+          "end": 223,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8299058675765991,
+          "probabilities": {
+            "Arm Raise": 0.8299058675765991,
+            "Arm Lower": 0.0013545966940000653,
+            "Side Reach": 0.16765256226062775,
+            "Side Lean": 0.0010869251564145088
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 265,
+          "end": 283,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9592157006263733,
+          "probabilities": {
+            "Arm Raise": 0.9592157006263733,
+            "Arm Lower": 0.0021266916301101446,
+            "Side Reach": 0.03853723779320717,
+            "Side Lean": 0.00012030765356030315
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 315,
+          "end": 333,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8266794085502625,
+          "probabilities": {
+            "Arm Raise": 0.8266794085502625,
+            "Arm Lower": 0.0005616419366560876,
+            "Side Reach": 0.17186516523361206,
+            "Side Lean": 0.0008937567472457886
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 375,
+          "end": 393,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9846276640892029,
+          "probabilities": {
+            "Arm Raise": 0.9846276640892029,
+            "Arm Lower": 0.0019984482787549496,
+            "Side Reach": 0.013354147784411907,
+            "Side Lean": 1.9734172383323312e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 430,
+          "end": 448,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.7754422426223755,
+          "probabilities": {
+            "Arm Raise": 0.7754422426223755,
+            "Arm Lower": 0.001448553055524826,
+            "Side Reach": 0.2216196209192276,
+            "Side Lean": 0.001489568967372179
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 495,
+          "end": 513,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9336926937103271,
+          "probabilities": {
+            "Arm Raise": 0.9336926937103271,
+            "Arm Lower": 0.004128472879528999,
+            "Side Reach": 0.0620882473886013,
+            "Side Lean": 9.049175423569977e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 545,
+          "end": 563,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8509777784347534,
+          "probabilities": {
+            "Arm Raise": 0.8509777784347534,
+            "Arm Lower": 0.0007494272431358695,
+            "Side Reach": 0.14714165031909943,
+            "Side Lean": 0.0011311352718621492
+          },
+          "reference": "Side Lean"
+        }
+      ]
+    },
+    {
+      "method": "J",
+      "representation": "pose",
+      "seed": 29,
+      "same_source_loo": [
+        {
+          "clip": "01_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9649698138237
+        },
+        {
+          "clip": "02_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9509055018424988
+        },
+        {
+          "clip": "03_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9376351237297058
+        },
+        {
+          "clip": "04_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9656293988227844
+        },
+        {
+          "clip": "05_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Side Reach",
+          "score": 0.6050390601158142
+        },
+        {
+          "clip": "06_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9191686511039734
+        },
+        {
+          "clip": "07_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Lower",
+          "score": 0.9648323059082031
+        },
+        {
+          "clip": "08_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9993070363998413
+        },
+        {
+          "clip": "09_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Lean",
+          "score": 0.45470455288887024
+        },
+        {
+          "clip": "10_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Raise",
+          "score": 0.5115038156509399
+        },
+        {
+          "clip": "11_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Lean",
+          "score": 0.6767693758010864
+        },
+        {
+          "clip": "12_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Side Lean",
+          "score": 0.5009228587150574
+        },
+        {
+          "clip": "13_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Arm Raise",
+          "score": 0.6173815727233887
+        }
+      ],
+      "unseen_review": [
+        {
+          "start": 50,
+          "end": 68,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9564443230628967,
+          "probabilities": {
+            "Arm Raise": 0.9564443230628967,
+            "Arm Lower": 0.0015334927011281252,
+            "Side Reach": 0.04170190915465355,
+            "Side Lean": 0.0003202063380740583
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 100,
+          "end": 118,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9718290567398071,
+          "probabilities": {
+            "Arm Raise": 0.9718290567398071,
+            "Arm Lower": 0.0010109914001077414,
+            "Side Reach": 0.02699957601726055,
+            "Side Lean": 0.00016037578461691737
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 155,
+          "end": 173,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9617030620574951,
+          "probabilities": {
+            "Arm Raise": 0.9617030620574951,
+            "Arm Lower": 0.0012283235555514693,
+            "Side Reach": 0.03686090186238289,
+            "Side Lean": 0.0002077815297525376
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 205,
+          "end": 223,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8684918284416199,
+          "probabilities": {
+            "Arm Raise": 0.8684918284416199,
+            "Arm Lower": 0.0026417849585413933,
+            "Side Reach": 0.12721048295497894,
+            "Side Lean": 0.0016559259966015816
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 265,
+          "end": 283,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.970734179019928,
+          "probabilities": {
+            "Arm Raise": 0.970734179019928,
+            "Arm Lower": 0.004348149523139,
+            "Side Reach": 0.0246297437697649,
+            "Side Lean": 0.00028787285555154085
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 315,
+          "end": 333,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8854204416275024,
+          "probabilities": {
+            "Arm Raise": 0.8854204416275024,
+            "Arm Lower": 0.0011134716914966702,
+            "Side Reach": 0.11191321909427643,
+            "Side Lean": 0.001552837435156107
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 375,
+          "end": 393,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9876877665519714,
+          "probabilities": {
+            "Arm Raise": 0.9876877665519714,
+            "Arm Lower": 0.004747570026665926,
+            "Side Reach": 0.007514318451285362,
+            "Side Lean": 5.0412385462550446e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 430,
+          "end": 448,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8089436292648315,
+          "probabilities": {
+            "Arm Raise": 0.8089436292648315,
+            "Arm Lower": 0.003381537040695548,
+            "Side Reach": 0.18482433259487152,
+            "Side Lean": 0.002850474091246724
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 495,
+          "end": 513,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9464120268821716,
+          "probabilities": {
+            "Arm Raise": 0.9464120268821716,
+            "Arm Lower": 0.010110726580023766,
+            "Side Reach": 0.04324040189385414,
+            "Side Lean": 0.00023691424576099962
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 545,
+          "end": 563,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.892199695110321,
+          "probabilities": {
+            "Arm Raise": 0.892199695110321,
+            "Arm Lower": 0.00143866753205657,
+            "Side Reach": 0.10446754097938538,
+            "Side Lean": 0.0018940509762614965
+          },
+          "reference": "Side Lean"
+        }
+      ]
+    },
+    {
+      "method": "J",
+      "representation": "pose",
+      "seed": 47,
+      "same_source_loo": [
+        {
+          "clip": "01_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9788080453872681
+        },
+        {
+          "clip": "02_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9098575115203857
+        },
+        {
+          "clip": "03_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9650449752807617
+        },
+        {
+          "clip": "04_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9804361462593079
+        },
+        {
+          "clip": "05_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Side Reach",
+          "score": 0.49920588731765747
+        },
+        {
+          "clip": "06_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9249492287635803
+        },
+        {
+          "clip": "07_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Lower",
+          "score": 0.8907964825630188
+        },
+        {
+          "clip": "08_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.99901282787323
+        },
+        {
+          "clip": "09_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Reach",
+          "score": 0.4186333119869232
+        },
+        {
+          "clip": "10_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Raise",
+          "score": 0.7124619483947754
+        },
+        {
+          "clip": "11_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Lean",
+          "score": 0.573242723941803
+        },
+        {
+          "clip": "12_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Side Lean",
+          "score": 0.6307144165039062
+        },
+        {
+          "clip": "13_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Side Lean",
+          "score": 0.42071130871772766
+        }
+      ],
+      "unseen_review": [
+        {
+          "start": 50,
+          "end": 68,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9278145432472229,
+          "probabilities": {
+            "Arm Raise": 0.9278145432472229,
+            "Arm Lower": 0.003513408126309514,
+            "Side Reach": 0.06841151416301727,
+            "Side Lean": 0.0002604391484055668
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 100,
+          "end": 118,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9533935785293579,
+          "probabilities": {
+            "Arm Raise": 0.9533935785293579,
+            "Arm Lower": 0.001733727753162384,
+            "Side Reach": 0.044794321060180664,
+            "Side Lean": 7.8318924352061e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 155,
+          "end": 173,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9402692317962646,
+          "probabilities": {
+            "Arm Raise": 0.9402692317962646,
+            "Arm Lower": 0.00183773972094059,
+            "Side Reach": 0.05779667943716049,
+            "Side Lean": 9.644589590607211e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 205,
+          "end": 223,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.823858916759491,
+          "probabilities": {
+            "Arm Raise": 0.823858916759491,
+            "Arm Lower": 0.004122880753129721,
+            "Side Reach": 0.17111162841320038,
+            "Side Lean": 0.0009065762860700488
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 265,
+          "end": 283,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9492215514183044,
+          "probabilities": {
+            "Arm Raise": 0.9492215514183044,
+            "Arm Lower": 0.0064256275072693825,
+            "Side Reach": 0.04424075037240982,
+            "Side Lean": 0.00011203029862372205
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 315,
+          "end": 333,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8459440469741821,
+          "probabilities": {
+            "Arm Raise": 0.8459440469741821,
+            "Arm Lower": 0.0017165166791528463,
+            "Side Reach": 0.15148814022541046,
+            "Side Lean": 0.0008513774955645204
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 375,
+          "end": 393,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.970253050327301,
+          "probabilities": {
+            "Arm Raise": 0.970253050327301,
+            "Arm Lower": 0.007459570188075304,
+            "Side Reach": 0.022251039743423462,
+            "Side Lean": 3.629306229413487e-05
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 430,
+          "end": 448,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.7729431390762329,
+          "probabilities": {
+            "Arm Raise": 0.7729431390762329,
+            "Arm Lower": 0.004829814191907644,
+            "Side Reach": 0.2209486961364746,
+            "Side Lean": 0.0012783753918483853
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 495,
+          "end": 513,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.9134800434112549,
+          "probabilities": {
+            "Arm Raise": 0.9134800434112549,
+            "Arm Lower": 0.014743107371032238,
+            "Side Reach": 0.07167026400566101,
+            "Side Lean": 0.00010646165901562199
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 545,
+          "end": 563,
+          "predicted": "Arm Raise",
+          "action_id": "00",
+          "score": 0.8669796586036682,
+          "probabilities": {
+            "Arm Raise": 0.8669796586036682,
+            "Arm Lower": 0.0021689306013286114,
+            "Side Reach": 0.12982675433158875,
+            "Side Lean": 0.0010246753226965666
+          },
+          "reference": "Side Lean"
+        }
+      ]
+    },
+    {
+      "method": "D",
+      "representation": "motion",
+      "seed": 11,
+      "same_source_loo": [
+        {
+          "clip": "01_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Side Lean",
+          "score": 0.5985846519470215
+        },
+        {
+          "clip": "02_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9996602535247803
+        },
+        {
+          "clip": "03_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.9231778383255005
+        },
+        {
+          "clip": "04_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.995579183101654
+        },
+        {
+          "clip": "05_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Side Lean",
+          "score": 0.35678327083587646
+        },
+        {
+          "clip": "06_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.6910105347633362
+        },
+        {
+          "clip": "07_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.5750742554664612
+        },
+        {
+          "clip": "08_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9948118925094604
+        },
+        {
+          "clip": "09_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Raise",
+          "score": 0.44200044870376587
+        },
+        {
+          "clip": "10_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Raise",
+          "score": 0.9285955429077148
+        },
+        {
+          "clip": "11_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Lower",
+          "score": 0.5720094442367554
+        },
+        {
+          "clip": "12_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Side Reach",
+          "score": 0.41692522168159485
+        },
+        {
+          "clip": "13_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Arm Lower",
+          "score": 0.4351905584335327
+        }
+      ],
+      "unseen_review": [
+        {
+          "start": 50,
+          "end": 68,
+          "predicted": "Arm Lower",
+          "action_id": "01",
+          "score": 0.4096500873565674,
+          "probabilities": {
+            "Arm Raise": 0.07596495747566223,
+            "Arm Lower": 0.4096500873565674,
+            "Side Reach": 0.12579788267612457,
+            "Side Lean": 0.38858702778816223
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 100,
+          "end": 118,
+          "predicted": "Side Reach",
+          "action_id": "02",
+          "score": 0.5932719707489014,
+          "probabilities": {
+            "Arm Raise": 0.2160114049911499,
+            "Arm Lower": 0.06802009791135788,
+            "Side Reach": 0.5932719707489014,
+            "Side Lean": 0.12269657850265503
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 155,
+          "end": 173,
+          "predicted": "Side Lean",
+          "action_id": "08",
+          "score": 0.40203478932380676,
+          "probabilities": {
+            "Arm Raise": 0.17543596029281616,
+            "Arm Lower": 0.1639052927494049,
+            "Side Reach": 0.2586238980293274,
+            "Side Lean": 0.40203478932380676
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 205,
+          "end": 223,
+          "predicted": "Side Lean",
+          "action_id": "08",
+          "score": 0.41960394382476807,
+          "probabilities": {
+            "Arm Raise": 0.16805781424045563,
+            "Arm Lower": 0.3174443244934082,
+            "Side Reach": 0.0948939099907875,
+            "Side Lean": 0.41960394382476807
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 265,
+          "end": 283,
+          "predicted": "Side Lean",
+          "action_id": "08",
+          "score": 0.4018208682537079,
+          "probabilities": {
+            "Arm Raise": 0.21109500527381897,
+            "Arm Lower": 0.284062922000885,
+            "Side Reach": 0.10302117466926575,
+            "Side Lean": 0.4018208682537079
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 315,
+          "end": 333,
+          "predicted": "Side Lean",
+          "action_id": "08",
+          "score": 0.38076314330101013,
+          "probabilities": {
+            "Arm Raise": 0.18209433555603027,
+            "Arm Lower": 0.2850700318813324,
+            "Side Reach": 0.15207254886627197,
+            "Side Lean": 0.38076314330101013
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 375,
+          "end": 393,
+          "predicted": "Arm Lower",
+          "action_id": "01",
+          "score": 0.7199951410293579,
+          "probabilities": {
+            "Arm Raise": 0.12493810802698135,
+            "Arm Lower": 0.7199951410293579,
+            "Side Reach": 0.04033683240413666,
+            "Side Lean": 0.11472993344068527
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 430,
+          "end": 448,
+          "predicted": "Arm Lower",
+          "action_id": "01",
+          "score": 0.30548131465911865,
+          "probabilities": {
+            "Arm Raise": 0.20326213538646698,
+            "Arm Lower": 0.30548131465911865,
+            "Side Reach": 0.2941601276397705,
+            "Side Lean": 0.19709640741348267
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 495,
+          "end": 513,
+          "predicted": "Side Reach",
+          "action_id": "02",
+          "score": 0.3843812942504883,
+          "probabilities": {
+            "Arm Raise": 0.11193771660327911,
+            "Arm Lower": 0.15037594735622406,
+            "Side Reach": 0.3843812942504883,
+            "Side Lean": 0.35330504179000854
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 545,
+          "end": 563,
+          "predicted": "Arm Lower",
+          "action_id": "01",
+          "score": 0.7139254212379456,
+          "probabilities": {
+            "Arm Raise": 0.09838657081127167,
+            "Arm Lower": 0.7139254212379456,
+            "Side Reach": 0.05807296559214592,
+            "Side Lean": 0.12961503863334656
+          },
+          "reference": "Side Lean"
+        }
+      ]
+    },
+    {
+      "method": "D",
+      "representation": "motion",
+      "seed": 29,
+      "same_source_loo": [
+        {
+          "clip": "01_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Side Lean",
+          "score": 0.8929325938224792
+        },
+        {
+          "clip": "02_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9999148845672607
+        },
+        {
+          "clip": "03_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.8679485321044922
+        },
+        {
+          "clip": "04_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9989995360374451
+        },
+        {
+          "clip": "05_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Side Lean",
+          "score": 0.6169379949569702
+        },
+        {
+          "clip": "06_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.7025392651557922
+        },
+        {
+          "clip": "07_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.5736057758331299
+        },
+        {
+          "clip": "08_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9946268200874329
+        },
+        {
+          "clip": "09_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Reach",
+          "score": 0.5463792085647583
+        },
+        {
+          "clip": "10_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Raise",
+          "score": 0.8952108025550842
+        },
+        {
+          "clip": "11_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Lower",
+          "score": 0.547594428062439
+        },
+        {
+          "clip": "12_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Arm Raise",
+          "score": 0.6693456768989563
+        },
+        {
+          "clip": "13_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Side Lean",
+          "score": 0.7221439480781555
+        }
+      ],
+      "unseen_review": [
+        {
+          "start": 50,
+          "end": 68,
+          "predicted": "Side Lean",
+          "action_id": "08",
+          "score": 0.4898231327533722,
+          "probabilities": {
+            "Arm Raise": 0.07883238047361374,
+            "Arm Lower": 0.27005866169929504,
+            "Side Reach": 0.16128580272197723,
+            "Side Lean": 0.4898231327533722
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 100,
+          "end": 118,
+          "predicted": "Side Reach",
+          "action_id": "02",
+          "score": 0.5092167258262634,
+          "probabilities": {
+            "Arm Raise": 0.34951716661453247,
+            "Arm Lower": 0.05893537774682045,
+            "Side Reach": 0.5092167258262634,
+            "Side Lean": 0.08233068138360977
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 155,
+          "end": 173,
+          "predicted": "Side Lean",
+          "action_id": "08",
+          "score": 0.4156169593334198,
+          "probabilities": {
+            "Arm Raise": 0.20723026990890503,
+            "Arm Lower": 0.11445271968841553,
+            "Side Reach": 0.26270005106925964,
+            "Side Lean": 0.4156169593334198
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 205,
+          "end": 223,
+          "predicted": "Arm Lower",
+          "action_id": "01",
+          "score": 0.4110099971294403,
+          "probabilities": {
+            "Arm Raise": 0.1585831642150879,
+            "Arm Lower": 0.4110099971294403,
+            "Side Reach": 0.10444937646389008,
+            "Side Lean": 0.32595741748809814
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 265,
+          "end": 283,
+          "predicted": "Side Lean",
+          "action_id": "08",
+          "score": 0.35736873745918274,
+          "probabilities": {
+            "Arm Raise": 0.28784793615341187,
+            "Arm Lower": 0.23248174786567688,
+            "Side Reach": 0.1223016008734703,
+            "Side Lean": 0.35736873745918274
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 315,
+          "end": 333,
+          "predicted": "Arm Lower",
+          "action_id": "01",
+          "score": 0.3341968357563019,
+          "probabilities": {
+            "Arm Raise": 0.20885278284549713,
+            "Arm Lower": 0.3341968357563019,
+            "Side Reach": 0.1657872498035431,
+            "Side Lean": 0.2911631464958191
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 375,
+          "end": 393,
+          "predicted": "Arm Lower",
+          "action_id": "01",
+          "score": 0.6982399225234985,
+          "probabilities": {
+            "Arm Raise": 0.16096808016300201,
+            "Arm Lower": 0.6982399225234985,
+            "Side Reach": 0.03816809505224228,
+            "Side Lean": 0.1026238277554512
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 430,
+          "end": 448,
+          "predicted": "Arm Lower",
+          "action_id": "01",
+          "score": 0.36666497588157654,
+          "probabilities": {
+            "Arm Raise": 0.20000839233398438,
+            "Arm Lower": 0.36666497588157654,
+            "Side Reach": 0.2715897560119629,
+            "Side Lean": 0.1617368459701538
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 495,
+          "end": 513,
+          "predicted": "Side Reach",
+          "action_id": "02",
+          "score": 0.44460853934288025,
+          "probabilities": {
+            "Arm Raise": 0.11135999113321304,
+            "Arm Lower": 0.06798004359006882,
+            "Side Reach": 0.44460853934288025,
+            "Side Lean": 0.3760514259338379
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 545,
+          "end": 563,
+          "predicted": "Arm Lower",
+          "action_id": "01",
+          "score": 0.7524740695953369,
+          "probabilities": {
+            "Arm Raise": 0.08014774322509766,
+            "Arm Lower": 0.7524740695953369,
+            "Side Reach": 0.05212297663092613,
+            "Side Lean": 0.1152552142739296
+          },
+          "reference": "Side Lean"
+        }
+      ]
+    },
+    {
+      "method": "D",
+      "representation": "motion",
+      "seed": 47,
+      "same_source_loo": [
+        {
+          "clip": "01_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Side Lean",
+          "score": 0.8134438395500183
+        },
+        {
+          "clip": "02_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9997113347053528
+        },
+        {
+          "clip": "03_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.8658637404441833
+        },
+        {
+          "clip": "04_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9989784955978394
+        },
+        {
+          "clip": "05_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Lower",
+          "score": 0.541882336139679
+        },
+        {
+          "clip": "06_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.6171867847442627
+        },
+        {
+          "clip": "07_Arm_Raise",
+          "reference": "Arm Raise",
+          "predicted": "Arm Raise",
+          "score": 0.6538894772529602
+        },
+        {
+          "clip": "08_Arm_Lower",
+          "reference": "Arm Lower",
+          "predicted": "Arm Lower",
+          "score": 0.9917531609535217
+        },
+        {
+          "clip": "09_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Side Reach",
+          "score": 0.5070856213569641
+        },
+        {
+          "clip": "10_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Raise",
+          "score": 0.8466041684150696
+        },
+        {
+          "clip": "11_Side_Lean",
+          "reference": "Side Lean",
+          "predicted": "Arm Lower",
+          "score": 0.7131029963493347
+        },
+        {
+          "clip": "12_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Arm Raise",
+          "score": 0.45920297503471375
+        },
+        {
+          "clip": "13_Side_Reach",
+          "reference": "Side Reach",
+          "predicted": "Side Lean",
+          "score": 0.6329442858695984
+        }
+      ],
+      "unseen_review": [
+        {
+          "start": 50,
+          "end": 68,
+          "predicted": "Side Lean",
+          "action_id": "08",
+          "score": 0.41942349076271057,
+          "probabilities": {
+            "Arm Raise": 0.0717587023973465,
+            "Arm Lower": 0.322613000869751,
+            "Side Reach": 0.18620485067367554,
+            "Side Lean": 0.41942349076271057
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 100,
+          "end": 118,
+          "predicted": "Side Reach",
+          "action_id": "02",
+          "score": 0.5055531859397888,
+          "probabilities": {
+            "Arm Raise": 0.2795375883579254,
+            "Arm Lower": 0.07895375043153763,
+            "Side Reach": 0.5055531859397888,
+            "Side Lean": 0.13595540821552277
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 155,
+          "end": 173,
+          "predicted": "Side Lean",
+          "action_id": "08",
+          "score": 0.42645981907844543,
+          "probabilities": {
+            "Arm Raise": 0.20415286719799042,
+            "Arm Lower": 0.11784541606903076,
+            "Side Reach": 0.2515418827533722,
+            "Side Lean": 0.42645981907844543
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 205,
+          "end": 223,
+          "predicted": "Side Lean",
+          "action_id": "08",
+          "score": 0.5316858887672424,
+          "probabilities": {
+            "Arm Raise": 0.15865209698677063,
+            "Arm Lower": 0.2183394581079483,
+            "Side Reach": 0.09132260829210281,
+            "Side Lean": 0.5316858887672424
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 265,
+          "end": 283,
+          "predicted": "Side Lean",
+          "action_id": "08",
+          "score": 0.44914665818214417,
+          "probabilities": {
+            "Arm Raise": 0.3143746852874756,
+            "Arm Lower": 0.12999719381332397,
+            "Side Reach": 0.10648149251937866,
+            "Side Lean": 0.44914665818214417
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 315,
+          "end": 333,
+          "predicted": "Side Lean",
+          "action_id": "08",
+          "score": 0.44332021474838257,
+          "probabilities": {
+            "Arm Raise": 0.20506632328033447,
+            "Arm Lower": 0.2110881507396698,
+            "Side Reach": 0.14052529633045197,
+            "Side Lean": 0.44332021474838257
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 375,
+          "end": 393,
+          "predicted": "Arm Lower",
+          "action_id": "01",
+          "score": 0.36514195799827576,
+          "probabilities": {
+            "Arm Raise": 0.26581719517707825,
+            "Arm Lower": 0.36514195799827576,
+            "Side Reach": 0.05539399012923241,
+            "Side Lean": 0.3136468529701233
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 430,
+          "end": 448,
+          "predicted": "Side Reach",
+          "action_id": "02",
+          "score": 0.3056548535823822,
+          "probabilities": {
+            "Arm Raise": 0.1558661311864853,
+            "Arm Lower": 0.28558656573295593,
+            "Side Reach": 0.3056548535823822,
+            "Side Lean": 0.25289252400398254
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 495,
+          "end": 513,
+          "predicted": "Side Reach",
+          "action_id": "02",
+          "score": 0.3968423008918762,
+          "probabilities": {
+            "Arm Raise": 0.1396583616733551,
+            "Arm Lower": 0.11943694949150085,
+            "Side Reach": 0.3968423008918762,
+            "Side Lean": 0.3440624475479126
+          },
+          "reference": "Side Lean"
+        },
+        {
+          "start": 545,
+          "end": 563,
+          "predicted": "Arm Lower",
+          "action_id": "01",
+          "score": 0.614736020565033,
+          "probabilities": {
+            "Arm Raise": 0.08948476612567902,
+            "Arm Lower": 0.614736020565033,
+            "Side Reach": 0.06670425832271576,
+            "Side Lean": 0.22907483577728271
+          },
+          "reference": "Side Lean"
+        }
+      ]
+    }
+  ]
+}

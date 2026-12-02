@@ -1,0 +1,314 @@
+{
+  "normalization": {
+    "visibility_min": 0.5,
+    "reliable_frames": 5048,
+    "shoulder_width_p10_median_p90_cm": [
+      27.764567028600684,
+      31.120270572557995,
+      33.41336313390199
+    ],
+    "roundtrip_max_abs_cm": 1.1102230246251565e-14
+  },
+  "minimum_segment_coverage": 0.8,
+  "arm_segments": [
+    {
+      "clip_id": "01_Arm_Raise",
+      "label": "Arm Raise",
+      "annotated_frames": 21,
+      "recording_start_s": 38.038,
+      "valid_frames_by_wrist": {
+        "15": 11,
+        "16": 0
+      },
+      "selected_wrist": null,
+      "raw_range_cm": null,
+      "methods": {}
+    },
+    {
+      "clip_id": "02_Arm_Lower",
+      "label": "Arm Lower",
+      "annotated_frames": 20,
+      "recording_start_s": 39.106,
+      "valid_frames_by_wrist": {
+        "15": 20,
+        "16": 0
+      },
+      "selected_wrist": 15,
+      "raw_range_cm": 65.65486490726471,
+      "methods": {
+        "MA5": {
+          "range_cm": 62.18275159597397,
+          "signed_difference_cm": -3.472113311290741
+        },
+        "SG5": {
+          "range_cm": 67.32586824468204,
+          "signed_difference_cm": 1.671003337417332
+        },
+        "Coherence5": {
+          "range_cm": 63.40504040576448,
+          "signed_difference_cm": -2.2498245015002283
+        }
+      }
+    },
+    {
+      "clip_id": "03_Arm_Raise",
+      "label": "Arm Raise",
+      "annotated_frames": 21,
+      "recording_start_s": 40.107,
+      "valid_frames_by_wrist": {
+        "15": 0,
+        "16": 19
+      },
+      "selected_wrist": 16,
+      "raw_range_cm": 71.92367166280746,
+      "methods": {
+        "MA5": {
+          "range_cm": 71.65514647960663,
+          "signed_difference_cm": -0.2685251832008362
+        },
+        "SG5": {
+          "range_cm": 72.01683138098035,
+          "signed_difference_cm": 0.09315971817288471
+        },
+        "Coherence5": {
+          "range_cm": 71.9008852413542,
+          "signed_difference_cm": -0.022786421453261596
+        }
+      }
+    },
+    {
+      "clip_id": "04_Arm_Lower",
+      "label": "Arm Lower",
+      "annotated_frames": 20,
+      "recording_start_s": 40.841,
+      "valid_frames_by_wrist": {
+        "15": 0,
+        "16": 15
+      },
+      "selected_wrist": null,
+      "raw_range_cm": null,
+      "methods": {}
+    },
+    {
+      "clip_id": "05_Arm_Raise",
+      "label": "Arm Raise",
+      "annotated_frames": 22,
+      "recording_start_s": 63.08,
+      "valid_frames_by_wrist": {
+        "15": 22,
+        "16": 22
+      },
+      "selected_wrist": 16,
+      "raw_range_cm": 67.30371862649918,
+      "methods": {
+        "MA5": {
+          "range_cm": 47.64715015888214,
+          "signed_difference_cm": -19.656568467617035
+        },
+        "SG5": {
+          "range_cm": 46.202944431986126,
+          "signed_difference_cm": -21.10077419451305
+        },
+        "Coherence5": {
+          "range_cm": 53.79774283674751,
+          "signed_difference_cm": -13.505975789751666
+        }
+      }
+    },
+    {
+      "clip_id": "06_Arm_Lower",
+      "label": "Arm Lower",
+      "annotated_frames": 20,
+      "recording_start_s": 64.514,
+      "valid_frames_by_wrist": {
+        "15": 20,
+        "16": 20
+      },
+      "selected_wrist": 16,
+      "raw_range_cm": 19.613875448703766,
+      "methods": {
+        "MA5": {
+          "range_cm": 33.69222939014434,
+          "signed_difference_cm": 14.078353941440575
+        },
+        "SG5": {
+          "range_cm": 36.54128287519727,
+          "signed_difference_cm": 16.927407426493502
+        },
+        "Coherence5": {
+          "range_cm": 29.765607057200828,
+          "signed_difference_cm": 10.151731608497062
+        }
+      }
+    },
+    {
+      "clip_id": "07_Arm_Raise",
+      "label": "Arm Raise",
+      "annotated_frames": 20,
+      "recording_start_s": 65.182,
+      "valid_frames_by_wrist": {
+        "15": 20,
+        "16": 19
+      },
+      "selected_wrist": 16,
+      "raw_range_cm": 74.22976270318031,
+      "methods": {
+        "MA5": {
+          "range_cm": 73.52892985101789,
+          "signed_difference_cm": -0.7008328521624207
+        },
+        "SG5": {
+          "range_cm": 73.63507878500968,
+          "signed_difference_cm": -0.5946839181706309
+        },
+        "Coherence5": {
+          "range_cm": 74.12698724092581,
+          "signed_difference_cm": -0.10277546225449896
+        }
+      }
+    },
+    {
+      "clip_id": "08_Arm_Lower",
+      "label": "Arm Lower",
+      "annotated_frames": 20,
+      "recording_start_s": 66.616,
+      "valid_frames_by_wrist": {
+        "15": 20,
+        "16": 20
+      },
+      "selected_wrist": 15,
+      "raw_range_cm": 30.37782609462738,
+      "methods": {
+        "MA5": {
+          "range_cm": 28.26603710651398,
+          "signed_difference_cm": -2.1117889881133998
+        },
+        "SG5": {
+          "range_cm": 29.381960587842116,
+          "signed_difference_cm": -0.9958655067852646
+        },
+        "Coherence5": {
+          "range_cm": 29.791019831522025,
+          "signed_difference_cm": -0.5868062631053554
+        }
+      }
+    }
+  ],
+  "grouped_ranges": {
+    "Arm Raise": {
+      "evaluated": 3,
+      "annotated": 4,
+      "methods": {
+        "MA5": {
+          "median_signed_cm": -0.7008328521624207,
+          "median_absolute_cm": 0.7008328521624207
+        },
+        "SG5": {
+          "median_signed_cm": -0.5946839181706309,
+          "median_absolute_cm": 0.5946839181706309
+        },
+        "Coherence5": {
+          "median_signed_cm": -0.10277546225449896,
+          "median_absolute_cm": 0.10277546225449896
+        }
+      }
+    },
+    "Arm Lower": {
+      "evaluated": 3,
+      "annotated": 4,
+      "methods": {
+        "MA5": {
+          "median_signed_cm": -2.1117889881133998,
+          "median_absolute_cm": 3.472113311290741
+        },
+        "SG5": {
+          "median_signed_cm": 1.671003337417332,
+          "median_absolute_cm": 1.671003337417332
+        },
+        "Coherence5": {
+          "median_signed_cm": -0.5868062631053554,
+          "median_absolute_cm": 2.2498245015002283
+        }
+      }
+    }
+  },
+  "central_spike_test": {
+    "visibility_min": 0.8,
+    "wrist": 16,
+    "nonoverlap_windows": 271,
+    "method_results": [
+      {
+        "method": "MA5",
+        "displacement_shoulder_widths": 0.0,
+        "unfiltered_error_cm": 0.0,
+        "median_window_rmse_cm": 1.3606122353833106,
+        "p90_window_rmse_cm": 5.135292874225738,
+        "windows_below_unfiltered": 0
+      },
+      {
+        "method": "SG5",
+        "displacement_shoulder_widths": 0.0,
+        "unfiltered_error_cm": 0.0,
+        "median_window_rmse_cm": 0.5610273484488174,
+        "p90_window_rmse_cm": 2.8770248171687167,
+        "windows_below_unfiltered": 0
+      },
+      {
+        "method": "Coherence5",
+        "displacement_shoulder_widths": 0.0,
+        "unfiltered_error_cm": 0.0,
+        "median_window_rmse_cm": 0.25409055534704433,
+        "p90_window_rmse_cm": 2.2848348585598006,
+        "windows_below_unfiltered": 0
+      },
+      {
+        "method": "MA5",
+        "displacement_shoulder_widths": 0.1,
+        "unfiltered_error_cm": 3.1120270572557995,
+        "median_window_rmse_cm": 1.4962132706531033,
+        "p90_window_rmse_cm": 5.172873611473348,
+        "windows_below_unfiltered": 208
+      },
+      {
+        "method": "SG5",
+        "displacement_shoulder_widths": 0.1,
+        "unfiltered_error_cm": 3.1120270572557995,
+        "median_window_rmse_cm": 1.612313004519131,
+        "p90_window_rmse_cm": 3.249934358943066,
+        "windows_below_unfiltered": 241
+      },
+      {
+        "method": "Coherence5",
+        "displacement_shoulder_widths": 0.1,
+        "unfiltered_error_cm": 3.1120270572557995,
+        "median_window_rmse_cm": 2.3119113676818293,
+        "p90_window_rmse_cm": 2.984126362017056,
+        "windows_below_unfiltered": 246
+      },
+      {
+        "method": "MA5",
+        "displacement_shoulder_widths": 0.3,
+        "unfiltered_error_cm": 9.336081171767399,
+        "median_window_rmse_cm": 2.310359738419096,
+        "p90_window_rmse_cm": 5.464222668404612,
+        "windows_below_unfiltered": 255
+      },
+      {
+        "method": "SG5",
+        "displacement_shoulder_widths": 0.3,
+        "unfiltered_error_cm": 9.336081171767399,
+        "median_window_rmse_cm": 4.56924124283381,
+        "p90_window_rmse_cm": 5.370333848850613,
+        "windows_below_unfiltered": 268
+      },
+      {
+        "method": "Coherence5",
+        "displacement_shoulder_widths": 0.3,
+        "unfiltered_error_cm": 9.336081171767399,
+        "median_window_rmse_cm": 4.517995102917285,
+        "p90_window_rmse_cm": 6.91407547201941,
+        "windows_below_unfiltered": 263
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+diff --git a/scripts/access_dance_02_postprocess.py b/scripts/access_dance_02_postprocess.py
+--- a/scripts/access_dance_02_postprocess.py
++++ b/scripts/access_dance_02_postprocess.py
+@@ -24,9 +24,9 @@
+ 
+ 
+ def smooth(points, frames, usable, window, method="mean"):
+-    """Fit a constant or a local quadratic within each visible span."""
+-    if method not in ("mean", "quadratic") or window < 3 or window % 2 != 1:
+-        raise ValueError("Use mean or quadratic with an odd window of at least three.")
++    """Smooth only visible spans; coherence keeps movement in a sustained direction."""
++    if method not in ("mean", "quadratic", "coherence") or window < 3 or window % 2 != 1:
++        raise ValueError("Use mean, quadratic or coherence with an odd window of at least three.")
+     result = points.copy()
+     weights = {}
+     for joint in range(points.shape[1]):
+@@ -38,6 +38,12 @@
+                 half = width // 2
+                 if method == "mean":
+                     fitted = windows.mean(axis=-1)
++                elif method == "coherence":
++                    path = np.linalg.norm(np.diff(windows, axis=-1), axis=1).sum(axis=-1)
++                    straight = np.linalg.norm(windows[:, :, -1] - windows[:, :, 0], axis=1)
++                    ratio = np.divide(straight, path, out=np.zeros_like(path), where=path > 1e-12)
++                    average = windows.mean(axis=-1)
++                    fitted = average + np.clip(ratio, 0, 1)[:, None] * (windows[:, :, half] - average)
+                 else:
+                     if width not in weights:
+                         x = np.arange(-half, half + 1, dtype=float)
+diff --git a/scripts/access_dance_03_compare.py b/scripts/access_dance_03_compare.py
+--- a/scripts/access_dance_03_compare.py
++++ b/scripts/access_dance_03_compare.py
+@@ -302,8 +302,9 @@
+     blue, orange = "#12618c", "#b8562c"
+     labels = [r["method"] for r in rows]
+     ax = axes[0, 0]
++    colors = {"D": "#88939d", "MA": blue, "SG": orange, "Co": "#397356"}
+     ax.bar(labels, [r["right_p95_cm"] if r["right_p95_cm"] is not None else np.nan for r in rows],
+-           color=["#88939d", blue, blue, blue, orange, orange])
++           color=[colors.get(label[:2], "#88939d") for label in labels])
+     ax.set(title="Frame-to-frame change in right wrist motion", ylabel="95th percentile of second difference (cm)")
+     ax = axes[0, 1]
+     for method, label, color in [("D", "Unfiltered", "#88939d"), ("MA5", "5-frame mean", blue),
+@@ -355,7 +356,8 @@
+     intervals = arm_intervals(out.parent / "reviewed_segments.csv", frames, valid, reference_cm)
+     edges = np.linspace(frames[0], frames[-1] + 1, 7)
+     conditions = [("D", None, 1), ("MA3", "mean", 3), ("MA5", "mean", 5),
+-                  ("MA7", "mean", 7), ("SG5", "quadratic", 5), ("SG7", "quadratic", 7)]
++                  ("MA7", "mean", 7), ("SG5", "quadratic", 5), ("SG7", "quadratic", 7),
++                  ("Coherence5", "coherence", 5)]
+     totals, blocks, episodes = [], [], []
+     for name, method, width in conditions:
+         points = smooth(centered, frames, valid, width, method) if method else centered
+@@ -440,6 +442,54 @@
+     np.savez_compressed(path, frame=frames, length=index, **stats)
+ 
+ 
++def plot_image_grid(out, rows):
++    import matplotlib
++    matplotlib.use("Agg")
++    import matplotlib.pyplot as plt
++    from matplotlib.collections import LineCollection
++    from matplotlib.colors import ListedColormap
++    from access_dance_02_postprocess import ImageCellGrid
++
++    fig, axes = plt.subplots(2, 2, figsize=(11, 8), constrained_layout=True)
++    for ax, geometry, title in zip(axes.flat[:3], ("square", "hex", "hex"),
++                                   ("Square: 8 neighbours", "Hexagon: 6 neighbours", "Hexagon: 7-cell pooling")):
++        grid = ImageCellGrid(208, 180, geometry, phase=0)
++        ids = grid.ids.reshape(180, 208)
++        target = ids[90, 103]
++        idx = np.flatnonzero(grid.active == target).item()
++        colors = np.zeros(len(grid.cells), dtype=int)
++        if title.endswith("pooling"):
++            colors[grid.coarse[idx]] = 1
++        colors[grid.near[idx]] = 2
++        if geometry == "square":
++            colors[grid.diagonals[idx]] = 2
++        colors[target] = 3
++        ax.imshow(colors[ids], cmap=ListedColormap(["#fcfcfa", "#f3cba4", "#73b8cd", "#293d50"]),
++                  vmin=0, vmax=3, interpolation="nearest")
++        yy, xx = np.where(ids[:, 1:] != ids[:, :-1])
++        vertical = np.stack([np.column_stack([xx+.5, yy-.5]), np.column_stack([xx+.5, yy+.5])], axis=1)
++        yy, xx = np.where(ids[1:] != ids[:-1])
++        horizontal = np.stack([np.column_stack([xx-.5, yy+.5]), np.column_stack([xx+.5, yy+.5])], axis=1)
++        ax.add_collection(LineCollection(np.concatenate([vertical, horizontal]), colors="#a3aeb4", linewidths=.4))
++        ax.set(xlim=(73, 133), ylim=(120, 60), title=title)
++        ax.axis("off")
++    ax = axes[1, 1]
++    models = ["square8", "square8_edge", "hex6", "hex6_pool7", "hex6_pool7_edge"]
++    names = ["Square 8", "Square 8 + direction", "Hex 6", "Hex 6 + pooling", "Hex 6 + both"]
++    lookup = {row["grid"]: row["rmse"] for row in rows}
++    for phase, mark in [(0, "o"), (3, "x")]:
++        ax.plot([lookup[f"phase{phase}_{name}"] for name in models], np.arange(len(models)), mark,
++                label=f"Grid offset {phase} px")
++    ax.set(yticks=np.arange(len(names)), yticklabels=names, xlabel="Pixel RMSE (grey levels, lower is better)",
++           title="Same 56 evaluation frames")
++    ax.invert_yaxis()
++    ax.grid(axis="x", alpha=.2)
++    ax.legend(fontsize=8)
++    fig.suptitle("Reconstruct the hidden centre using neighbouring cells", fontsize=16)
++    fig.savefig(out / "image_grid_comparison.png", dpi=150)
++    plt.close(fig)
++
++
+ def image_grid_experiment(out, video=None):
+     stats_path = out / "image_grid_statistics.npz"
+     if video is not None:
+@@ -469,9 +519,12 @@
+                              changed_pixels=changed_count, all_pixels=int(counts.sum()),
+                              changed_rmse=float(255*np.sqrt(changed_sse/changed_count)) if changed_count else None,
+                              frame_rmse=(255*np.sqrt(sse/counts)).tolist()))
+-    results = dict(train_frames=frames[train].tolist(), test_frames=frames[test].tolist(),
++    results = dict(image_size_wh=[208,180], cell_area_px2=36, border_px=36, sample_stride_frames=30,
++                   phase_offsets_xy=[[0,0],[3,3]], changed_threshold_grey=20, edge_scale_grey=12,
++                   train_frames=frames[train].tolist(), test_frames=frames[test].tolist(),
+                    omitted_frames=frames[~(train|test)].tolist(), conditions=rows)
+     (out / "image_grid_results.json").write_text(json.dumps(results, indent=2, allow_nan=False), encoding="utf-8")
++    plot_image_grid(out, rows)
+     print(f"Image reconstruction: {train.sum()} training frames, {test.sum()} held-out, "
+           f"{(~(train|test)).sum()} buffer frames. Unit: grey level 0-255.")
+     for row in rows:

@@ -1,0 +1,24 @@
+{
+  "source_recording": "Can't Stop The Feeling - Wheelchair Dance Fitness - SUBSCRIBE to my new on demand wheelchair channel - YouTube - Chrome 2026-11-30 08-02-00.mp4",
+  "youtube": "https://www.youtube.com/watch?v=4zww0h9cHu0",
+  "source_fps": 29.69246350063524,
+  "source_frame_count": 5722,
+  "start_frame_inclusive": 594,
+  "end_frame_exclusive": 5642,
+  "crop_xywh": [
+    336,
+    0,
+    1248,
+    1080
+  ],
+  "encoded_size": [
+    624,
+    540
+  ],
+  "output_frames": 5048,
+  "source_timebase": "Use source_frame_map.csv decoder_timestamp_ms for recording timestamps. Clip time uses its own constant nominal FPS. The original YouTube timeline is not synchronized.",
+  "first_decoded_timestamp_s": 20.0033,
+  "last_decoded_timestamp_s": 188.5047,
+  "performer": "center foreground seated instructor; a fixed crop cannot guarantee identity at every frame",
+  "video_evidence": "ordinary chair visible; footplate occlusion and participant disability not verified"
+}

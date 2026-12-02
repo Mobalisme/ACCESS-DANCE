@@ -1,0 +1,1627 @@
+[
+  {
+    "start": 0,
+    "end": 18,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.40282002091407776,
+    "probabilities": {
+      "Arm Raise": 0.27358242869377136,
+      "Arm Lower": 0.13310925662517548,
+      "Side Reach": 0.40282002091407776,
+      "Side Lean": 0.19048824906349182
+    }
+  },
+  {
+    "start": 5,
+    "end": 23,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5272973775863647,
+    "probabilities": {
+      "Arm Raise": 0.21293514966964722,
+      "Arm Lower": 0.13519102334976196,
+      "Side Reach": 0.5272973775863647,
+      "Side Lean": 0.12457650899887085
+    }
+  },
+  {
+    "start": 10,
+    "end": 28,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.5922228097915649,
+    "probabilities": {
+      "Arm Raise": 0.10532693564891815,
+      "Arm Lower": 0.5922228097915649,
+      "Side Reach": 0.21353107690811157,
+      "Side Lean": 0.08891910314559937
+    }
+  },
+  {
+    "start": 15,
+    "end": 33,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.6830126643180847,
+    "probabilities": {
+      "Arm Raise": 0.059731073677539825,
+      "Arm Lower": 0.6830126643180847,
+      "Side Reach": 0.17348456382751465,
+      "Side Lean": 0.08377169817686081
+    }
+  },
+  {
+    "start": 20,
+    "end": 38,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.8296113014221191,
+    "probabilities": {
+      "Arm Raise": 0.02899818681180477,
+      "Arm Lower": 0.8296113014221191,
+      "Side Reach": 0.07163898646831512,
+      "Side Lean": 0.06975149363279343
+    }
+  },
+  {
+    "start": 25,
+    "end": 43,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.424302875995636,
+    "probabilities": {
+      "Arm Raise": 0.18689492344856262,
+      "Arm Lower": 0.20995721220970154,
+      "Side Reach": 0.424302875995636,
+      "Side Lean": 0.17884494364261627
+    }
+  },
+  {
+    "start": 30,
+    "end": 48,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5194476246833801,
+    "probabilities": {
+      "Arm Raise": 0.18712329864501953,
+      "Arm Lower": 0.09241821616888046,
+      "Side Reach": 0.5194476246833801,
+      "Side Lean": 0.20101086795330048
+    }
+  },
+  {
+    "start": 35,
+    "end": 53,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.37674275040626526,
+    "probabilities": {
+      "Arm Raise": 0.20776575803756714,
+      "Arm Lower": 0.08170482516288757,
+      "Side Reach": 0.37674275040626526,
+      "Side Lean": 0.3337867259979248
+    }
+  },
+  {
+    "start": 40,
+    "end": 58,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.3817348778247833,
+    "probabilities": {
+      "Arm Raise": 0.22317053377628326,
+      "Arm Lower": 0.17491833865642548,
+      "Side Reach": 0.22017627954483032,
+      "Side Lean": 0.3817348778247833
+    }
+  },
+  {
+    "start": 45,
+    "end": 63,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.3303086459636688,
+    "probabilities": {
+      "Arm Raise": 0.14433199167251587,
+      "Arm Lower": 0.3284646272659302,
+      "Side Reach": 0.19689469039440155,
+      "Side Lean": 0.3303086459636688
+    }
+  },
+  {
+    "start": 50,
+    "end": 68,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.4096500873565674,
+    "probabilities": {
+      "Arm Raise": 0.07596495747566223,
+      "Arm Lower": 0.4096500873565674,
+      "Side Reach": 0.12579788267612457,
+      "Side Lean": 0.38858702778816223
+    }
+  },
+  {
+    "start": 55,
+    "end": 73,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.42582371830940247,
+    "probabilities": {
+      "Arm Raise": 0.10233048349618912,
+      "Arm Lower": 0.25945141911506653,
+      "Side Reach": 0.2123943418264389,
+      "Side Lean": 0.42582371830940247
+    }
+  },
+  {
+    "start": 60,
+    "end": 78,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.4469166696071625,
+    "probabilities": {
+      "Arm Raise": 0.25020697712898254,
+      "Arm Lower": 0.4469166696071625,
+      "Side Reach": 0.0893658995628357,
+      "Side Lean": 0.21351049840450287
+    }
+  },
+  {
+    "start": 65,
+    "end": 83,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.3439513146877289,
+    "probabilities": {
+      "Arm Raise": 0.2488229125738144,
+      "Arm Lower": 0.3439513146877289,
+      "Side Reach": 0.1535336822271347,
+      "Side Lean": 0.253692090511322
+    }
+  },
+  {
+    "start": 70,
+    "end": 88,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.49411696195602417,
+    "probabilities": {
+      "Arm Raise": 0.08739815652370453,
+      "Arm Lower": 0.49411696195602417,
+      "Side Reach": 0.28403806686401367,
+      "Side Lean": 0.13444679975509644
+    }
+  },
+  {
+    "start": 75,
+    "end": 93,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.6793398857116699,
+    "probabilities": {
+      "Arm Raise": 0.09558416157960892,
+      "Arm Lower": 0.11724171787500381,
+      "Side Reach": 0.6793398857116699,
+      "Side Lean": 0.10783424228429794
+    }
+  },
+  {
+    "start": 80,
+    "end": 98,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.4619916081428528,
+    "probabilities": {
+      "Arm Raise": 0.23095624148845673,
+      "Arm Lower": 0.14354880154132843,
+      "Side Reach": 0.4619916081428528,
+      "Side Lean": 0.16350334882736206
+    }
+  },
+  {
+    "start": 85,
+    "end": 103,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.3132091760635376,
+    "probabilities": {
+      "Arm Raise": 0.2845984995365143,
+      "Arm Lower": 0.24981540441513062,
+      "Side Reach": 0.1523769646883011,
+      "Side Lean": 0.3132091760635376
+    }
+  },
+  {
+    "start": 90,
+    "end": 108,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.31303635239601135,
+    "probabilities": {
+      "Arm Raise": 0.20130588114261627,
+      "Arm Lower": 0.20104356110095978,
+      "Side Reach": 0.284614235162735,
+      "Side Lean": 0.31303635239601135
+    }
+  },
+  {
+    "start": 95,
+    "end": 113,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.6296143531799316,
+    "probabilities": {
+      "Arm Raise": 0.17694209516048431,
+      "Arm Lower": 0.07966981828212738,
+      "Side Reach": 0.6296143531799316,
+      "Side Lean": 0.1137736588716507
+    }
+  },
+  {
+    "start": 100,
+    "end": 118,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5932719707489014,
+    "probabilities": {
+      "Arm Raise": 0.2160114049911499,
+      "Arm Lower": 0.06802009791135788,
+      "Side Reach": 0.5932719707489014,
+      "Side Lean": 0.12269657850265503
+    }
+  },
+  {
+    "start": 105,
+    "end": 123,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.43102505803108215,
+    "probabilities": {
+      "Arm Raise": 0.13796153664588928,
+      "Arm Lower": 0.43102505803108215,
+      "Side Reach": 0.12470120936632156,
+      "Side Lean": 0.30631211400032043
+    }
+  },
+  {
+    "start": 110,
+    "end": 128,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.7488884329795837,
+    "probabilities": {
+      "Arm Raise": 0.05315108224749565,
+      "Arm Lower": 0.7488884329795837,
+      "Side Reach": 0.02494022063910961,
+      "Side Lean": 0.17302024364471436
+    }
+  },
+  {
+    "start": 115,
+    "end": 133,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.4957878291606903,
+    "probabilities": {
+      "Arm Raise": 0.1421772688627243,
+      "Arm Lower": 0.20807580649852753,
+      "Side Reach": 0.4957878291606903,
+      "Side Lean": 0.15395908057689667
+    }
+  },
+  {
+    "start": 120,
+    "end": 138,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5458179116249084,
+    "probabilities": {
+      "Arm Raise": 0.1760062426328659,
+      "Arm Lower": 0.14529164135456085,
+      "Side Reach": 0.5458179116249084,
+      "Side Lean": 0.1328841894865036
+    }
+  },
+  {
+    "start": 125,
+    "end": 143,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.6383507251739502,
+    "probabilities": {
+      "Arm Raise": 0.18106520175933838,
+      "Arm Lower": 0.07129126042127609,
+      "Side Reach": 0.6383507251739502,
+      "Side Lean": 0.10929292440414429
+    }
+  },
+  {
+    "start": 130,
+    "end": 148,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.45436015725135803,
+    "probabilities": {
+      "Arm Raise": 0.19737765192985535,
+      "Arm Lower": 0.088618703186512,
+      "Side Reach": 0.45436015725135803,
+      "Side Lean": 0.25964343547821045
+    }
+  },
+  {
+    "start": 135,
+    "end": 153,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.5533272624015808,
+    "probabilities": {
+      "Arm Raise": 0.1783088892698288,
+      "Arm Lower": 0.08833928406238556,
+      "Side Reach": 0.1800246238708496,
+      "Side Lean": 0.5533272624015808
+    }
+  },
+  {
+    "start": 140,
+    "end": 158,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.34993571043014526,
+    "probabilities": {
+      "Arm Raise": 0.15629372000694275,
+      "Arm Lower": 0.34993571043014526,
+      "Side Reach": 0.17791613936424255,
+      "Side Lean": 0.31585440039634705
+    }
+  },
+  {
+    "start": 145,
+    "end": 163,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.5552767515182495,
+    "probabilities": {
+      "Arm Raise": 0.0847180187702179,
+      "Arm Lower": 0.5552767515182495,
+      "Side Reach": 0.13408683240413666,
+      "Side Lean": 0.22591838240623474
+    }
+  },
+  {
+    "start": 150,
+    "end": 168,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.37554582953453064,
+    "probabilities": {
+      "Arm Raise": 0.11935842037200928,
+      "Arm Lower": 0.21151788532733917,
+      "Side Reach": 0.2935778498649597,
+      "Side Lean": 0.37554582953453064
+    }
+  },
+  {
+    "start": 155,
+    "end": 173,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.40203478932380676,
+    "probabilities": {
+      "Arm Raise": 0.17543596029281616,
+      "Arm Lower": 0.1639052927494049,
+      "Side Reach": 0.2586238980293274,
+      "Side Lean": 0.40203478932380676
+    }
+  },
+  {
+    "start": 160,
+    "end": 178,
+    "predicted": "Arm Raise",
+    "action_id": "00",
+    "score": 0.4106146991252899,
+    "probabilities": {
+      "Arm Raise": 0.4106146991252899,
+      "Arm Lower": 0.1695423573255539,
+      "Side Reach": 0.10772573202848434,
+      "Side Lean": 0.31211718916893005
+    }
+  },
+  {
+    "start": 165,
+    "end": 183,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.40422216057777405,
+    "probabilities": {
+      "Arm Raise": 0.14184579253196716,
+      "Arm Lower": 0.40422216057777405,
+      "Side Reach": 0.12374331057071686,
+      "Side Lean": 0.3301888406276703
+    }
+  },
+  {
+    "start": 170,
+    "end": 188,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.6752456426620483,
+    "probabilities": {
+      "Arm Raise": 0.07719522714614868,
+      "Arm Lower": 0.6752456426620483,
+      "Side Reach": 0.15616914629936218,
+      "Side Lean": 0.0913899838924408
+    }
+  },
+  {
+    "start": 175,
+    "end": 193,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5938997864723206,
+    "probabilities": {
+      "Arm Raise": 0.16048167645931244,
+      "Arm Lower": 0.16500428318977356,
+      "Side Reach": 0.5938997864723206,
+      "Side Lean": 0.08061427623033524
+    }
+  },
+  {
+    "start": 180,
+    "end": 198,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.643713116645813,
+    "probabilities": {
+      "Arm Raise": 0.1718735694885254,
+      "Arm Lower": 0.10575299710035324,
+      "Side Reach": 0.643713116645813,
+      "Side Lean": 0.07866034656763077
+    }
+  },
+  {
+    "start": 185,
+    "end": 203,
+    "predicted": "Arm Raise",
+    "action_id": "00",
+    "score": 0.3162197172641754,
+    "probabilities": {
+      "Arm Raise": 0.3162197172641754,
+      "Arm Lower": 0.14018681645393372,
+      "Side Reach": 0.3018369972705841,
+      "Side Lean": 0.24175648391246796
+    }
+  },
+  {
+    "start": 190,
+    "end": 208,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5279874801635742,
+    "probabilities": {
+      "Arm Raise": 0.23014073073863983,
+      "Arm Lower": 0.0967535451054573,
+      "Side Reach": 0.5279874801635742,
+      "Side Lean": 0.14511817693710327
+    }
+  },
+  {
+    "start": 195,
+    "end": 213,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5644192099571228,
+    "probabilities": {
+      "Arm Raise": 0.22076714038848877,
+      "Arm Lower": 0.07918621599674225,
+      "Side Reach": 0.5644192099571228,
+      "Side Lean": 0.1356273889541626
+    }
+  },
+  {
+    "start": 200,
+    "end": 218,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.3321923017501831,
+    "probabilities": {
+      "Arm Raise": 0.22757558524608612,
+      "Arm Lower": 0.1553489714860916,
+      "Side Reach": 0.3321923017501831,
+      "Side Lean": 0.2848831117153168
+    }
+  },
+  {
+    "start": 205,
+    "end": 223,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.41960394382476807,
+    "probabilities": {
+      "Arm Raise": 0.16805781424045563,
+      "Arm Lower": 0.3174443244934082,
+      "Side Reach": 0.0948939099907875,
+      "Side Lean": 0.41960394382476807
+    }
+  },
+  {
+    "start": 210,
+    "end": 228,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.5719101428985596,
+    "probabilities": {
+      "Arm Raise": 0.1350233256816864,
+      "Arm Lower": 0.22457775473594666,
+      "Side Reach": 0.06848879158496857,
+      "Side Lean": 0.5719101428985596
+    }
+  },
+  {
+    "start": 215,
+    "end": 233,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.5835732817649841,
+    "probabilities": {
+      "Arm Raise": 0.0815049409866333,
+      "Arm Lower": 0.5835732817649841,
+      "Side Reach": 0.12304647266864777,
+      "Side Lean": 0.21187527477741241
+    }
+  },
+  {
+    "start": 220,
+    "end": 238,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.4864523410797119,
+    "probabilities": {
+      "Arm Raise": 0.1178363785147667,
+      "Arm Lower": 0.17938758432865143,
+      "Side Reach": 0.4864523410797119,
+      "Side Lean": 0.21632370352745056
+    }
+  },
+  {
+    "start": 225,
+    "end": 243,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.6885018944740295,
+    "probabilities": {
+      "Arm Raise": 0.14664924144744873,
+      "Arm Lower": 0.07091125100851059,
+      "Side Reach": 0.6885018944740295,
+      "Side Lean": 0.09393760561943054
+    }
+  },
+  {
+    "start": 230,
+    "end": 248,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.42945948243141174,
+    "probabilities": {
+      "Arm Raise": 0.24217739701271057,
+      "Arm Lower": 0.19399778544902802,
+      "Side Reach": 0.42945948243141174,
+      "Side Lean": 0.1343652755022049
+    }
+  },
+  {
+    "start": 235,
+    "end": 253,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.4349602162837982,
+    "probabilities": {
+      "Arm Raise": 0.12690813839435577,
+      "Arm Lower": 0.28345948457717896,
+      "Side Reach": 0.15467222034931183,
+      "Side Lean": 0.4349602162837982
+    }
+  },
+  {
+    "start": 240,
+    "end": 258,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.5413112640380859,
+    "probabilities": {
+      "Arm Raise": 0.1398237943649292,
+      "Arm Lower": 0.19806599617004395,
+      "Side Reach": 0.12079896777868271,
+      "Side Lean": 0.5413112640380859
+    }
+  },
+  {
+    "start": 245,
+    "end": 263,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.42283767461776733,
+    "probabilities": {
+      "Arm Raise": 0.16654759645462036,
+      "Arm Lower": 0.14815682172775269,
+      "Side Reach": 0.262457937002182,
+      "Side Lean": 0.42283767461776733
+    }
+  },
+  {
+    "start": 250,
+    "end": 268,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.48194724321365356,
+    "probabilities": {
+      "Arm Raise": 0.09324339777231216,
+      "Arm Lower": 0.26139697432518005,
+      "Side Reach": 0.16341233253479004,
+      "Side Lean": 0.48194724321365356
+    }
+  },
+  {
+    "start": 255,
+    "end": 273,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.4832827150821686,
+    "probabilities": {
+      "Arm Raise": 0.20010393857955933,
+      "Arm Lower": 0.1292424201965332,
+      "Side Reach": 0.4832827150821686,
+      "Side Lean": 0.18737094104290009
+    }
+  },
+  {
+    "start": 260,
+    "end": 278,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.39423495531082153,
+    "probabilities": {
+      "Arm Raise": 0.22202135622501373,
+      "Arm Lower": 0.39423495531082153,
+      "Side Reach": 0.10874108970165253,
+      "Side Lean": 0.27500253915786743
+    }
+  },
+  {
+    "start": 265,
+    "end": 283,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.4018208682537079,
+    "probabilities": {
+      "Arm Raise": 0.21109500527381897,
+      "Arm Lower": 0.284062922000885,
+      "Side Reach": 0.10302117466926575,
+      "Side Lean": 0.4018208682537079
+    }
+  },
+  {
+    "start": 270,
+    "end": 288,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.6196709275245667,
+    "probabilities": {
+      "Arm Raise": 0.06586099416017532,
+      "Arm Lower": 0.6196709275245667,
+      "Side Reach": 0.16854016482830048,
+      "Side Lean": 0.14592795073986053
+    }
+  },
+  {
+    "start": 275,
+    "end": 293,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.40777212381362915,
+    "probabilities": {
+      "Arm Raise": 0.11696799099445343,
+      "Arm Lower": 0.40777212381362915,
+      "Side Reach": 0.281035840511322,
+      "Side Lean": 0.19422411918640137
+    }
+  },
+  {
+    "start": 280,
+    "end": 298,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.4562658965587616,
+    "probabilities": {
+      "Arm Raise": 0.20947331190109253,
+      "Arm Lower": 0.21582965552806854,
+      "Side Reach": 0.4562658965587616,
+      "Side Lean": 0.11843110620975494
+    }
+  },
+  {
+    "start": 285,
+    "end": 303,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.3619425892829895,
+    "probabilities": {
+      "Arm Raise": 0.2322315126657486,
+      "Arm Lower": 0.3619425892829895,
+      "Side Reach": 0.1916506588459015,
+      "Side Lean": 0.2141752690076828
+    }
+  },
+  {
+    "start": 290,
+    "end": 308,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.4095222055912018,
+    "probabilities": {
+      "Arm Raise": 0.19951488077640533,
+      "Arm Lower": 0.16932030022144318,
+      "Side Reach": 0.4095222055912018,
+      "Side Lean": 0.22164258360862732
+    }
+  },
+  {
+    "start": 295,
+    "end": 313,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.6415641903877258,
+    "probabilities": {
+      "Arm Raise": 0.17198364436626434,
+      "Arm Lower": 0.07216186076402664,
+      "Side Reach": 0.6415641903877258,
+      "Side Lean": 0.11429031938314438
+    }
+  },
+  {
+    "start": 300,
+    "end": 318,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.7868990898132324,
+    "probabilities": {
+      "Arm Raise": 0.12843436002731323,
+      "Arm Lower": 0.032288532704114914,
+      "Side Reach": 0.7868990898132324,
+      "Side Lean": 0.05237801373004913
+    }
+  },
+  {
+    "start": 305,
+    "end": 323,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.6779881715774536,
+    "probabilities": {
+      "Arm Raise": 0.15731915831565857,
+      "Arm Lower": 0.06474492698907852,
+      "Side Reach": 0.6779881715774536,
+      "Side Lean": 0.09994771331548691
+    }
+  },
+  {
+    "start": 310,
+    "end": 328,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.3185591399669647,
+    "probabilities": {
+      "Arm Raise": 0.2580694854259491,
+      "Arm Lower": 0.1287793666124344,
+      "Side Reach": 0.3185591399669647,
+      "Side Lean": 0.2945919334888458
+    }
+  },
+  {
+    "start": 315,
+    "end": 333,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.38076314330101013,
+    "probabilities": {
+      "Arm Raise": 0.18209433555603027,
+      "Arm Lower": 0.2850700318813324,
+      "Side Reach": 0.15207254886627197,
+      "Side Lean": 0.38076314330101013
+    }
+  },
+  {
+    "start": 320,
+    "end": 338,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.5758330821990967,
+    "probabilities": {
+      "Arm Raise": 0.12650834023952484,
+      "Arm Lower": 0.5758330821990967,
+      "Side Reach": 0.04038091376423836,
+      "Side Lean": 0.2572776973247528
+    }
+  },
+  {
+    "start": 325,
+    "end": 343,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.45986253023147583,
+    "probabilities": {
+      "Arm Raise": 0.0908367708325386,
+      "Arm Lower": 0.45986253023147583,
+      "Side Reach": 0.1967700570821762,
+      "Side Lean": 0.25253066420555115
+    }
+  },
+  {
+    "start": 330,
+    "end": 348,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.4463270902633667,
+    "probabilities": {
+      "Arm Raise": 0.12095914781093597,
+      "Arm Lower": 0.1756982058286667,
+      "Side Reach": 0.4463270902633667,
+      "Side Lean": 0.25701555609703064
+    }
+  },
+  {
+    "start": 335,
+    "end": 353,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.656766414642334,
+    "probabilities": {
+      "Arm Raise": 0.22864973545074463,
+      "Arm Lower": 0.05233355239033699,
+      "Side Reach": 0.656766414642334,
+      "Side Lean": 0.06225036829710007
+    }
+  },
+  {
+    "start": 340,
+    "end": 358,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.2904851734638214,
+    "probabilities": {
+      "Arm Raise": 0.2612256705760956,
+      "Arm Lower": 0.24673785269260406,
+      "Side Reach": 0.2904851734638214,
+      "Side Lean": 0.20155124366283417
+    }
+  },
+  {
+    "start": 345,
+    "end": 363,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.4331915080547333,
+    "probabilities": {
+      "Arm Raise": 0.12671446800231934,
+      "Arm Lower": 0.31569212675094604,
+      "Side Reach": 0.12440192699432373,
+      "Side Lean": 0.4331915080547333
+    }
+  },
+  {
+    "start": 350,
+    "end": 368,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.5658102035522461,
+    "probabilities": {
+      "Arm Raise": 0.13429468870162964,
+      "Arm Lower": 0.5658102035522461,
+      "Side Reach": 0.0726701021194458,
+      "Side Lean": 0.2272249162197113
+    }
+  },
+  {
+    "start": 355,
+    "end": 373,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.37485235929489136,
+    "probabilities": {
+      "Arm Raise": 0.16026170551776886,
+      "Arm Lower": 0.37485235929489136,
+      "Side Reach": 0.2741886377334595,
+      "Side Lean": 0.1906972974538803
+    }
+  },
+  {
+    "start": 360,
+    "end": 378,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.4191795289516449,
+    "probabilities": {
+      "Arm Raise": 0.10595663636922836,
+      "Arm Lower": 0.2155294567346573,
+      "Side Reach": 0.4191795289516449,
+      "Side Lean": 0.25933438539505005
+    }
+  },
+  {
+    "start": 365,
+    "end": 383,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.5212604999542236,
+    "probabilities": {
+      "Arm Raise": 0.08458125591278076,
+      "Arm Lower": 0.28295525908470154,
+      "Side Reach": 0.11120300740003586,
+      "Side Lean": 0.5212604999542236
+    }
+  },
+  {
+    "start": 370,
+    "end": 388,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.45817965269088745,
+    "probabilities": {
+      "Arm Raise": 0.08485786616802216,
+      "Arm Lower": 0.45817965269088745,
+      "Side Reach": 0.06882369518280029,
+      "Side Lean": 0.38813868165016174
+    }
+  },
+  {
+    "start": 375,
+    "end": 393,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.7199951410293579,
+    "probabilities": {
+      "Arm Raise": 0.12493810802698135,
+      "Arm Lower": 0.7199951410293579,
+      "Side Reach": 0.04033683240413666,
+      "Side Lean": 0.11472993344068527
+    }
+  },
+  {
+    "start": 380,
+    "end": 398,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.3616331219673157,
+    "probabilities": {
+      "Arm Raise": 0.10805468261241913,
+      "Arm Lower": 0.31396082043647766,
+      "Side Reach": 0.3616331219673157,
+      "Side Lean": 0.21635137498378754
+    }
+  },
+  {
+    "start": 385,
+    "end": 403,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.4491787850856781,
+    "probabilities": {
+      "Arm Raise": 0.09800805896520615,
+      "Arm Lower": 0.18336068093776703,
+      "Side Reach": 0.4491787850856781,
+      "Side Lean": 0.2694524824619293
+    }
+  },
+  {
+    "start": 390,
+    "end": 408,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.6072949171066284,
+    "probabilities": {
+      "Arm Raise": 0.22738276422023773,
+      "Arm Lower": 0.059740714728832245,
+      "Side Reach": 0.6072949171066284,
+      "Side Lean": 0.10558155924081802
+    }
+  },
+  {
+    "start": 395,
+    "end": 413,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.537635862827301,
+    "probabilities": {
+      "Arm Raise": 0.20378845930099487,
+      "Arm Lower": 0.12826623022556305,
+      "Side Reach": 0.13030944764614105,
+      "Side Lean": 0.537635862827301
+    }
+  },
+  {
+    "start": 400,
+    "end": 418,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.4146266579627991,
+    "probabilities": {
+      "Arm Raise": 0.1936248391866684,
+      "Arm Lower": 0.30662330985069275,
+      "Side Reach": 0.0851251482963562,
+      "Side Lean": 0.4146266579627991
+    }
+  },
+  {
+    "start": 405,
+    "end": 423,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.32925453782081604,
+    "probabilities": {
+      "Arm Raise": 0.21668973565101624,
+      "Arm Lower": 0.32925453782081604,
+      "Side Reach": 0.22117413580417633,
+      "Side Lean": 0.2328815460205078
+    }
+  },
+  {
+    "start": 410,
+    "end": 428,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.7629161477088928,
+    "probabilities": {
+      "Arm Raise": 0.1321399211883545,
+      "Arm Lower": 0.05691760405898094,
+      "Side Reach": 0.7629161477088928,
+      "Side Lean": 0.04802628234028816
+    }
+  },
+  {
+    "start": 415,
+    "end": 433,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.8806730508804321,
+    "probabilities": {
+      "Arm Raise": 0.07945338636636734,
+      "Arm Lower": 0.015188277699053288,
+      "Side Reach": 0.8806730508804321,
+      "Side Lean": 0.024685285985469818
+    }
+  },
+  {
+    "start": 420,
+    "end": 438,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.7270028591156006,
+    "probabilities": {
+      "Arm Raise": 0.15670795738697052,
+      "Arm Lower": 0.03958621248602867,
+      "Side Reach": 0.7270028591156006,
+      "Side Lean": 0.07670290768146515
+    }
+  },
+  {
+    "start": 425,
+    "end": 443,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.31016063690185547,
+    "probabilities": {
+      "Arm Raise": 0.2581024169921875,
+      "Arm Lower": 0.1568881869316101,
+      "Side Reach": 0.27484872937202454,
+      "Side Lean": 0.31016063690185547
+    }
+  },
+  {
+    "start": 430,
+    "end": 448,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.30548131465911865,
+    "probabilities": {
+      "Arm Raise": 0.20326213538646698,
+      "Arm Lower": 0.30548131465911865,
+      "Side Reach": 0.2941601276397705,
+      "Side Lean": 0.19709640741348267
+    }
+  },
+  {
+    "start": 435,
+    "end": 453,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.7843313217163086,
+    "probabilities": {
+      "Arm Raise": 0.06090439483523369,
+      "Arm Lower": 0.7843313217163086,
+      "Side Reach": 0.040500372648239136,
+      "Side Lean": 0.11426384747028351
+    }
+  },
+  {
+    "start": 440,
+    "end": 458,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.35456383228302,
+    "probabilities": {
+      "Arm Raise": 0.12233398109674454,
+      "Arm Lower": 0.35456383228302,
+      "Side Reach": 0.3248459994792938,
+      "Side Lean": 0.1982562392950058
+    }
+  },
+  {
+    "start": 445,
+    "end": 463,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5143822431564331,
+    "probabilities": {
+      "Arm Raise": 0.11048144102096558,
+      "Arm Lower": 0.22132965922355652,
+      "Side Reach": 0.5143822431564331,
+      "Side Lean": 0.153806671500206
+    }
+  },
+  {
+    "start": 450,
+    "end": 468,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5871565937995911,
+    "probabilities": {
+      "Arm Raise": 0.20055148005485535,
+      "Arm Lower": 0.07580947130918503,
+      "Side Reach": 0.5871565937995911,
+      "Side Lean": 0.1364823579788208
+    }
+  },
+  {
+    "start": 455,
+    "end": 473,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.38442084193229675,
+    "probabilities": {
+      "Arm Raise": 0.20660877227783203,
+      "Arm Lower": 0.10790529102087021,
+      "Side Reach": 0.3010650873184204,
+      "Side Lean": 0.38442084193229675
+    }
+  },
+  {
+    "start": 460,
+    "end": 478,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.38637182116508484,
+    "probabilities": {
+      "Arm Raise": 0.33116236329078674,
+      "Arm Lower": 0.10801799595355988,
+      "Side Reach": 0.38637182116508484,
+      "Side Lean": 0.17444781959056854
+    }
+  },
+  {
+    "start": 465,
+    "end": 483,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.33770129084587097,
+    "probabilities": {
+      "Arm Raise": 0.21912416815757751,
+      "Arm Lower": 0.19891773164272308,
+      "Side Reach": 0.33770129084587097,
+      "Side Lean": 0.2442568838596344
+    }
+  },
+  {
+    "start": 470,
+    "end": 488,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.43006953597068787,
+    "probabilities": {
+      "Arm Raise": 0.11303519457578659,
+      "Arm Lower": 0.43006953597068787,
+      "Side Reach": 0.20237332582473755,
+      "Side Lean": 0.2545219361782074
+    }
+  },
+  {
+    "start": 475,
+    "end": 493,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.6742990612983704,
+    "probabilities": {
+      "Arm Raise": 0.07222560793161392,
+      "Arm Lower": 0.6742990612983704,
+      "Side Reach": 0.1055116057395935,
+      "Side Lean": 0.14796365797519684
+    }
+  },
+  {
+    "start": 480,
+    "end": 498,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.48539966344833374,
+    "probabilities": {
+      "Arm Raise": 0.13542568683624268,
+      "Arm Lower": 0.48539966344833374,
+      "Side Reach": 0.12327080219984055,
+      "Side Lean": 0.25590384006500244
+    }
+  },
+  {
+    "start": 485,
+    "end": 503,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.5223025679588318,
+    "probabilities": {
+      "Arm Raise": 0.09797652810811996,
+      "Arm Lower": 0.5223025679588318,
+      "Side Reach": 0.05321478471159935,
+      "Side Lean": 0.3265060484409332
+    }
+  },
+  {
+    "start": 490,
+    "end": 508,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.5992782115936279,
+    "probabilities": {
+      "Arm Raise": 0.12061087042093277,
+      "Arm Lower": 0.5992782115936279,
+      "Side Reach": 0.07334162294864655,
+      "Side Lean": 0.20676936209201813
+    }
+  },
+  {
+    "start": 495,
+    "end": 513,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.3843812942504883,
+    "probabilities": {
+      "Arm Raise": 0.11193771660327911,
+      "Arm Lower": 0.15037594735622406,
+      "Side Reach": 0.3843812942504883,
+      "Side Lean": 0.35330504179000854
+    }
+  },
+  {
+    "start": 500,
+    "end": 518,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.428837388753891,
+    "probabilities": {
+      "Arm Raise": 0.09643974900245667,
+      "Arm Lower": 0.16851824522018433,
+      "Side Reach": 0.428837388753891,
+      "Side Lean": 0.30620455741882324
+    }
+  },
+  {
+    "start": 505,
+    "end": 523,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.4704849421977997,
+    "probabilities": {
+      "Arm Raise": 0.24391263723373413,
+      "Arm Lower": 0.1314006894826889,
+      "Side Reach": 0.4704849421977997,
+      "Side Lean": 0.15420176088809967
+    }
+  },
+  {
+    "start": 510,
+    "end": 528,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.3280133306980133,
+    "probabilities": {
+      "Arm Raise": 0.2637454867362976,
+      "Arm Lower": 0.21218374371528625,
+      "Side Reach": 0.19605742394924164,
+      "Side Lean": 0.3280133306980133
+    }
+  },
+  {
+    "start": 515,
+    "end": 533,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.4364413917064667,
+    "probabilities": {
+      "Arm Raise": 0.18548589944839478,
+      "Arm Lower": 0.1156751736998558,
+      "Side Reach": 0.26239752769470215,
+      "Side Lean": 0.4364413917064667
+    }
+  },
+  {
+    "start": 520,
+    "end": 538,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.35246574878692627,
+    "probabilities": {
+      "Arm Raise": 0.263425350189209,
+      "Arm Lower": 0.1411503553390503,
+      "Side Reach": 0.24295850098133087,
+      "Side Lean": 0.35246574878692627
+    }
+  },
+  {
+    "start": 525,
+    "end": 543,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.43108272552490234,
+    "probabilities": {
+      "Arm Raise": 0.24823254346847534,
+      "Arm Lower": 0.12229698151350021,
+      "Side Reach": 0.43108272552490234,
+      "Side Lean": 0.19838766753673553
+    }
+  },
+  {
+    "start": 530,
+    "end": 548,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.6519190669059753,
+    "probabilities": {
+      "Arm Raise": 0.19612079858779907,
+      "Arm Lower": 0.05965996906161308,
+      "Side Reach": 0.6519190669059753,
+      "Side Lean": 0.09230019152164459
+    }
+  },
+  {
+    "start": 535,
+    "end": 553,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.7838242650032043,
+    "probabilities": {
+      "Arm Raise": 0.11763456463813782,
+      "Arm Lower": 0.03656276315450668,
+      "Side Reach": 0.7838242650032043,
+      "Side Lean": 0.061978328973054886
+    }
+  },
+  {
+    "start": 540,
+    "end": 558,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5055945515632629,
+    "probabilities": {
+      "Arm Raise": 0.1970929503440857,
+      "Arm Lower": 0.1085711196064949,
+      "Side Reach": 0.5055945515632629,
+      "Side Lean": 0.18874137103557587
+    }
+  },
+  {
+    "start": 545,
+    "end": 563,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.7139254212379456,
+    "probabilities": {
+      "Arm Raise": 0.09838657081127167,
+      "Arm Lower": 0.7139254212379456,
+      "Side Reach": 0.05807296559214592,
+      "Side Lean": 0.12961503863334656
+    }
+  },
+  {
+    "start": 550,
+    "end": 568,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.8621773719787598,
+    "probabilities": {
+      "Arm Raise": 0.04778609052300453,
+      "Arm Lower": 0.8621773719787598,
+      "Side Reach": 0.025782091543078423,
+      "Side Lean": 0.0642545074224472
+    }
+  },
+  {
+    "start": 555,
+    "end": 573,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5565964579582214,
+    "probabilities": {
+      "Arm Raise": 0.18338078260421753,
+      "Arm Lower": 0.09981019049882889,
+      "Side Reach": 0.5565964579582214,
+      "Side Lean": 0.16021248698234558
+    }
+  },
+  {
+    "start": 560,
+    "end": 578,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5162869691848755,
+    "probabilities": {
+      "Arm Raise": 0.18078340590000153,
+      "Arm Lower": 0.07986502349376678,
+      "Side Reach": 0.5162869691848755,
+      "Side Lean": 0.2230646312236786
+    }
+  },
+  {
+    "start": 565,
+    "end": 583,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5225521922111511,
+    "probabilities": {
+      "Arm Raise": 0.15744251012802124,
+      "Arm Lower": 0.12369392067193985,
+      "Side Reach": 0.5225521922111511,
+      "Side Lean": 0.1963113695383072
+    }
+  },
+  {
+    "start": 570,
+    "end": 588,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.4512976109981537,
+    "probabilities": {
+      "Arm Raise": 0.21542054414749146,
+      "Arm Lower": 0.12638050317764282,
+      "Side Reach": 0.4512976109981537,
+      "Side Lean": 0.20690132677555084
+    }
+  },
+  {
+    "start": 575,
+    "end": 593,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.5750973224639893,
+    "probabilities": {
+      "Arm Raise": 0.22485804557800293,
+      "Arm Lower": 0.08137618005275726,
+      "Side Reach": 0.5750973224639893,
+      "Side Lean": 0.11866845190525055
+    }
+  },
+  {
+    "start": 580,
+    "end": 598,
+    "predicted": "Side Reach",
+    "action_id": "02",
+    "score": 0.4479360580444336,
+    "probabilities": {
+      "Arm Raise": 0.19249194860458374,
+      "Arm Lower": 0.20569013059139252,
+      "Side Reach": 0.4479360580444336,
+      "Side Lean": 0.15388181805610657
+    }
+  },
+  {
+    "start": 585,
+    "end": 603,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.5681908130645752,
+    "probabilities": {
+      "Arm Raise": 0.08157287538051605,
+      "Arm Lower": 0.5681908130645752,
+      "Side Reach": 0.15112878382205963,
+      "Side Lean": 0.19910745322704315
+    }
+  },
+  {
+    "start": 590,
+    "end": 608,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.5806714296340942,
+    "probabilities": {
+      "Arm Raise": 0.04715551435947418,
+      "Arm Lower": 0.5806714296340942,
+      "Side Reach": 0.09962572157382965,
+      "Side Lean": 0.2725473940372467
+    }
+  },
+  {
+    "start": 595,
+    "end": 613,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.48623231053352356,
+    "probabilities": {
+      "Arm Raise": 0.07556170225143433,
+      "Arm Lower": 0.33787935972213745,
+      "Side Reach": 0.10032662749290466,
+      "Side Lean": 0.48623231053352356
+    }
+  },
+  {
+    "start": 600,
+    "end": 618,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.5520399212837219,
+    "probabilities": {
+      "Arm Raise": 0.07626301050186157,
+      "Arm Lower": 0.32463905215263367,
+      "Side Reach": 0.04705800861120224,
+      "Side Lean": 0.5520399212837219
+    }
+  },
+  {
+    "start": 605,
+    "end": 623,
+    "predicted": "Side Lean",
+    "action_id": "08",
+    "score": 0.45668846368789673,
+    "probabilities": {
+      "Arm Raise": 0.06566084176301956,
+      "Arm Lower": 0.42296817898750305,
+      "Side Reach": 0.05468251183629036,
+      "Side Lean": 0.45668846368789673
+    }
+  },
+  {
+    "start": 610,
+    "end": 628,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.3047001361846924,
+    "probabilities": {
+      "Arm Raise": 0.261885404586792,
+      "Arm Lower": 0.3047001361846924,
+      "Side Reach": 0.13050226867198944,
+      "Side Lean": 0.30291223526000977
+    }
+  },
+  {
+    "start": 615,
+    "end": 633,
+    "predicted": "Arm Raise",
+    "action_id": "00",
+    "score": 0.471064954996109,
+    "probabilities": {
+      "Arm Raise": 0.471064954996109,
+      "Arm Lower": 0.16986463963985443,
+      "Side Reach": 0.10604994744062424,
+      "Side Lean": 0.2530204653739929
+    }
+  },
+  {
+    "start": 620,
+    "end": 638,
+    "predicted": "Arm Lower",
+    "action_id": "01",
+    "score": 0.5477343797683716,
+    "probabilities": {
+      "Arm Raise": 0.20454882085323334,
+      "Arm Lower": 0.5477343797683716,
+      "Side Reach": 0.10270923376083374,
+      "Side Lean": 0.1450076401233673
+    }
+  }
+]

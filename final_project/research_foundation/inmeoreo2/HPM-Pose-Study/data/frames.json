@@ -1,0 +1,1474 @@
+[
+  {
+    "frame": 180,
+    "group": "intro",
+    "segment": "V3_01",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 190,
+    "group": "intro",
+    "segment": "V3_01",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 200,
+    "group": "intro",
+    "segment": "V3_01",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 210,
+    "group": "intro",
+    "segment": "V3_01",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 220,
+    "group": "intro",
+    "segment": "V3_01",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 230,
+    "group": "intro",
+    "segment": "V3_01",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 240,
+    "group": "intro",
+    "segment": "V3_01",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 250,
+    "group": "intro",
+    "segment": "V3_01",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 558,
+    "group": "verse_1",
+    "segment": "V3_02",
+    "action": "Arm Raise",
+    "split": "pilot",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1011,
+    "group": "build_1",
+    "segment": "V3_09",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1012,
+    "group": "build_1",
+    "segment": "V3_09",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1014,
+    "group": "build_1",
+    "segment": "V3_09",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1015,
+    "group": "build_1",
+    "segment": "V3_09",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1017,
+    "group": "build_1",
+    "segment": "V3_09",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1018,
+    "group": "build_1",
+    "segment": "V3_09",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1020,
+    "group": "build_1",
+    "segment": "V3_09",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1022,
+    "group": "build_1",
+    "segment": "V3_09",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1037,
+    "group": "build_1",
+    "segment": "V3_10",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1038,
+    "group": "build_1",
+    "segment": "V3_10",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1039,
+    "group": "build_1",
+    "segment": "V3_10",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1040,
+    "group": "build_1",
+    "segment": "V3_10",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1042,
+    "group": "build_1",
+    "segment": "V3_10",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1043,
+    "group": "build_1",
+    "segment": "V3_10",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1044,
+    "group": "build_1",
+    "segment": "V3_10",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1046,
+    "group": "build_1",
+    "segment": "V3_10",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1244,
+    "group": "stop_1",
+    "segment": "V3_12",
+    "action": "Arm Cross",
+    "split": "pilot",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1253,
+    "group": "stop_1",
+    "segment": "V3_13",
+    "action": "Forward Reach",
+    "split": "pilot",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1883,
+    "group": "groove_1",
+    "segment": "V3_25",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1884,
+    "group": "groove_1",
+    "segment": "V3_25",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1885,
+    "group": "groove_1",
+    "segment": "V3_25",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1886,
+    "group": "groove_1",
+    "segment": "V3_25",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1887,
+    "group": "groove_1",
+    "segment": "V3_25",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1888,
+    "group": "groove_1",
+    "segment": "V3_25",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1889,
+    "group": "groove_1",
+    "segment": "V3_25",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1891,
+    "group": "groove_1",
+    "segment": "V3_25",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1892,
+    "group": "groove_1",
+    "segment": "V3_26",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1893,
+    "group": "groove_1",
+    "segment": "V3_26",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1894,
+    "group": "groove_1",
+    "segment": "V3_26",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1895,
+    "group": "groove_1",
+    "segment": "V3_26",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1896,
+    "group": "groove_1",
+    "segment": "V3_26",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1897,
+    "group": "groove_1",
+    "segment": "V3_26",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1898,
+    "group": "groove_1",
+    "segment": "V3_26",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1913,
+    "group": "groove_1",
+    "segment": "V3_27",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1914,
+    "group": "groove_1",
+    "segment": "V3_27",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1915,
+    "group": "groove_1",
+    "segment": "V3_27",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1916,
+    "group": "groove_1",
+    "segment": "V3_27",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1917,
+    "group": "groove_1",
+    "segment": "V3_27",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1918,
+    "group": "groove_1",
+    "segment": "V3_27",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1919,
+    "group": "groove_1",
+    "segment": "V3_27",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1921,
+    "group": "groove_1",
+    "segment": "V3_27",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1922,
+    "group": "groove_1",
+    "segment": "V3_28",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1923,
+    "group": "groove_1",
+    "segment": "V3_28",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1924,
+    "group": "groove_1",
+    "segment": "V3_28",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1925,
+    "group": "groove_1",
+    "segment": "V3_28",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1926,
+    "group": "groove_1",
+    "segment": "V3_28",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1927,
+    "group": "groove_1",
+    "segment": "V3_28",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 1928,
+    "group": "groove_1",
+    "segment": "V3_28",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2328,
+    "group": "chorus_1",
+    "segment": "V3_30",
+    "action": "Side Reach",
+    "split": "pilot",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2702,
+    "group": "raise_2",
+    "segment": "V3_34",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2703,
+    "group": "raise_2",
+    "segment": "V3_34",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2705,
+    "group": "raise_2",
+    "segment": "V3_34",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2706,
+    "group": "raise_2",
+    "segment": "V3_34",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2708,
+    "group": "raise_2",
+    "segment": "V3_34",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2709,
+    "group": "raise_2",
+    "segment": "V3_34",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2711,
+    "group": "raise_2",
+    "segment": "V3_34",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2713,
+    "group": "raise_2",
+    "segment": "V3_34",
+    "action": "Arm Raise",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2760,
+    "group": "raise_2",
+    "segment": "V3_35",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2762,
+    "group": "raise_2",
+    "segment": "V3_35",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2764,
+    "group": "raise_2",
+    "segment": "V3_35",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2766,
+    "group": "raise_2",
+    "segment": "V3_35",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2768,
+    "group": "raise_2",
+    "segment": "V3_35",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2770,
+    "group": "raise_2",
+    "segment": "V3_35",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2772,
+    "group": "raise_2",
+    "segment": "V3_35",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2775,
+    "group": "raise_2",
+    "segment": "V3_35",
+    "action": "Arm Lower",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2958,
+    "group": "wave_2",
+    "segment": "V3_36",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2960,
+    "group": "wave_2",
+    "segment": "V3_36",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2962,
+    "group": "wave_2",
+    "segment": "V3_36",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2965,
+    "group": "wave_2",
+    "segment": "V3_36",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2967,
+    "group": "wave_2",
+    "segment": "V3_36",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2970,
+    "group": "wave_2",
+    "segment": "V3_36",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2972,
+    "group": "wave_2",
+    "segment": "V3_36",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2975,
+    "group": "wave_2",
+    "segment": "V3_36",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2989,
+    "group": "wave_2",
+    "segment": "V3_37",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2991,
+    "group": "wave_2",
+    "segment": "V3_37",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2994,
+    "group": "wave_2",
+    "segment": "V3_37",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2997,
+    "group": "wave_2",
+    "segment": "V3_37",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 2999,
+    "group": "wave_2",
+    "segment": "V3_37",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3002,
+    "group": "wave_2",
+    "segment": "V3_37",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3005,
+    "group": "wave_2",
+    "segment": "V3_37",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3008,
+    "group": "wave_2",
+    "segment": "V3_37",
+    "action": "Arm Wave",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3038,
+    "group": "wave_2",
+    "segment": "V3_38",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3040,
+    "group": "wave_2",
+    "segment": "V3_38",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3042,
+    "group": "wave_2",
+    "segment": "V3_38",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3044,
+    "group": "wave_2",
+    "segment": "V3_38",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3046,
+    "group": "wave_2",
+    "segment": "V3_38",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3048,
+    "group": "wave_2",
+    "segment": "V3_38",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3050,
+    "group": "wave_2",
+    "segment": "V3_38",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3052,
+    "group": "wave_2",
+    "segment": "V3_38",
+    "action": "Neutral",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3531,
+    "group": "stop_2",
+    "segment": "V3_43",
+    "action": "Arm Cross",
+    "split": "pilot",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3543,
+    "group": "stop_2",
+    "segment": "V3_44",
+    "action": "Forward Reach",
+    "split": "pilot",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3845,
+    "group": "lean_2",
+    "segment": "V3_45",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3846,
+    "group": "lean_2",
+    "segment": "V3_45",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3848,
+    "group": "lean_2",
+    "segment": "V3_45",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3850,
+    "group": "lean_2",
+    "segment": "V3_45",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3851,
+    "group": "lean_2",
+    "segment": "V3_45",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3853,
+    "group": "lean_2",
+    "segment": "V3_45",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3855,
+    "group": "lean_2",
+    "segment": "V3_45",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3857,
+    "group": "lean_2",
+    "segment": "V3_45",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3879,
+    "group": "lean_2",
+    "segment": "V3_46",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3880,
+    "group": "lean_2",
+    "segment": "V3_46",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3882,
+    "group": "lean_2",
+    "segment": "V3_46",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3883,
+    "group": "lean_2",
+    "segment": "V3_46",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3885,
+    "group": "lean_2",
+    "segment": "V3_46",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3886,
+    "group": "lean_2",
+    "segment": "V3_46",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3888,
+    "group": "lean_2",
+    "segment": "V3_46",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3890,
+    "group": "lean_2",
+    "segment": "V3_46",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3908,
+    "group": "lean_2",
+    "segment": "V3_47",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3909,
+    "group": "lean_2",
+    "segment": "V3_47",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3911,
+    "group": "lean_2",
+    "segment": "V3_47",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3912,
+    "group": "lean_2",
+    "segment": "V3_47",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3914,
+    "group": "lean_2",
+    "segment": "V3_47",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3915,
+    "group": "lean_2",
+    "segment": "V3_47",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3917,
+    "group": "lean_2",
+    "segment": "V3_47",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 3919,
+    "group": "lean_2",
+    "segment": "V3_47",
+    "action": "Side Lean",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4609,
+    "group": "chorus_2",
+    "segment": "V3_48",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4610,
+    "group": "chorus_2",
+    "segment": "V3_48",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4611,
+    "group": "chorus_2",
+    "segment": "V3_48",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4612,
+    "group": "chorus_2",
+    "segment": "V3_48",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4613,
+    "group": "chorus_2",
+    "segment": "V3_48",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4614,
+    "group": "chorus_2",
+    "segment": "V3_48",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4615,
+    "group": "chorus_2",
+    "segment": "V3_48",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4729,
+    "group": "chorus_2",
+    "segment": "V3_49",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4730,
+    "group": "chorus_2",
+    "segment": "V3_49",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4731,
+    "group": "chorus_2",
+    "segment": "V3_49",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4732,
+    "group": "chorus_2",
+    "segment": "V3_49",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4733,
+    "group": "chorus_2",
+    "segment": "V3_49",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4734,
+    "group": "chorus_2",
+    "segment": "V3_49",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4735,
+    "group": "chorus_2",
+    "segment": "V3_49",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4737,
+    "group": "chorus_2",
+    "segment": "V3_49",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4738,
+    "group": "chorus_2",
+    "segment": "V3_50",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4739,
+    "group": "chorus_2",
+    "segment": "V3_50",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4740,
+    "group": "chorus_2",
+    "segment": "V3_50",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4741,
+    "group": "chorus_2",
+    "segment": "V3_50",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4742,
+    "group": "chorus_2",
+    "segment": "V3_50",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4743,
+    "group": "chorus_2",
+    "segment": "V3_50",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4794,
+    "group": "chorus_2",
+    "segment": "V3_51",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4795,
+    "group": "chorus_2",
+    "segment": "V3_51",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4796,
+    "group": "chorus_2",
+    "segment": "V3_51",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4798,
+    "group": "chorus_2",
+    "segment": "V3_51",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4799,
+    "group": "chorus_2",
+    "segment": "V3_51",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4801,
+    "group": "chorus_2",
+    "segment": "V3_51",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4802,
+    "group": "chorus_2",
+    "segment": "V3_51",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4804,
+    "group": "chorus_2",
+    "segment": "V3_51",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4805,
+    "group": "chorus_2",
+    "segment": "V3_52",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4806,
+    "group": "chorus_2",
+    "segment": "V3_52",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4807,
+    "group": "chorus_2",
+    "segment": "V3_52",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4808,
+    "group": "chorus_2",
+    "segment": "V3_52",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4809,
+    "group": "chorus_2",
+    "segment": "V3_52",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4810,
+    "group": "chorus_2",
+    "segment": "V3_52",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4811,
+    "group": "chorus_2",
+    "segment": "V3_52",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4812,
+    "group": "chorus_2",
+    "segment": "V3_52",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4857,
+    "group": "chorus_2",
+    "segment": "V3_53",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4858,
+    "group": "chorus_2",
+    "segment": "V3_53",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4859,
+    "group": "chorus_2",
+    "segment": "V3_53",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4860,
+    "group": "chorus_2",
+    "segment": "V3_53",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4861,
+    "group": "chorus_2",
+    "segment": "V3_53",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4862,
+    "group": "chorus_2",
+    "segment": "V3_53",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4863,
+    "group": "chorus_2",
+    "segment": "V3_53",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4865,
+    "group": "chorus_2",
+    "segment": "V3_53",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4984,
+    "group": "chorus_2",
+    "segment": "V3_54",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4985,
+    "group": "chorus_2",
+    "segment": "V3_54",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4986,
+    "group": "chorus_2",
+    "segment": "V3_54",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4987,
+    "group": "chorus_2",
+    "segment": "V3_54",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4988,
+    "group": "chorus_2",
+    "segment": "V3_54",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4989,
+    "group": "chorus_2",
+    "segment": "V3_54",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4990,
+    "group": "chorus_2",
+    "segment": "V3_54",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4992,
+    "group": "chorus_2",
+    "segment": "V3_54",
+    "action": "Clap",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4993,
+    "group": "chorus_2",
+    "segment": "V3_55",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4994,
+    "group": "chorus_2",
+    "segment": "V3_55",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4995,
+    "group": "chorus_2",
+    "segment": "V3_55",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4996,
+    "group": "chorus_2",
+    "segment": "V3_55",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4997,
+    "group": "chorus_2",
+    "segment": "V3_55",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4998,
+    "group": "chorus_2",
+    "segment": "V3_55",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  },
+  {
+    "frame": 4999,
+    "group": "chorus_2",
+    "segment": "V3_55",
+    "action": "Side Reach",
+    "split": "train",
+    "recording": "clip_001"
+  }
+]

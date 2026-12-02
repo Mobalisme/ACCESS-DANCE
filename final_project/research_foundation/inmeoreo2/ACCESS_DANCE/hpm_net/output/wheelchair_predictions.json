@@ -1,0 +1,101 @@
+{
+  "windows": [
+    {
+      "start": 155,
+      "end": 173,
+      "reference": "Side Lean",
+      "predicted": "Arm Wave",
+      "probability": {
+        "Forward Reach": 0.015442999079823494,
+        "Arm Cross": 0.08401838690042496,
+        "Arm Circle": 0.0010677247773855925,
+        "Arm Wave": 0.3634152412414551,
+        "Torso Twist": 0.20942851901054382,
+        "Side Lean": 0.32662710547447205
+      }
+    },
+    {
+      "start": 205,
+      "end": 223,
+      "reference": "Side Lean",
+      "predicted": "Arm Wave",
+      "probability": {
+        "Forward Reach": 0.018321417272090912,
+        "Arm Cross": 0.08971983939409256,
+        "Arm Circle": 0.0011038959491997957,
+        "Arm Wave": 0.40740111470222473,
+        "Torso Twist": 0.2295348197221756,
+        "Side Lean": 0.25391897559165955
+      }
+    },
+    {
+      "start": 375,
+      "end": 393,
+      "reference": "Side Lean",
+      "predicted": "Side Lean",
+      "probability": {
+        "Forward Reach": 0.00825012382119894,
+        "Arm Cross": 0.11419478058815002,
+        "Arm Circle": 0.003999228123575449,
+        "Arm Wave": 0.2677352726459503,
+        "Torso Twist": 0.10307168960571289,
+        "Side Lean": 0.502748966217041
+      }
+    },
+    {
+      "start": 545,
+      "end": 563,
+      "reference": "Side Lean",
+      "predicted": "Arm Wave",
+      "probability": {
+        "Forward Reach": 0.019428551197052002,
+        "Arm Cross": 0.08594562858343124,
+        "Arm Circle": 0.0008901235996745527,
+        "Arm Wave": 0.3840773105621338,
+        "Torso Twist": 0.24976728856563568,
+        "Side Lean": 0.2598910927772522
+      }
+    }
+  ],
+  "source": "Pexels 8527465",
+  "reference": "single visual review",
+  "trained_with": "synthetic only",
+  "shapes": {
+    "raster": [
+      4,
+      12,
+      121,
+      6
+    ],
+    "feature_map": [
+      4,
+      12,
+      121,
+      16
+    ],
+    "pose": [
+      4,
+      12,
+      8,
+      3
+    ],
+    "action": [
+      4,
+      6
+    ],
+    "relation_weight": [
+      4,
+      12,
+      34,
+      7,
+      7
+    ]
+  },
+  "candidate_budgets": {
+    "3": 349,
+    "5": 33,
+    "7": 2
+  },
+  "median_model_displacement_cm": 8.423653602600098,
+  "median_shoulder_height_translation_m": 0.6580037772655487
+}

@@ -1,0 +1,283 @@
+diff --git a/scripts/access_dance_03_compare.py b/scripts/access_dance_03_compare.py
+--- a/scripts/access_dance_03_compare.py
++++ b/scripts/access_dance_03_compare.py
+@@ -532,6 +532,255 @@
+         print(f"{row['grid']:28} params={row['params']:2}  RMSE={row['rmse']:.3f}  changed={moving}")
+ 
+ 
++def wrist_cells(xy, pitch, offset, geometry):
++    """Equal-area infinite XY grids. Pitch is the side of the comparison square."""
++    from access_dance_02_postprocess import hex_pixel_cells
++
++    local = xy - offset
++    if geometry == "square":
++        ids = np.floor(local / pitch + 0.5).astype(np.int64)
++        return ids, ids * pitch + offset
++    ids = hex_pixel_cells(local[:, 0], local[:, 1], pitch)
++    q, r = ids.T
++    spacing = pitch * np.sqrt(2 / np.sqrt(3))
++    centers = spacing * np.column_stack((q + r / 2, np.sqrt(3) * r / 2))
++    return ids, centers + offset
++
++
++def wrist_direction(delta, sectors):
++    angle = np.degrees(np.arctan2(delta[:, 1], delta[:, 0])) % 360
++    width = 360 / sectors
++    assignment = np.floor(angle / width + 0.5).astype(int) % sectors
++    error = np.abs((angle - width * assignment + 180) % 360 - 180)
++    return assignment, error
++
++
++def plot_wrist_map(out, frames, xy, valid, summary, maps, examples):
++    import matplotlib
++    matplotlib.use("Agg")
++    import matplotlib.pyplot as plt
++    from matplotlib.collections import PolyCollection
++    from matplotlib.colors import LogNorm
++    from matplotlib.cm import ScalarMappable
++
++    fig, axes = plt.subplots(2, 3, figsize=(14, 8.0), constrained_layout=True)
++    sides = ("Left", "Right")
++    colors = ("#086a8a", "#ba4b2c")
++    pitch = summary["map_pitch_shoulder_width"]
++    radius = pitch * np.sqrt(2 / np.sqrt(3)) / np.sqrt(3)
++    angle = np.radians(np.arange(30, 390, 60))
++    corners = radius * np.column_stack([np.cos(angle), np.sin(angle)])
++    max_count = max(int(x["counts"].max()) for x in maps if len(x["counts"]))
++    norm = LogNorm(1, max(2, max_count))
++    bound = np.ceil((np.abs(xy[valid]).max() + radius)*2)/2
++    def plane(ax):
++        ax.set(xlim=(-bound,bound), ylim=(-bound,bound), xlabel="X / shoulder width", ylabel="Y / shoulder width")
++        ax.set_aspect("equal")
++        ax.axhline(0, color="#aab8c2", lw=.6, zorder=0)
++        ax.axvline(0, color="#aab8c2", lw=.6, zorder=0)
++    for hand, ax in enumerate(axes[0, :2]):
++        data = maps[hand]
++        poly = PolyCollection(data["centers"][:, None, :] + corners, cmap="viridis", norm=norm,
++                              edgecolors="white", linewidths=.17)
++        poly.set_array(data["counts"])
++        ax.add_collection(poly)
++        plane(ax)
++        ax.set_title(f"{sides[hand]} wrist occupancy  ·  {int(valid[:,hand].sum()):,} frames", loc="left")
++    fig.colorbar(ScalarMappable(norm=norm, cmap="viridis"), ax=axes[0,:2], shrink=.77, label="Frames per cell")
++    ax = axes[0, 2]
++    for hand, (side, color) in enumerate(zip(sides,colors)):
++        n = np.asarray(summary["wrists"][side.lower()]["six_sector_counts"])
++        if n.sum():
++            ax.bar(np.arange(6)+(hand-.5)*.34, n*100/n.sum(), width=.33, label=side, color=color)
++    ax.set(title="Direction of valid moving steps", ylabel="Share of steps within each wrist (%)",
++           xlabel="Nearest XY heading from +X (degrees)", xticks=np.arange(6), xticklabels=np.arange(0,360,60))
++    if ax.has_data():
++        ax.legend(frameon=False)
++    for index, ax in enumerate(axes[1, :2]):
++        plane(ax)
++        if index >= len(examples):
++            ax.set_title("No matching annotated interval")
++            continue
++        row = examples[index]
++        start, stop = int(row["clip_start_frame_inclusive"]), int(row["clip_end_frame_exclusive"])
++        for hand, (side, color) in enumerate(zip(sides,colors)):
++            keep = np.flatnonzero((frames >= start) & (frames < stop) & valid[:,hand])
++            for run in np.split(keep, np.flatnonzero(np.diff(frames[keep]) != 1)+1):
++                if len(run):
++                    path = xy[run, hand]
++                    ax.plot(*path.T, color=color, lw=1.5, alpha=.85)
++                    ax.scatter(*path.T, s=7, color=color)
++            if len(keep):
++                ax.scatter(*xy[keep[0],hand], marker="o", s=45, facecolor="white", edgecolor=color, zorder=4)
++                ax.scatter(*xy[keep[-1],hand], marker="x", s=42, color=color, zorder=4)
++        ax.set_title(f"{row['clip_id'].replace('_',' ')}  ·  {float(row['recording_start_s']):.2f}–"
++                     f"{float(row['recording_end_s_exclusive']):.2f} s", loc="left")
++        ax.set_xlabel("X / shoulder width   (open circle: start, ×: end)")
++    ax = axes[1, 2]
++    for geometry, marker, color in [("square", "s", "#677985"), ("hex", "o", "#268567")]:
++        for pitch in summary["tested_pitches_shoulder_width"]:
++            vals = [r["mean_error_cm"] for r in summary["spatial_comparison"]
++                    if r["geometry"]==geometry and r["pitch_shoulder_width"]==pitch]
++            ax.scatter([pitch]*len(vals), vals, marker=marker, alpha=.55, s=36, color=color,
++                       label=geometry if pitch==summary["tested_pitches_shoulder_width"][0] else None)
++    ax.set(title="Position error from cell-centre encoding", xlabel="Square-equivalent pitch / shoulder width",
++           ylabel="Mean XY residual (cm)", xticks=summary["tested_pitches_shoulder_width"])
++    ax.legend(frameon=False)
++    for ax in axes.flat:
++        ax.spines[["top","right"]].set_visible(False)
++    fig.suptitle("ACCESS DANCE   |   Measured wrist motion on an equal-area hexagonal grid", fontsize=15)
++    fig.savefig(out / "motion_map.png", dpi=155)
++    plt.close(fig)
++
++    # Single panel for the four-slide report. The line and cell observations share the same XY axes.
++    fig, ax = plt.subplots(figsize=(5.3, 4.9), constrained_layout=True)
++    data = maps[1]
++    poly = PolyCollection(data["centers"][:,None,:]+corners, cmap="viridis", norm=norm,
++                          edgecolors="white", linewidths=.26)
++    poly.set_array(data["counts"])
++    ax.add_collection(poly)
++    plane(ax)
++    ax.spines[["top","right"]].set_visible(False)
++    ax.set_title("Right wrist   |   shoulder-centred XY", loc="left", fontsize=13)
++    bar = fig.colorbar(ScalarMappable(norm=norm, cmap="viridis"), ax=ax, shrink=.72, pad=.02)
++    bar.set_label("Frames per cell")
++    for row in examples:
++        if row["clip_id"] != "05_Arm_Raise":
++            continue
++        start, stop = int(row["clip_start_frame_inclusive"]), int(row["clip_end_frame_exclusive"])
++        keep = np.flatnonzero((frames >= start) & (frames < stop) & valid[:,1])
++        if len(keep):
++            for run in np.split(keep, np.flatnonzero(np.diff(frames[keep])!=1)+1):
++                path = xy[run,1]
++                ax.plot(*path.T, color="white", lw=3.6, zorder=3)
++                ax.plot(*path.T, color="#c33c1c", lw=1.7, zorder=4, marker=".", ms=3)
++            ax.scatter(*xy[keep[0],1], marker="o", s=50, color="white", edgecolor="#b83315",
++                       linewidth=1.8, zorder=5, label="Start")
++            ax.scatter(*xy[keep[-1],1], marker="X", s=65, color="#b83315", edgecolor="white",
++                       linewidth=1, zorder=5, label="End")
++            ax.legend(title="05 Arm Raise\n"
++                      f"{float(row['recording_start_s']):.2f}–{float(row['recording_end_s_exclusive']):.2f} s",
++                      frameon=False, loc="upper right", fontsize=8, title_fontsize=9)
++    fig.savefig(out / "motion_map_example.png", dpi=160)
++    plt.close(fig)
++
++
++def motion_map(out):
++    with np.load(out / "comparison.npz", allow_pickle=False) as z:
++        frames, raw, vis = z["frame"], z["A"], z["visibility"]
++        scale, threshold, fps = float(z["shoulder_scale_m"]), float(z["visibility_threshold"]), float(z["fps"])
++        usable = z["usable"]
++    if not np.isfinite([scale, fps]).all() or min(scale, fps) <= 0 or not np.all(np.diff(frames) > 0):
++        raise ValueError("Motion map needs a positive shoulder scale, FPS and increasing frame numbers.")
++    xyz = (raw[:, WRISTS] - raw[:, SHOULDERS].mean(axis=1)[:,None]) / scale
++    xy = xyz[:, :, :2]
++    valid = (usable[:,WRISTS] & usable[:,SHOULDERS].all(axis=1)[:,None] &
++             (vis[:,WRISTS] >= threshold) & np.isfinite(xyz).all(axis=2))
++    if not valid.any():
++        raise ValueError("No visible wrist observations with two usable shoulders.")
++    pitch, speeds, pitches = .20, .60, [.10, .20, .30]
++    summary = dict(axes="course world X, Y; shoulder midpoint origin; median shoulder width scale; depth omitted",
++                   projection="fixed course axes without body-orientation alignment",
++                   shoulder_width_m=scale, visibility_threshold=threshold, fps=fps, frames=len(frames),
++                   min_projected_speed_shoulder_width_per_s=speeds, tested_pitches_shoulder_width=pitches,
++                   map_pitch_shoulder_width=pitch, map_offset_xy=[0.,0.], square_area_in_widths_squared=pitch**2,
++                   map_hex_edge_shoulder_width=pitch*np.sqrt(2/np.sqrt(3))/np.sqrt(3),
++                   position_encoding="nearest centre on unbounded grids; square half ties toward +axis; hex cube rounding to even, repair largest residual in q,r,s order",
++                   direction_encoding="each valid frame pair exactly one frame apart; heading from observed XY displacement, not cell transitions; positive-angle bins win bisector ties",
++                   wrists={}, spatial_comparison=[], heading_comparison={})
++    xy_all = xy[valid]
++    for size in pitches:
++        for offset in np.array([[0,0],[.5,0],[0,.5],[.5,.5]])*size:
++            for geometry in ("square", "hex"):
++                ids, centers = wrist_cells(xy_all, size, offset, geometry)
++                errors = np.linalg.norm(xy_all-centers, axis=1)*scale*100
++                summary["spatial_comparison"].append(dict(geometry=geometry, pitch_shoulder_width=size,
++                    offset_xy=offset.tolist(), observations=len(ids), occupied_cells=len(np.unique(ids,axis=0)),
++                    mean_error_cm=float(errors.mean()), rmse_cm=float(np.sqrt(np.mean(errors**2))),
++                    p95_error_cm=float(np.percentile(errors,95))))
++    maps, all_steps = [], []
++    with (out/"motion_map_cells.csv").open("w", newline="", encoding="utf-8") as stream:
++        writer=csv.writer(stream)
++        writer.writerow(["wrist","q","r","center_x_width","center_y_width","frames",
++                         *[f"departure_{a}deg" for a in range(0,360,60)]])
++        for hand, side in enumerate(("left","right")):
++            good = valid[:,hand]
++            coords, centers = wrist_cells(xy[good,hand], pitch, np.zeros(2), "hex")
++            cells, first, inverse, counts = np.unique(coords,axis=0,return_index=True,return_inverse=True,
++                                                      return_counts=True)
++            cell_ids=np.full(len(frames),-1,dtype=int)
++            cell_ids[good]=inverse.ravel()
++            delta3=np.diff(xyz[:,hand],axis=0)
++            consecutive=(np.diff(frames)==1) & good[1:] & good[:-1]
++            active=consecutive & (np.linalg.norm(delta3[:,:2],axis=1)*fps > speeds)
++            depth_only=consecutive & ~active & (np.linalg.norm(delta3,axis=1)*fps > speeds)
++            path_xy=float(np.linalg.norm(delta3[consecutive,:2],axis=1).sum())
++            path_xyz=float(np.linalg.norm(delta3[consecutive],axis=1).sum())
++            steps=delta3[active,:2]
++            all_steps.append(steps)
++            bins,_=wrist_direction(steps,6)
++            departures=np.zeros((len(cells),6),dtype=int)
++            np.add.at(departures,(cell_ids[:-1][active],bins),1)
++            for cell, center, count, hist in zip(cells,centers[first],counts,departures):
++                writer.writerow([side,*cell,*center,count,*hist])
++            maps.append(dict(centers=centers[first],counts=counts))
++            summary["wrists"][side]=dict(valid_frames=int(good.sum()), occupied_hex_cells=len(cells),
++                consecutive_pairs=int(consecutive.sum()), moving_pairs=len(steps),
++                below_deadzone=int(consecutive.sum()-len(steps)), projection_hides_3d_motion=int(depth_only.sum()),
++                summed_xy_cm=path_xy*scale*100, summed_xyz_cm=path_xyz*scale*100,
++                xy_over_xyz_path_fraction=path_xy/path_xyz if path_xyz>0 else None,
++                six_sector_counts=departures.sum(axis=0).tolist())
++    steps=np.concatenate(all_steps)
++    for sectors in (4,6,8):
++        _, error=wrist_direction(steps,sectors)
++        summary["heading_comparison"][str(sectors)]=dict(steps=len(error),
++            mean_absolute_error_deg=float(np.mean(error)) if error.size else None,
++            p95_error_deg=float(np.percentile(error,95)) if error.size else None)
++    annotations=out.parent/"reviewed_segments.csv"
++    examples=[]
++    if annotations.exists():
++        with annotations.open(encoding="utf-8-sig",newline="") as stream:
++            examples=[r for r in csv.DictReader(stream) if r["clip_id"] in ("05_Arm_Raise","06_Arm_Lower")]
++    summary["illustrated_intervals"]=[dict(clip_id=r["clip_id"],
++        source_video_id=r["source_id"], start_s=float(r["recording_start_s"]),
++        stop_s_exclusive=float(r["recording_end_s_exclusive"]),
++        start_clip_frame=int(r["clip_start_frame_inclusive"]), stop_clip_frame_exclusive=int(r["clip_end_frame_exclusive"]))
++        for r in examples]
++    lookup={}
++    time_file=out.parent/"source_frame_map.csv"
++    if time_file.exists():
++        with time_file.open(encoding="utf-8-sig",newline="") as stream:
++            lookup={int(r["clip_frame"]): (r["recording_frame"], float(r["decoder_timestamp_ms"])/1000)
++                    for r in csv.DictReader(stream)}
++    with (out/"motion_map_examples.csv").open("w", newline="", encoding="utf-8") as stream:
++        writer=csv.writer(stream)
++        writer.writerow(["clip_id","clip_frame","recording_frame","recording_s","wrist","usable",
++                         "x_width","y_width","z_width","q","r"])
++        for row in summary["illustrated_intervals"]:
++            take=np.flatnonzero((frames>=row["start_clip_frame"]) & (frames<row["stop_clip_frame_exclusive"]))
++            for i in take:
++                for h,side in enumerate(("left","right")):
++                    point=[""]*5
++                    if valid[i,h]:
++                        ids,_=wrist_cells(xy[i:i+1,h],pitch,np.zeros(2),"hex")
++                        point=[*xyz[i,h],*ids[0]]
++                    writer.writerow([row["clip_id"],frames[i],*lookup.get(int(frames[i]),("","")),
++                                     side,int(valid[i,h]),*point])
++    (out/"motion_map_results.json").write_text(json.dumps(summary,indent=2,allow_nan=False),encoding="utf-8")
++    plot_wrist_map(out, frames, xy, valid, summary, maps, examples)
++    for side,row in summary["wrists"].items():
++        print(f"{side}: {row['valid_frames']} wrist frames, {row['occupied_hex_cells']} occupied cells, "
++              f"{row['moving_pairs']}/{row['consecutive_pairs']} moving/consecutive pairs")
++    for row in summary["spatial_comparison"]:
++        if row["pitch_shoulder_width"]==pitch and row["offset_xy"]==[0,0]:
++            print(f"{row['geometry']} equal-area XY quantization RMSE: {row['rmse_cm']:.3f} cm")
++    for n,row in summary["heading_comparison"].items():
++        err=row["mean_absolute_error_deg"]
++        print(f"{n} directions: {row['steps']} steps, mean angular error "
++              f"{'n/a' if err is None else f'{err:.2f} deg'}")
++    print(out / "motion_map_results.json")
++
++
+ def main(argv=None):
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument("run_dir", type=Path, nargs="?")
+@@ -541,11 +790,12 @@
+     mode.add_argument("--summary", action="store_true", help="Verify saved NPZ files and print measurements")
+     mode.add_argument("--experiments", action="store_true", help="Recompute window, motion-range and missing-wrist experiments")
+     mode.add_argument("--image-grid", action="store_true", help="Fit and evaluate the image reconstruction kernels")
++    mode.add_argument("--motion-map", action="store_true", help="Map visible wrist tracks to occupancy and six XY directions")
+     parser.add_argument("--video", type=Path, help="With --image-grid, recompute statistics from the input video")
+     args = parser.parse_args(argv)
+     out = args.run_dir
+     if out is None:
+-        candidates = default_analysis() if args.summary or args.experiments or args.image_grid else []
++        candidates = default_analysis() if args.summary or args.experiments or args.image_grid or args.motion_map else []
+         if len(candidates) != 1:
+             parser.error("Specify the analysis directory containing comparison.npz and raw_keypoints.npz.")
+         out = candidates[0]
+@@ -553,6 +803,9 @@
+         parser.error("--video is used with --image-grid.")
+     if args.image_grid:
+         image_grid_experiment(out, args.video)
++        return
++    if args.motion_map:
++        motion_map(out)
+         return
+     info = json.loads((out / "source.json").read_text(encoding="utf-8"))
+     args.comparison = out / "comparison.npz"

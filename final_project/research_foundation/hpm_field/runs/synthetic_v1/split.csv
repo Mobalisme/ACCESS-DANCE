@@ -1,0 +1,81 @@
+split,actor,frame,action
+train,0,0,Side Reach
+train,0,1,Side Reach
+train,0,2,Side Reach
+train,0,3,Side Reach
+train,0,4,Forward Reach
+train,0,5,Forward Reach
+train,0,6,Forward Reach
+train,0,7,Forward Reach
+train,0,8,Clap
+train,0,9,Clap
+train,0,10,Clap
+train,0,11,Clap
+train,0,12,Elbow Flexion
+train,0,13,Elbow Flexion
+train,0,14,Elbow Flexion
+train,0,15,Elbow Flexion
+train,0,16,Side Lean
+train,0,17,Side Lean
+train,0,18,Side Lean
+train,0,19,Side Lean
+train,0,20,Torso Twist
+train,0,21,Torso Twist
+train,0,22,Torso Twist
+train,0,23,Torso Twist
+train,1,24,Side Reach
+train,1,25,Side Reach
+train,1,26,Side Reach
+train,1,27,Side Reach
+train,1,28,Forward Reach
+train,1,29,Forward Reach
+train,1,30,Forward Reach
+train,1,31,Forward Reach
+train,1,32,Clap
+train,1,33,Clap
+train,1,34,Clap
+train,1,35,Clap
+train,1,36,Elbow Flexion
+train,1,37,Elbow Flexion
+train,1,38,Elbow Flexion
+train,1,39,Elbow Flexion
+train,1,40,Side Lean
+train,1,41,Side Lean
+train,1,42,Side Lean
+train,1,43,Side Lean
+train,1,44,Torso Twist
+train,1,45,Torso Twist
+train,1,46,Torso Twist
+train,1,47,Torso Twist
+validation,2,48,Side Reach
+validation,2,49,Side Reach
+validation,2,50,Side Reach
+validation,2,51,Side Reach
+validation,2,52,Forward Reach
+validation,2,53,Forward Reach
+validation,2,54,Forward Reach
+validation,2,55,Forward Reach
+validation,2,56,Clap
+validation,2,57,Clap
+validation,2,58,Clap
+validation,2,59,Clap
+validation,2,60,Elbow Flexion
+validation,2,61,Elbow Flexion
+validation,2,62,Elbow Flexion
+validation,2,63,Elbow Flexion
+validation,2,64,Side Lean
+validation,2,65,Side Lean
+validation,2,66,Side Lean
+validation,2,67,Side Lean
+validation,2,68,Torso Twist
+validation,2,69,Torso Twist
+validation,2,70,Torso Twist
+validation,2,71,Torso Twist
+pilot,3,72,Arm Cross
+pilot,3,73,Arm Cross
+pilot,3,74,Arm Cross
+pilot,3,75,Arm Cross
+pilot,3,76,Arm Circle
+pilot,3,77,Arm Circle
+pilot,3,78,Arm Circle
+pilot,3,79,Arm Circle

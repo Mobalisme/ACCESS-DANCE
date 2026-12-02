@@ -1,0 +1,39 @@
+diff --git a/scripts/access_dance_02_postprocess.py b/scripts/access_dance_02_postprocess.py
+--- a/scripts/access_dance_02_postprocess.py
++++ b/scripts/access_dance_02_postprocess.py
+@@ -110,15 +110,34 @@
+         self.near = self.neighbours(HEX_RING if geometry == "hex" else SQUARE_EDGES)
+         if geometry == "square":
+             self.diagonals = self.neighbours(SQUARE_CORNERS)
++        else:
++            self.coarse = self.parent_neighbours()
+ 
+     def neighbours(self, offsets):
+         return np.array([[self.lookup[tuple(cell + offset)] for offset in offsets]
+                          for cell in self.cells[self.active]])
+ 
++    def parent_neighbours(self):
++        # An index-seven sublattice has bases (2,1), (-1,3). Each fine cell
++        # belongs to exactly one parent, via one of the seven residue classes.
++        children = np.array(((0, 0), *HEX_RING))
++        by_class = {(q - 2*r) % 7: (q, r) for q, r in children}
++        cells = self.cells[self.active]
++        parent = cells - np.array([by_class[(q-2*r) % 7] for q, r in cells])
++        steps = np.asarray(HEX_RING) @ np.array([[2, 1], [-1, 3]])
++        adjacent_children = parent[:, None, None, :] + steps[None, :, None, :] + children
++        ids = np.array([self.lookup[tuple(cell)] for cell in adjacent_children.reshape(-1, 2)])
++        ids = ids.reshape(len(cells), 6, 7)
++        if np.any(ids == self.active[:, None, None]):
++            raise ValueError("A held-out cell occurs in the coarse features.")
++        return ids
++
+     def features(self, means):
+         sides = means[self.near]
+         if self.geometry == "hex":
+-            return {"hex6_tied": sides.mean(axis=1, keepdims=True), "hex6": sides}
++            pooled = means[self.coarse].mean(axis=(1, 2))
++            return {"hex6_tied": sides.mean(axis=1, keepdims=True), "hex6": sides,
++                    "hex6_pool7": np.column_stack([sides, pooled])}
+         return {"square4_tied": sides.mean(axis=1, keepdims=True), "square4": sides,
+                 "square8": np.column_stack([sides, means[self.diagonals]])}
+ 

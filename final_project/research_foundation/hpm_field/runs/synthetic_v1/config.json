@@ -1,0 +1,17 @@
+{
+  "epochs": 14,
+  "seeds": [
+    416,
+    417,
+    418
+  ],
+  "device": "cpu",
+  "torch": "2.14.1+cpu",
+  "depth": "nearest surface sample at the predicted RGB joint, metres",
+  "source_sha256": {
+    "manifest.json": "a81a6be96bfe05921c5c7e6e592c3da5feffc6b32527bb6bf2c7d6adeaf64633",
+    "synthetic_check.py": "95472b26cf32688df3acd2785ed3f3701a072f34d75ce2cff2a6274fc8674195",
+    "experiment.py": "28d9d9c6257880a6bc396edc87db4cf4ec079e328de18fe841d3b05f713bb9b5",
+    "field.py": "665de0781435a74dc97b33db03e0379720868e6df5026eead7d80f926f5dabb3"
+  }
+}

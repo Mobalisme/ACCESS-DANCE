@@ -1,0 +1,14 @@
+﻿clip_id,source_id,manual_label,recording_start_s,recording_end_s_exclusive,recording_start_frame,recording_end_frame_exclusive,clip_start_frame_inclusive,clip_end_frame_exclusive,observed_motion
+01_Arm_Raise,4zww0h9cHu0,Arm Raise,38.038,38.739,1133,1154,539,560,single arm rises overhead
+02_Arm_Lower,4zww0h9cHu0,Arm Lower,39.106,39.773,1165,1185,571,591,single arm descends through side extension
+03_Arm_Raise,4zww0h9cHu0,Arm Raise,40.107,40.807,1195,1216,601,622,opposite arm rises
+04_Arm_Lower,4zww0h9cHu0,Arm Lower,40.841,41.508,1217,1237,623,643,arm returns toward lap
+05_Arm_Raise,4zww0h9cHu0,Arm Raise,63.08,63.814,1883,1905,1289,1311,upward reach with accompanying trunk motion
+06_Arm_Lower,4zww0h9cHu0,Arm Lower,64.514,65.182,1926,1946,1332,1352,arm descends and trunk returns
+07_Arm_Raise,4zww0h9cHu0,Arm Raise,65.182,65.849,1946,1966,1352,1372,opposite arm rises
+08_Arm_Lower,4zww0h9cHu0,Arm Lower,66.616,67.284,1989,2009,1395,1415,arm descends to the side
+09_Side_Lean,4zww0h9cHu0,Side Lean,147.197,148.198,4403,4433,3809,3839,trunk tilts to screen left
+10_Side_Lean,4zww0h9cHu0,Side Lean,148.398,149.199,4439,4463,3845,3869,trunk tilts to screen right
+11_Side_Lean,4zww0h9cHu0,Side Lean,149.699,150.433,4478,4500,3884,3906,trunk tilts to screen left
+12_Side_Reach,4zww0h9cHu0,Side Reach,177.627,178.361,5315,5337,4721,4743,side extension held on screen left
+13_Side_Reach,4zww0h9cHu0,Side Reach,180.83,181.331,5411,5426,4817,4832,extends toward screen right

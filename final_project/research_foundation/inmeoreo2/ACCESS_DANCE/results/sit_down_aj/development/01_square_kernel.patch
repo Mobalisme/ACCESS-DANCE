@@ -1,0 +1,164 @@
+diff --git a/scripts/access_dance_02_postprocess.py b/scripts/access_dance_02_postprocess.py
+--- a/scripts/access_dance_02_postprocess.py
++++ b/scripts/access_dance_02_postprocess.py
+@@ -64,6 +64,61 @@
+             "D": centered, "E": smooth(centered, frames, usable & valid[:, None], window)}, usable, scale
+ 
+ 
++SQUARE_EDGES = ((1, 0), (0, 1), (-1, 0), (0, -1))
++SQUARE_CORNERS = ((1, 1), (-1, 1), (-1, -1), (1, -1))
++
++
++class ImageCellGrid:
++    """Assign pixel centres to cells, keeping the same interior targets for every kernel."""
++
++    def __init__(self, width, height, geometry, phase, pitch=6, border=36):
++        y, x = np.indices((height, width))
++        self.interior = ((x >= border) & (x < width - border) &
++                         (y >= border) & (y < height - border)).ravel()
++        if not self.interior.any():
++            raise ValueError("Image has no interior pixels for this experiment.")
++        px, py = x + 0.5 - phase, y + 0.5 - phase
++        if geometry != "square":
++            raise ValueError(f"Unsupported image grid: {geometry}")
++        coords = np.stack([np.floor(px / pitch + .5), np.floor(py / pitch + .5)], axis=-1)
++        self.geometry = geometry
++        self.cells, flat_ids, self.count = np.unique(coords.astype(int).reshape(-1, 2), axis=0,
++                                                      return_inverse=True, return_counts=True)
++        self.ids = flat_ids.ravel()
++        self.lookup = {tuple(cell): i for i, cell in enumerate(self.cells)}
++        self.target_ids = self.ids[self.interior]
++        counts = np.bincount(self.target_ids, minlength=len(self.cells))
++        self.active = np.flatnonzero(counts)
++        self.target_counts = counts[self.active]
++        self.near = self.neighbours(SQUARE_EDGES)
++        self.diagonals = self.neighbours(SQUARE_CORNERS)
++
++    def neighbours(self, offsets):
++        return np.array([[self.lookup[tuple(cell + offset)] for offset in offsets]
++                         for cell in self.cells[self.active]])
++
++    def features(self, means):
++        sides = means[self.near]
++        return {"square4_tied": sides.mean(axis=1, keepdims=True), "square4": sides,
++                "square8": np.column_stack([sides, means[self.diagonals]])}
++
++    def frame_statistics(self, grey):
++        # [X, 1, y]'[X, 1, y] is sufficient to fit a shared kernel and bias.
++        pixels = grey.ravel().astype(float) / 255
++        means = np.bincount(self.ids, weights=pixels) / self.count
++        labels = pixels[self.interior]
++        sums = np.bincount(self.target_ids, weights=labels, minlength=len(means))[self.active]
++        moments = {}
++        for name, values in self.features(means).items():
++            design = np.column_stack([values, np.ones(len(values))])
++            gram = np.empty((design.shape[1] + 1, design.shape[1] + 1))
++            gram[:-1, :-1] = design.T @ (design * self.target_counts[:, None])
++            gram[-1, :-1] = gram[:-1, -1] = design.T @ sums
++            gram[-1, -1] = labels @ labels
++            moments[name] = gram
++        return moments
++
++
+ def main(argv=None):
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument("run_dir", type=Path)
+diff --git a/scripts/access_dance_03_compare.py b/scripts/access_dance_03_compare.py
+--- a/scripts/access_dance_03_compare.py
++++ b/scripts/access_dance_03_compare.py
+@@ -404,6 +404,73 @@
+     return result
+ 
+ 
++def collect_image_statistics(video, path):
++    from access_dance_02_postprocess import ImageCellGrid
++
++    width, height, step = 208, 180, 30
++    grids = {f"phase{phase}_{geometry}": ImageCellGrid(width, height, geometry, phase)
++             for phase in (0, 3) for geometry in ("square",)}
++    stats, frames = {}, []
++    with opencv_video(video) as readable:
++        cap = cv2.VideoCapture(str(readable))
++        try:
++            if not cap.isOpened():
++                raise ValueError(f"Video could not be opened: {video}")
++            expected = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
++            index = 0
++            while cap.grab():
++                if index % step == 0:
++                    ok, frame = cap.retrieve()
++                    if not ok:
++                        raise ValueError(f"Frame {index} could not be decoded.")
++                    small = cv2.resize(frame, (width, height), interpolation=cv2.INTER_AREA)
++                    grey = cv2.cvtColor(small, cv2.COLOR_BGR2GRAY)
++                    for prefix, grid in grids.items():
++                        for model, gram in grid.frame_statistics(grey).items():
++                            stats.setdefault(prefix.split("_")[0] + "_" + model, []).append(gram)
++                    frames.append(index)
++                index += 1
++        finally:
++            cap.release()
++    if expected > 0 and index != expected:
++        raise ValueError(f"Decoded {index} of {expected} frames.")
++    if len(frames) < 10:
++        raise ValueError("At least ten sampled video frames are needed.")
++    np.savez_compressed(path, frame=frames, length=index, **stats)
++
++
++def image_grid_experiment(out, video=None):
++    stats_path = out / "image_grid_statistics.npz"
++    if video is not None:
++        collect_image_statistics(video, stats_path)
++    if not stats_path.exists():
++        raise ValueError("Provide --video with the analysis MP4 to compute pixel statistics first.")
++    rows = []
++    with np.load(stats_path, allow_pickle=False) as archive:
++        frames = archive["frame"]
++        n = int(archive["length"])
++        # Time blocks and a gap keep adjacent training/test frames apart.
++        train, test = frames < .60*n, frames >= .67*n
++        for key in sorted(set(archive.files) - {"frame", "length"}):
++            all_grams = archive[key]
++            fit = all_grams[train].sum(axis=0)
++            weights = np.linalg.lstsq(fit[:-1, :-1], fit[:-1, -1], rcond=1e-12)[0]
++            residual = np.r_[weights, -1.]
++            holdout = all_grams[test]
++            sse = np.maximum(0., np.einsum("i,tij,j->t", residual, holdout, residual))
++            counts = holdout[:, -2, -2]
++            rows.append(dict(grid=key, params=len(weights), weights=weights[:-1].tolist(), bias=float(weights[-1]),
++                             rmse=float(255*np.sqrt(sse.sum()/counts.sum())),
++                             frame_rmse=(255*np.sqrt(sse/counts)).tolist()))
++    results = dict(train_frames=frames[train].tolist(), test_frames=frames[test].tolist(),
++                   omitted_frames=frames[~(train|test)].tolist(), conditions=rows)
++    (out / "image_grid_results.json").write_text(json.dumps(results, indent=2, allow_nan=False), encoding="utf-8")
++    print(f"Image reconstruction: {train.sum()} training frames, {test.sum()} held-out, "
++          f"{(~(train|test)).sum()} buffer frames. Unit: grey level 0-255.")
++    for row in rows:
++        print(f"{row['grid']:28} params={row['params']:2}  RMSE={row['rmse']:.3f}")
++
++
+ def main(argv=None):
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument("run_dir", type=Path, nargs="?")
+@@ -412,13 +479,20 @@
+     mode.add_argument("--viser", action="store_true", help="Open instructor's raw 3D viewer")
+     mode.add_argument("--summary", action="store_true", help="Verify saved NPZ files and print measurements")
+     mode.add_argument("--experiments", action="store_true", help="Recompute window, motion-range and missing-wrist experiments")
++    mode.add_argument("--image-grid", action="store_true", help="Fit and evaluate the image reconstruction kernels")
++    parser.add_argument("--video", type=Path, help="With --image-grid, recompute statistics from the input video")
+     args = parser.parse_args(argv)
+     out = args.run_dir
+     if out is None:
+-        candidates = default_analysis() if args.summary or args.experiments else []
++        candidates = default_analysis() if args.summary or args.experiments or args.image_grid else []
+         if len(candidates) != 1:
+             parser.error("Specify the analysis directory containing comparison.npz and raw_keypoints.npz.")
+         out = candidates[0]
++    if args.video and not args.image_grid:
++        parser.error("--video is used with --image-grid.")
++    if args.image_grid:
++        image_grid_experiment(out, args.video)
++        return
+     info = json.loads((out / "source.json").read_text(encoding="utf-8"))
+     args.comparison = out / "comparison.npz"
+     args.course = Path(info["course"])

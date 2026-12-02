@@ -1,0 +1,18 @@
+{
+  "result": "all matched byte for byte",
+  "sha256": {
+    "data/manifest.json": "53bf7320f1cba100e9b9f22a245d82ac03fdf667321f542dbf62965f059abfcc",
+    "evaluated/metrics.csv": "3535dbd91c4ef9e0c5f2c8c0b5a5082239f91905c3d43bdfea6548f742103dbb",
+    "evaluated_417/metrics.csv": "62851c0b1fbf807674141e8ea48403bda458d43ece86b70594f91762aabd5a3e",
+    "evaluated_418/metrics.csv": "393c5c8d9506497c9f1a51c52cd3e3de7ed23bf0dd914027c9b33a45405d3ce1",
+    "single_image_check/xy.json": "d9dcf2fe6bdd4d5388ea2f97effd33771dbb025fc14e63908c272255cfaa8358",
+    "track_a_replay/joints_2d.csv": "ac9b9dea212bbf2ae1a6bfa5ca3435827723a51ce65d3e12dd2fe23edd77fa0a",
+    "action/split.csv": "ef957a019f563d4b643ed4b7b4cbb0b4eb7c20bac69ef8427c75caa52f0c15d1",
+    "action/action_metrics.csv": "50bcb4b5d76e29b9599cef009715e37129e88a16df0606c21eb66a34a9f96752",
+    "action/fusion_metrics.csv": "da86633d206e4a2c2e49ab90f8b08d7566d0e04bf68f93368b72b38ace2175e6",
+    "action/fusion_per_class.csv": "0aaec3cb51a042a4fba2a8aa953021f52a7fdb7392779a916a717e815849c925",
+    "diagnostics/candidates.csv": "8797e9c09cdabe920ec8fb515e9d817fa74421e3ad0d06ed3959da97c526513a",
+    "diagnostics/subpixel.csv": "d50920861fdf1b939d9f91d115643c5c036f938479c7e74b4f9cb7baefe63488",
+    "diagnostics/synthetic_test.csv": "96ae4785d8cb3f5a537536d441c10d5a4dad217158408d2e45bd92eaa12d893f"
+  }
+}

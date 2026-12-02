@@ -1,0 +1,9 @@
+start,end,median,robust_scale
+left_shoulder,right_shoulder,0.326795369386673,0.04
+left_shoulder,left_elbow,0.22931170463562012,0.04
+right_shoulder,right_elbow,0.24806272983551025,0.04
+left_elbow,left_wrist,0.1805211305618286,0.05831526592373848
+right_elbow,right_wrist,0.18973305821418762,0.055770084261894226
+left_shoulder,left_hip,0.4467506408691406,0.04
+right_shoulder,right_hip,0.4329007565975189,0.04
+left_hip,right_hip,0.2086985558271408,0.04

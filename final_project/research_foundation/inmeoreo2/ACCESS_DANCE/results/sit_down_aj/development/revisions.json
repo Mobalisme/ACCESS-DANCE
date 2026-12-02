@@ -1,0 +1,54 @@
+[
+  {
+    "patch": "01_square_kernel.patch",
+    "changed_sha256_lf": {
+      "access_dance_02_postprocess.py": "4f03a464138686373e9ad685395e6884125b8634a8f0f61708af62f0b73b965e",
+      "access_dance_03_compare.py": "feff1366379fb6fbfbe23e2004193f11d455960a960d67b754ccbd2b48db5067"
+    }
+  },
+  {
+    "patch": "02_hex_neighbours.patch",
+    "changed_sha256_lf": {
+      "access_dance_02_postprocess.py": "82fe740fdb6b6cb5c2ef658348af70ed67d2958bd657eb8f427877af4f5b4a38",
+      "access_dance_03_compare.py": "1fc032b3c405fd8392ed480ede3c2e0819eb71ccd1021e733a201eec26b5433f"
+    }
+  },
+  {
+    "patch": "03_pool_seven.patch",
+    "changed_sha256_lf": {
+      "access_dance_02_postprocess.py": "8ae95b398220fb01ed62edda9e5c7c9395547c237e76c41c08011e49cb341edd"
+    }
+  },
+  {
+    "patch": "04_directional_kernel.patch",
+    "changed_sha256_lf": {
+      "access_dance_02_postprocess.py": "26882f74e0f01896bbde8425288229ffe76348b1874bd7e84422287b22caefa6",
+      "access_dance_03_compare.py": "13a80766cad26f3825b9ba8d336fa728a34e29f570c81c6b939f900f1cd0f0ea"
+    }
+  },
+  {
+    "patch": "05_motion_coherence.patch",
+    "changed_sha256_lf": {
+      "access_dance_02_postprocess.py": "3a1c8e2c73e86516aa0dcf7591e4d338b803760a240f7a9b8c3d6c04eb461838",
+      "access_dance_03_compare.py": "52a9428e8ccb6a49a4e7936dd2deacfe7af6a5f527c9484e5e388844c4132ecc"
+    }
+  },
+  {
+    "patch": "06_smoothing_audit.patch",
+    "changed_sha256_lf": {
+      "access_dance_02_postprocess.py": "5a7480e36d65253baaed271b76c10ab5b1014d6e02ddaf6beda6ddcbe1c54906"
+    }
+  },
+  {
+    "patch": "07_wrist_motion_map.patch",
+    "changed_sha256_lf": {
+      "access_dance_03_compare.py": "f365397ee87eeb5c7006770c26bbb98b7d6e5b3973bb8710655cc5a503b882ce"
+    }
+  },
+  {
+    "patch": "08_depth_candidates.patch",
+    "changed_sha256_lf": {
+      "access_dance_02_postprocess.py": "7e4920f3a35fed09edfd22f5d4bdff622423ac3343ad1d3f16e09f9a616a8ddd"
+    }
+  }
+]

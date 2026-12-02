@@ -1,0 +1,64 @@
+{
+  "learned_G": [
+    {
+      "split": "test",
+      "model_mae_cm": 4.7162222802712845,
+      "raw_mae_cm": 3.7683877775623977,
+      "oracle_bank_mae_cm": 2.564233247574453,
+      "oracle_active_mae_cm": 2.5892532360265723,
+      "center_active_pct": 99.5949074074074
+    },
+    {
+      "split": "sign-flip wrist frames",
+      "model_mae_cm": 25.756168870925904,
+      "raw_mae_cm": 26.81276374782835,
+      "oracle_bank_mae_cm": 8.202411012990135,
+      "oracle_active_mae_cm": 8.231199245793478,
+      "center_active_pct": 100.0
+    }
+  ],
+  "legacy_fixed_cost": [
+    {
+      "variant": "I",
+      "seed": 11,
+      "selected_mae_cm": 2.9766237091426735,
+      "oracle_mae_cm": 3.1903887667840736e-15,
+      "candidate_within_1_cm_pct": 100.0
+    },
+    {
+      "variant": "J",
+      "seed": 11,
+      "selected_mae_cm": 3.170268636760117,
+      "oracle_mae_cm": 3.1903887667840736e-15,
+      "candidate_within_1_cm_pct": 100.0
+    },
+    {
+      "variant": "I",
+      "seed": 29,
+      "selected_mae_cm": 3.1041547607159368,
+      "oracle_mae_cm": 3.1903887667840736e-15,
+      "candidate_within_1_cm_pct": 100.0
+    },
+    {
+      "variant": "J",
+      "seed": 29,
+      "selected_mae_cm": 3.278480698834628,
+      "oracle_mae_cm": 3.1903887667840736e-15,
+      "candidate_within_1_cm_pct": 100.0
+    },
+    {
+      "variant": "I",
+      "seed": 47,
+      "selected_mae_cm": 3.003537581281142,
+      "oracle_mae_cm": 3.1903887667840736e-15,
+      "candidate_within_1_cm_pct": 100.0
+    },
+    {
+      "variant": "J",
+      "seed": 47,
+      "selected_mae_cm": 3.1224405641517334,
+      "oracle_mae_cm": 3.1903887667840736e-15,
+      "candidate_within_1_cm_pct": 100.0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+test_full_chain_gradients_and_interventions (__main__.HexagonalKernelTest) ... ok
+test_seven_taps_and_boundary (__main__.HexagonalKernelTest) ... ok
+test_square_matches_pytorch_conv2d (__main__.HexagonalKernelTest) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.414s
+
+OK
+Gradient L2: [0.13797487, 0.01403083, 0.01082672, 0.36601052]
+Intervention max absolute deltas: {'feature_map': 0.8172507286071777, 'particle_xyz': 0.002202332019805908, 'molecular_score': 0.016171138733625412, 'refined_xyz': 0.46623241901397705, 'class_logits': 0.024139970541000366}
+Hex input [1, 25, 1] weight [7, 1, 1] output [1, 25, 1]
+Hex gradient L2 2.737293; SGD weight delta L2 0.273729

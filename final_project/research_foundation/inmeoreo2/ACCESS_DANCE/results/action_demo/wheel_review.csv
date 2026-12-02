@@ -1,0 +1,11 @@
+clip_id,source_id,manual_label,clip_start_frame_inclusive,clip_end_frame_exclusive,review_type,observed_motion
+wheel_01,8527465,Side Lean,50,68,single visual review by assistant before training,foreground dancer inclines head and torso laterally; hands stay near lap
+wheel_02,8527465,Side Lean,100,118,single visual review by assistant before training,foreground dancer inclines head and torso laterally; hands stay near lap
+wheel_03,8527465,Side Lean,155,173,single visual review by assistant before training,foreground dancer inclines head and torso laterally; hands stay near lap
+wheel_04,8527465,Side Lean,205,223,single visual review by assistant before training,foreground dancer inclines head and torso laterally; hands stay near lap
+wheel_05,8527465,Side Lean,265,283,single visual review by assistant before training,foreground dancer inclines head and torso laterally; hands stay near lap
+wheel_06,8527465,Side Lean,315,333,single visual review by assistant before training,foreground dancer inclines head and torso laterally; hands stay near lap
+wheel_07,8527465,Side Lean,375,393,single visual review by assistant before training,foreground dancer inclines head and torso laterally; hands stay near lap
+wheel_08,8527465,Side Lean,430,448,single visual review by assistant before training,foreground dancer inclines head and torso laterally; hands stay near lap
+wheel_09,8527465,Side Lean,495,513,single visual review by assistant before training,foreground dancer inclines head and torso laterally; hands stay near lap
+wheel_10,8527465,Side Lean,545,563,single visual review by assistant before training,foreground dancer inclines head and torso laterally; hands stay near lap

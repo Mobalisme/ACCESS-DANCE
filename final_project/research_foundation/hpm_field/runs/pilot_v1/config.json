@@ -1,0 +1,22 @@
+{
+  "seeds": [
+    416,
+    417,
+    418
+  ],
+  "epochs": 14,
+  "batch_size": 16,
+  "learning_rate": 0.002,
+  "weight_decay": 0.001,
+  "optimizer": "AdamW",
+  "device": "cpu",
+  "torch": "2.14.1+cpu",
+  "python": "3.10.22",
+  "validation_group": "wave_2",
+  "selection": "minimum confidence-weighted validation distance in [-1,1] units",
+  "source_sha256": {
+    "manifest.json": "53bf7320f1cba100e9b9f22a245d82ac03fdf667321f542dbf62965f059abfcc",
+    "field.py": "665de0781435a74dc97b33db03e0379720868e6df5026eead7d80f926f5dabb3",
+    "experiment.py": "28d9d9c6257880a6bc396edc87db4cf4ec079e328de18fe841d3b05f713bb9b5"
+  }
+}

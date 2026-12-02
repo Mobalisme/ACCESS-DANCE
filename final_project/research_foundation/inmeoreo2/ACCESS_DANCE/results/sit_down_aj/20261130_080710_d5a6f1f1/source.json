@@ -1,0 +1,13 @@
+{
+  "source": "C:\\Users\\smsmv\\OneDrive\\文档\\ChatGPT\\인머러 2\\ACCESS_DANCE\\results\\sit_down_aj\\seated_choreo.mp4",
+  "video": "C:\\Users\\smsmv\\OneDrive\\文档\\ChatGPT\\인머러 2\\ACCESS_DANCE\\results\\sit_down_aj\\seated_choreo.mp4",
+  "fps": 29.692,
+  "container_frames": 5048,
+  "detected_frames": 5048,
+  "landmarks": 33,
+  "course": "C:\\Users\\smsmv\\AI_ML_UnityProject\\AI_ML_Python_Final\\final_project",
+  "image_size_wh": [
+    624,
+    540
+  ]
+}
