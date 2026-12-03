@@ -1,0 +1,40 @@
+{
+  "exact_numeric_rows": {
+    "audit/numeric_literals.csv": 1447,
+    "audit/parameters.csv": 15,
+    "audit/tensor_shapes.csv": 301,
+    "audit/weights_biases.csv": 358,
+    "coefficients/all_initial_final.csv": 1470,
+    "coefficients/loss_gradients.csv": 15,
+    "frozen_verified/points.csv": 6360,
+    "frozen_verified/scores.csv": 60,
+    "frozen_verified/trials.csv": 195,
+    "ranking/fit.csv": 9,
+    "ranking/history.csv": 81,
+    "ranking/points.csv": 2544,
+    "ranking/scores.csv": 36,
+    "transfer/scores.csv": 207,
+    "transfer/trials.csv": 23,
+    "competition/heldout.csv": 9,
+    "competition/heldout_points.csv": 5175,
+    "competition/history.csv": 72,
+    "competition/trials.csv": 12,
+    "layout_controls/fit.csv": 12,
+    "layout_controls/history.csv": 72,
+    "layout_controls/points.csv": 12960,
+    "layout_controls/results.csv": 24,
+    "actions/class_support.csv": 180,
+    "actions/predictions.csv": 45,
+    "actions/results.csv": 6
+  },
+  "total_rows": 31688,
+  "tensor_artifacts": 34,
+  "timing_columns_excluded": [
+    "cached_ms_frame",
+    "decode_ms_frame",
+    "encoder_ms_frame",
+    "fit_s",
+    "rank_ms_frame",
+    "seconds"
+  ]
+}

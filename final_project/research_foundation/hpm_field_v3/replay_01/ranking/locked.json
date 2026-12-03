@@ -1,0 +1,17 @@
+{
+  "chosen_pair_weight": 0.25,
+  "best_epochs": {
+    "(416, 0.0)": 8,
+    "(416, 0.25)": 8,
+    "(416, 1.0)": 8,
+    "(417, 0.0)": 8,
+    "(417, 0.25)": 8,
+    "(417, 1.0)": 8,
+    "(418, 0.0)": 8,
+    "(418, 0.25)": 8,
+    "(418, 1.0)": 8
+  },
+  "train_frames": 154,
+  "dev_frames": 24,
+  "criterion": "seed416 dev source-pixel RTMPose confidence-weighted error"
+}

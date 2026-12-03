@@ -7,7 +7,7 @@ from pathlib import Path
 
 import cv2
 import numpy as np
-from access_dance_01_extract import opencv_video, import_script, read_raw
+from access_dance_01_extract import opencv_video, import_script, read_raw, recorded_course, recorded_video
 
 SHOULDERS = [11, 12]
 WRISTS = [15, 16]
@@ -809,7 +809,7 @@ def main(argv=None):
         return
     info = json.loads((out / "source.json").read_text(encoding="utf-8"))
     args.comparison = out / "comparison.npz"
-    args.course = Path(info["course"])
+    args.course = recorded_course(info)
     if args.viser:
         view(args)
         return
@@ -833,7 +833,7 @@ def main(argv=None):
         if not len(hit):
             parser.error("The selected source frame has no detected pose.")
         pick = int(hit[0])
-    with opencv_video(Path(info["video"])) as video:
+    with opencv_video(recorded_video(info)) as video:
         plot_results(out, video, frames, variants, vis, usable, scale, fps, pick)
     toe_reference = np.min(raw[:, FEET, 1], axis=1)
     with (out / "frame_quality.csv").open("w", encoding="utf-8", newline="") as file:

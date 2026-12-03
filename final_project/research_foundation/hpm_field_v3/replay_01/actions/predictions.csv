@@ -1,0 +1,46 @@
+held,method,segment,truth,prediction,start,stop
+stop_1,original,V3_12,Arm Cross,Arm Lower,1240,1248
+stop_1,original,V3_13,Forward Reach,Neutral,1248,1258
+stop_1,original,V3_14,Arm Raise,Arm Raise,1303,1320
+stop_1,original,V3_15,Arm Lower,Arm Lower,1347,1364
+stop_1,original,V3_17,Arm Raise,Arm Raise,1364,1380
+stop_1,original,V3_19,Arm Lower,Clap,1401,1419
+stop_1,original,V3_20,Arm Raise,Arm Lower,1426,1444
+stop_1,original,V3_21,Arm Lower,Neutral,1470,1487
+stop_1,original,V3_22,Side Lean,Side Lean,1555,1576
+stop_1,original,V3_23,Side Lean,Side Lean,1589,1605
+stop_1,original,V3_24,Side Lean,Side Lean,1647,1662
+stop_1,two_controls,V3_12,Arm Cross,Arm Lower,1240,1248
+stop_1,two_controls,V3_13,Forward Reach,Neutral,1248,1258
+stop_1,two_controls,V3_14,Arm Raise,Arm Raise,1303,1320
+stop_1,two_controls,V3_15,Arm Lower,Arm Lower,1347,1364
+stop_1,two_controls,V3_17,Arm Raise,Arm Raise,1364,1380
+stop_1,two_controls,V3_19,Arm Lower,Clap,1401,1419
+stop_1,two_controls,V3_20,Arm Raise,Arm Lower,1426,1444
+stop_1,two_controls,V3_21,Arm Lower,Neutral,1470,1487
+stop_1,two_controls,V3_22,Side Lean,Side Lean,1555,1576
+stop_1,two_controls,V3_23,Side Lean,Side Lean,1589,1605
+stop_1,two_controls,V3_24,Side Lean,Side Lean,1647,1662
+stop_1,two_positive,V3_12,Arm Cross,Arm Lower,1240,1248
+stop_1,two_positive,V3_13,Forward Reach,Neutral,1248,1258
+stop_1,two_positive,V3_14,Arm Raise,Arm Raise,1303,1320
+stop_1,two_positive,V3_15,Arm Lower,Arm Lower,1347,1364
+stop_1,two_positive,V3_17,Arm Raise,Arm Raise,1364,1380
+stop_1,two_positive,V3_19,Arm Lower,Clap,1401,1419
+stop_1,two_positive,V3_20,Arm Raise,Arm Lower,1426,1444
+stop_1,two_positive,V3_21,Arm Lower,Neutral,1470,1487
+stop_1,two_positive,V3_22,Side Lean,Side Lean,1555,1576
+stop_1,two_positive,V3_23,Side Lean,Side Lean,1589,1605
+stop_1,two_positive,V3_24,Side Lean,Side Lean,1647,1662
+stop_2,original,V3_41,Arm Raise,Arm Raise,3306,3314
+stop_2,original,V3_42,Arm Lower,Arm Lower,3331,3339
+stop_2,original,V3_43,Arm Cross,Clap,3527,3535
+stop_2,original,V3_44,Forward Reach,Neutral,3536,3548
+stop_2,two_controls,V3_41,Arm Raise,Arm Raise,3306,3314
+stop_2,two_controls,V3_42,Arm Lower,Arm Lower,3331,3339
+stop_2,two_controls,V3_43,Arm Cross,Clap,3527,3535
+stop_2,two_controls,V3_44,Forward Reach,Side Reach,3536,3548
+stop_2,two_positive,V3_41,Arm Raise,Arm Raise,3306,3314
+stop_2,two_positive,V3_42,Arm Lower,Arm Lower,3331,3339
+stop_2,two_positive,V3_43,Arm Cross,Clap,3527,3535
+stop_2,two_positive,V3_44,Forward Reach,Side Reach,3536,3548

@@ -1,0 +1,9 @@
+{
+  "square": "quadratic",
+  "hexagonal": "policy",
+  "particle": "policy",
+  "molecular": "policy",
+  "continuous": "policy",
+  "frozen_random": "quadratic",
+  "frozen_imagenet": "quadratic"
+}

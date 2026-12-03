@@ -1,0 +1,7 @@
+path,train,test,hits
+joints,23,26,16
+mediapipe,23,26,16
+particles,23,26,10
+geometry,23,26,10
+joints+particles,23,26,14
+joints+particles+geometry,23,26,16

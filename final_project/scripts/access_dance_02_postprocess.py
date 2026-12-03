@@ -445,9 +445,9 @@ def main(argv=None):
     if not 0 <= args.visibility <= 1 or args.window < 5 or args.window % 2 != 1:
         parser.error("Use visibility in [0, 1] and an odd smoothing window of at least 5.")
     info = json.loads((args.run_dir / "source.json").read_text(encoding="utf-8"))
-    from access_dance_01_extract import read_raw
+    from access_dance_01_extract import read_raw, recorded_course
     frames, raw, vis = read_raw(args.run_dir / "raw_keypoints.npz")
-    methods, usable, scale = conditions(Path(info["course"]), frames, raw, vis, args.visibility, args.window)
+    methods, usable, scale = conditions(recorded_course(info), frames, raw, vis, args.visibility, args.window)
     np.savez_compressed(args.run_dir / "comparison.npz", frame=frames, **methods,
                         visibility=vis, usable=usable, shoulder_scale_m=scale, fps=info["fps"],
                         visibility_threshold=args.visibility, smoothing_window=args.window,

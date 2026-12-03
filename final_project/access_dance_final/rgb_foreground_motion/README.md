@@ -10,7 +10,7 @@ $tool = 'access_dance_final/rgb_foreground_motion'
 $work = 'access_dance_final/work/rgb_ablation_rerun'
 $prior = 'C:/path/to/previous/rgb_hpm_cache'
 $weights = 'C:/path/to/local/checkpoints'
-$video = 'C:/Users/smsmv/AI_ML_UnityProject/AI_ML_Python_Final/final_project/data/raw_videos/seated_choreo.mp4'
+$video = 'data/raw_videos/seated_choreo.mp4'
 
 conda activate ai_ml_final
 python -B "$tool/prepare_inputs.py" --video $video --rgb "$prior/rgb/aligned_rgb.npz" --manifest "$prior/rgb/rgb_manifest.json" --out "$work/motion"

@@ -1,0 +1,914 @@
+[
+  {
+    "budget": "matched",
+    "seed": "416",
+    "condition": "A",
+    "clip": "ballet_0911",
+    "teacher": "RTMPose",
+    "valid_joints": 1250,
+    "agreement_crop_px": 42.11668014526367,
+    "per_joint": {
+      "left_shoulder": 36.703460693359375,
+      "right_shoulder": 43.730857849121094,
+      "left_elbow": 45.679832458496094,
+      "right_elbow": 64.55239868164062,
+      "left_wrist": 24.055021286010742,
+      "right_wrist": 63.072914123535156,
+      "left_hip": 35.381874084472656,
+      "right_hip": 24.217531204223633
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "416",
+    "condition": "A",
+    "clip": "ballet_0911",
+    "teacher": "MediaPipe",
+    "valid_joints": 1250,
+    "agreement_crop_px": 42.00465774536133,
+    "per_joint": {
+      "left_shoulder": 37.14631652832031,
+      "right_shoulder": 44.65584182739258,
+      "left_elbow": 45.12682342529297,
+      "right_elbow": 63.926353454589844,
+      "left_wrist": 24.33974838256836,
+      "right_wrist": 62.62370300292969,
+      "left_hip": 33.65689468383789,
+      "right_hip": 25.01089859008789
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "416",
+    "condition": "A",
+    "clip": "ballet_1607",
+    "teacher": "RTMPose",
+    "valid_joints": 1252,
+    "agreement_crop_px": 39.68580627441406,
+    "per_joint": {
+      "left_shoulder": 33.15507125854492,
+      "right_shoulder": 42.81425094604492,
+      "left_elbow": 33.464237213134766,
+      "right_elbow": 66.21615600585938,
+      "left_wrist": 26.13921546936035,
+      "right_wrist": 65.12833404541016,
+      "left_hip": 33.643638610839844,
+      "right_hip": 16.17483901977539
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "416",
+    "condition": "A",
+    "clip": "ballet_1607",
+    "teacher": "MediaPipe",
+    "valid_joints": 1252,
+    "agreement_crop_px": 39.37580871582031,
+    "per_joint": {
+      "left_shoulder": 33.224674224853516,
+      "right_shoulder": 43.31110763549805,
+      "left_elbow": 32.78376388549805,
+      "right_elbow": 65.72256469726562,
+      "left_wrist": 26.29897689819336,
+      "right_wrist": 64.75157928466797,
+      "left_hip": 32.03034210205078,
+      "right_hip": 16.136585235595703
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "416",
+    "condition": "A",
+    "clip": "chelsie_0256_take2",
+    "teacher": "RTMPose",
+    "valid_joints": 2672,
+    "agreement_crop_px": 14.957110404968262,
+    "per_joint": {
+      "left_shoulder": 16.51982307434082,
+      "right_shoulder": 16.539552688598633,
+      "left_elbow": 17.350797653198242,
+      "right_elbow": 16.105899810791016,
+      "left_wrist": 14.698841094970703,
+      "right_wrist": 16.11181640625,
+      "left_hip": 11.044119834899902,
+      "right_hip": 11.769030570983887
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "416",
+    "condition": "A",
+    "clip": "chelsie_0256_take2",
+    "teacher": "MediaPipe",
+    "valid_joints": 2672,
+    "agreement_crop_px": 14.863301277160645,
+    "per_joint": {
+      "left_shoulder": 16.20083236694336,
+      "right_shoulder": 15.947951316833496,
+      "left_elbow": 17.56005096435547,
+      "right_elbow": 15.908370971679688,
+      "left_wrist": 14.786356925964355,
+      "right_wrist": 16.174726486206055,
+      "left_hip": 10.664920806884766,
+      "right_hip": 12.254985809326172
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "416",
+    "condition": "B",
+    "clip": "ballet_0911",
+    "teacher": "RTMPose",
+    "valid_joints": 1250,
+    "agreement_crop_px": 41.46482467651367,
+    "per_joint": {
+      "left_shoulder": 34.18197250366211,
+      "right_shoulder": 23.118213653564453,
+      "left_elbow": 62.211708068847656,
+      "right_elbow": 64.46793365478516,
+      "left_wrist": 34.723052978515625,
+      "right_wrist": 66.8252182006836,
+      "left_hip": 25.791963577270508,
+      "right_hip": 21.103832244873047
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "416",
+    "condition": "B",
+    "clip": "ballet_0911",
+    "teacher": "MediaPipe",
+    "valid_joints": 1250,
+    "agreement_crop_px": 40.95589828491211,
+    "per_joint": {
+      "left_shoulder": 34.241668701171875,
+      "right_shoulder": 22.855804443359375,
+      "left_elbow": 61.562137603759766,
+      "right_elbow": 63.842529296875,
+      "left_wrist": 34.65639877319336,
+      "right_wrist": 66.4100112915039,
+      "left_hip": 24.37939453125,
+      "right_hip": 20.406171798706055
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "416",
+    "condition": "B",
+    "clip": "ballet_1607",
+    "teacher": "RTMPose",
+    "valid_joints": 1252,
+    "agreement_crop_px": 41.118961334228516,
+    "per_joint": {
+      "left_shoulder": 27.609405517578125,
+      "right_shoulder": 23.40691375732422,
+      "left_elbow": 62.43937683105469,
+      "right_elbow": 66.7894058227539,
+      "left_wrist": 32.50188446044922,
+      "right_wrist": 67.66643524169922,
+      "left_hip": 27.323759078979492,
+      "right_hip": 21.696895599365234
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "416",
+    "condition": "B",
+    "clip": "ballet_1607",
+    "teacher": "MediaPipe",
+    "valid_joints": 1252,
+    "agreement_crop_px": 40.487632751464844,
+    "per_joint": {
+      "left_shoulder": 27.77431869506836,
+      "right_shoulder": 23.452281951904297,
+      "left_elbow": 61.559600830078125,
+      "right_elbow": 66.3049087524414,
+      "left_wrist": 32.30581283569336,
+      "right_wrist": 67.29586791992188,
+      "left_hip": 25.873220443725586,
+      "right_hip": 19.824522018432617
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "416",
+    "condition": "C",
+    "clip": "chelsie_0256_take2",
+    "teacher": "RTMPose",
+    "valid_joints": 2672,
+    "agreement_crop_px": 18.275468826293945,
+    "per_joint": {
+      "left_shoulder": 21.074832916259766,
+      "right_shoulder": 18.818767547607422,
+      "left_elbow": 28.502391815185547,
+      "right_elbow": 15.171551704406738,
+      "left_wrist": 16.16086769104004,
+      "right_wrist": 17.866352081298828,
+      "left_hip": 20.580001831054688,
+      "right_hip": 9.567793846130371
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "416",
+    "condition": "C",
+    "clip": "chelsie_0256_take2",
+    "teacher": "MediaPipe",
+    "valid_joints": 2672,
+    "agreement_crop_px": 17.961322784423828,
+    "per_joint": {
+      "left_shoulder": 20.61496353149414,
+      "right_shoulder": 18.32976722717285,
+      "left_elbow": 28.65324592590332,
+      "right_elbow": 15.088822364807129,
+      "left_wrist": 16.293201446533203,
+      "right_wrist": 17.961753845214844,
+      "left_hip": 19.99582290649414,
+      "right_hip": 8.511363983154297
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "417",
+    "condition": "A",
+    "clip": "ballet_0911",
+    "teacher": "RTMPose",
+    "valid_joints": 1250,
+    "agreement_crop_px": 39.797523498535156,
+    "per_joint": {
+      "left_shoulder": 47.06787109375,
+      "right_shoulder": 42.27406311035156,
+      "left_elbow": 19.1474666595459,
+      "right_elbow": 66.8775863647461,
+      "left_wrist": 25.150144577026367,
+      "right_wrist": 42.39014434814453,
+      "left_hip": 27.70736312866211,
+      "right_hip": 47.91871643066406
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "417",
+    "condition": "A",
+    "clip": "ballet_0911",
+    "teacher": "MediaPipe",
+    "valid_joints": 1250,
+    "agreement_crop_px": 39.7344856262207,
+    "per_joint": {
+      "left_shoulder": 47.57710266113281,
+      "right_shoulder": 43.21119689941406,
+      "left_elbow": 19.10577392578125,
+      "right_elbow": 66.2332992553711,
+      "left_wrist": 24.6090030670166,
+      "right_wrist": 42.324729919433594,
+      "left_hip": 27.676517486572266,
+      "right_hip": 47.28107452392578
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "417",
+    "condition": "A",
+    "clip": "ballet_1607",
+    "teacher": "RTMPose",
+    "valid_joints": 1252,
+    "agreement_crop_px": 40.32160949707031,
+    "per_joint": {
+      "left_shoulder": 47.37379455566406,
+      "right_shoulder": 41.50723648071289,
+      "left_elbow": 18.971912384033203,
+      "right_elbow": 67.01545715332031,
+      "left_wrist": 23.697107315063477,
+      "right_wrist": 40.854854583740234,
+      "left_hip": 28.43881607055664,
+      "right_hip": 53.2716064453125
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "417",
+    "condition": "A",
+    "clip": "ballet_1607",
+    "teacher": "MediaPipe",
+    "valid_joints": 1252,
+    "agreement_crop_px": 40.19440841674805,
+    "per_joint": {
+      "left_shoulder": 47.54837417602539,
+      "right_shoulder": 42.031593322753906,
+      "left_elbow": 19.142168045043945,
+      "right_elbow": 66.48235321044922,
+      "left_wrist": 23.588462829589844,
+      "right_wrist": 40.30157470703125,
+      "left_hip": 27.774303436279297,
+      "right_hip": 53.256370544433594
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "417",
+    "condition": "A",
+    "clip": "chelsie_0256_take2",
+    "teacher": "RTMPose",
+    "valid_joints": 2672,
+    "agreement_crop_px": 27.404537200927734,
+    "per_joint": {
+      "left_shoulder": 26.32788848876953,
+      "right_shoulder": 53.366390228271484,
+      "left_elbow": 17.64256477355957,
+      "right_elbow": 33.541053771972656,
+      "left_wrist": 15.443264961242676,
+      "right_wrist": 12.183948516845703,
+      "left_hip": 22.679563522338867,
+      "right_hip": 32.87791442871094
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "417",
+    "condition": "A",
+    "clip": "chelsie_0256_take2",
+    "teacher": "MediaPipe",
+    "valid_joints": 2672,
+    "agreement_crop_px": 27.48210334777832,
+    "per_joint": {
+      "left_shoulder": 25.842252731323242,
+      "right_shoulder": 53.20154571533203,
+      "left_elbow": 17.843191146850586,
+      "right_elbow": 33.91728973388672,
+      "left_wrist": 15.455256462097168,
+      "right_wrist": 12.497892379760742,
+      "left_hip": 22.530818939208984,
+      "right_hip": 33.41559982299805
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "417",
+    "condition": "B",
+    "clip": "ballet_0911",
+    "teacher": "RTMPose",
+    "valid_joints": 1250,
+    "agreement_crop_px": 40.07042694091797,
+    "per_joint": {
+      "left_shoulder": 54.461814880371094,
+      "right_shoulder": 28.11951446533203,
+      "left_elbow": 26.970111846923828,
+      "right_elbow": 64.43051147460938,
+      "left_wrist": 23.667694091796875,
+      "right_wrist": 54.626712799072266,
+      "left_hip": 34.98826599121094,
+      "right_hip": 33.6065788269043
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "417",
+    "condition": "B",
+    "clip": "ballet_0911",
+    "teacher": "MediaPipe",
+    "valid_joints": 1250,
+    "agreement_crop_px": 39.727134704589844,
+    "per_joint": {
+      "left_shoulder": 54.223209381103516,
+      "right_shoulder": 29.06237030029297,
+      "left_elbow": 27.65110969543457,
+      "right_elbow": 63.78428649902344,
+      "left_wrist": 23.578372955322266,
+      "right_wrist": 54.226234436035156,
+      "left_hip": 33.16222381591797,
+      "right_hip": 32.44062042236328
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "417",
+    "condition": "B",
+    "clip": "ballet_1607",
+    "teacher": "RTMPose",
+    "valid_joints": 1252,
+    "agreement_crop_px": 39.347599029541016,
+    "per_joint": {
+      "left_shoulder": 59.03564453125,
+      "right_shoulder": 27.353853225708008,
+      "left_elbow": 17.547664642333984,
+      "right_elbow": 66.06008911132812,
+      "left_wrist": 21.412342071533203,
+      "right_wrist": 58.926361083984375,
+      "left_hip": 32.04987716674805,
+      "right_hip": 30.88605499267578
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "417",
+    "condition": "B",
+    "clip": "ballet_1607",
+    "teacher": "MediaPipe",
+    "valid_joints": 1252,
+    "agreement_crop_px": 39.00149917602539,
+    "per_joint": {
+      "left_shoulder": 59.10688400268555,
+      "right_shoulder": 27.956329345703125,
+      "left_elbow": 17.90836524963379,
+      "right_elbow": 65.54971313476562,
+      "left_wrist": 21.552852630615234,
+      "right_wrist": 58.5665283203125,
+      "left_hip": 30.702611923217773,
+      "right_hip": 29.205097198486328
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "417",
+    "condition": "C",
+    "clip": "chelsie_0256_take2",
+    "teacher": "RTMPose",
+    "valid_joints": 2672,
+    "agreement_crop_px": 15.544726371765137,
+    "per_joint": {
+      "left_shoulder": 17.023836135864258,
+      "right_shoulder": 16.77043914794922,
+      "left_elbow": 17.524250030517578,
+      "right_elbow": 13.16836166381836,
+      "left_wrist": 9.692851066589355,
+      "right_wrist": 13.422736167907715,
+      "left_hip": 22.585182189941406,
+      "right_hip": 13.05711555480957
+    }
+  },
+  {
+    "budget": "matched",
+    "seed": "417",
+    "condition": "C",
+    "clip": "chelsie_0256_take2",
+    "teacher": "MediaPipe",
+    "valid_joints": 2672,
+    "agreement_crop_px": 15.163328170776367,
+    "per_joint": {
+      "left_shoulder": 16.51557731628418,
+      "right_shoulder": 16.164934158325195,
+      "left_elbow": 17.45041847229004,
+      "right_elbow": 13.163089752197266,
+      "left_wrist": 9.927083969116211,
+      "right_wrist": 13.761993408203125,
+      "left_hip": 21.232891082763672,
+      "right_hip": 12.215575218200684
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "416",
+    "condition": "A",
+    "clip": "ballet_0911",
+    "teacher": "RTMPose",
+    "valid_joints": 1250,
+    "agreement_crop_px": 42.11668014526367,
+    "per_joint": {
+      "left_shoulder": 36.703460693359375,
+      "right_shoulder": 43.730857849121094,
+      "left_elbow": 45.679832458496094,
+      "right_elbow": 64.55239868164062,
+      "left_wrist": 24.055021286010742,
+      "right_wrist": 63.072914123535156,
+      "left_hip": 35.381874084472656,
+      "right_hip": 24.217531204223633
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "416",
+    "condition": "A",
+    "clip": "ballet_0911",
+    "teacher": "MediaPipe",
+    "valid_joints": 1250,
+    "agreement_crop_px": 42.00465774536133,
+    "per_joint": {
+      "left_shoulder": 37.14631652832031,
+      "right_shoulder": 44.65584182739258,
+      "left_elbow": 45.12682342529297,
+      "right_elbow": 63.926353454589844,
+      "left_wrist": 24.33974838256836,
+      "right_wrist": 62.62370300292969,
+      "left_hip": 33.65689468383789,
+      "right_hip": 25.01089859008789
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "416",
+    "condition": "A",
+    "clip": "ballet_1607",
+    "teacher": "RTMPose",
+    "valid_joints": 1252,
+    "agreement_crop_px": 39.68580627441406,
+    "per_joint": {
+      "left_shoulder": 33.15507125854492,
+      "right_shoulder": 42.81425094604492,
+      "left_elbow": 33.464237213134766,
+      "right_elbow": 66.21615600585938,
+      "left_wrist": 26.13921546936035,
+      "right_wrist": 65.12833404541016,
+      "left_hip": 33.643638610839844,
+      "right_hip": 16.17483901977539
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "416",
+    "condition": "A",
+    "clip": "ballet_1607",
+    "teacher": "MediaPipe",
+    "valid_joints": 1252,
+    "agreement_crop_px": 39.37580871582031,
+    "per_joint": {
+      "left_shoulder": 33.224674224853516,
+      "right_shoulder": 43.31110763549805,
+      "left_elbow": 32.78376388549805,
+      "right_elbow": 65.72256469726562,
+      "left_wrist": 26.29897689819336,
+      "right_wrist": 64.75157928466797,
+      "left_hip": 32.03034210205078,
+      "right_hip": 16.136585235595703
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "416",
+    "condition": "A",
+    "clip": "chelsie_0256_take2",
+    "teacher": "RTMPose",
+    "valid_joints": 2672,
+    "agreement_crop_px": 14.957110404968262,
+    "per_joint": {
+      "left_shoulder": 16.51982307434082,
+      "right_shoulder": 16.539552688598633,
+      "left_elbow": 17.350797653198242,
+      "right_elbow": 16.105899810791016,
+      "left_wrist": 14.698841094970703,
+      "right_wrist": 16.11181640625,
+      "left_hip": 11.044119834899902,
+      "right_hip": 11.769030570983887
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "416",
+    "condition": "A",
+    "clip": "chelsie_0256_take2",
+    "teacher": "MediaPipe",
+    "valid_joints": 2672,
+    "agreement_crop_px": 14.863301277160645,
+    "per_joint": {
+      "left_shoulder": 16.20083236694336,
+      "right_shoulder": 15.947951316833496,
+      "left_elbow": 17.56005096435547,
+      "right_elbow": 15.908370971679688,
+      "left_wrist": 14.786356925964355,
+      "right_wrist": 16.174726486206055,
+      "left_hip": 10.664920806884766,
+      "right_hip": 12.254985809326172
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "416",
+    "condition": "B",
+    "clip": "ballet_0911",
+    "teacher": "RTMPose",
+    "valid_joints": 1250,
+    "agreement_crop_px": 52.10761260986328,
+    "per_joint": {
+      "left_shoulder": 54.983646392822266,
+      "right_shoulder": 58.283817291259766,
+      "left_elbow": 59.15214157104492,
+      "right_elbow": 63.1617431640625,
+      "left_wrist": 52.542274475097656,
+      "right_wrist": 63.955047607421875,
+      "left_hip": 31.89691925048828,
+      "right_hip": 33.224674224853516
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "416",
+    "condition": "B",
+    "clip": "ballet_0911",
+    "teacher": "MediaPipe",
+    "valid_joints": 1250,
+    "agreement_crop_px": 51.526275634765625,
+    "per_joint": {
+      "left_shoulder": 54.7367057800293,
+      "right_shoulder": 57.588233947753906,
+      "left_elbow": 58.50668716430664,
+      "right_elbow": 62.54187774658203,
+      "left_wrist": 52.25973129272461,
+      "right_wrist": 63.502864837646484,
+      "left_hip": 30.80095863342285,
+      "right_hip": 32.61515808105469
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "416",
+    "condition": "B",
+    "clip": "ballet_1607",
+    "teacher": "RTMPose",
+    "valid_joints": 1252,
+    "agreement_crop_px": 52.12937927246094,
+    "per_joint": {
+      "left_shoulder": 58.4151611328125,
+      "right_shoulder": 59.00463104248047,
+      "left_elbow": 46.34550094604492,
+      "right_elbow": 65.34241485595703,
+      "left_wrist": 56.468170166015625,
+      "right_wrist": 65.47166442871094,
+      "left_hip": 33.66682815551758,
+      "right_hip": 32.26576232910156
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "416",
+    "condition": "B",
+    "clip": "ballet_1607",
+    "teacher": "MediaPipe",
+    "valid_joints": 1252,
+    "agreement_crop_px": 51.40846252441406,
+    "per_joint": {
+      "left_shoulder": 58.44051742553711,
+      "right_shoulder": 58.86185836791992,
+      "left_elbow": 45.490333557128906,
+      "right_elbow": 64.8410415649414,
+      "left_wrist": 55.95079803466797,
+      "right_wrist": 65.08548736572266,
+      "left_hip": 32.10691452026367,
+      "right_hip": 30.438526153564453
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "416",
+    "condition": "C",
+    "clip": "chelsie_0256_take2",
+    "teacher": "RTMPose",
+    "valid_joints": 2672,
+    "agreement_crop_px": 13.283411026000977,
+    "per_joint": {
+      "left_shoulder": 12.306591033935547,
+      "right_shoulder": 16.27581787109375,
+      "left_elbow": 12.224720001220703,
+      "right_elbow": 10.141663551330566,
+      "left_wrist": 14.50044059753418,
+      "right_wrist": 16.80930519104004,
+      "left_hip": 15.204768180847168,
+      "right_hip": 8.898808479309082
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "416",
+    "condition": "C",
+    "clip": "chelsie_0256_take2",
+    "teacher": "MediaPipe",
+    "valid_joints": 2672,
+    "agreement_crop_px": 12.90860366821289,
+    "per_joint": {
+      "left_shoulder": 11.725241661071777,
+      "right_shoulder": 15.555209159851074,
+      "left_elbow": 12.074590682983398,
+      "right_elbow": 9.968145370483398,
+      "left_wrist": 14.622119903564453,
+      "right_wrist": 16.89866065979004,
+      "left_hip": 15.031649589538574,
+      "right_hip": 7.670430660247803
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "417",
+    "condition": "A",
+    "clip": "ballet_0911",
+    "teacher": "RTMPose",
+    "valid_joints": 1250,
+    "agreement_crop_px": 39.797523498535156,
+    "per_joint": {
+      "left_shoulder": 47.06787109375,
+      "right_shoulder": 42.27406311035156,
+      "left_elbow": 19.1474666595459,
+      "right_elbow": 66.8775863647461,
+      "left_wrist": 25.150144577026367,
+      "right_wrist": 42.39014434814453,
+      "left_hip": 27.70736312866211,
+      "right_hip": 47.91871643066406
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "417",
+    "condition": "A",
+    "clip": "ballet_0911",
+    "teacher": "MediaPipe",
+    "valid_joints": 1250,
+    "agreement_crop_px": 39.7344856262207,
+    "per_joint": {
+      "left_shoulder": 47.57710266113281,
+      "right_shoulder": 43.21119689941406,
+      "left_elbow": 19.10577392578125,
+      "right_elbow": 66.2332992553711,
+      "left_wrist": 24.6090030670166,
+      "right_wrist": 42.324729919433594,
+      "left_hip": 27.676517486572266,
+      "right_hip": 47.28107452392578
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "417",
+    "condition": "A",
+    "clip": "ballet_1607",
+    "teacher": "RTMPose",
+    "valid_joints": 1252,
+    "agreement_crop_px": 40.32160949707031,
+    "per_joint": {
+      "left_shoulder": 47.37379455566406,
+      "right_shoulder": 41.50723648071289,
+      "left_elbow": 18.971912384033203,
+      "right_elbow": 67.01545715332031,
+      "left_wrist": 23.697107315063477,
+      "right_wrist": 40.854854583740234,
+      "left_hip": 28.43881607055664,
+      "right_hip": 53.2716064453125
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "417",
+    "condition": "A",
+    "clip": "ballet_1607",
+    "teacher": "MediaPipe",
+    "valid_joints": 1252,
+    "agreement_crop_px": 40.19440841674805,
+    "per_joint": {
+      "left_shoulder": 47.54837417602539,
+      "right_shoulder": 42.031593322753906,
+      "left_elbow": 19.142168045043945,
+      "right_elbow": 66.48235321044922,
+      "left_wrist": 23.588462829589844,
+      "right_wrist": 40.30157470703125,
+      "left_hip": 27.774303436279297,
+      "right_hip": 53.256370544433594
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "417",
+    "condition": "A",
+    "clip": "chelsie_0256_take2",
+    "teacher": "RTMPose",
+    "valid_joints": 2672,
+    "agreement_crop_px": 27.404537200927734,
+    "per_joint": {
+      "left_shoulder": 26.32788848876953,
+      "right_shoulder": 53.366390228271484,
+      "left_elbow": 17.64256477355957,
+      "right_elbow": 33.541053771972656,
+      "left_wrist": 15.443264961242676,
+      "right_wrist": 12.183948516845703,
+      "left_hip": 22.679563522338867,
+      "right_hip": 32.87791442871094
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "417",
+    "condition": "A",
+    "clip": "chelsie_0256_take2",
+    "teacher": "MediaPipe",
+    "valid_joints": 2672,
+    "agreement_crop_px": 27.48210334777832,
+    "per_joint": {
+      "left_shoulder": 25.842252731323242,
+      "right_shoulder": 53.20154571533203,
+      "left_elbow": 17.843191146850586,
+      "right_elbow": 33.91728973388672,
+      "left_wrist": 15.455256462097168,
+      "right_wrist": 12.497892379760742,
+      "left_hip": 22.530818939208984,
+      "right_hip": 33.41559982299805
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "417",
+    "condition": "B",
+    "clip": "ballet_0911",
+    "teacher": "RTMPose",
+    "valid_joints": 1250,
+    "agreement_crop_px": 40.02273941040039,
+    "per_joint": {
+      "left_shoulder": 54.87230682373047,
+      "right_shoulder": 39.89535140991211,
+      "left_elbow": 18.014297485351562,
+      "right_elbow": 61.73772048950195,
+      "left_wrist": 22.26999282836914,
+      "right_wrist": 49.12616729736328,
+      "left_hip": 38.68497085571289,
+      "right_hip": 35.720455169677734
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "417",
+    "condition": "B",
+    "clip": "ballet_0911",
+    "teacher": "MediaPipe",
+    "valid_joints": 1250,
+    "agreement_crop_px": 39.49851608276367,
+    "per_joint": {
+      "left_shoulder": 54.59661865234375,
+      "right_shoulder": 39.28108215332031,
+      "left_elbow": 18.15199089050293,
+      "right_elbow": 61.09990692138672,
+      "left_wrist": 22.242061614990234,
+      "right_wrist": 48.78485107421875,
+      "left_hip": 37.247718811035156,
+      "right_hip": 34.73149108886719
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "417",
+    "condition": "B",
+    "clip": "ballet_1607",
+    "teacher": "RTMPose",
+    "valid_joints": 1252,
+    "agreement_crop_px": 40.5800666809082,
+    "per_joint": {
+      "left_shoulder": 58.00277328491211,
+      "right_shoulder": 41.6268310546875,
+      "left_elbow": 13.715519905090332,
+      "right_elbow": 65.06654357910156,
+      "left_wrist": 23.715137481689453,
+      "right_wrist": 52.289005279541016,
+      "left_hip": 36.527305603027344,
+      "right_hip": 32.03680419921875
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "417",
+    "condition": "B",
+    "clip": "ballet_1607",
+    "teacher": "MediaPipe",
+    "valid_joints": 1252,
+    "agreement_crop_px": 40.25086975097656,
+    "per_joint": {
+      "left_shoulder": 58.04779052734375,
+      "right_shoulder": 41.531131744384766,
+      "left_elbow": 14.131265640258789,
+      "right_elbow": 64.56407165527344,
+      "left_wrist": 23.95351219177246,
+      "right_wrist": 52.010684967041016,
+      "left_hip": 35.1830940246582,
+      "right_hip": 30.97463035583496
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "417",
+    "condition": "C",
+    "clip": "chelsie_0256_take2",
+    "teacher": "RTMPose",
+    "valid_joints": 2672,
+    "agreement_crop_px": 13.387365341186523,
+    "per_joint": {
+      "left_shoulder": 15.963666915893555,
+      "right_shoulder": 15.627779960632324,
+      "left_elbow": 14.146563529968262,
+      "right_elbow": 10.51872444152832,
+      "left_wrist": 14.264652252197266,
+      "right_wrist": 18.1507625579834,
+      "left_hip": 8.653788566589355,
+      "right_hip": 10.195813179016113
+    }
+  },
+  {
+    "budget": "full",
+    "seed": "417",
+    "condition": "C",
+    "clip": "chelsie_0256_take2",
+    "teacher": "MediaPipe",
+    "valid_joints": 2672,
+    "agreement_crop_px": 12.984389305114746,
+    "per_joint": {
+      "left_shoulder": 15.327173233032227,
+      "right_shoulder": 15.036201477050781,
+      "left_elbow": 13.969497680664062,
+      "right_elbow": 10.357100486755371,
+      "left_wrist": 14.464395523071289,
+      "right_wrist": 18.056629180908203,
+      "left_hip": 7.767190456390381,
+      "right_hip": 9.525711059570312
+    }
+  }
+]

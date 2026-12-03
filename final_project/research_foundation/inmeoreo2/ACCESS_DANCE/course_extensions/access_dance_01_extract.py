@@ -20,7 +20,7 @@ if os.name == "nt" and conda_bin.is_dir() and str(conda_bin) not in os.get_exec_
 import cv2
 import numpy as np
 
-COURSE = Path.home() / "AI_ML_UnityProject" / "AI_ML_Python_Final" / "final_project"
+COURSE = Path(__file__).resolve().parents[4]
 
 
 @contextmanager

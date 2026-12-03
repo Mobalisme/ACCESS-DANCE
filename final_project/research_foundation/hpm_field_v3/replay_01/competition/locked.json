@@ -1,0 +1,21 @@
+{
+  "trial": 7,
+  "train_actors": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "dev_actor": 4,
+  "test_actors": [
+    7,
+    8
+  ],
+  "test_steps": 6,
+  "test_phase": "0.61*step+0.22*actor",
+  "backbone_seeds": [
+    416,
+    417,
+    416
+  ]
+}

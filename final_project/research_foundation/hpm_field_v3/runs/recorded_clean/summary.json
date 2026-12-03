@@ -1,0 +1,23 @@
+[
+  {
+    "clip": "ballet_0911",
+    "samples": 160,
+    "mp_detected": 157,
+    "elbows_median_px": 4.3320603778078075,
+    "wrists_median_px": 3.675183182311783
+  },
+  {
+    "clip": "ballet_1607",
+    "samples": 158,
+    "mp_detected": 158,
+    "elbows_median_px": 4.01534581302323,
+    "wrists_median_px": 3.8492962835627482
+  },
+  {
+    "clip": "chelsie_0256_take2",
+    "samples": 356,
+    "mp_detected": 356,
+    "elbows_median_px": 3.238712226000131,
+    "wrists_median_px": 3.393435158791683
+  }
+]

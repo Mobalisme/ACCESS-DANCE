@@ -4,7 +4,7 @@
 
 ## 입력 및 모형
 
-- 원본 영상은 개발용 `seated_choreo.mp4` 한 편이다. 현재 PC에서는 `C:\Users\smsmv\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_videos\seated_choreo.mp4`에 있어 그 위치에서 읽었다. 분석 후 Git 복제본에 영상을 복사하지 않았다.
+- 원본 영상은 개발용 `seated_choreo.mp4` 한 편이다. 재현할 때는 현재 프로젝트의 `data/raw_videos/seated_choreo.mp4`를 사용한다. 기존 실험에서 사용한 파일의 SHA-256은 결과 폴더의 `provenance/rgb_manifest.json`에 기록되어 있다.
 - OpenCV로 RGB 프레임을 순서대로 읽는다. 추적에 쓰는 Crop은 저장된 MediaPipe 2D 어깨 중심을 기준으로 하며 보이는 팔꿈치·손목을 포함하도록 구간 내 범위를 넓힌다. 좌표 분류 실험은 기존 원본 3D를 그대로 입력받는다. 3개 경로 비교의 Skeleton은 원본 3D·프레임 변화·가시성과 재추출 2D를, Geometry는 직접 관절 관계와 몸통 좌표·각속도를 사용한다.
 - 영상 경로는 [Torchvision ResNet-18](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html)의 ImageNet 가중치를 쓰고 layer2까지 고정한다. 양쪽 격자의 입력은 이 RGB 특징과 같은 Crop에서 얻은 깊이 값이다. [Depth Anything V2 Small 공식 가중치](https://huggingface.co/depth-anything/Depth-Anything-V2-Small/tree/main)는 단안의 상대 깊이 점수를 제공한다. 구현 소스는 [공식 코드의 a561b849 리비전](https://github.com/DepthAnything/Depth-Anything-V2/tree/a561b849ebae10a6f5ef49e26c83cbbcd36c71bf)을 사용했다.
 - 동일 셀 면적, 같은 양선형 보간, 같은 원형 비교 영역을 적용했다. Square9는 3×3 이웃, Square7은 중앙과 상하좌우 및 대각선 한 쌍, Hex7은 중앙과 등거리 여섯 이웃에 학습 가중치를 둔다. Square1·Hex1은 이웃을 쓰지 않고 셀 중심만 읽는 재표본화 대조다. 각 격자의 유효 셀 개수와 학습 파라미터는 `visual/results.json`에 있다. 공유 사각형 ResNet stem 이후의 격자 연산을 비교한다.
@@ -19,7 +19,7 @@
 $repo = (Resolve-Path .).Path
 $tool = Join-Path $repo 'access_dance_final/rgb_hpm'
 $run = Join-Path $repo 'access_dance_final/work/rgb_hpm_rerun'
-$video = 'C:\Users\smsmv\AI_ML_UnityProject\AI_ML_Python_Final\final_project\data\raw_videos\seated_choreo.mp4'
+$video = Join-Path $repo 'data/raw_videos/seated_choreo.mp4'
 $models = 'C:\path\to\model-cache'
 
 conda activate ai_ml_final

@@ -1,0 +1,42 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>ACCESS DANCE 영상 검수</title>
+<style>body{font:16px system-ui;background:#151c23;color:#f2f4ef;max-width:900px;margin:24px auto;padding:0 15px}video{width:100%;max-height:52vh;display:block;margin:12px 0}button,input,select{padding:7px;margin:4px}fieldset{margin:14px 0}output{display:block}h1{font-size:24px}</style>
+<h1>착석 안무 관절·행동 검수</h1>
+<label>영상 <select id="clip"></select></label><label>후보 목록 불러오기 <input type="file" id="load" accept=".json"></label>
+<video id="v" controls preload="metadata"></video>
+<label>확인할 장면 <select id="scene"></select></label><button id="seek">장면으로 이동</button>
+<fieldset><legend>관절 검수</legend><p>영상을 멈춘 뒤 무용수 본인 기준으로 관절을 고르고 영상 위를 클릭하세요. 좌표는 원본 녹화 화면의 픽셀 단위로 저장됩니다.</p>
+<select id="joint"><option value="left_elbow">왼쪽 팔꿈치</option><option value="right_elbow">오른쪽 팔꿈치</option><option value="left_wrist">왼쪽 손목</option><option value="right_wrist">오른쪽 손목</option></select>
+<button id="mark">현재 화면에서 좌표 지정</button><button id="occ">가려짐</button><button id="unc">판단 어려움</button></fieldset>
+<fieldset><legend>행동 구간 검수</legend><label>행동 <input id="action" list="labels" placeholder="기존 행동 라벨"></label><datalist id="labels"></datalist>
+<button id="start">시작 지정</button><button id="end">끝 지정 및 추가</button><button id="unknown">미확정 구간 추가</button></fieldset>
+<output id="status" aria-live="polite"></output><button id="undo">마지막 기록 취소</button><button id="save">검수 CSV 저장</button>
+<script>
+const by=id=>document.getElementById(id),v=by('v'),clips=['chelsie_0256_take2','ballet_0911','ballet_1607'];
+const hints={chelsie_0256_take2:[[92,'머리 위에서 양손이 겹치는 장면'],[152,'정면 상체']],ballet_0911:[[10,'몸 앞의 양팔'],[40,'깊은 앞쪽 굽힘'],[70,'머리 위로 올린 양팔']],ballet_1607:[[10,'비스듬히 향한 상체'],[40,'한 팔을 위로 뻗는 장면'],[70,'팔과 몸통의 옆 기울기']]};
+const focus=['Forward Reach','Side Reach','Arm Cross','Clap','Elbow Flex','Elbow Extend','Arm Circle','Arm Wave','Torso Twist'];
+const rows=[],header=['clip','start_recording_s','end_recording_s','joint','action','state','x_source','y_source','provenance'];
+let proposed={},armed=false,begin=null;
+function msg(s){by('status').textContent=s+' · 저장 대기 '+rows.length+'건'}
+function scenes(){const clip=by('clip').value,items=hints[clip].slice(),data=proposed[clip];
+ if(data){for(const r of data.frames)items.push([r.time,r.reason]);for(const r of data.segments)items.push([r.start,r.label+' 후보 ('+r.end.toFixed(2)+'초까지)'])}
+ by('scene').replaceChildren();for(const [t,n] of items)by('scene').add(new Option(t.toFixed(2)+'초 '+n,t));}
+function change(){armed=false;begin=null;v.src='../hpm_field_v3/recorded_clips/'+by('clip').value+'.webm';scenes();msg('검수 영상 선택됨')}
+for(const c of clips)by('clip').add(new Option(c,c));for(const l of focus){const o=document.createElement('option');o.value=l;by('labels').append(o)}
+by('clip').onchange=change;change();
+by('load').onchange=async e=>{try{const data=JSON.parse(await e.target.files[0].text());for(const c of clips){if(!Array.isArray(data[c]?.segments)||!Array.isArray(data[c]?.frames))throw Error()}proposed=data;scenes();msg('자동 후보 목록을 불러왔습니다')}catch{msg('V4의 action_review.json을 선택하세요')}};
+by('seek').onclick=()=>{v.pause();v.currentTime=Number(by('scene').value)};
+function available(){return !v.seeking&&v.readyState>=2&&v.videoWidth>0}
+by('mark').onclick=()=>{v.pause();armed=available();if(armed){v.controls=false;msg('선택한 관절 중심을 클릭하세요')}};
+function joint(state,x='',y=''){if(!available())return;v.pause();rows.push([by('clip').value,v.currentTime,'',by('joint').value,'',state,x,y,'human_review']);armed=false;v.controls=true;msg('관절 기록됨')}
+v.onclick=e=>{if(!armed||!available())return;e.preventDefault();const b=v.getBoundingClientRect(),s=Math.min(b.width/v.videoWidth,b.height/v.videoHeight);
+ const x=Math.floor((e.clientX-b.left-(b.width-s*v.videoWidth)/2)/s),y=Math.floor((e.clientY-b.top-(b.height-s*v.videoHeight)/2)/s);
+ if(x>=0&&x<v.videoWidth&&y>=0&&y<v.videoHeight)joint('visible',x,y)};
+by('occ').onclick=()=>joint('occluded');by('unc').onclick=()=>joint('uncertain');
+by('start').onclick=()=>{if(available()){begin=v.currentTime;msg('구간 시작 '+begin.toFixed(2)+'초')}};
+function end(uncertain){const name=by('action').value.trim();if(begin===null||!available()||v.currentTime<=begin||(!uncertain&&!name)){msg('시작 시각, 이후 끝 시각과 행동 이름을 확인하세요');return}
+ rows.push([by('clip').value,begin,v.currentTime,'',uncertain?'':name,uncertain?'uncertain':'reviewed','','','human_review']);begin=null;msg('구간 기록됨')}
+by('end').onclick=()=>end(false);by('unknown').onclick=()=>end(true);
+by('undo').onclick=()=>{rows.pop();msg('마지막 기록 취소')};
+by('save').onclick=()=>{if(!rows.length)return;const csv=[header,...rows].map(row=>row.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.download='access_dance_human_review.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);msg('CSV 내보냄')};
+</script></html>

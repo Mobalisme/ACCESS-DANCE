@@ -1,0 +1,2260 @@
+{
+  "ballet_0911": {
+    "segments": [
+      {
+        "label": "Arm Cross",
+        "start": 10.509,
+        "end": 15.748000000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 10.509,
+        "end": 10.7595,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 12.011000000000001,
+        "end": 12.252500000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 13.496,
+        "end": 13.746,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 14.997,
+        "end": 16.248,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 15.498000000000001,
+        "end": 15.748000000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Forward Reach",
+        "start": 15.998000000000001,
+        "end": 16.248,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 16.498,
+        "end": 18.25,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 18.0,
+        "end": 19.2515,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Cross",
+        "start": 18.5,
+        "end": 26.758499999999998,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 19.001,
+        "end": 19.2515,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 21.003,
+        "end": 21.253500000000003,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 26.008,
+        "end": 27.76,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 27.51,
+        "end": 28.752000000000002,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Wave",
+        "start": 28.994,
+        "end": 29.244500000000002,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 30.496000000000002,
+        "end": 31.2465,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 31.497,
+        "end": 32.2475,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Forward Reach",
+        "start": 32.498,
+        "end": 32.748,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 33.999,
+        "end": 34.75,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 34.5,
+        "end": 35.2505,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 38.504,
+        "end": 39.2545,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 39.505,
+        "end": 39.755,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 40.005,
+        "end": 40.2555,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 41.006,
+        "end": 41.2565,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 42.007,
+        "end": 42.758,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 46.495,
+        "end": 46.745,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 47.497,
+        "end": 47.7465,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 50.499,
+        "end": 50.749,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 50.999,
+        "end": 51.7505,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 54.503,
+        "end": 55.2535,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Wave",
+        "start": 55.003,
+        "end": 55.2535,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 55.504,
+        "end": 56.2545,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 59.007,
+        "end": 59.2575,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 62.511,
+        "end": 63.24550000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 63.496,
+        "end": 64.246,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 66.999,
+        "end": 67.7495,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 69.502,
+        "end": 69.752,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 71.003,
+        "end": 71.7535,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 72.004,
+        "end": 72.254,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 75.507,
+        "end": 75.7575,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 78.51,
+        "end": 80.24549999999999,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Circle",
+        "start": 79.995,
+        "end": 80.24549999999999,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 82.497,
+        "end": 84.2495,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 86.502,
+        "end": 88.2535,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      }
+    ],
+    "frames": [
+      {
+        "time": 10.509,
+        "reason": "Arm Cross candidate"
+      },
+      {
+        "time": 13.496,
+        "reason": "Elbow Flex candidate"
+      },
+      {
+        "time": 15.998000000000001,
+        "reason": "Forward Reach candidate"
+      },
+      {
+        "time": 20.002,
+        "reason": "time coverage"
+      },
+      {
+        "time": 23.506,
+        "reason": "time coverage"
+      },
+      {
+        "time": 27.009,
+        "reason": "time coverage"
+      },
+      {
+        "time": 42.007,
+        "reason": "fast wrists"
+      },
+      {
+        "time": 48.497,
+        "reason": "uncertain joints"
+      }
+    ]
+  },
+  "ballet_1607": {
+    "segments": [
+      {
+        "label": "Elbow Flex",
+        "start": 10.525,
+        "end": 11.276,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 11.526,
+        "end": 12.2775,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 12.027000000000001,
+        "end": 16.765,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Circle",
+        "start": 16.515,
+        "end": 17.2655,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Wave",
+        "start": 16.515,
+        "end": 16.765,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 17.015,
+        "end": 18.767,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Forward Reach",
+        "start": 17.516,
+        "end": 17.766,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 19.518,
+        "end": 20.268500000000003,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 23.522000000000002,
+        "end": 24.773,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 25.524,
+        "end": 25.774,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 27.025000000000002,
+        "end": 28.2765,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 28.026,
+        "end": 42.274,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 32.531,
+        "end": 33.272999999999996,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 33.515,
+        "end": 33.7655,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 35.017,
+        "end": 35.267,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 36.518,
+        "end": 36.7685,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 42.024,
+        "end": 42.274,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 43.525,
+        "end": 44.7765,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 44.526,
+        "end": 45.7775,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 45.527,
+        "end": 51.266,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 49.531,
+        "end": 50.2735,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 50.515,
+        "end": 50.7655,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 52.517,
+        "end": 53.268,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 53.018,
+        "end": 54.269,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Cross",
+        "start": 54.019,
+        "end": 54.269,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 57.522,
+        "end": 60.7815,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 58.023,
+        "end": 58.273,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 60.025,
+        "end": 60.7815,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Forward Reach",
+        "start": 60.525,
+        "end": 60.7815,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 61.038000000000004,
+        "end": 61.7765,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 61.526,
+        "end": 67.766,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 65.53,
+        "end": 65.7805,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 66.531,
+        "end": 66.773,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 67.516,
+        "end": 67.766,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Clap",
+        "start": 68.016,
+        "end": 68.26650000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 68.517,
+        "end": 76.2745,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 69.017,
+        "end": 69.2675,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 75.023,
+        "end": 75.2735,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 76.525,
+        "end": 77.776,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 77.025,
+        "end": 77.2755,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 77.526,
+        "end": 79.2775,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 79.528,
+        "end": 81.78,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 82.03,
+        "end": 83.2815,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 83.532,
+        "end": 84.266,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 85.017,
+        "end": 85.267,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 85.517,
+        "end": 86.768,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      }
+    ],
+    "frames": [
+      {
+        "time": 10.525,
+        "reason": "Elbow Flex candidate"
+      },
+      {
+        "time": 13.028,
+        "reason": "time coverage"
+      },
+      {
+        "time": 17.516,
+        "reason": "Forward Reach candidate"
+      },
+      {
+        "time": 19.518,
+        "reason": "fast wrists"
+      },
+      {
+        "time": 23.522000000000002,
+        "reason": "time coverage"
+      },
+      {
+        "time": 26.525000000000002,
+        "reason": "time coverage"
+      },
+      {
+        "time": 54.019,
+        "reason": "Arm Cross candidate"
+      },
+      {
+        "time": 68.016,
+        "reason": "Clap candidate"
+      }
+    ]
+  },
+  "chelsie_0256_take2": {
+    "segments": [
+      {
+        "label": "Elbow Flex",
+        "start": 3.002,
+        "end": 3.753,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 5.004,
+        "end": 5.7555,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 6.006,
+        "end": 6.756500000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 7.007000000000001,
+        "end": 7.757,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 8.007,
+        "end": 8.2575,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 8.508,
+        "end": 9.259,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 9.509,
+        "end": 9.759,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 10.51,
+        "end": 10.76,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 11.511000000000001,
+        "end": 12.261500000000002,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 13.012,
+        "end": 13.763,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 14.514000000000001,
+        "end": 15.264500000000002,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 17.016,
+        "end": 17.2665,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 17.517,
+        "end": 18.768,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 20.52,
+        "end": 20.7705,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 20.52,
+        "end": 20.7705,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 21.021,
+        "end": 21.271,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Clap",
+        "start": 21.521,
+        "end": 21.749000000000002,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 21.521,
+        "end": 22.2275,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 21.521,
+        "end": 21.749000000000002,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Circle",
+        "start": 21.977,
+        "end": 22.2275,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 22.478,
+        "end": 22.728,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 22.978,
+        "end": 23.7295,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 24.48,
+        "end": 25.753,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 26.526,
+        "end": 28.728,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 27.026,
+        "end": 27.2515,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Circle",
+        "start": 27.477,
+        "end": 27.727,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Wave",
+        "start": 27.477,
+        "end": 28.2275,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 27.977,
+        "end": 29.729,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 27.977,
+        "end": 28.2275,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 30.48,
+        "end": 30.73,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 30.48,
+        "end": 30.73,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 30.98,
+        "end": 32.2315,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 32.482,
+        "end": 33.2325,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 32.982,
+        "end": 33.73350000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 33.483000000000004,
+        "end": 34.734,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 35.985,
+        "end": 36.2355,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 36.986000000000004,
+        "end": 37.23650000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 37.487,
+        "end": 39.2385,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 38.488,
+        "end": 39.2385,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 45.995,
+        "end": 48.748,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 46.996,
+        "end": 47.2465,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 47.997,
+        "end": 49.749,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 48.498,
+        "end": 50.2495,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 49.999,
+        "end": 51.2505,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 51.0,
+        "end": 51.751,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 51.501,
+        "end": 52.2515,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 52.001,
+        "end": 52.752,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 53.002,
+        "end": 54.2535,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 54.003,
+        "end": 54.754,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 56.506,
+        "end": 56.756,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 58.007,
+        "end": 58.758,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 58.007,
+        "end": 58.2575,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 59.008,
+        "end": 59.2585,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 59.509,
+        "end": 60.2595,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 60.51,
+        "end": 61.2605,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 63.513,
+        "end": 63.763000000000005,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 65.014,
+        "end": 65.2645,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 67.016,
+        "end": 67.767,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 68.017,
+        "end": 68.2675,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 68.518,
+        "end": 69.235,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Torso Twist",
+        "start": 68.985,
+        "end": 69.7355,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Wave",
+        "start": 69.485,
+        "end": 69.7355,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 69.485,
+        "end": 70.7365,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 69.485,
+        "end": 69.7355,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 73.489,
+        "end": 73.73949999999999,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 74.49,
+        "end": 75.241,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 76.492,
+        "end": 76.7425,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 76.492,
+        "end": 76.7425,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 77.493,
+        "end": 77.7435,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 77.994,
+        "end": 78.244,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 80.496,
+        "end": 81.247,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 81.497,
+        "end": 81.7475,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 82.498,
+        "end": 83.249,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 83.499,
+        "end": 84.25,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 84.5,
+        "end": 84.7505,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 86.502,
+        "end": 86.7525,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 87.003,
+        "end": 87.7535,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 88.004,
+        "end": 88.254,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 89.005,
+        "end": 89.7555,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 90.006,
+        "end": 90.7565,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 91.507,
+        "end": 92.7585,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 93.509,
+        "end": 94.26,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 94.01,
+        "end": 94.26,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 95.511,
+        "end": 95.7615,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 95.511,
+        "end": 96.262,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 95.511,
+        "end": 95.7615,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 96.512,
+        "end": 97.263,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 99.515,
+        "end": 99.7655,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Forward Reach",
+        "start": 99.515,
+        "end": 99.7655,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 100.016,
+        "end": 100.76650000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 100.516,
+        "end": 100.76650000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 101.517,
+        "end": 102.7685,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 102.518,
+        "end": 103.7695,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Forward Reach",
+        "start": 103.519,
+        "end": 103.7695,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 104.52,
+        "end": 104.7705,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 105.521,
+        "end": 106.77250000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 106.022,
+        "end": 106.77250000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 107.523,
+        "end": 107.7735,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 108.024,
+        "end": 108.274,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 108.024,
+        "end": 109.275,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 109.025,
+        "end": 109.7755,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 110.526,
+        "end": 111.227,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Wave",
+        "start": 110.977,
+        "end": 111.7275,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 110.977,
+        "end": 111.7275,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Circle",
+        "start": 111.477,
+        "end": 111.7275,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 111.477,
+        "end": 111.7275,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 112.47800000000001,
+        "end": 113.7295,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 112.47800000000001,
+        "end": 112.7285,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 113.479,
+        "end": 113.7295,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 114.98100000000001,
+        "end": 115.23100000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 117.483,
+        "end": 117.7335,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 117.98400000000001,
+        "end": 119.235,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 118.48400000000001,
+        "end": 118.7345,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 119.485,
+        "end": 119.7355,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 119.986,
+        "end": 120.236,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 120.486,
+        "end": 120.7365,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 120.486,
+        "end": 120.7365,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 120.98700000000001,
+        "end": 121.23700000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 121.48700000000001,
+        "end": 122.238,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 121.988,
+        "end": 122.238,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 124.49000000000001,
+        "end": 124.7405,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 124.991,
+        "end": 125.241,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 125.992,
+        "end": 126.242,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 126.492,
+        "end": 127.24300000000001,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 127.994,
+        "end": 128.244,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 128.995,
+        "end": 129.245,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 129.996,
+        "end": 130.74650000000003,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 130.997,
+        "end": 131.247,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 132.499,
+        "end": 132.749,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 132.999,
+        "end": 133.7495,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 134.0,
+        "end": 134.7505,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 135.501,
+        "end": 136.7525,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 137.503,
+        "end": 137.75349999999997,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 138.504,
+        "end": 138.7545,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Clap",
+        "start": 139.005,
+        "end": 139.255,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 139.005,
+        "end": 139.255,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 140.507,
+        "end": 141.76350000000002,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 142.008,
+        "end": 142.258,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Cross",
+        "start": 142.508,
+        "end": 142.7585,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Clap",
+        "start": 142.508,
+        "end": 142.7585,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Side Reach",
+        "start": 142.508,
+        "end": 143.259,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 143.009,
+        "end": 143.7595,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 144.01,
+        "end": 144.76049999999998,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 145.511,
+        "end": 145.7615,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 147.013,
+        "end": 148.264,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 149.51500000000004,
+        "end": 150.266,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 151.017,
+        "end": 151.76749999999998,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 151.517,
+        "end": 151.76749999999998,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Forward Reach",
+        "start": 152.018,
+        "end": 152.735,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Circle",
+        "start": 152.485,
+        "end": 152.735,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Arm Wave",
+        "start": 152.985,
+        "end": 153.2355,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 153.486,
+        "end": 153.736,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Forward Reach",
+        "start": 153.486,
+        "end": 154.23649999999998,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 153.986,
+        "end": 154.737,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 154.987,
+        "end": 155.738,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 155.988,
+        "end": 156.2385,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 156.489,
+        "end": 157.23950000000002,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Forward Reach",
+        "start": 156.989,
+        "end": 157.23950000000002,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 157.99,
+        "end": 158.2405,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 158.491,
+        "end": 158.741,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Forward Reach",
+        "start": 158.491,
+        "end": 159.2415,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 158.991,
+        "end": 159.742,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 159.992,
+        "end": 160.743,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 160.993,
+        "end": 161.744,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Forward Reach",
+        "start": 160.993,
+        "end": 161.24349999999998,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 161.994,
+        "end": 162.24450000000002,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 162.995,
+        "end": 163.2455,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 163.496,
+        "end": 164.24650000000003,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Forward Reach",
+        "start": 163.996,
+        "end": 164.24650000000003,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 164.997,
+        "end": 165.748,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 165.998,
+        "end": 168.751,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 166.499,
+        "end": 167.2495,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 169.001,
+        "end": 169.752,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 170.002,
+        "end": 170.753,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 172.505,
+        "end": 172.755,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 174.507,
+        "end": 174.757,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Extend",
+        "start": 175.508,
+        "end": 175.758,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      },
+      {
+        "label": "Elbow Flex",
+        "start": 178.01,
+        "end": 179.2615,
+        "state": "auto_candidate",
+        "evidence": "2d_kinematics",
+        "human_reviewed": false
+      }
+    ],
+    "frames": [
+      {
+        "time": 3.002,
+        "reason": "Elbow Flex candidate"
+      },
+      {
+        "time": 9.509,
+        "reason": "time coverage"
+      },
+      {
+        "time": 17.016,
+        "reason": "time coverage"
+      },
+      {
+        "time": 21.521,
+        "reason": "Clap candidate"
+      },
+      {
+        "time": 99.515,
+        "reason": "Forward Reach candidate"
+      },
+      {
+        "time": 114.98100000000001,
+        "reason": "uncertain joints"
+      },
+      {
+        "time": 124.991,
+        "reason": "fast wrists"
+      },
+      {
+        "time": 142.508,
+        "reason": "Arm Cross candidate"
+      }
+    ]
+  }
+}

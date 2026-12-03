@@ -1,0 +1,181 @@
+path,action,label,train_support,test_support,hits
+joints,Arm Raise,0,4,6,4
+joints,Arm Lower,1,4,6,2
+joints,Side Reach,2,4,2,2
+joints,Forward Reach,3,0,2,0
+joints,Arm Cross,4,0,2,0
+joints,Arm Circle,5,0,0,0
+joints,Arm Wave,6,2,2,2
+joints,Torso Twist,7,0,0,0
+joints,Side Lean,8,3,3,3
+joints,Clap,9,4,2,2
+joints,Neutral,10,2,1,1
+joints,Transition,11,0,0,0
+joints,Arm Sweep,12,0,0,0
+joints,Diagonal Reach,13,0,0,0
+joints,Backward Reach,14,0,0,0
+joints,Elbow Flex,15,0,0,0
+joints,Elbow Extend,16,0,0,0
+joints,Forearm Roll,17,0,0,0
+joints,Wrist Wave,18,0,0,0
+joints,Shoulder Shrug,19,0,0,0
+joints,Shoulder Roll,20,0,0,0
+joints,Forward Lean,21,0,0,0
+joints,Backward Lean,22,0,0,0
+joints,Torso Bounce,23,0,0,0
+joints,Head Nod,24,0,0,0
+joints,Head Turn,25,0,0,0
+joints,Head Tilt,26,0,0,0
+joints,Hand Open,27,0,0,0
+joints,Hand Close,28,0,0,0
+joints,Finger Point,29,0,0,0
+mediapipe,Arm Raise,0,4,6,4
+mediapipe,Arm Lower,1,4,6,2
+mediapipe,Side Reach,2,4,2,2
+mediapipe,Forward Reach,3,0,2,0
+mediapipe,Arm Cross,4,0,2,0
+mediapipe,Arm Circle,5,0,0,0
+mediapipe,Arm Wave,6,2,2,2
+mediapipe,Torso Twist,7,0,0,0
+mediapipe,Side Lean,8,3,3,3
+mediapipe,Clap,9,4,2,2
+mediapipe,Neutral,10,2,1,1
+mediapipe,Transition,11,0,0,0
+mediapipe,Arm Sweep,12,0,0,0
+mediapipe,Diagonal Reach,13,0,0,0
+mediapipe,Backward Reach,14,0,0,0
+mediapipe,Elbow Flex,15,0,0,0
+mediapipe,Elbow Extend,16,0,0,0
+mediapipe,Forearm Roll,17,0,0,0
+mediapipe,Wrist Wave,18,0,0,0
+mediapipe,Shoulder Shrug,19,0,0,0
+mediapipe,Shoulder Roll,20,0,0,0
+mediapipe,Forward Lean,21,0,0,0
+mediapipe,Backward Lean,22,0,0,0
+mediapipe,Torso Bounce,23,0,0,0
+mediapipe,Head Nod,24,0,0,0
+mediapipe,Head Turn,25,0,0,0
+mediapipe,Head Tilt,26,0,0,0
+mediapipe,Hand Open,27,0,0,0
+mediapipe,Hand Close,28,0,0,0
+mediapipe,Finger Point,29,0,0,0
+particles,Arm Raise,0,4,6,1
+particles,Arm Lower,1,4,6,3
+particles,Side Reach,2,4,2,1
+particles,Forward Reach,3,0,2,0
+particles,Arm Cross,4,0,2,0
+particles,Arm Circle,5,0,0,0
+particles,Arm Wave,6,2,2,0
+particles,Torso Twist,7,0,0,0
+particles,Side Lean,8,3,3,3
+particles,Clap,9,4,2,1
+particles,Neutral,10,2,1,1
+particles,Transition,11,0,0,0
+particles,Arm Sweep,12,0,0,0
+particles,Diagonal Reach,13,0,0,0
+particles,Backward Reach,14,0,0,0
+particles,Elbow Flex,15,0,0,0
+particles,Elbow Extend,16,0,0,0
+particles,Forearm Roll,17,0,0,0
+particles,Wrist Wave,18,0,0,0
+particles,Shoulder Shrug,19,0,0,0
+particles,Shoulder Roll,20,0,0,0
+particles,Forward Lean,21,0,0,0
+particles,Backward Lean,22,0,0,0
+particles,Torso Bounce,23,0,0,0
+particles,Head Nod,24,0,0,0
+particles,Head Turn,25,0,0,0
+particles,Head Tilt,26,0,0,0
+particles,Hand Open,27,0,0,0
+particles,Hand Close,28,0,0,0
+particles,Finger Point,29,0,0,0
+geometry,Arm Raise,0,4,6,2
+geometry,Arm Lower,1,4,6,1
+geometry,Side Reach,2,4,2,1
+geometry,Forward Reach,3,0,2,0
+geometry,Arm Cross,4,0,2,0
+geometry,Arm Circle,5,0,0,0
+geometry,Arm Wave,6,2,2,2
+geometry,Torso Twist,7,0,0,0
+geometry,Side Lean,8,3,3,1
+geometry,Clap,9,4,2,2
+geometry,Neutral,10,2,1,1
+geometry,Transition,11,0,0,0
+geometry,Arm Sweep,12,0,0,0
+geometry,Diagonal Reach,13,0,0,0
+geometry,Backward Reach,14,0,0,0
+geometry,Elbow Flex,15,0,0,0
+geometry,Elbow Extend,16,0,0,0
+geometry,Forearm Roll,17,0,0,0
+geometry,Wrist Wave,18,0,0,0
+geometry,Shoulder Shrug,19,0,0,0
+geometry,Shoulder Roll,20,0,0,0
+geometry,Forward Lean,21,0,0,0
+geometry,Backward Lean,22,0,0,0
+geometry,Torso Bounce,23,0,0,0
+geometry,Head Nod,24,0,0,0
+geometry,Head Turn,25,0,0,0
+geometry,Head Tilt,26,0,0,0
+geometry,Hand Open,27,0,0,0
+geometry,Hand Close,28,0,0,0
+geometry,Finger Point,29,0,0,0
+joints+particles,Arm Raise,0,4,6,4
+joints+particles,Arm Lower,1,4,6,2
+joints+particles,Side Reach,2,4,2,1
+joints+particles,Forward Reach,3,0,2,0
+joints+particles,Arm Cross,4,0,2,0
+joints+particles,Arm Circle,5,0,0,0
+joints+particles,Arm Wave,6,2,2,1
+joints+particles,Torso Twist,7,0,0,0
+joints+particles,Side Lean,8,3,3,3
+joints+particles,Clap,9,4,2,2
+joints+particles,Neutral,10,2,1,1
+joints+particles,Transition,11,0,0,0
+joints+particles,Arm Sweep,12,0,0,0
+joints+particles,Diagonal Reach,13,0,0,0
+joints+particles,Backward Reach,14,0,0,0
+joints+particles,Elbow Flex,15,0,0,0
+joints+particles,Elbow Extend,16,0,0,0
+joints+particles,Forearm Roll,17,0,0,0
+joints+particles,Wrist Wave,18,0,0,0
+joints+particles,Shoulder Shrug,19,0,0,0
+joints+particles,Shoulder Roll,20,0,0,0
+joints+particles,Forward Lean,21,0,0,0
+joints+particles,Backward Lean,22,0,0,0
+joints+particles,Torso Bounce,23,0,0,0
+joints+particles,Head Nod,24,0,0,0
+joints+particles,Head Turn,25,0,0,0
+joints+particles,Head Tilt,26,0,0,0
+joints+particles,Hand Open,27,0,0,0
+joints+particles,Hand Close,28,0,0,0
+joints+particles,Finger Point,29,0,0,0
+joints+particles+geometry,Arm Raise,0,4,6,4
+joints+particles+geometry,Arm Lower,1,4,6,2
+joints+particles+geometry,Side Reach,2,4,2,2
+joints+particles+geometry,Forward Reach,3,0,2,0
+joints+particles+geometry,Arm Cross,4,0,2,0
+joints+particles+geometry,Arm Circle,5,0,0,0
+joints+particles+geometry,Arm Wave,6,2,2,2
+joints+particles+geometry,Torso Twist,7,0,0,0
+joints+particles+geometry,Side Lean,8,3,3,3
+joints+particles+geometry,Clap,9,4,2,2
+joints+particles+geometry,Neutral,10,2,1,1
+joints+particles+geometry,Transition,11,0,0,0
+joints+particles+geometry,Arm Sweep,12,0,0,0
+joints+particles+geometry,Diagonal Reach,13,0,0,0
+joints+particles+geometry,Backward Reach,14,0,0,0
+joints+particles+geometry,Elbow Flex,15,0,0,0
+joints+particles+geometry,Elbow Extend,16,0,0,0
+joints+particles+geometry,Forearm Roll,17,0,0,0
+joints+particles+geometry,Wrist Wave,18,0,0,0
+joints+particles+geometry,Shoulder Shrug,19,0,0,0
+joints+particles+geometry,Shoulder Roll,20,0,0,0
+joints+particles+geometry,Forward Lean,21,0,0,0
+joints+particles+geometry,Backward Lean,22,0,0,0
+joints+particles+geometry,Torso Bounce,23,0,0,0
+joints+particles+geometry,Head Nod,24,0,0,0
+joints+particles+geometry,Head Turn,25,0,0,0
+joints+particles+geometry,Head Tilt,26,0,0,0
+joints+particles+geometry,Hand Open,27,0,0,0
+joints+particles+geometry,Hand Close,28,0,0,0
+joints+particles+geometry,Finger Point,29,0,0,0

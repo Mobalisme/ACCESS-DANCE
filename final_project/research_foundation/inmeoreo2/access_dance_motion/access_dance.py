@@ -17,7 +17,7 @@ import numpy as np
 from scipy.signal import savgol_filter
 
 
-COURSE = Path.home() / "AI_ML_UnityProject" / "AI_ML_Python_Final" / "final_project"
+COURSE = Path(__file__).resolve().parents[3]
 SHOULDERS = [11, 12]
 WRISTS = [15, 16]
 FEET = [31, 32]

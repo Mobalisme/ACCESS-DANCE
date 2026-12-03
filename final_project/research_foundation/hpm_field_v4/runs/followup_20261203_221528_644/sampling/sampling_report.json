@@ -1,0 +1,692 @@
+{
+  "ballet_0911": {
+    "decoder_pts_interval_median_seconds": 0.03300000000000125,
+    "decoder_pts_intervals_count": 2618,
+    "sample_rates": {
+      "2": {
+        "unique_frames": 159,
+        "requested": 159,
+        "first_pts": 10.009,
+        "last_pts": 89.004,
+        "median_pts_interval": 0.5,
+        "visible_joint_fraction": 0.9685534591194969,
+        "label_counts": {
+          "Arm Cross": 2,
+          "Elbow Extend": 12,
+          "Side Reach": 14,
+          "Elbow Flex": 11,
+          "Forward Reach": 2,
+          "Arm Wave": 2,
+          "Arm Circle": 1
+        },
+        "valid_wrist_intervals": 298,
+        "median_wrist_crop_px_per_second": 17.00445678086592,
+        "p95_wrist_crop_px_per_second": 60.416169548034645,
+        "overlap_vs_15hz_candidates": {
+          "Forward Reach": {
+            "candidate_count": 2,
+            "dense_candidate_count": 4,
+            "dense_candidates_with_any_time_overlap": 1
+          },
+          "Side Reach": {
+            "candidate_count": 14,
+            "dense_candidate_count": 21,
+            "dense_candidates_with_any_time_overlap": 14
+          },
+          "Arm Cross": {
+            "candidate_count": 2,
+            "dense_candidate_count": 3,
+            "dense_candidates_with_any_time_overlap": 3
+          },
+          "Clap": {
+            "candidate_count": 0,
+            "dense_candidate_count": 0,
+            "dense_candidates_with_any_time_overlap": 0
+          },
+          "Elbow Flex": {
+            "candidate_count": 11,
+            "dense_candidate_count": 84,
+            "dense_candidates_with_any_time_overlap": 14
+          },
+          "Elbow Extend": {
+            "candidate_count": 12,
+            "dense_candidate_count": 90,
+            "dense_candidates_with_any_time_overlap": 17
+          },
+          "Arm Circle": {
+            "candidate_count": 1,
+            "dense_candidate_count": 58,
+            "dense_candidates_with_any_time_overlap": 1
+          },
+          "Arm Wave": {
+            "candidate_count": 2,
+            "dense_candidate_count": 69,
+            "dense_candidates_with_any_time_overlap": 2
+          },
+          "Torso Twist": {
+            "candidate_count": 0,
+            "dense_candidate_count": 17,
+            "dense_candidates_with_any_time_overlap": 0
+          }
+        }
+      },
+      "5": {
+        "unique_frames": 398,
+        "requested": 398,
+        "first_pts": 10.009,
+        "last_pts": 89.404,
+        "median_pts_interval": 0.20000000000000284,
+        "visible_joint_fraction": 0.9739321608040201,
+        "label_counts": {
+          "Arm Cross": 2,
+          "Elbow Extend": 41,
+          "Elbow Flex": 40,
+          "Side Reach": 18,
+          "Arm Circle": 39,
+          "Arm Wave": 36,
+          "Forward Reach": 1,
+          "Torso Twist": 9
+        },
+        "valid_wrist_intervals": 761,
+        "median_wrist_crop_px_per_second": 17.273235321044677,
+        "p95_wrist_crop_px_per_second": 62.77320861816317,
+        "overlap_vs_15hz_candidates": {
+          "Forward Reach": {
+            "candidate_count": 1,
+            "dense_candidate_count": 4,
+            "dense_candidates_with_any_time_overlap": 1
+          },
+          "Side Reach": {
+            "candidate_count": 18,
+            "dense_candidate_count": 21,
+            "dense_candidates_with_any_time_overlap": 18
+          },
+          "Arm Cross": {
+            "candidate_count": 2,
+            "dense_candidate_count": 3,
+            "dense_candidates_with_any_time_overlap": 3
+          },
+          "Clap": {
+            "candidate_count": 0,
+            "dense_candidate_count": 0,
+            "dense_candidates_with_any_time_overlap": 0
+          },
+          "Elbow Flex": {
+            "candidate_count": 40,
+            "dense_candidate_count": 84,
+            "dense_candidates_with_any_time_overlap": 40
+          },
+          "Elbow Extend": {
+            "candidate_count": 41,
+            "dense_candidate_count": 90,
+            "dense_candidates_with_any_time_overlap": 44
+          },
+          "Arm Circle": {
+            "candidate_count": 39,
+            "dense_candidate_count": 58,
+            "dense_candidates_with_any_time_overlap": 36
+          },
+          "Arm Wave": {
+            "candidate_count": 36,
+            "dense_candidate_count": 69,
+            "dense_candidates_with_any_time_overlap": 32
+          },
+          "Torso Twist": {
+            "candidate_count": 9,
+            "dense_candidate_count": 17,
+            "dense_candidates_with_any_time_overlap": 9
+          }
+        }
+      },
+      "10": {
+        "unique_frames": 795,
+        "requested": 795,
+        "first_pts": 10.009,
+        "last_pts": 89.404,
+        "median_pts_interval": 0.10000000000000142,
+        "visible_joint_fraction": 0.9732704402515723,
+        "label_counts": {
+          "Arm Cross": 2,
+          "Elbow Extend": 64,
+          "Elbow Flex": 59,
+          "Side Reach": 18,
+          "Arm Wave": 52,
+          "Arm Circle": 46,
+          "Forward Reach": 2,
+          "Torso Twist": 8
+        },
+        "valid_wrist_intervals": 1523,
+        "median_wrist_crop_px_per_second": 18.371696472166402,
+        "p95_wrist_crop_px_per_second": 69.25688266754068,
+        "overlap_vs_15hz_candidates": {
+          "Forward Reach": {
+            "candidate_count": 2,
+            "dense_candidate_count": 4,
+            "dense_candidates_with_any_time_overlap": 1
+          },
+          "Side Reach": {
+            "candidate_count": 18,
+            "dense_candidate_count": 21,
+            "dense_candidates_with_any_time_overlap": 18
+          },
+          "Arm Cross": {
+            "candidate_count": 2,
+            "dense_candidate_count": 3,
+            "dense_candidates_with_any_time_overlap": 3
+          },
+          "Clap": {
+            "candidate_count": 0,
+            "dense_candidate_count": 0,
+            "dense_candidates_with_any_time_overlap": 0
+          },
+          "Elbow Flex": {
+            "candidate_count": 59,
+            "dense_candidate_count": 84,
+            "dense_candidates_with_any_time_overlap": 36
+          },
+          "Elbow Extend": {
+            "candidate_count": 64,
+            "dense_candidate_count": 90,
+            "dense_candidates_with_any_time_overlap": 54
+          },
+          "Arm Circle": {
+            "candidate_count": 46,
+            "dense_candidate_count": 58,
+            "dense_candidates_with_any_time_overlap": 41
+          },
+          "Arm Wave": {
+            "candidate_count": 52,
+            "dense_candidate_count": 69,
+            "dense_candidates_with_any_time_overlap": 43
+          },
+          "Torso Twist": {
+            "candidate_count": 8,
+            "dense_candidate_count": 17,
+            "dense_candidates_with_any_time_overlap": 7
+          }
+        }
+      },
+      "15": {
+        "unique_frames": 1193,
+        "requested": 1193,
+        "first_pts": 10.009,
+        "last_pts": 89.471,
+        "median_pts_interval": 0.06700000000000017,
+        "visible_joint_fraction": 0.97139564124057,
+        "label_counts": {
+          "Arm Cross": 3,
+          "Elbow Flex": 84,
+          "Elbow Extend": 90,
+          "Side Reach": 21,
+          "Arm Wave": 69,
+          "Arm Circle": 58,
+          "Forward Reach": 4,
+          "Torso Twist": 17
+        },
+        "valid_wrist_intervals": 2277,
+        "median_wrist_crop_px_per_second": 19.46575606047419,
+        "p95_wrist_crop_px_per_second": 71.07471123586888
+      }
+    }
+  },
+  "ballet_1607": {
+    "decoder_pts_interval_median_seconds": 0.03300000000000125,
+    "decoder_pts_intervals_count": 2622,
+    "sample_rates": {
+      "2": {
+        "unique_frames": 157,
+        "requested": 157,
+        "first_pts": 10.025,
+        "last_pts": 88.019,
+        "median_pts_interval": 0.5,
+        "visible_joint_fraction": 0.9896496815286624,
+        "label_counts": {
+          "Elbow Flex": 15,
+          "Elbow Extend": 16,
+          "Side Reach": 9,
+          "Arm Circle": 1,
+          "Arm Wave": 1,
+          "Forward Reach": 2,
+          "Arm Cross": 1,
+          "Clap": 1
+        },
+        "valid_wrist_intervals": 303,
+        "median_wrist_crop_px_per_second": 5.16723502766008,
+        "p95_wrist_crop_px_per_second": 28.182763481140135,
+        "overlap_vs_15hz_candidates": {
+          "Forward Reach": {
+            "candidate_count": 2,
+            "dense_candidate_count": 6,
+            "dense_candidates_with_any_time_overlap": 2
+          },
+          "Side Reach": {
+            "candidate_count": 9,
+            "dense_candidate_count": 17,
+            "dense_candidates_with_any_time_overlap": 14
+          },
+          "Arm Cross": {
+            "candidate_count": 1,
+            "dense_candidate_count": 2,
+            "dense_candidates_with_any_time_overlap": 1
+          },
+          "Clap": {
+            "candidate_count": 1,
+            "dense_candidate_count": 0,
+            "dense_candidates_with_any_time_overlap": 0
+          },
+          "Elbow Flex": {
+            "candidate_count": 15,
+            "dense_candidate_count": 69,
+            "dense_candidates_with_any_time_overlap": 21
+          },
+          "Elbow Extend": {
+            "candidate_count": 16,
+            "dense_candidate_count": 70,
+            "dense_candidates_with_any_time_overlap": 20
+          },
+          "Arm Circle": {
+            "candidate_count": 1,
+            "dense_candidate_count": 44,
+            "dense_candidates_with_any_time_overlap": 1
+          },
+          "Arm Wave": {
+            "candidate_count": 1,
+            "dense_candidate_count": 40,
+            "dense_candidates_with_any_time_overlap": 1
+          },
+          "Torso Twist": {
+            "candidate_count": 0,
+            "dense_candidate_count": 0,
+            "dense_candidates_with_any_time_overlap": 0
+          }
+        }
+      },
+      "5": {
+        "unique_frames": 393,
+        "requested": 393,
+        "first_pts": 10.025,
+        "last_pts": 88.42,
+        "median_pts_interval": 0.20000000000000284,
+        "visible_joint_fraction": 0.9910941475826972,
+        "label_counts": {
+          "Elbow Extend": 40,
+          "Elbow Flex": 35,
+          "Arm Circle": 26,
+          "Side Reach": 14,
+          "Arm Wave": 19,
+          "Forward Reach": 2,
+          "Arm Cross": 1
+        },
+        "valid_wrist_intervals": 768,
+        "median_wrist_crop_px_per_second": 6.089411268186972,
+        "p95_wrist_crop_px_per_second": 33.70304522822699,
+        "overlap_vs_15hz_candidates": {
+          "Forward Reach": {
+            "candidate_count": 2,
+            "dense_candidate_count": 6,
+            "dense_candidates_with_any_time_overlap": 2
+          },
+          "Side Reach": {
+            "candidate_count": 14,
+            "dense_candidate_count": 17,
+            "dense_candidates_with_any_time_overlap": 15
+          },
+          "Arm Cross": {
+            "candidate_count": 1,
+            "dense_candidate_count": 2,
+            "dense_candidates_with_any_time_overlap": 1
+          },
+          "Clap": {
+            "candidate_count": 0,
+            "dense_candidate_count": 0,
+            "dense_candidates_with_any_time_overlap": 0
+          },
+          "Elbow Flex": {
+            "candidate_count": 35,
+            "dense_candidate_count": 69,
+            "dense_candidates_with_any_time_overlap": 46
+          },
+          "Elbow Extend": {
+            "candidate_count": 40,
+            "dense_candidate_count": 70,
+            "dense_candidates_with_any_time_overlap": 44
+          },
+          "Arm Circle": {
+            "candidate_count": 26,
+            "dense_candidate_count": 44,
+            "dense_candidates_with_any_time_overlap": 29
+          },
+          "Arm Wave": {
+            "candidate_count": 19,
+            "dense_candidate_count": 40,
+            "dense_candidates_with_any_time_overlap": 19
+          },
+          "Torso Twist": {
+            "candidate_count": 0,
+            "dense_candidate_count": 0,
+            "dense_candidates_with_any_time_overlap": 0
+          }
+        }
+      },
+      "10": {
+        "unique_frames": 785,
+        "requested": 785,
+        "first_pts": 10.025,
+        "last_pts": 88.42,
+        "median_pts_interval": 0.10000000000000142,
+        "visible_joint_fraction": 0.9909235668789809,
+        "label_counts": {
+          "Elbow Extend": 55,
+          "Elbow Flex": 48,
+          "Arm Wave": 32,
+          "Side Reach": 17,
+          "Arm Circle": 27,
+          "Forward Reach": 5,
+          "Arm Cross": 2
+        },
+        "valid_wrist_intervals": 1537,
+        "median_wrist_crop_px_per_second": 6.932122707366353,
+        "p95_wrist_crop_px_per_second": 36.16684579849287,
+        "overlap_vs_15hz_candidates": {
+          "Forward Reach": {
+            "candidate_count": 5,
+            "dense_candidate_count": 6,
+            "dense_candidates_with_any_time_overlap": 5
+          },
+          "Side Reach": {
+            "candidate_count": 17,
+            "dense_candidate_count": 17,
+            "dense_candidates_with_any_time_overlap": 16
+          },
+          "Arm Cross": {
+            "candidate_count": 2,
+            "dense_candidate_count": 2,
+            "dense_candidates_with_any_time_overlap": 2
+          },
+          "Clap": {
+            "candidate_count": 0,
+            "dense_candidate_count": 0,
+            "dense_candidates_with_any_time_overlap": 0
+          },
+          "Elbow Flex": {
+            "candidate_count": 48,
+            "dense_candidate_count": 69,
+            "dense_candidates_with_any_time_overlap": 41
+          },
+          "Elbow Extend": {
+            "candidate_count": 55,
+            "dense_candidate_count": 70,
+            "dense_candidates_with_any_time_overlap": 45
+          },
+          "Arm Circle": {
+            "candidate_count": 27,
+            "dense_candidate_count": 44,
+            "dense_candidates_with_any_time_overlap": 26
+          },
+          "Arm Wave": {
+            "candidate_count": 32,
+            "dense_candidate_count": 40,
+            "dense_candidates_with_any_time_overlap": 26
+          },
+          "Torso Twist": {
+            "candidate_count": 0,
+            "dense_candidate_count": 0,
+            "dense_candidates_with_any_time_overlap": 0
+          }
+        }
+      },
+      "15": {
+        "unique_frames": 1178,
+        "requested": 1178,
+        "first_pts": 10.025,
+        "last_pts": 88.487,
+        "median_pts_interval": 0.06700000000000017,
+        "visible_joint_fraction": 0.9910865874363328,
+        "label_counts": {
+          "Elbow Extend": 70,
+          "Elbow Flex": 69,
+          "Arm Wave": 40,
+          "Arm Circle": 44,
+          "Side Reach": 17,
+          "Forward Reach": 6,
+          "Arm Cross": 2
+        },
+        "valid_wrist_intervals": 2309,
+        "median_wrist_crop_px_per_second": 7.588956392173141,
+        "p95_wrist_crop_px_per_second": 38.76247425415853
+      }
+    }
+  },
+  "chelsie_0256_take2": {
+    "decoder_pts_interval_median_seconds": 0.04000000000000137,
+    "decoder_pts_intervals_count": 4304,
+    "sample_rates": {
+      "2": {
+        "unique_frames": 356,
+        "requested": 356,
+        "first_pts": 2.001,
+        "last_pts": 179.512,
+        "median_pts_interval": 0.5,
+        "visible_joint_fraction": 0.942064606741573,
+        "label_counts": {
+          "Elbow Flex": 68,
+          "Elbow Extend": 63,
+          "Side Reach": 26,
+          "Clap": 3,
+          "Arm Circle": 4,
+          "Arm Wave": 4,
+          "Torso Twist": 1,
+          "Forward Reach": 8,
+          "Arm Cross": 1
+        },
+        "valid_wrist_intervals": 597,
+        "median_wrist_crop_px_per_second": 10.02367115020752,
+        "p95_wrist_crop_px_per_second": 53.137826062961416,
+        "overlap_vs_15hz_candidates": {
+          "Forward Reach": {
+            "candidate_count": 8,
+            "dense_candidate_count": 45,
+            "dense_candidates_with_any_time_overlap": 12
+          },
+          "Side Reach": {
+            "candidate_count": 26,
+            "dense_candidate_count": 45,
+            "dense_candidates_with_any_time_overlap": 28
+          },
+          "Arm Cross": {
+            "candidate_count": 1,
+            "dense_candidate_count": 0,
+            "dense_candidates_with_any_time_overlap": 0
+          },
+          "Clap": {
+            "candidate_count": 3,
+            "dense_candidate_count": 5,
+            "dense_candidates_with_any_time_overlap": 2
+          },
+          "Elbow Flex": {
+            "candidate_count": 68,
+            "dense_candidate_count": 184,
+            "dense_candidates_with_any_time_overlap": 89
+          },
+          "Elbow Extend": {
+            "candidate_count": 63,
+            "dense_candidate_count": 197,
+            "dense_candidates_with_any_time_overlap": 82
+          },
+          "Arm Circle": {
+            "candidate_count": 4,
+            "dense_candidate_count": 250,
+            "dense_candidates_with_any_time_overlap": 4
+          },
+          "Arm Wave": {
+            "candidate_count": 4,
+            "dense_candidate_count": 288,
+            "dense_candidates_with_any_time_overlap": 9
+          },
+          "Torso Twist": {
+            "candidate_count": 1,
+            "dense_candidate_count": 18,
+            "dense_candidates_with_any_time_overlap": 1
+          }
+        }
+      },
+      "5": {
+        "unique_frames": 888,
+        "requested": 888,
+        "first_pts": 2.001,
+        "last_pts": 179.379,
+        "median_pts_interval": 0.20000000000001705,
+        "visible_joint_fraction": 0.940456081081081,
+        "label_counts": {
+          "Elbow Flex": 136,
+          "Side Reach": 40,
+          "Arm Wave": 135,
+          "Arm Circle": 133,
+          "Elbow Extend": 135,
+          "Forward Reach": 18,
+          "Torso Twist": 11
+        },
+        "valid_wrist_intervals": 1508,
+        "median_wrist_crop_px_per_second": 11.187089645917833,
+        "p95_wrist_crop_px_per_second": 75.66890804449024,
+        "overlap_vs_15hz_candidates": {
+          "Forward Reach": {
+            "candidate_count": 18,
+            "dense_candidate_count": 45,
+            "dense_candidates_with_any_time_overlap": 20
+          },
+          "Side Reach": {
+            "candidate_count": 40,
+            "dense_candidate_count": 45,
+            "dense_candidates_with_any_time_overlap": 42
+          },
+          "Arm Cross": {
+            "candidate_count": 0,
+            "dense_candidate_count": 0,
+            "dense_candidates_with_any_time_overlap": 0
+          },
+          "Clap": {
+            "candidate_count": 0,
+            "dense_candidate_count": 5,
+            "dense_candidates_with_any_time_overlap": 0
+          },
+          "Elbow Flex": {
+            "candidate_count": 136,
+            "dense_candidate_count": 184,
+            "dense_candidates_with_any_time_overlap": 147
+          },
+          "Elbow Extend": {
+            "candidate_count": 135,
+            "dense_candidate_count": 197,
+            "dense_candidates_with_any_time_overlap": 155
+          },
+          "Arm Circle": {
+            "candidate_count": 133,
+            "dense_candidate_count": 250,
+            "dense_candidates_with_any_time_overlap": 170
+          },
+          "Arm Wave": {
+            "candidate_count": 135,
+            "dense_candidate_count": 288,
+            "dense_candidates_with_any_time_overlap": 170
+          },
+          "Torso Twist": {
+            "candidate_count": 11,
+            "dense_candidate_count": 18,
+            "dense_candidates_with_any_time_overlap": 8
+          }
+        }
+      },
+      "10": {
+        "unique_frames": 1776,
+        "requested": 1776,
+        "first_pts": 2.001,
+        "last_pts": 179.512,
+        "median_pts_interval": 0.08400000000000318,
+        "visible_joint_fraction": 0.940456081081081,
+        "label_counts": {
+          "Elbow Flex": 163,
+          "Side Reach": 42,
+          "Arm Wave": 222,
+          "Arm Circle": 206,
+          "Elbow Extend": 172,
+          "Forward Reach": 31,
+          "Clap": 4,
+          "Torso Twist": 21,
+          "Arm Cross": 1
+        },
+        "valid_wrist_intervals": 3045,
+        "median_wrist_crop_px_per_second": 12.382556156940009,
+        "p95_wrist_crop_px_per_second": 79.6952367924408,
+        "overlap_vs_15hz_candidates": {
+          "Forward Reach": {
+            "candidate_count": 31,
+            "dense_candidate_count": 45,
+            "dense_candidates_with_any_time_overlap": 30
+          },
+          "Side Reach": {
+            "candidate_count": 42,
+            "dense_candidate_count": 45,
+            "dense_candidates_with_any_time_overlap": 42
+          },
+          "Arm Cross": {
+            "candidate_count": 1,
+            "dense_candidate_count": 0,
+            "dense_candidates_with_any_time_overlap": 0
+          },
+          "Clap": {
+            "candidate_count": 4,
+            "dense_candidate_count": 5,
+            "dense_candidates_with_any_time_overlap": 2
+          },
+          "Elbow Flex": {
+            "candidate_count": 163,
+            "dense_candidate_count": 184,
+            "dense_candidates_with_any_time_overlap": 162
+          },
+          "Elbow Extend": {
+            "candidate_count": 172,
+            "dense_candidate_count": 197,
+            "dense_candidates_with_any_time_overlap": 173
+          },
+          "Arm Circle": {
+            "candidate_count": 206,
+            "dense_candidate_count": 250,
+            "dense_candidates_with_any_time_overlap": 200
+          },
+          "Arm Wave": {
+            "candidate_count": 222,
+            "dense_candidate_count": 288,
+            "dense_candidates_with_any_time_overlap": 204
+          },
+          "Torso Twist": {
+            "candidate_count": 21,
+            "dense_candidate_count": 18,
+            "dense_candidates_with_any_time_overlap": 11
+          }
+        }
+      },
+      "15": {
+        "unique_frames": 2663,
+        "requested": 2663,
+        "first_pts": 2.001,
+        "last_pts": 179.46200000000002,
+        "median_pts_interval": 0.08299999999999841,
+        "visible_joint_fraction": 0.9417480285392414,
+        "label_counts": {
+          "Elbow Flex": 184,
+          "Side Reach": 45,
+          "Arm Wave": 288,
+          "Arm Circle": 250,
+          "Elbow Extend": 197,
+          "Forward Reach": 45,
+          "Clap": 5,
+          "Torso Twist": 18
+        },
+        "valid_wrist_intervals": 4602,
+        "median_wrist_crop_px_per_second": 13.997082908948325,
+        "p95_wrist_crop_px_per_second": 84.60243735174028
+      }
+    }
+  }
+}

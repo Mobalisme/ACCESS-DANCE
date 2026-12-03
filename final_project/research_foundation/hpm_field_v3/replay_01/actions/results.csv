@@ -1,0 +1,7 @@
+held,method,ntrain,tested,hits,added
+stop_1,original,23,11,6,
+stop_1,two_controls,25,11,6,V3_41 V3_42
+stop_1,two_positive,25,11,6,V3_43 V3_44
+stop_2,original,23,4,2,
+stop_2,two_controls,25,4,2,V3_14 V3_15
+stop_2,two_positive,25,4,2,V3_12 V3_13

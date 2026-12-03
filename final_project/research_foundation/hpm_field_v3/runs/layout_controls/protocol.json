@@ -1,0 +1,48 @@
+{
+  "train": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "development": [
+    4
+  ],
+  "new_test": [
+    9,
+    10
+  ],
+  "seeds": [
+    416,
+    417,
+    418
+  ],
+  "designs": [
+    [
+      "uniform",
+      16,
+      true,
+      0.3
+    ],
+    [
+      "random",
+      16,
+      true,
+      0.3
+    ],
+    [
+      "parts",
+      16,
+      true,
+      0.3
+    ],
+    [
+      "evidence",
+      16,
+      true,
+      0.3
+    ]
+  ],
+  "unknown_threshold": "retain highest predicted visibility for 80% of points",
+  "compare": "all four choices on fresh actors; no new winner selection"
+}

@@ -1,0 +1,20 @@
+{
+  "ballet_0911": {
+    "auto_pseudo": 1124,
+    "hold_disagreement": 110,
+    "hold_low_visibility_or_score": 30,
+    "hold_limb_direction": 16
+  },
+  "ballet_1607": {
+    "auto_pseudo": 1165,
+    "hold_disagreement": 87,
+    "hold_low_visibility_or_score": 12
+  },
+  "chelsie_0256_take2": {
+    "auto_pseudo": 2516,
+    "hold_disagreement": 147,
+    "hold_limb_direction": 3,
+    "hold_low_visibility_or_score": 176,
+    "hold_missing_evidence": 6
+  }
+}

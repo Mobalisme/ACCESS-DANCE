@@ -1,0 +1,374 @@
+[
+  {
+    "seed": 416,
+    "baseline_3x3_raw": {
+      "count": 480,
+      "mean_displacement_error_px": 3.9415978435216745,
+      "exact_candidate_rate": 0.2520833333333333
+    },
+    "models": {
+      "ballet": {
+        "training_queries": 240,
+        "weights": [
+          -0.3684653825339925,
+          2.0721607321721476,
+          -1.2924643359542167,
+          1.0711537878108048,
+          2.8030093835059704,
+          3.9484573493287543
+        ],
+        "dev": {
+          "count": 480,
+          "mean_displacement_error_px": 0.7618484614143131,
+          "exact_candidate_rate": 0.8458333333333333
+        },
+        "by_clip": {
+          "ballet_0911_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.5329903810981358,
+            "exact_candidate_rate": 0.8916666666666667
+          },
+          "ballet_1607_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.8341443282810014,
+            "exact_candidate_rate": 0.8333333333333334
+          },
+          "chelsie_0256_take2_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.8822611667524811,
+            "exact_candidate_rate": 0.825
+          },
+          "chelsie_0256_take2_5": {
+            "count": 120,
+            "mean_displacement_error_px": 0.7979979695256328,
+            "exact_candidate_rate": 0.8333333333333334
+          }
+        }
+      },
+      "chelsie": {
+        "training_queries": 240,
+        "weights": [
+          -0.9784873613055126,
+          2.4628876078186215,
+          -1.2983113744367483,
+          2.2255762038334512,
+          2.8160756596474124,
+          3.4296800402241785
+        ],
+        "dev": {
+          "count": 480,
+          "mean_displacement_error_px": 0.6507268714061084,
+          "exact_candidate_rate": 0.8645833333333334
+        },
+        "by_clip": {
+          "ballet_0911_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.46440120752952935,
+            "exact_candidate_rate": 0.9
+          },
+          "ballet_1607_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6112202490372238,
+            "exact_candidate_rate": 0.875
+          },
+          "chelsie_0256_take2_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6239135113160154,
+            "exact_candidate_rate": 0.875
+          },
+          "chelsie_0256_take2_5": {
+            "count": 120,
+            "mean_displacement_error_px": 0.9033725177416645,
+            "exact_candidate_rate": 0.8083333333333333
+          }
+        }
+      },
+      "both": {
+        "training_queries": 240,
+        "weights": [
+          -0.8458077598597732,
+          2.312547997679303,
+          -1.2509260915073241,
+          2.00283855002768,
+          2.8041662381366748,
+          3.7002919300533974
+        ],
+        "dev": {
+          "count": 480,
+          "mean_displacement_error_px": 0.6233533836150621,
+          "exact_candidate_rate": 0.8666666666666667
+        },
+        "by_clip": {
+          "ballet_0911_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.45016915528596574,
+            "exact_candidate_rate": 0.9
+          },
+          "ballet_1607_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.555318549599729,
+            "exact_candidate_rate": 0.8833333333333333
+          },
+          "chelsie_0256_take2_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6446458330906212,
+            "exact_candidate_rate": 0.8666666666666667
+          },
+          "chelsie_0256_take2_5": {
+            "count": 120,
+            "mean_displacement_error_px": 0.8432799964839313,
+            "exact_candidate_rate": 0.8166666666666667
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 417,
+    "baseline_3x3_raw": {
+      "count": 480,
+      "mean_displacement_error_px": 3.9105403886341947,
+      "exact_candidate_rate": 0.23333333333333334
+    },
+    "models": {
+      "ballet": {
+        "training_queries": 240,
+        "weights": [
+          -0.8579159386617763,
+          2.3498016516790536,
+          -1.39465086796354,
+          1.5637644259987824,
+          3.42501192821963,
+          3.6929808723775936
+        ],
+        "dev": {
+          "count": 480,
+          "mean_displacement_error_px": 0.7237640260212127,
+          "exact_candidate_rate": 0.8541666666666666
+        },
+        "by_clip": {
+          "ballet_0911_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.702762949055277,
+            "exact_candidate_rate": 0.8583333333333333
+          },
+          "ballet_1607_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6027229621430907,
+            "exact_candidate_rate": 0.8916666666666667
+          },
+          "chelsie_0256_take2_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.9738175966266213,
+            "exact_candidate_rate": 0.8
+          },
+          "chelsie_0256_take2_5": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6157525962598606,
+            "exact_candidate_rate": 0.8666666666666667
+          }
+        }
+      },
+      "chelsie": {
+        "training_queries": 240,
+        "weights": [
+          -0.9865351854823251,
+          2.312092182901913,
+          -1.043145251546523,
+          2.084305631099724,
+          2.87952309696008,
+          3.236041886635478
+        ],
+        "dev": {
+          "count": 480,
+          "mean_displacement_error_px": 0.741774753941719,
+          "exact_candidate_rate": 0.8520833333333333
+        },
+        "by_clip": {
+          "ballet_0911_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6541716832648995,
+            "exact_candidate_rate": 0.8666666666666667
+          },
+          "ballet_1607_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.5645080751628665,
+            "exact_candidate_rate": 0.8916666666666667
+          },
+          "chelsie_0256_take2_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.9848555576294277,
+            "exact_candidate_rate": 0.8083333333333333
+          },
+          "chelsie_0256_take2_5": {
+            "count": 120,
+            "mean_displacement_error_px": 0.7635636997096813,
+            "exact_candidate_rate": 0.8416666666666667
+          }
+        }
+      },
+      "both": {
+        "training_queries": 240,
+        "weights": [
+          -0.90050304154701,
+          2.501168910240574,
+          -1.1375545277847456,
+          1.9143481449908817,
+          3.0228877987946454,
+          3.204194638483027
+        ],
+        "dev": {
+          "count": 480,
+          "mean_displacement_error_px": 0.7353290162079258,
+          "exact_candidate_rate": 0.85
+        },
+        "by_clip": {
+          "ballet_0911_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.702762949055277,
+            "exact_candidate_rate": 0.8583333333333333
+          },
+          "ballet_1607_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6027229621430907,
+            "exact_candidate_rate": 0.8916666666666667
+          },
+          "chelsie_0256_take2_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.9738175966266213,
+            "exact_candidate_rate": 0.8
+          },
+          "chelsie_0256_take2_5": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6620125570067132,
+            "exact_candidate_rate": 0.85
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 418,
+    "baseline_3x3_raw": {
+      "count": 480,
+      "mean_displacement_error_px": 4.09026235021799,
+      "exact_candidate_rate": 0.23125
+    },
+    "models": {
+      "ballet": {
+        "training_queries": 240,
+        "weights": [
+          -0.6005138076071467,
+          2.2122845776229596,
+          -1.5570853012271266,
+          2.0362744154939008,
+          2.947477950039695,
+          3.312951967941304
+        ],
+        "dev": {
+          "count": 480,
+          "mean_displacement_error_px": 0.7214008012876277,
+          "exact_candidate_rate": 0.8604166666666667
+        },
+        "by_clip": {
+          "ballet_0911_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6869138542068401,
+            "exact_candidate_rate": 0.875
+          },
+          "ballet_1607_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.5297670221405912,
+            "exact_candidate_rate": 0.9
+          },
+          "chelsie_0256_take2_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.9604366507333676,
+            "exact_candidate_rate": 0.8166666666666667
+          },
+          "chelsie_0256_take2_5": {
+            "count": 120,
+            "mean_displacement_error_px": 0.7084856780697103,
+            "exact_candidate_rate": 0.85
+          }
+        }
+      },
+      "chelsie": {
+        "training_queries": 240,
+        "weights": [
+          -0.6183405436922984,
+          2.2521808061333717,
+          -1.4534061081995706,
+          1.681753989135907,
+          2.336970685112216,
+          3.794471086474292
+        ],
+        "dev": {
+          "count": 480,
+          "mean_displacement_error_px": 0.7340791634399844,
+          "exact_candidate_rate": 0.8604166666666667
+        },
+        "by_clip": {
+          "ballet_0911_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6869138542068401,
+            "exact_candidate_rate": 0.875
+          },
+          "ballet_1607_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6656575179424683,
+            "exact_candidate_rate": 0.8833333333333333
+          },
+          "chelsie_0256_take2_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.9149113302905953,
+            "exact_candidate_rate": 0.825
+          },
+          "chelsie_0256_take2_5": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6688339513200315,
+            "exact_candidate_rate": 0.8583333333333333
+          }
+        }
+      },
+      "both": {
+        "training_queries": 240,
+        "weights": [
+          -0.6245334411971508,
+          2.0979791206887635,
+          -1.3869882058328453,
+          2.4544370034041885,
+          2.3768557959739134,
+          3.4955365298712167
+        ],
+        "dev": {
+          "count": 480,
+          "mean_displacement_error_px": 0.7551618010192809,
+          "exact_candidate_rate": 0.8541666666666666
+        },
+        "by_clip": {
+          "ballet_0911_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.7266880561690653,
+            "exact_candidate_rate": 0.8666666666666667
+          },
+          "ballet_1607_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.6415401448202257,
+            "exact_candidate_rate": 0.875
+          },
+          "chelsie_0256_take2_2": {
+            "count": 120,
+            "mean_displacement_error_px": 0.9419183851011325,
+            "exact_candidate_rate": 0.825
+          },
+          "chelsie_0256_take2_5": {
+            "count": 120,
+            "mean_displacement_error_px": 0.7105006179866982,
+            "exact_candidate_rate": 0.85
+          }
+        }
+      }
+    }
+  }
+]

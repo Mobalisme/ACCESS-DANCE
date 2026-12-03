@@ -1,0 +1,209 @@
+[
+  {
+    "seed": 416,
+    "trials": [
+      {
+        "weight": 0,
+        "mean_px": 25.979243588534526,
+        "oracle_px": 0.9679385107332096,
+        "selection_regret_px": 25.011305077801346,
+        "selected_if_candidate_within4": 0
+      },
+      {
+        "weight": 0.15,
+        "mean_px": 25.820070516791894,
+        "oracle_px": 0.9679385107332096,
+        "selection_regret_px": 24.852132006058714,
+        "selected_if_candidate_within4": 0.006666666666666667
+      },
+      {
+        "weight": 0.3,
+        "mean_px": 23.825526650892094,
+        "oracle_px": 0.9679385107332096,
+        "selection_regret_px": 22.857588140158917,
+        "selected_if_candidate_within4": 0.09
+      },
+      {
+        "weight": 0.6,
+        "mean_px": 19.608449274448223,
+        "oracle_px": 0.9679385107332096,
+        "selection_regret_px": 18.640510763715024,
+        "selected_if_candidate_within4": 0.2633333333333333
+      },
+      {
+        "weight": 1.2,
+        "mean_px": 13.248134480549945,
+        "oracle_px": 0.9679385107332096,
+        "selection_regret_px": 12.280195969816733,
+        "selected_if_candidate_within4": 0.5233333333333333
+      }
+    ],
+    "chosen_weight": 1.2,
+    "regular": {
+      "baseline": {
+        "mean_px": 26.20745291175349,
+        "oracle_px": 0.9831018059247387,
+        "selection_regret_px": 25.224351105828763,
+        "selected_if_candidate_within4": 0
+      },
+      "selected": {
+        "mean_px": 14.315054742633206,
+        "oracle_px": 0.9831018059247387,
+        "selection_regret_px": 13.331952936708449,
+        "selected_if_candidate_within4": 0.485
+      }
+    },
+    "shifted": {
+      "baseline": {
+        "mean_px": 26.07171494841448,
+        "oracle_px": 1.1956484060728594,
+        "selection_regret_px": 24.87606654234163,
+        "selected_if_candidate_within4": 0
+      },
+      "selected": {
+        "mean_px": 22.38621888200346,
+        "oracle_px": 1.1956484060728594,
+        "selection_regret_px": 21.190570475930578,
+        "selected_if_candidate_within4": 0.15
+      }
+    }
+  },
+  {
+    "seed": 417,
+    "trials": [
+      {
+        "weight": 0,
+        "mean_px": 26.11948047874813,
+        "oracle_px": 0.9686419473272709,
+        "selection_regret_px": 25.15083853142088,
+        "selected_if_candidate_within4": 0
+      },
+      {
+        "weight": 0.15,
+        "mean_px": 26.11948047874813,
+        "oracle_px": 0.9686419473272709,
+        "selection_regret_px": 25.15083853142088,
+        "selected_if_candidate_within4": 0
+      },
+      {
+        "weight": 0.3,
+        "mean_px": 24.39135947754418,
+        "oracle_px": 0.9686419473272709,
+        "selection_regret_px": 23.42271753021693,
+        "selected_if_candidate_within4": 0.07
+      },
+      {
+        "weight": 0.6,
+        "mean_px": 20.429492358031187,
+        "oracle_px": 0.9686419473272709,
+        "selection_regret_px": 19.460850410703916,
+        "selected_if_candidate_within4": 0.23333333333333334
+      },
+      {
+        "weight": 1.2,
+        "mean_px": 13.285934354653616,
+        "oracle_px": 0.9686419473272709,
+        "selection_regret_px": 12.317292407326343,
+        "selected_if_candidate_within4": 0.5233333333333333
+      }
+    ],
+    "chosen_weight": 1.2,
+    "regular": {
+      "baseline": {
+        "mean_px": 26.064607106161443,
+        "oracle_px": 1.0038174316848205,
+        "selection_regret_px": 25.060789674476652,
+        "selected_if_candidate_within4": 0
+      },
+      "selected": {
+        "mean_px": 12.77452626406987,
+        "oracle_px": 1.0038174316848205,
+        "selection_regret_px": 11.77070883238505,
+        "selected_if_candidate_within4": 0.545
+      }
+    },
+    "shifted": {
+      "baseline": {
+        "mean_px": 26.01805567646505,
+        "oracle_px": 1.2110882190275283,
+        "selection_regret_px": 24.80696745743755,
+        "selected_if_candidate_within4": 0
+      },
+      "selected": {
+        "mean_px": 23.227649181361215,
+        "oracle_px": 1.2110882190275283,
+        "selection_regret_px": 22.01656096233372,
+        "selected_if_candidate_within4": 0.1125
+      }
+    }
+  },
+  {
+    "seed": 418,
+    "trials": [
+      {
+        "weight": 0,
+        "mean_px": 26.096170278047595,
+        "oracle_px": 0.9631472739016756,
+        "selection_regret_px": 25.133023004145926,
+        "selected_if_candidate_within4": 0
+      },
+      {
+        "weight": 0.15,
+        "mean_px": 26.096170278047595,
+        "oracle_px": 0.9631472739016756,
+        "selection_regret_px": 25.133023004145926,
+        "selected_if_candidate_within4": 0
+      },
+      {
+        "weight": 0.3,
+        "mean_px": 24.039623595651953,
+        "oracle_px": 0.9631472739016756,
+        "selection_regret_px": 23.07647632175029,
+        "selected_if_candidate_within4": 0.08333333333333333
+      },
+      {
+        "weight": 0.6,
+        "mean_px": 19.191031516258377,
+        "oracle_px": 0.9631472739016756,
+        "selection_regret_px": 18.227884242356687,
+        "selected_if_candidate_within4": 0.2833333333333333
+      },
+      {
+        "weight": 1.2,
+        "mean_px": 12.368423355847101,
+        "oracle_px": 0.9631472739016756,
+        "selection_regret_px": 11.40527608194543,
+        "selected_if_candidate_within4": 0.56
+      }
+    ],
+    "chosen_weight": 1.2,
+    "regular": {
+      "baseline": {
+        "mean_px": 26.028155397959853,
+        "oracle_px": 0.9240681040054531,
+        "selection_regret_px": 25.10408729395437,
+        "selected_if_candidate_within4": 0
+      },
+      "selected": {
+        "mean_px": 13.139826887537238,
+        "oracle_px": 0.9240681040054531,
+        "selection_regret_px": 12.215758783531792,
+        "selected_if_candidate_within4": 0.53
+      }
+    },
+    "shifted": {
+      "baseline": {
+        "mean_px": 26.002139512949967,
+        "oracle_px": 1.2227207894157386,
+        "selection_regret_px": 24.779418723534192,
+        "selected_if_candidate_within4": 0
+      },
+      "selected": {
+        "mean_px": 22.889615755216187,
+        "oracle_px": 1.2227207894157386,
+        "selection_regret_px": 21.666894965800434,
+        "selected_if_candidate_within4": 0.1275
+      }
+    }
+  }
+]

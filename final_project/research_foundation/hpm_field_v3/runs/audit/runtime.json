@@ -1,0 +1,32 @@
+{
+  "torch": "2.14.1+cpu",
+  "cuda": false,
+  "threads": 4,
+  "source_sha256": {
+    "hpm_field/compare_estimators.py": "08ce3c0ae18f643765e4a9165d37eb995d8563f79aa4eee110b9848e7ab32c23",
+    "hpm_field/diagnostics.py": "4c3c81bfbdd8b9676f01d8b8038f640231591d90075b056050350c7fd459b2b0",
+    "hpm_field/estimators.py": "91778779dc22332975fe6fc0ba10af7857a986d2d536073e161bddbc060c6559",
+    "hpm_field/experiment.py": "28d9d9c6257880a6bc396edc87db4cf4ec079e328de18fe841d3b05f713bb9b5",
+    "hpm_field/field.py": "665de0781435a74dc97b33db03e0379720868e6df5026eead7d80f926f5dabb3",
+    "hpm_field/predict.py": "50fcd453e2f0a1ca8cbc09a82e4e438d447214b6455e82262bd9467907a6134b",
+    "hpm_field/synthetic_check.py": "95472b26cf32688df3acd2785ed3f3701a072f34d75ce2cff2a6274fc8674195",
+    "hpm_field/test_field.py": "a7296608122f4e58b66550afce28baa4f1f5ec14aa8823bf69999d6d8310a1e5",
+    "hpm_field_v2/action_probe.py": "ee8760647f1030e3a8009fedf11da873c0668f49a4736d888d5e26b5c7ad254d",
+    "hpm_field_v2/adapt.py": "73868c0d1960753e3fd0690180b840ce5dedc4ff788eb75f9e9d2de3dbf56dc9",
+    "hpm_field_v2/assembly.py": "94bdc7211d1dd62a2522551e45a3854a737de55a31667f22632530ed4ceb1f5e",
+    "hpm_field_v2/audit_v1.py": "9db1879419b00f5fde906f6967163e93be7474735ecf14726aa20b92d9a89b39",
+    "hpm_field_v2/auxiliary.py": "4055b347a04b0a60461f8e903048162682d49242313af26aabe7c9756fd4dfb0",
+    "hpm_field_v2/body_data.py": "1c6707a7aca9475e17f66341a76534f96f6a14bbafe5b90828417d8caf2d975a",
+    "hpm_field_v2/common.py": "a6edfd88fd222aab132c7d34d36a93cf3f68c8bb01bc2164b83fe21cd2af6192",
+    "hpm_field_v2/coverage.py": "71854186ffdf9cf8163b78cbef5a42e23cd56daba020f7c370c10a91b96ad5d7",
+    "hpm_field_v2/evidence.py": "2467d3a622d863012543ad4c1d13bedbd67453c7e10a3416c03112079229a41b",
+    "hpm_field_v2/figures.py": "80d9a7cf75a5e1dbe9e862e35c8b544be1d1389cb0b21d4d6b25cd90a181b82e",
+    "hpm_field_v2/motion_check.py": "92a8c3a1b4a44cb7502b22d58503efcd9ce4630ff8c18f22aaad79307c38f0ae",
+    "hpm_field_v2/prepare_data.py": "4b429f1765e88cd94cfe2edccf86c66f1c8d2d848d81947b48bf581dc096a2ed",
+    "hpm_field_v2/scale_study.py": "126910505441ac4144673d0b72b05448026bb01a0b39cab892924b0d65f98be3",
+    "hpm_field_v2/supervision.py": "3641f501804d9c87cd7621674a0320df7ebda38ede0fb4c302cbbee84182664b",
+    "hpm_field_v2/train_body.py": "dfad344e77e4b80479af95d9b84fe9b33bf85c0058b87ee2c6a57b13e0d7e211",
+    "hpm_field_v2/verify.py": "a4dac01b7312b82909c072312501bcac68eea8c33b3a8b319345f7a8bbd90baf",
+    "hpm_field_v2/video_trace.py": "e5d87ba6eccd13cd88d484003c1e9bcc1ebe8c95d2abad4ad2455e54f3f5755a"
+  }
+}

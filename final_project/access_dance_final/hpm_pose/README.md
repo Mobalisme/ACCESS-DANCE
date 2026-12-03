@@ -8,7 +8,7 @@
 $tool = 'access_dance_final/hpm_pose'
 $work = 'access_dance_final/work/hpm_pose_rerun'
 $report = 'access_dance_final/report/hpm_pose_pilot'
-$video = 'C:/Users/smsmv/AI_ML_UnityProject/AI_ML_Python_Final/final_project/data/raw_videos/seated_choreo.mp4'
+$video = 'data/raw_videos/seated_choreo.mp4'
 $provenance = 'access_dance_final/report/rgb_hpm_development/provenance/rgb_manifest.json'
 $rtm = 'C:/path/to/end2end.onnx'
 $detector = 'C:/path/to/maskrcnn_resnet50_fpn_coco-bf2d0c1e.pth'

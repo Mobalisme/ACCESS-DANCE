@@ -1,0 +1,16 @@
+model,registered,trainable
+square,125560,125560
+hexagonal,125560,125560
+particle,125560,125560
+molecular,125560,125560
+continuous,125560,125560
+body_part_direct,15275,15275
+body_distance,15275,15275
+body_signed,15275,15275
+body_assembly,15275,15275
+body_tracked,15275,15275
+body_temporal,15275,15275
+aux_gate,125768,125768
+aux_only,125768,125760
+frozen_random,274592,117088
+frozen_imagenet,274592,117088

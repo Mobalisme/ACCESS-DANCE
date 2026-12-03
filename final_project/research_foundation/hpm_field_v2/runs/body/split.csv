@@ -1,0 +1,505 @@
+index,actor,action,step,split
+0,0,Forward Reach,0,train
+1,0,Forward Reach,1,train
+2,0,Forward Reach,2,train
+3,0,Forward Reach,3,train
+4,0,Forward Reach,4,train
+5,0,Forward Reach,5,train
+6,0,Forward Reach,6,train
+7,0,Forward Reach,7,train
+8,0,Side Reach,0,train
+9,0,Side Reach,1,train
+10,0,Side Reach,2,train
+11,0,Side Reach,3,train
+12,0,Side Reach,4,train
+13,0,Side Reach,5,train
+14,0,Side Reach,6,train
+15,0,Side Reach,7,train
+16,0,Arm Cross,0,train
+17,0,Arm Cross,1,train
+18,0,Arm Cross,2,train
+19,0,Arm Cross,3,train
+20,0,Arm Cross,4,train
+21,0,Arm Cross,5,train
+22,0,Arm Cross,6,train
+23,0,Arm Cross,7,train
+24,0,Clap,0,train
+25,0,Clap,1,train
+26,0,Clap,2,train
+27,0,Clap,3,train
+28,0,Clap,4,train
+29,0,Clap,5,train
+30,0,Clap,6,train
+31,0,Clap,7,train
+32,0,Arm Wave,0,train
+33,0,Arm Wave,1,train
+34,0,Arm Wave,2,train
+35,0,Arm Wave,3,train
+36,0,Arm Wave,4,train
+37,0,Arm Wave,5,train
+38,0,Arm Wave,6,train
+39,0,Arm Wave,7,train
+40,0,Arm Circle,0,train
+41,0,Arm Circle,1,train
+42,0,Arm Circle,2,train
+43,0,Arm Circle,3,train
+44,0,Arm Circle,4,train
+45,0,Arm Circle,5,train
+46,0,Arm Circle,6,train
+47,0,Arm Circle,7,train
+48,0,Elbow Flexion,0,train
+49,0,Elbow Flexion,1,train
+50,0,Elbow Flexion,2,train
+51,0,Elbow Flexion,3,train
+52,0,Elbow Flexion,4,train
+53,0,Elbow Flexion,5,train
+54,0,Elbow Flexion,6,train
+55,0,Elbow Flexion,7,train
+56,0,Torso Twist,0,train
+57,0,Torso Twist,1,train
+58,0,Torso Twist,2,train
+59,0,Torso Twist,3,train
+60,0,Torso Twist,4,train
+61,0,Torso Twist,5,train
+62,0,Torso Twist,6,train
+63,0,Torso Twist,7,train
+64,0,Side Lean,0,train
+65,0,Side Lean,1,train
+66,0,Side Lean,2,train
+67,0,Side Lean,3,train
+68,0,Side Lean,4,train
+69,0,Side Lean,5,train
+70,0,Side Lean,6,train
+71,0,Side Lean,7,train
+72,1,Forward Reach,0,train
+73,1,Forward Reach,1,train
+74,1,Forward Reach,2,train
+75,1,Forward Reach,3,train
+76,1,Forward Reach,4,train
+77,1,Forward Reach,5,train
+78,1,Forward Reach,6,train
+79,1,Forward Reach,7,train
+80,1,Side Reach,0,train
+81,1,Side Reach,1,train
+82,1,Side Reach,2,train
+83,1,Side Reach,3,train
+84,1,Side Reach,4,train
+85,1,Side Reach,5,train
+86,1,Side Reach,6,train
+87,1,Side Reach,7,train
+88,1,Arm Cross,0,train
+89,1,Arm Cross,1,train
+90,1,Arm Cross,2,train
+91,1,Arm Cross,3,train
+92,1,Arm Cross,4,train
+93,1,Arm Cross,5,train
+94,1,Arm Cross,6,train
+95,1,Arm Cross,7,train
+96,1,Clap,0,train
+97,1,Clap,1,train
+98,1,Clap,2,train
+99,1,Clap,3,train
+100,1,Clap,4,train
+101,1,Clap,5,train
+102,1,Clap,6,train
+103,1,Clap,7,train
+104,1,Arm Wave,0,train
+105,1,Arm Wave,1,train
+106,1,Arm Wave,2,train
+107,1,Arm Wave,3,train
+108,1,Arm Wave,4,train
+109,1,Arm Wave,5,train
+110,1,Arm Wave,6,train
+111,1,Arm Wave,7,train
+112,1,Arm Circle,0,train
+113,1,Arm Circle,1,train
+114,1,Arm Circle,2,train
+115,1,Arm Circle,3,train
+116,1,Arm Circle,4,train
+117,1,Arm Circle,5,train
+118,1,Arm Circle,6,train
+119,1,Arm Circle,7,train
+120,1,Elbow Flexion,0,train
+121,1,Elbow Flexion,1,train
+122,1,Elbow Flexion,2,train
+123,1,Elbow Flexion,3,train
+124,1,Elbow Flexion,4,train
+125,1,Elbow Flexion,5,train
+126,1,Elbow Flexion,6,train
+127,1,Elbow Flexion,7,train
+128,1,Torso Twist,0,train
+129,1,Torso Twist,1,train
+130,1,Torso Twist,2,train
+131,1,Torso Twist,3,train
+132,1,Torso Twist,4,train
+133,1,Torso Twist,5,train
+134,1,Torso Twist,6,train
+135,1,Torso Twist,7,train
+136,1,Side Lean,0,train
+137,1,Side Lean,1,train
+138,1,Side Lean,2,train
+139,1,Side Lean,3,train
+140,1,Side Lean,4,train
+141,1,Side Lean,5,train
+142,1,Side Lean,6,train
+143,1,Side Lean,7,train
+144,2,Forward Reach,0,train
+145,2,Forward Reach,1,train
+146,2,Forward Reach,2,train
+147,2,Forward Reach,3,train
+148,2,Forward Reach,4,train
+149,2,Forward Reach,5,train
+150,2,Forward Reach,6,train
+151,2,Forward Reach,7,train
+152,2,Side Reach,0,train
+153,2,Side Reach,1,train
+154,2,Side Reach,2,train
+155,2,Side Reach,3,train
+156,2,Side Reach,4,train
+157,2,Side Reach,5,train
+158,2,Side Reach,6,train
+159,2,Side Reach,7,train
+160,2,Arm Cross,0,train
+161,2,Arm Cross,1,train
+162,2,Arm Cross,2,train
+163,2,Arm Cross,3,train
+164,2,Arm Cross,4,train
+165,2,Arm Cross,5,train
+166,2,Arm Cross,6,train
+167,2,Arm Cross,7,train
+168,2,Clap,0,train
+169,2,Clap,1,train
+170,2,Clap,2,train
+171,2,Clap,3,train
+172,2,Clap,4,train
+173,2,Clap,5,train
+174,2,Clap,6,train
+175,2,Clap,7,train
+176,2,Arm Wave,0,train
+177,2,Arm Wave,1,train
+178,2,Arm Wave,2,train
+179,2,Arm Wave,3,train
+180,2,Arm Wave,4,train
+181,2,Arm Wave,5,train
+182,2,Arm Wave,6,train
+183,2,Arm Wave,7,train
+184,2,Arm Circle,0,train
+185,2,Arm Circle,1,train
+186,2,Arm Circle,2,train
+187,2,Arm Circle,3,train
+188,2,Arm Circle,4,train
+189,2,Arm Circle,5,train
+190,2,Arm Circle,6,train
+191,2,Arm Circle,7,train
+192,2,Elbow Flexion,0,train
+193,2,Elbow Flexion,1,train
+194,2,Elbow Flexion,2,train
+195,2,Elbow Flexion,3,train
+196,2,Elbow Flexion,4,train
+197,2,Elbow Flexion,5,train
+198,2,Elbow Flexion,6,train
+199,2,Elbow Flexion,7,train
+200,2,Torso Twist,0,train
+201,2,Torso Twist,1,train
+202,2,Torso Twist,2,train
+203,2,Torso Twist,3,train
+204,2,Torso Twist,4,train
+205,2,Torso Twist,5,train
+206,2,Torso Twist,6,train
+207,2,Torso Twist,7,train
+208,2,Side Lean,0,train
+209,2,Side Lean,1,train
+210,2,Side Lean,2,train
+211,2,Side Lean,3,train
+212,2,Side Lean,4,train
+213,2,Side Lean,5,train
+214,2,Side Lean,6,train
+215,2,Side Lean,7,train
+216,3,Forward Reach,0,train
+217,3,Forward Reach,1,train
+218,3,Forward Reach,2,train
+219,3,Forward Reach,3,train
+220,3,Forward Reach,4,train
+221,3,Forward Reach,5,train
+222,3,Forward Reach,6,train
+223,3,Forward Reach,7,train
+224,3,Side Reach,0,train
+225,3,Side Reach,1,train
+226,3,Side Reach,2,train
+227,3,Side Reach,3,train
+228,3,Side Reach,4,train
+229,3,Side Reach,5,train
+230,3,Side Reach,6,train
+231,3,Side Reach,7,train
+232,3,Arm Cross,0,train
+233,3,Arm Cross,1,train
+234,3,Arm Cross,2,train
+235,3,Arm Cross,3,train
+236,3,Arm Cross,4,train
+237,3,Arm Cross,5,train
+238,3,Arm Cross,6,train
+239,3,Arm Cross,7,train
+240,3,Clap,0,train
+241,3,Clap,1,train
+242,3,Clap,2,train
+243,3,Clap,3,train
+244,3,Clap,4,train
+245,3,Clap,5,train
+246,3,Clap,6,train
+247,3,Clap,7,train
+248,3,Arm Wave,0,train
+249,3,Arm Wave,1,train
+250,3,Arm Wave,2,train
+251,3,Arm Wave,3,train
+252,3,Arm Wave,4,train
+253,3,Arm Wave,5,train
+254,3,Arm Wave,6,train
+255,3,Arm Wave,7,train
+256,3,Arm Circle,0,train
+257,3,Arm Circle,1,train
+258,3,Arm Circle,2,train
+259,3,Arm Circle,3,train
+260,3,Arm Circle,4,train
+261,3,Arm Circle,5,train
+262,3,Arm Circle,6,train
+263,3,Arm Circle,7,train
+264,3,Elbow Flexion,0,train
+265,3,Elbow Flexion,1,train
+266,3,Elbow Flexion,2,train
+267,3,Elbow Flexion,3,train
+268,3,Elbow Flexion,4,train
+269,3,Elbow Flexion,5,train
+270,3,Elbow Flexion,6,train
+271,3,Elbow Flexion,7,train
+272,3,Torso Twist,0,train
+273,3,Torso Twist,1,train
+274,3,Torso Twist,2,train
+275,3,Torso Twist,3,train
+276,3,Torso Twist,4,train
+277,3,Torso Twist,5,train
+278,3,Torso Twist,6,train
+279,3,Torso Twist,7,train
+280,3,Side Lean,0,train
+281,3,Side Lean,1,train
+282,3,Side Lean,2,train
+283,3,Side Lean,3,train
+284,3,Side Lean,4,train
+285,3,Side Lean,5,train
+286,3,Side Lean,6,train
+287,3,Side Lean,7,train
+288,4,Forward Reach,0,val
+289,4,Forward Reach,1,val
+290,4,Forward Reach,2,val
+291,4,Forward Reach,3,val
+292,4,Forward Reach,4,val
+293,4,Forward Reach,5,val
+294,4,Forward Reach,6,val
+295,4,Forward Reach,7,val
+296,4,Side Reach,0,val
+297,4,Side Reach,1,val
+298,4,Side Reach,2,val
+299,4,Side Reach,3,val
+300,4,Side Reach,4,val
+301,4,Side Reach,5,val
+302,4,Side Reach,6,val
+303,4,Side Reach,7,val
+304,4,Arm Cross,0,val
+305,4,Arm Cross,1,val
+306,4,Arm Cross,2,val
+307,4,Arm Cross,3,val
+308,4,Arm Cross,4,val
+309,4,Arm Cross,5,val
+310,4,Arm Cross,6,val
+311,4,Arm Cross,7,val
+312,4,Clap,0,val
+313,4,Clap,1,val
+314,4,Clap,2,val
+315,4,Clap,3,val
+316,4,Clap,4,val
+317,4,Clap,5,val
+318,4,Clap,6,val
+319,4,Clap,7,val
+320,4,Arm Wave,0,val
+321,4,Arm Wave,1,val
+322,4,Arm Wave,2,val
+323,4,Arm Wave,3,val
+324,4,Arm Wave,4,val
+325,4,Arm Wave,5,val
+326,4,Arm Wave,6,val
+327,4,Arm Wave,7,val
+328,4,Arm Circle,0,val
+329,4,Arm Circle,1,val
+330,4,Arm Circle,2,val
+331,4,Arm Circle,3,val
+332,4,Arm Circle,4,val
+333,4,Arm Circle,5,val
+334,4,Arm Circle,6,val
+335,4,Arm Circle,7,val
+336,4,Elbow Flexion,0,val
+337,4,Elbow Flexion,1,val
+338,4,Elbow Flexion,2,val
+339,4,Elbow Flexion,3,val
+340,4,Elbow Flexion,4,val
+341,4,Elbow Flexion,5,val
+342,4,Elbow Flexion,6,val
+343,4,Elbow Flexion,7,val
+344,4,Torso Twist,0,val
+345,4,Torso Twist,1,val
+346,4,Torso Twist,2,val
+347,4,Torso Twist,3,val
+348,4,Torso Twist,4,val
+349,4,Torso Twist,5,val
+350,4,Torso Twist,6,val
+351,4,Torso Twist,7,val
+352,4,Side Lean,0,val
+353,4,Side Lean,1,val
+354,4,Side Lean,2,val
+355,4,Side Lean,3,val
+356,4,Side Lean,4,val
+357,4,Side Lean,5,val
+358,4,Side Lean,6,val
+359,4,Side Lean,7,val
+360,5,Forward Reach,0,test
+361,5,Forward Reach,1,test
+362,5,Forward Reach,2,test
+363,5,Forward Reach,3,test
+364,5,Forward Reach,4,test
+365,5,Forward Reach,5,test
+366,5,Forward Reach,6,test
+367,5,Forward Reach,7,test
+368,5,Side Reach,0,test
+369,5,Side Reach,1,test
+370,5,Side Reach,2,test
+371,5,Side Reach,3,test
+372,5,Side Reach,4,test
+373,5,Side Reach,5,test
+374,5,Side Reach,6,test
+375,5,Side Reach,7,test
+376,5,Arm Cross,0,test
+377,5,Arm Cross,1,test
+378,5,Arm Cross,2,test
+379,5,Arm Cross,3,test
+380,5,Arm Cross,4,test
+381,5,Arm Cross,5,test
+382,5,Arm Cross,6,test
+383,5,Arm Cross,7,test
+384,5,Clap,0,test
+385,5,Clap,1,test
+386,5,Clap,2,test
+387,5,Clap,3,test
+388,5,Clap,4,test
+389,5,Clap,5,test
+390,5,Clap,6,test
+391,5,Clap,7,test
+392,5,Arm Wave,0,test
+393,5,Arm Wave,1,test
+394,5,Arm Wave,2,test
+395,5,Arm Wave,3,test
+396,5,Arm Wave,4,test
+397,5,Arm Wave,5,test
+398,5,Arm Wave,6,test
+399,5,Arm Wave,7,test
+400,5,Arm Circle,0,test
+401,5,Arm Circle,1,test
+402,5,Arm Circle,2,test
+403,5,Arm Circle,3,test
+404,5,Arm Circle,4,test
+405,5,Arm Circle,5,test
+406,5,Arm Circle,6,test
+407,5,Arm Circle,7,test
+408,5,Elbow Flexion,0,test
+409,5,Elbow Flexion,1,test
+410,5,Elbow Flexion,2,test
+411,5,Elbow Flexion,3,test
+412,5,Elbow Flexion,4,test
+413,5,Elbow Flexion,5,test
+414,5,Elbow Flexion,6,test
+415,5,Elbow Flexion,7,test
+416,5,Torso Twist,0,test
+417,5,Torso Twist,1,test
+418,5,Torso Twist,2,test
+419,5,Torso Twist,3,test
+420,5,Torso Twist,4,test
+421,5,Torso Twist,5,test
+422,5,Torso Twist,6,test
+423,5,Torso Twist,7,test
+424,5,Side Lean,0,test
+425,5,Side Lean,1,test
+426,5,Side Lean,2,test
+427,5,Side Lean,3,test
+428,5,Side Lean,4,test
+429,5,Side Lean,5,test
+430,5,Side Lean,6,test
+431,5,Side Lean,7,test
+432,6,Forward Reach,0,test
+433,6,Forward Reach,1,test
+434,6,Forward Reach,2,test
+435,6,Forward Reach,3,test
+436,6,Forward Reach,4,test
+437,6,Forward Reach,5,test
+438,6,Forward Reach,6,test
+439,6,Forward Reach,7,test
+440,6,Side Reach,0,test
+441,6,Side Reach,1,test
+442,6,Side Reach,2,test
+443,6,Side Reach,3,test
+444,6,Side Reach,4,test
+445,6,Side Reach,5,test
+446,6,Side Reach,6,test
+447,6,Side Reach,7,test
+448,6,Arm Cross,0,test
+449,6,Arm Cross,1,test
+450,6,Arm Cross,2,test
+451,6,Arm Cross,3,test
+452,6,Arm Cross,4,test
+453,6,Arm Cross,5,test
+454,6,Arm Cross,6,test
+455,6,Arm Cross,7,test
+456,6,Clap,0,test
+457,6,Clap,1,test
+458,6,Clap,2,test
+459,6,Clap,3,test
+460,6,Clap,4,test
+461,6,Clap,5,test
+462,6,Clap,6,test
+463,6,Clap,7,test
+464,6,Arm Wave,0,test
+465,6,Arm Wave,1,test
+466,6,Arm Wave,2,test
+467,6,Arm Wave,3,test
+468,6,Arm Wave,4,test
+469,6,Arm Wave,5,test
+470,6,Arm Wave,6,test
+471,6,Arm Wave,7,test
+472,6,Arm Circle,0,test
+473,6,Arm Circle,1,test
+474,6,Arm Circle,2,test
+475,6,Arm Circle,3,test
+476,6,Arm Circle,4,test
+477,6,Arm Circle,5,test
+478,6,Arm Circle,6,test
+479,6,Arm Circle,7,test
+480,6,Elbow Flexion,0,test
+481,6,Elbow Flexion,1,test
+482,6,Elbow Flexion,2,test
+483,6,Elbow Flexion,3,test
+484,6,Elbow Flexion,4,test
+485,6,Elbow Flexion,5,test
+486,6,Elbow Flexion,6,test
+487,6,Elbow Flexion,7,test
+488,6,Torso Twist,0,test
+489,6,Torso Twist,1,test
+490,6,Torso Twist,2,test
+491,6,Torso Twist,3,test
+492,6,Torso Twist,4,test
+493,6,Torso Twist,5,test
+494,6,Torso Twist,6,test
+495,6,Torso Twist,7,test
+496,6,Side Lean,0,test
+497,6,Side Lean,1,test
+498,6,Side Lean,2,test
+499,6,Side Lean,3,test
+500,6,Side Lean,4,test
+501,6,Side Lean,5,test
+502,6,Side Lean,6,test
+503,6,Side Lean,7,test

@@ -1,0 +1,65 @@
+[
+  {
+    "clip": "ballet_0911",
+    "youtube_id": "YDJTtw6HpEY",
+    "role": "train",
+    "sha256": "f52ee21b5756fd5f9933c07bef565f25e7c916606ac80c3beb1dcaacb2d33745",
+    "player": [
+      18,
+      72,
+      750,
+      472
+    ],
+    "person": [
+      237,
+      76,
+      554,
+      463
+    ],
+    "joint_xy": "original recording pixels",
+    "labels": "model_pseudo",
+    "action_labels": "unreviewed"
+  },
+  {
+    "clip": "ballet_1607",
+    "youtube_id": "YDJTtw6HpEY",
+    "role": "train",
+    "sha256": "3b7b1b78715aa6c1bafb1a6c4c9d3bbc3a2652b7dca2161979bda458e7b32aa2",
+    "player": [
+      18,
+      72,
+      750,
+      472
+    ],
+    "person": [
+      237,
+      76,
+      554,
+      463
+    ],
+    "joint_xy": "original recording pixels",
+    "labels": "model_pseudo",
+    "action_labels": "unreviewed"
+  },
+  {
+    "clip": "chelsie_0256_take2",
+    "youtube_id": "ujC-kNgPg08",
+    "role": "validation",
+    "sha256": "a160c3efca6af24cd0a346c70e8bd7db7c558639752103d98b8476900d248bf5",
+    "player": [
+      20,
+      73,
+      725,
+      462
+    ],
+    "person": [
+      238,
+      110,
+      573,
+      451
+    ],
+    "joint_xy": "original recording pixels",
+    "labels": "model_pseudo",
+    "action_labels": "unreviewed"
+  }
+]

@@ -11,11 +11,7 @@ conda activate ai_ml_final
 python -B .\access_dance_final\tools\annotate.py
 ```
 
-Git 복제본은 영상 없이 관리한다. 분석용 MP4가 복제본의 `data/raw_videos/seated_choreo.mp4`에 없으면 기존 영상이 있는 프로젝트 루트를 지정한다. 영상은 원래 위치에서 읽는다. 시작 주소는 재생 준비가 끝나면 표시된다.
-
-```powershell
-& "$env:USERPROFILE\miniconda3\Scripts\conda.exe" run -n ai_ml_final --no-capture-output python -B .\access_dance_final\tools\annotate.py --video-root 'C:\Users\smsmv\AI_ML_UnityProject\AI_ML_Python_Final\final_project'
-```
+라벨링 도구는 기본으로 현재 프로젝트의 `data/raw_videos/seated_choreo.mp4`를 읽는다. 영상은 Git 제외 대상이므로 새 PC에서 복제할 때 해당 위치에 별도로 복사한다. 시작 주소는 재생 준비가 끝나면 표시된다.
 
 기존 클립의 MPEG-4 Part 2 코덱은 Chrome에서 재생되지 않아, 처음 실행 시 OpenCV로 프레임 수와 FPS를 유지한 무음 WebM 사본을 시스템 임시 폴더에 만든다. 원본과 Git 저장소에는 영상 파일을 쓰지 않는다. 브라우저에서 바로 재생되는 영상은 `playback_conversion`을 비워 등록한다.
 

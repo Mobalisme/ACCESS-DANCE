@@ -1,0 +1,13 @@
+clip,time_s,frame,joint,teacher_gap_px,ground_truth
+ballet_0911,88.003,2573,left_elbow,125.3611179328811,unreviewed
+ballet_0911,88.003,2573,right_elbow,108.07307434008806,unreviewed
+ballet_0911,88.003,2573,left_wrist,188.02766352258004,unreviewed
+ballet_0911,88.003,2573,right_wrist,177.52599131635296,unreviewed
+ballet_1607,55.02,1617,left_elbow,34.341733427150366,unreviewed
+ballet_1607,68.517,2022,right_elbow,13.426587296459335,unreviewed
+ballet_1607,55.02,1617,left_wrist,59.10829777262899,unreviewed
+ballet_1607,37.519,1092,right_wrist,20.57844746436246,unreviewed
+chelsie_0256_take2,143.009,3429,left_elbow,29.255845703200883,unreviewed
+chelsie_0256_take2,81.531,1955,right_elbow,21.157416504311954,unreviewed
+chelsie_0256_take2,143.009,3429,left_wrist,62.56395944296622,unreviewed
+chelsie_0256_take2,38.538000000000004,924,right_wrist,60.030512014092594,unreviewed

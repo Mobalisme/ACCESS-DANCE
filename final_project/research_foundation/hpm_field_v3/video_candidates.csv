@@ -1,0 +1,6 @@
+candidate,url,proposed_role,source_group,priority,local_media,annotation
+ZT chair dance,https://www.youtube.com/watch?v=PzQNtx7XrfU,train,zt_studio,check arm cross near 6m18s and 8m25s plus forward punches near 19m38s,missing,unreviewed
+Gentle wheelchair dance,https://www.youtube.com/watch?v=RuGD2x4Gv50,train,gentle_show_pending_identity,review upper-body movement and subject,missing,unreviewed
+Fun gentle seated dance,https://www.youtube.com/watch?v=NLeZo3wsYyI,train,gentle_show_pending_identity,check for duplicate episode and keep with related footage,missing,unreviewed
+Chelsie Hill I Don't Care,https://www.notbroken.io/videos/wheelchair-dance-lesson-i-dont-care/,development_if_subject_disjoint,chelsie_hill,review arm reaches and source identity,missing,unreviewed
+Seated Chair Burlesque,https://virtualvillagehall.royalvoluntaryservice.org.uk/activity-listing/seated-chair-burlesque,test_if_subject_disjoint,crystal_blossom_sisters,hold entire recording and performers before frame annotation,missing,unreviewed

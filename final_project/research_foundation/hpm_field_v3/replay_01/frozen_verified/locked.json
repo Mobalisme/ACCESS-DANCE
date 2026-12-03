@@ -1,0 +1,47 @@
+{
+  "square": {
+    "temperature": 0.552,
+    "drift": 0.5,
+    "transfer": 0.5,
+    "neighbors": 6,
+    "rule": "topk",
+    "k": 8,
+    "radius": 0.25
+  },
+  "hexagonal": {
+    "temperature": 1.512,
+    "drift": 0.5,
+    "transfer": 0.5,
+    "neighbors": 6,
+    "rule": "local",
+    "k": 32,
+    "radius": 0.25
+  },
+  "particle": {
+    "temperature": 0.92,
+    "drift": 0.5,
+    "transfer": 0.5,
+    "neighbors": 6,
+    "rule": "local",
+    "k": 16,
+    "radius": 0.25
+  },
+  "molecular": {
+    "temperature": 0.552,
+    "drift": 0.75,
+    "transfer": 0.5,
+    "neighbors": 6,
+    "rule": "local",
+    "k": 8,
+    "radius": 0.25
+  },
+  "continuous": {
+    "temperature": 1.0,
+    "drift": 0.5,
+    "transfer": 0.5,
+    "neighbors": 6,
+    "rule": "local",
+    "k": 16,
+    "radius": 0.25
+  }
+}

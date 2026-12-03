@@ -1,4 +1,5 @@
-/final_project/data/raw_videos/
+/final_project/data/raw_videos/*
+!/final_project/data/raw_videos/.gitkeep
 /final_project/research_foundation/hpm_v3/external/
 /final_project/data/output/ACCESS_DANCE/update_backup_*/
 *.mp4

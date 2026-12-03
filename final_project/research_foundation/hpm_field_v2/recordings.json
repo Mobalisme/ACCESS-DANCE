@@ -1,0 +1,20 @@
+[
+  {
+    "recording": "pexels_8527465",
+    "source_id": "8527465",
+    "split": "test",
+    "video": "research_foundation/inmeoreo2/ACCESS_DANCE/results/action_demo/wheelchair_input.mp4",
+    "frames": [
+      30,
+      220,
+      400,
+      590
+    ],
+    "box": [
+      55,
+      65,
+      435,
+      665
+    ]
+  }
+]

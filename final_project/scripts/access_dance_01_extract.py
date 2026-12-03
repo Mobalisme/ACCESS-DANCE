@@ -20,7 +20,24 @@ if os.name == "nt" and conda_bin.is_dir() and str(conda_bin) not in os.get_exec_
 import cv2
 import numpy as np
 
-COURSE = Path.home() / "AI_ML_UnityProject" / "AI_ML_Python_Final" / "final_project"
+COURSE = Path(__file__).resolve().parents[1]
+
+
+def recorded_course(info):
+    course = Path(info["course"])
+    legacy = Path.home() / "AI_ML_UnityProject" / "AI_ML_Python_Final" / "final_project"
+    return COURSE if course == legacy else course
+
+
+def recorded_video(info):
+    video = Path(info["video"])
+    course = Path(info["course"])
+    if recorded_course(info) != course:
+        if video.is_relative_to(course):
+            return COURSE / video.relative_to(course)
+        if video.parts[-3:] == ("results", "sit_down_aj", "seated_choreo.mp4"):
+            return COURSE / "data/raw_videos/seated_choreo.mp4"
+    return video
 
 
 @contextmanager

@@ -1,0 +1,181 @@
+held,method,label,train,count,hits
+stop_1,original,Arm Raise,4,3,2
+stop_1,original,Arm Lower,4,3,1
+stop_1,original,Side Reach,4,0,0
+stop_1,original,Forward Reach,0,1,0
+stop_1,original,Arm Cross,0,1,0
+stop_1,original,Arm Circle,0,0,0
+stop_1,original,Arm Wave,2,0,0
+stop_1,original,Torso Twist,0,0,0
+stop_1,original,Side Lean,3,3,3
+stop_1,original,Clap,4,0,0
+stop_1,original,Neutral,2,0,0
+stop_1,original,Transition,0,0,0
+stop_1,original,Arm Sweep,0,0,0
+stop_1,original,Diagonal Reach,0,0,0
+stop_1,original,Backward Reach,0,0,0
+stop_1,original,Elbow Flex,0,0,0
+stop_1,original,Elbow Extend,0,0,0
+stop_1,original,Forearm Roll,0,0,0
+stop_1,original,Wrist Wave,0,0,0
+stop_1,original,Shoulder Shrug,0,0,0
+stop_1,original,Shoulder Roll,0,0,0
+stop_1,original,Forward Lean,0,0,0
+stop_1,original,Backward Lean,0,0,0
+stop_1,original,Torso Bounce,0,0,0
+stop_1,original,Head Nod,0,0,0
+stop_1,original,Head Turn,0,0,0
+stop_1,original,Head Tilt,0,0,0
+stop_1,original,Hand Open,0,0,0
+stop_1,original,Hand Close,0,0,0
+stop_1,original,Finger Point,0,0,0
+stop_1,two_controls,Arm Raise,5,3,2
+stop_1,two_controls,Arm Lower,5,3,1
+stop_1,two_controls,Side Reach,4,0,0
+stop_1,two_controls,Forward Reach,0,1,0
+stop_1,two_controls,Arm Cross,0,1,0
+stop_1,two_controls,Arm Circle,0,0,0
+stop_1,two_controls,Arm Wave,2,0,0
+stop_1,two_controls,Torso Twist,0,0,0
+stop_1,two_controls,Side Lean,3,3,3
+stop_1,two_controls,Clap,4,0,0
+stop_1,two_controls,Neutral,2,0,0
+stop_1,two_controls,Transition,0,0,0
+stop_1,two_controls,Arm Sweep,0,0,0
+stop_1,two_controls,Diagonal Reach,0,0,0
+stop_1,two_controls,Backward Reach,0,0,0
+stop_1,two_controls,Elbow Flex,0,0,0
+stop_1,two_controls,Elbow Extend,0,0,0
+stop_1,two_controls,Forearm Roll,0,0,0
+stop_1,two_controls,Wrist Wave,0,0,0
+stop_1,two_controls,Shoulder Shrug,0,0,0
+stop_1,two_controls,Shoulder Roll,0,0,0
+stop_1,two_controls,Forward Lean,0,0,0
+stop_1,two_controls,Backward Lean,0,0,0
+stop_1,two_controls,Torso Bounce,0,0,0
+stop_1,two_controls,Head Nod,0,0,0
+stop_1,two_controls,Head Turn,0,0,0
+stop_1,two_controls,Head Tilt,0,0,0
+stop_1,two_controls,Hand Open,0,0,0
+stop_1,two_controls,Hand Close,0,0,0
+stop_1,two_controls,Finger Point,0,0,0
+stop_1,two_positive,Arm Raise,4,3,2
+stop_1,two_positive,Arm Lower,4,3,1
+stop_1,two_positive,Side Reach,4,0,0
+stop_1,two_positive,Forward Reach,1,1,0
+stop_1,two_positive,Arm Cross,1,1,0
+stop_1,two_positive,Arm Circle,0,0,0
+stop_1,two_positive,Arm Wave,2,0,0
+stop_1,two_positive,Torso Twist,0,0,0
+stop_1,two_positive,Side Lean,3,3,3
+stop_1,two_positive,Clap,4,0,0
+stop_1,two_positive,Neutral,2,0,0
+stop_1,two_positive,Transition,0,0,0
+stop_1,two_positive,Arm Sweep,0,0,0
+stop_1,two_positive,Diagonal Reach,0,0,0
+stop_1,two_positive,Backward Reach,0,0,0
+stop_1,two_positive,Elbow Flex,0,0,0
+stop_1,two_positive,Elbow Extend,0,0,0
+stop_1,two_positive,Forearm Roll,0,0,0
+stop_1,two_positive,Wrist Wave,0,0,0
+stop_1,two_positive,Shoulder Shrug,0,0,0
+stop_1,two_positive,Shoulder Roll,0,0,0
+stop_1,two_positive,Forward Lean,0,0,0
+stop_1,two_positive,Backward Lean,0,0,0
+stop_1,two_positive,Torso Bounce,0,0,0
+stop_1,two_positive,Head Nod,0,0,0
+stop_1,two_positive,Head Turn,0,0,0
+stop_1,two_positive,Head Tilt,0,0,0
+stop_1,two_positive,Hand Open,0,0,0
+stop_1,two_positive,Hand Close,0,0,0
+stop_1,two_positive,Finger Point,0,0,0
+stop_2,original,Arm Raise,4,1,1
+stop_2,original,Arm Lower,4,1,1
+stop_2,original,Side Reach,4,0,0
+stop_2,original,Forward Reach,0,1,0
+stop_2,original,Arm Cross,0,1,0
+stop_2,original,Arm Circle,0,0,0
+stop_2,original,Arm Wave,2,0,0
+stop_2,original,Torso Twist,0,0,0
+stop_2,original,Side Lean,3,0,0
+stop_2,original,Clap,4,0,0
+stop_2,original,Neutral,2,0,0
+stop_2,original,Transition,0,0,0
+stop_2,original,Arm Sweep,0,0,0
+stop_2,original,Diagonal Reach,0,0,0
+stop_2,original,Backward Reach,0,0,0
+stop_2,original,Elbow Flex,0,0,0
+stop_2,original,Elbow Extend,0,0,0
+stop_2,original,Forearm Roll,0,0,0
+stop_2,original,Wrist Wave,0,0,0
+stop_2,original,Shoulder Shrug,0,0,0
+stop_2,original,Shoulder Roll,0,0,0
+stop_2,original,Forward Lean,0,0,0
+stop_2,original,Backward Lean,0,0,0
+stop_2,original,Torso Bounce,0,0,0
+stop_2,original,Head Nod,0,0,0
+stop_2,original,Head Turn,0,0,0
+stop_2,original,Head Tilt,0,0,0
+stop_2,original,Hand Open,0,0,0
+stop_2,original,Hand Close,0,0,0
+stop_2,original,Finger Point,0,0,0
+stop_2,two_controls,Arm Raise,5,1,1
+stop_2,two_controls,Arm Lower,5,1,1
+stop_2,two_controls,Side Reach,4,0,0
+stop_2,two_controls,Forward Reach,0,1,0
+stop_2,two_controls,Arm Cross,0,1,0
+stop_2,two_controls,Arm Circle,0,0,0
+stop_2,two_controls,Arm Wave,2,0,0
+stop_2,two_controls,Torso Twist,0,0,0
+stop_2,two_controls,Side Lean,3,0,0
+stop_2,two_controls,Clap,4,0,0
+stop_2,two_controls,Neutral,2,0,0
+stop_2,two_controls,Transition,0,0,0
+stop_2,two_controls,Arm Sweep,0,0,0
+stop_2,two_controls,Diagonal Reach,0,0,0
+stop_2,two_controls,Backward Reach,0,0,0
+stop_2,two_controls,Elbow Flex,0,0,0
+stop_2,two_controls,Elbow Extend,0,0,0
+stop_2,two_controls,Forearm Roll,0,0,0
+stop_2,two_controls,Wrist Wave,0,0,0
+stop_2,two_controls,Shoulder Shrug,0,0,0
+stop_2,two_controls,Shoulder Roll,0,0,0
+stop_2,two_controls,Forward Lean,0,0,0
+stop_2,two_controls,Backward Lean,0,0,0
+stop_2,two_controls,Torso Bounce,0,0,0
+stop_2,two_controls,Head Nod,0,0,0
+stop_2,two_controls,Head Turn,0,0,0
+stop_2,two_controls,Head Tilt,0,0,0
+stop_2,two_controls,Hand Open,0,0,0
+stop_2,two_controls,Hand Close,0,0,0
+stop_2,two_controls,Finger Point,0,0,0
+stop_2,two_positive,Arm Raise,4,1,1
+stop_2,two_positive,Arm Lower,4,1,1
+stop_2,two_positive,Side Reach,4,0,0
+stop_2,two_positive,Forward Reach,1,1,0
+stop_2,two_positive,Arm Cross,1,1,0
+stop_2,two_positive,Arm Circle,0,0,0
+stop_2,two_positive,Arm Wave,2,0,0
+stop_2,two_positive,Torso Twist,0,0,0
+stop_2,two_positive,Side Lean,3,0,0
+stop_2,two_positive,Clap,4,0,0
+stop_2,two_positive,Neutral,2,0,0
+stop_2,two_positive,Transition,0,0,0
+stop_2,two_positive,Arm Sweep,0,0,0
+stop_2,two_positive,Diagonal Reach,0,0,0
+stop_2,two_positive,Backward Reach,0,0,0
+stop_2,two_positive,Elbow Flex,0,0,0
+stop_2,two_positive,Elbow Extend,0,0,0
+stop_2,two_positive,Forearm Roll,0,0,0
+stop_2,two_positive,Wrist Wave,0,0,0
+stop_2,two_positive,Shoulder Shrug,0,0,0
+stop_2,two_positive,Shoulder Roll,0,0,0
+stop_2,two_positive,Forward Lean,0,0,0
+stop_2,two_positive,Backward Lean,0,0,0
+stop_2,two_positive,Torso Bounce,0,0,0
+stop_2,two_positive,Head Nod,0,0,0
+stop_2,two_positive,Head Turn,0,0,0
+stop_2,two_positive,Head Tilt,0,0,0
+stop_2,two_positive,Hand Open,0,0,0
+stop_2,two_positive,Hand Close,0,0,0
+stop_2,two_positive,Finger Point,0,0,0
