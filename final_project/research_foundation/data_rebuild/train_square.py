@@ -142,7 +142,7 @@ def teacher_baselines(holdouts,out):
     write_json(out/"teacher_results.json",reports)
 
 
-def run(data,out,baseline,steps,seeds,teachers):
+def run(data,out,baseline,steps,seeds,teachers,full_steps=0):
     if not torch.cuda.is_available():
         raise RuntimeError("Square training requires the existing CUDA environment")
     device=torch.device("cuda:0")
@@ -156,6 +156,7 @@ def run(data,out,baseline,steps,seeds,teachers):
     n=min(len(human),len(pseudo))
     out.mkdir(parents=True,exist_ok=False)
     protocol=dict(training_budget=n,steps=steps,seeds=seeds,held_out=sorted(holdout),
+                  full_condition=dict(people=len(human),steps=full_steps) if full_steps else None,
                   fixed_decoder="top1",normalizer="max side of annotated person box",
                   purpose="bbox-conditioned 2D benchmark; pretraining exposure not independently audited")
     write_json(out/"protocol.json",protocol)
@@ -165,7 +166,11 @@ def run(data,out,baseline,steps,seeds,teachers):
         h=[human[i] for i in rng.permutation(len(human))[:n]]
         p=[pseudo[i] for i in rng.permutation(len(pseudo))[:n]]
         mix=h[:n//2]+p[:n-n//2]
-        for kind,rows,strength in (("A",None,0.),("B",h,0.),("C",p,0.),("D",mix,0.),("E",mix,1.)):
+        plan=[("A",None,0.),("B",h,0.),("C",p,0.),("D",mix,0.),("E",mix,1.)]
+        if full_steps:
+            # 2026-12-09: unmatched condition — every COCO person, not capped at the pseudo-label count.
+            plan.append(("B_full",human,0.))
+        for kind,rows,strength in plan:
             if rows is None:
                 checkpoint=baseline/f"matched_A_seed{seed}_round0.pt"
                 weights=torch.load(checkpoint,map_location=device,weights_only=True)
@@ -174,7 +179,7 @@ def run(data,out,baseline,steps,seeds,teachers):
                 model=CompetitionField().to(device)
                 model.load_state_dict(weights["state"])
             else:
-                model=fit(rows,steps,seed,strength,device)
+                model=fit(rows,full_steps if kind=="B_full" else steps,seed,strength,device)
                 torch.save(dict(state=model.state_dict(),strength=strength),out/f"{kind}_{seed}.pt")
             for dataset,reference in holdout.items():
                 pred,candidates=measure(model,strength,reference,device)
@@ -200,8 +205,11 @@ if __name__=="__main__":
     parser.add_argument("--steps",type=int,default=400)
     parser.add_argument("--seeds",type=int,nargs="+",default=[416,417])
     parser.add_argument("--teachers",action="store_true")
+    parser.add_argument("--full-steps",type=int,default=0,help="also train B_full on all public people for this many steps")
     args=parser.parse_args()
     if not 1<=args.steps<=5000 or not 1<=len(set(args.seeds))==len(args.seeds)<=4:
         parser.error("Use 1..5000 steps and 1..4 distinct seeds")
     args.out.resolve().relative_to(WORK.resolve())
-    run(args.data,args.out,args.baseline,args.steps,args.seeds,args.teachers)
+    if not 0<=args.full_steps<=50000:
+        parser.error("--full-steps must be 0..50000")
+    run(args.data,args.out,args.baseline,args.steps,args.seeds,args.teachers,args.full_steps)

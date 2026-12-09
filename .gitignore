@@ -15,3 +15,9 @@
 *.pth
 __pycache__/
 *.pyc
+# 2026-12-09: public datasets and raw captures stay local (licenses; course rule: no videos in repo)
+/final_project/data/public_datasets/
+/final_project/data/capture_videos/
+/final_project/research_foundation/data_rebuild/audit_20261209/sampled_UIW*
+*.zip
+*.partial

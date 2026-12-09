@@ -1,0 +1,792 @@
+{
+  "catalog_loaded": true,
+  "inputs": [
+    "/home/claude/audit/project_actions_sit_down_aj.csv",
+    "/home/claude/audit/project_actions_v4_pseudo.csv"
+  ],
+  "babel_interval_count": 0,
+  "babel_unmapped": 0,
+  "training_support": {
+    "Arm Raise": {
+      "human": {
+        "merged_train_intervals": 10,
+        "independent_recordings": 1,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 1
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Arm Lower": {
+      "human": {
+        "merged_train_intervals": 10,
+        "independent_recordings": 1,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 1
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Side Reach": {
+      "human": {
+        "merged_train_intervals": 6,
+        "independent_recordings": 1,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 1
+      },
+      "pseudo": {
+        "merged_train_intervals": 45,
+        "independent_recordings": 3,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 3
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Forward Reach": {
+      "human": {
+        "merged_train_intervals": 2,
+        "independent_recordings": 1,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 1
+      },
+      "pseudo": {
+        "merged_train_intervals": 14,
+        "independent_recordings": 3,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 3
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Arm Cross": {
+      "human": {
+        "merged_train_intervals": 2,
+        "independent_recordings": 1,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 1
+      },
+      "pseudo": {
+        "merged_train_intervals": 3,
+        "independent_recordings": 1,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 1
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Arm Circle": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 85,
+        "independent_recordings": 3,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 3
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Arm Wave": {
+      "human": {
+        "merged_train_intervals": 4,
+        "independent_recordings": 1,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 1
+      },
+      "pseudo": {
+        "merged_train_intervals": 86,
+        "independent_recordings": 3,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 3
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Torso Twist": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 2,
+        "independent_recordings": 1,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 1
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Side Lean": {
+      "human": {
+        "merged_train_intervals": 6,
+        "independent_recordings": 1,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 1
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Clap": {
+      "human": {
+        "merged_train_intervals": 6,
+        "independent_recordings": 1,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 1
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Neutral": {
+      "human": {
+        "merged_train_intervals": 3,
+        "independent_recordings": 1,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 1
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Transition": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Arm Sweep": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Diagonal Reach": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Backward Reach": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Elbow Flex": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 89,
+        "independent_recordings": 3,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 3
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Elbow Extend": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 83,
+        "independent_recordings": 3,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 3
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Forearm Roll": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Wrist Wave": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Shoulder Shrug": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Shoulder Roll": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Forward Lean": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Backward Lean": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Torso Bounce": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Head Nod": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Head Turn": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Head Tilt": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Hand Open": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Hand Close": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    },
+    "Finger Point": {
+      "human": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "pseudo": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "mocap": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      },
+      "synthetic": {
+        "merged_train_intervals": 0,
+        "independent_recordings": 0,
+        "confirmed_person_ids": 0,
+        "recordings_with_unknown_person": 0
+      }
+    }
+  },
+  "uncertainty": "Overlapping intervals merged by label, provenance, split and recording/person; BABEL person identity unknown."
+}

@@ -1,0 +1,50 @@
+recording,person,start_s,end_s,label,split,reference_source,segment_id,annotation_status,tracking_quality,note
+sit_down_aj/clip_001,,6.062239,8.453455,Neutral,train,human,V3_01,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,18.153038,18.826620,Arm Raise,train,human,V3_02,legacy_reviewed,low_visibility,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,19.264448,19.938030,Arm Lower,train,human,V3_03,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,20.207463,20.881045,Arm Raise,train,human,V3_04,legacy_reviewed,low_visibility,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,21.184157,21.824060,Arm Lower,train,human,V3_05,legacy_reviewed,low_visibility,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,22.329247,22.868113,Arm Wave,train,human,V3_06,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,23.474337,23.979523,Arm Wave,train,human,V3_07,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,25.158292,26.101307,Neutral,train,human,V3_08,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,34.049576,34.453725,Arm Raise,train,human,V3_09,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,34.925232,35.262023,Arm Lower,train,human,V3_10,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,41.762091,42.031524,Arm Cross,train,human,V3_12,legacy_reviewed,low_visibility,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,42.031524,42.368315,Forward Reach,train,human,V3_13,legacy_reviewed,low_visibility,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,43.883874,44.456419,Arm Raise,train,human,V3_14,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,45.365755,45.938300,Arm Lower,train,human,V3_15,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,45.938300,46.477166,Arm Raise,train,human,V3_17,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,47.184427,47.790651,Arm Lower,train,human,V3_19,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,48.026404,48.632628,Arm Raise,train,human,V3_20,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,49.508285,50.080830,Arm Lower,train,human,V3_21,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,52.371009,53.078270,Side Lean,train,human,V3_22,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,53.516099,54.054964,Side Lean,train,human,V3_23,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,55.469487,55.974673,Side Lean,train,human,V3_24,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,63.417756,63.720868,Arm Raise,train,human,V3_25,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,63.720868,63.956621,Arm Lower,train,human,V3_26,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,64.428129,64.731241,Arm Raise,train,human,V3_27,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,64.731241,64.966994,Arm Lower,train,human,V3_28,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,78.169204,78.438637,Side Reach,train,human,V3_30,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,79.987876,80.290987,Clap,train,human,V3_31,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,82.379092,82.682204,Side Reach,train,human,V3_32,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,84.332480,84.601913,Clap,train,human,V3_33,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,91.000943,91.405092,Arm Raise,train,human,V3_34,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,92.954331,93.493197,Arm Lower,train,human,V3_35,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,99.622794,100.229018,Arm Wave,train,human,V3_36,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,100.666846,101.340428,Arm Wave,train,human,V3_37,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,102.317122,102.822309,Neutral,train,human,V3_38,legacy_reviewed,low_visibility,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,111.343123,111.612556,Arm Raise,train,human,V3_41,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,112.185100,112.454533,Arm Lower,train,human,V3_42,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,118.786205,119.055638,Arm Cross,train,human,V3_43,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,119.089317,119.493466,Forward Reach,train,human,V3_44,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,129.496161,129.933989,Side Lean,train,human,V3_45,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,130.641250,131.045399,Side Lean,train,human,V3_46,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,131.617944,132.022093,Side Lean,train,human,V3_47,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,155.226997,155.462751,Side Reach,train,human,V3_48,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,159.268490,159.571602,Clap,train,human,V3_49,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,159.571602,159.773676,Side Reach,train,human,V3_50,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,161.457632,161.828102,Clap,train,human,V3_51,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,161.828102,162.097535,Side Reach,train,human,V3_52,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,163.579415,163.882527,Clap,train,human,V3_53,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,167.856662,168.159774,Clap,train,human,V3_54,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3
+sit_down_aj/clip_001,,168.159774,168.395527,Side Reach,train,human,V3_55,legacy_reviewed,unchecked,person ID unconfirmed; legacy review from motion_labels_v3

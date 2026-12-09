@@ -4,6 +4,7 @@ param(
     [switch]$FullCocoImages,
     [ValidateRange(1,118287)][int]$TrainImages=192,
     [ValidateRange(1,5000)][int]$ValImages=64,
+    [string]$CocoBase,
     [string]$UiwZip,
     [string]$UiwEntry,
     [string]$Babel,
@@ -16,6 +17,7 @@ param(
     [switch]$TrainSquare,
     [switch]$Teachers,
     [ValidateRange(1,5000)][int]$Steps=400,
+    [ValidateRange(0,50000)][int]$FullSteps=0,
     [string]$Baseline=(Join-Path (Split-Path -Parent $PSScriptRoot) 'hpm_field_v4\runs\real_20261203_045929_462')
 )
 $ErrorActionPreference='Stop'
@@ -56,6 +58,7 @@ try {
         $poseDir=Join-Path $run 'pose'
         $poseArgs=@('-B',(Join-Path $PSScriptRoot 'pose_data.py'),$poseDir,'--train-images',$TrainImages,'--val-images',$ValImages)
         if ($Coco) { $poseArgs+=@('--coco') }
+        if ($CocoBase) { $poseArgs+=@('--coco-base',$CocoBase) }
         if ($FullCocoImages) { $poseArgs+=@('--full-images') }
         if ($UiwZip) { $poseArgs+=@('--uiw-zip',$UiwZip) }
         if ($UiwEntry) { $poseArgs+=@('--uiw-entry',$UiwEntry) }
@@ -65,6 +68,7 @@ try {
     if ($TrainSquare) {
         $trainArgs=@('-B',(Join-Path $PSScriptRoot 'train_square.py'),$poseDir,(Join-Path $run 'square'),'--baseline',$Baseline,'--steps',$Steps)
         if ($Teachers) { $trainArgs+=@('--teachers') }
+        if ($FullSteps -gt 0) { $trainArgs+=@('--full-steps',$FullSteps) }
         & $PythonExe @trainArgs
         if ($LASTEXITCODE -ne 0) { throw "Square experiment failed: $run" }
     }

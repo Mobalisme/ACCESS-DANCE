@@ -14,7 +14,11 @@ import zipfile
 
 ROOT=Path(__file__).resolve().parent
 WORK=ROOT/"work"
-COCO="https://images.cocodataset.org"
+# 2026-12-09: images.cocodataset.org is an S3 bucket with dots in its name, so the virtual-host
+# HTTPS endpoint presents an *.s3.amazonaws.com certificate and fails hostname verification.
+# Path-style S3 HTTPS reaches the same bucket with a matching certificate; TLS verification stays on.
+COCO_DEFAULT="https://s3.amazonaws.com/images.cocodataset.org"
+COCO=COCO_DEFAULT
 COCO_ARCHIVE=f"{COCO}/annotations/annotations_trainval2017.zip"
 NAMES=("nose","left_eye","right_eye","left_ear","right_ear","left_shoulder","right_shoulder",
        "left_elbow","right_elbow","left_wrist","right_wrist","left_hip","right_hip","left_knee",
@@ -68,6 +72,11 @@ def download(url,path,limit):
 
 def joint_names(document):
     cats=[c for c in document.get("categories",[]) if c.get("name")=="person" and "keypoints" in c]
+    # 2026-12-09: the public UIW sample (sampled_labels.json) stores the 17 names in a top-level
+    # "keypoints" list and leaves the single person category without one. Use it only in that case.
+    people=[c for c in document.get("categories",[]) if c.get("name")=="person"]
+    if not cats and len(people)==1 and isinstance(document.get("keypoints"),list):
+        cats=[dict(people[0],keypoints=document["keypoints"])]
     if len(cats)!=1:
         raise ValueError("Expected one person category with an explicit keypoint schema")
     cat=cats[0]
@@ -151,6 +160,7 @@ def emit(doc,dataset,official,split,out,materialize,limit,license_note):
 
 
 def coco_sample(out,train_n,val_n,full_images):
+    print(f"COCO base URL: {COCO}",flush=True)
     if full_images:
         print(f"Available storage: {shutil.disk_usage(out).free/10**9:.1f} GB. Full archives and extracted RGB coexist.",
               flush=True)
@@ -270,7 +280,13 @@ if __name__=="__main__":
     parser.add_argument("--uiw-images",type=Path)
     parser.add_argument("--uiw-zip",type=Path)
     parser.add_argument("--uiw-entry")
+    parser.add_argument("--coco-base",default=COCO_DEFAULT,
+                        help="HTTPS base URL that serves the official COCO bucket layout")
     args=parser.parse_args()
+    if not args.coco_base.startswith("https://"):
+        parser.error("--coco-base must use HTTPS")
+    COCO=args.coco_base.rstrip("/")
+    COCO_ARCHIVE=f"{COCO}/annotations/annotations_trainval2017.zip"
     if (not (args.coco or args.uiw_json or args.uiw_zip) or bool(args.uiw_json)!=bool(args.uiw_images)
             or (args.uiw_json and args.uiw_zip)):
         parser.error("Supply --coco and/or one UIW source: a ZIP or the JSON and image paths.")
@@ -279,9 +295,10 @@ if __name__=="__main__":
     args.out.resolve().relative_to(WORK.resolve())
     args.out.mkdir(parents=True,exist_ok=False)
     if args.uiw_json:
-        import_uiw(args.out,args.uiw_json,args.uiw_images,args.val_images)
+        # 2026-12-09: evaluate on every UIW image instead of capping it with the COCO val count.
+        import_uiw(args.out,args.uiw_json,args.uiw_images,0)
     if args.uiw_zip:
-        import_uiw_zip(args.out,args.uiw_zip,args.uiw_entry,args.val_images)
+        import_uiw_zip(args.out,args.uiw_zip,args.uiw_entry,0)
     if args.coco:
         coco_sample(args.out,args.train_images,args.val_images,args.full_images)
     print(args.out)
