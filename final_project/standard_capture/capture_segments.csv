@@ -1,0 +1,129 @@
+﻿video,group,person,split,label,frames,source,file
+public/utd_mhad/RGB/RGB/a1_s1_t1_color.avi,public/utd_mhad/RGB/RGB/a1_s1_t1_color.avi,UTD_s1,train,Arm Sweep,42,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s1_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s1_t2_color.avi,public/utd_mhad/RGB/RGB/a1_s1_t2_color.avi,UTD_s1,train,Arm Sweep,38,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s1_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s1_t3_color.avi,public/utd_mhad/RGB/RGB/a1_s1_t3_color.avi,UTD_s1,train,Arm Sweep,45,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s1_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s1_t4_color.avi,public/utd_mhad/RGB/RGB/a1_s1_t4_color.avi,UTD_s1,train,Arm Sweep,44,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s1_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s2_t1_color.avi,public/utd_mhad/RGB/RGB/a1_s2_t1_color.avi,UTD_s2,train,Arm Sweep,42,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s2_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s2_t2_color.avi,public/utd_mhad/RGB/RGB/a1_s2_t2_color.avi,UTD_s2,train,Arm Sweep,49,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s2_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s2_t3_color.avi,public/utd_mhad/RGB/RGB/a1_s2_t3_color.avi,UTD_s2,train,Arm Sweep,44,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s2_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s2_t4_color.avi,public/utd_mhad/RGB/RGB/a1_s2_t4_color.avi,UTD_s2,train,Arm Sweep,44,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s2_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s3_t1_color.avi,public/utd_mhad/RGB/RGB/a1_s3_t1_color.avi,UTD_s3,train,Arm Sweep,44,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s3_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s3_t2_color.avi,public/utd_mhad/RGB/RGB/a1_s3_t2_color.avi,UTD_s3,train,Arm Sweep,39,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s3_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s3_t3_color.avi,public/utd_mhad/RGB/RGB/a1_s3_t3_color.avi,UTD_s3,train,Arm Sweep,38,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s3_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s3_t4_color.avi,public/utd_mhad/RGB/RGB/a1_s3_t4_color.avi,UTD_s3,train,Arm Sweep,43,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s3_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s4_t1_color.avi,public/utd_mhad/RGB/RGB/a1_s4_t1_color.avi,UTD_s4,train,Arm Sweep,42,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s4_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s4_t2_color.avi,public/utd_mhad/RGB/RGB/a1_s4_t2_color.avi,UTD_s4,train,Arm Sweep,42,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s4_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s4_t3_color.avi,public/utd_mhad/RGB/RGB/a1_s4_t3_color.avi,UTD_s4,train,Arm Sweep,42,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s4_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s4_t4_color.avi,public/utd_mhad/RGB/RGB/a1_s4_t4_color.avi,UTD_s4,train,Arm Sweep,45,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s4_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s5_t1_color.avi,public/utd_mhad/RGB/RGB/a1_s5_t1_color.avi,UTD_s5,train,Arm Sweep,55,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s5_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s5_t2_color.avi,public/utd_mhad/RGB/RGB/a1_s5_t2_color.avi,UTD_s5,train,Arm Sweep,45,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s5_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s5_t3_color.avi,public/utd_mhad/RGB/RGB/a1_s5_t3_color.avi,UTD_s5,train,Arm Sweep,54,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s5_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s5_t4_color.avi,public/utd_mhad/RGB/RGB/a1_s5_t4_color.avi,UTD_s5,train,Arm Sweep,51,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s5_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s6_t1_color.avi,public/utd_mhad/RGB/RGB/a1_s6_t1_color.avi,UTD_s6,train,Arm Sweep,54,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s6_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s6_t2_color.avi,public/utd_mhad/RGB/RGB/a1_s6_t2_color.avi,UTD_s6,train,Arm Sweep,50,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s6_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s6_t3_color.avi,public/utd_mhad/RGB/RGB/a1_s6_t3_color.avi,UTD_s6,train,Arm Sweep,50,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s6_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s6_t4_color.avi,public/utd_mhad/RGB/RGB/a1_s6_t4_color.avi,UTD_s6,train,Arm Sweep,53,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s6_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s7_t1_color.avi,public/utd_mhad/RGB/RGB/a1_s7_t1_color.avi,UTD_s7,train,Arm Sweep,47,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s7_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s7_t2_color.avi,public/utd_mhad/RGB/RGB/a1_s7_t2_color.avi,UTD_s7,train,Arm Sweep,50,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s7_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s7_t3_color.avi,public/utd_mhad/RGB/RGB/a1_s7_t3_color.avi,UTD_s7,train,Arm Sweep,43,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s7_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s7_t4_color.avi,public/utd_mhad/RGB/RGB/a1_s7_t4_color.avi,UTD_s7,train,Arm Sweep,44,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a1_s7_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s8_t1_color.avi,public/utd_mhad/RGB/RGB/a1_s8_t1_color.avi,UTD_s8,val,Arm Sweep,60,public:UTD-MHAD,data\capture_segments\val\Arm Sweep\a1_s8_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s8_t2_color.avi,public/utd_mhad/RGB/RGB/a1_s8_t2_color.avi,UTD_s8,val,Arm Sweep,51,public:UTD-MHAD,data\capture_segments\val\Arm Sweep\a1_s8_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s8_t3_color.avi,public/utd_mhad/RGB/RGB/a1_s8_t3_color.avi,UTD_s8,val,Arm Sweep,55,public:UTD-MHAD,data\capture_segments\val\Arm Sweep\a1_s8_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a1_s8_t4_color.avi,public/utd_mhad/RGB/RGB/a1_s8_t4_color.avi,UTD_s8,val,Arm Sweep,48,public:UTD-MHAD,data\capture_segments\val\Arm Sweep\a1_s8_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s1_t1_color.avi,public/utd_mhad/RGB/RGB/a2_s1_t1_color.avi,UTD_s1,train,Arm Sweep,46,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s1_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s1_t2_color.avi,public/utd_mhad/RGB/RGB/a2_s1_t2_color.avi,UTD_s1,train,Arm Sweep,41,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s1_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s1_t3_color.avi,public/utd_mhad/RGB/RGB/a2_s1_t3_color.avi,UTD_s1,train,Arm Sweep,41,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s1_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s1_t4_color.avi,public/utd_mhad/RGB/RGB/a2_s1_t4_color.avi,UTD_s1,train,Arm Sweep,40,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s1_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s2_t1_color.avi,public/utd_mhad/RGB/RGB/a2_s2_t1_color.avi,UTD_s2,train,Arm Sweep,48,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s2_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s2_t2_color.avi,public/utd_mhad/RGB/RGB/a2_s2_t2_color.avi,UTD_s2,train,Arm Sweep,38,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s2_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s2_t3_color.avi,public/utd_mhad/RGB/RGB/a2_s2_t3_color.avi,UTD_s2,train,Arm Sweep,45,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s2_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s2_t4_color.avi,public/utd_mhad/RGB/RGB/a2_s2_t4_color.avi,UTD_s2,train,Arm Sweep,46,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s2_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s3_t1_color.avi,public/utd_mhad/RGB/RGB/a2_s3_t1_color.avi,UTD_s3,train,Arm Sweep,47,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s3_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s3_t2_color.avi,public/utd_mhad/RGB/RGB/a2_s3_t2_color.avi,UTD_s3,train,Arm Sweep,43,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s3_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s3_t3_color.avi,public/utd_mhad/RGB/RGB/a2_s3_t3_color.avi,UTD_s3,train,Arm Sweep,45,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s3_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s3_t4_color.avi,public/utd_mhad/RGB/RGB/a2_s3_t4_color.avi,UTD_s3,train,Arm Sweep,43,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s3_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s4_t1_color.avi,public/utd_mhad/RGB/RGB/a2_s4_t1_color.avi,UTD_s4,train,Arm Sweep,39,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s4_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s4_t2_color.avi,public/utd_mhad/RGB/RGB/a2_s4_t2_color.avi,UTD_s4,train,Arm Sweep,44,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s4_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s4_t3_color.avi,public/utd_mhad/RGB/RGB/a2_s4_t3_color.avi,UTD_s4,train,Arm Sweep,43,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s4_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s4_t4_color.avi,public/utd_mhad/RGB/RGB/a2_s4_t4_color.avi,UTD_s4,train,Arm Sweep,48,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s4_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s5_t1_color.avi,public/utd_mhad/RGB/RGB/a2_s5_t1_color.avi,UTD_s5,train,Arm Sweep,43,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s5_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s5_t2_color.avi,public/utd_mhad/RGB/RGB/a2_s5_t2_color.avi,UTD_s5,train,Arm Sweep,54,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s5_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s5_t3_color.avi,public/utd_mhad/RGB/RGB/a2_s5_t3_color.avi,UTD_s5,train,Arm Sweep,54,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s5_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s5_t4_color.avi,public/utd_mhad/RGB/RGB/a2_s5_t4_color.avi,UTD_s5,train,Arm Sweep,54,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s5_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s6_t1_color.avi,public/utd_mhad/RGB/RGB/a2_s6_t1_color.avi,UTD_s6,train,Arm Sweep,56,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s6_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s6_t2_color.avi,public/utd_mhad/RGB/RGB/a2_s6_t2_color.avi,UTD_s6,train,Arm Sweep,57,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s6_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s6_t3_color.avi,public/utd_mhad/RGB/RGB/a2_s6_t3_color.avi,UTD_s6,train,Arm Sweep,59,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s6_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s6_t4_color.avi,public/utd_mhad/RGB/RGB/a2_s6_t4_color.avi,UTD_s6,train,Arm Sweep,53,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s6_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s7_t1_color.avi,public/utd_mhad/RGB/RGB/a2_s7_t1_color.avi,UTD_s7,train,Arm Sweep,40,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s7_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s7_t2_color.avi,public/utd_mhad/RGB/RGB/a2_s7_t2_color.avi,UTD_s7,train,Arm Sweep,43,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s7_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s7_t3_color.avi,public/utd_mhad/RGB/RGB/a2_s7_t3_color.avi,UTD_s7,train,Arm Sweep,41,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s7_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s7_t4_color.avi,public/utd_mhad/RGB/RGB/a2_s7_t4_color.avi,UTD_s7,train,Arm Sweep,36,public:UTD-MHAD,data\capture_segments\train\Arm Sweep\a2_s7_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s8_t1_color.avi,public/utd_mhad/RGB/RGB/a2_s8_t1_color.avi,UTD_s8,val,Arm Sweep,51,public:UTD-MHAD,data\capture_segments\val\Arm Sweep\a2_s8_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s8_t2_color.avi,public/utd_mhad/RGB/RGB/a2_s8_t2_color.avi,UTD_s8,val,Arm Sweep,46,public:UTD-MHAD,data\capture_segments\val\Arm Sweep\a2_s8_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s8_t3_color.avi,public/utd_mhad/RGB/RGB/a2_s8_t3_color.avi,UTD_s8,val,Arm Sweep,43,public:UTD-MHAD,data\capture_segments\val\Arm Sweep\a2_s8_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a2_s8_t4_color.avi,public/utd_mhad/RGB/RGB/a2_s8_t4_color.avi,UTD_s8,val,Arm Sweep,44,public:UTD-MHAD,data\capture_segments\val\Arm Sweep\a2_s8_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s1_t1_color.avi,public/utd_mhad/RGB/RGB/a4_s1_t1_color.avi,UTD_s1,train,Clap,42,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s1_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s1_t2_color.avi,public/utd_mhad/RGB/RGB/a4_s1_t2_color.avi,UTD_s1,train,Clap,40,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s1_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s1_t3_color.avi,public/utd_mhad/RGB/RGB/a4_s1_t3_color.avi,UTD_s1,train,Clap,47,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s1_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s1_t4_color.avi,public/utd_mhad/RGB/RGB/a4_s1_t4_color.avi,UTD_s1,train,Clap,47,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s1_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s2_t1_color.avi,public/utd_mhad/RGB/RGB/a4_s2_t1_color.avi,UTD_s2,train,Clap,41,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s2_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s2_t2_color.avi,public/utd_mhad/RGB/RGB/a4_s2_t2_color.avi,UTD_s2,train,Clap,38,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s2_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s2_t3_color.avi,public/utd_mhad/RGB/RGB/a4_s2_t3_color.avi,UTD_s2,train,Clap,39,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s2_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s2_t4_color.avi,public/utd_mhad/RGB/RGB/a4_s2_t4_color.avi,UTD_s2,train,Clap,45,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s2_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s3_t1_color.avi,public/utd_mhad/RGB/RGB/a4_s3_t1_color.avi,UTD_s3,train,Clap,43,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s3_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s3_t2_color.avi,public/utd_mhad/RGB/RGB/a4_s3_t2_color.avi,UTD_s3,train,Clap,42,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s3_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s3_t3_color.avi,public/utd_mhad/RGB/RGB/a4_s3_t3_color.avi,UTD_s3,train,Clap,49,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s3_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s3_t4_color.avi,public/utd_mhad/RGB/RGB/a4_s3_t4_color.avi,UTD_s3,train,Clap,49,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s3_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s4_t1_color.avi,public/utd_mhad/RGB/RGB/a4_s4_t1_color.avi,UTD_s4,train,Clap,45,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s4_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s4_t2_color.avi,public/utd_mhad/RGB/RGB/a4_s4_t2_color.avi,UTD_s4,train,Clap,48,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s4_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s4_t3_color.avi,public/utd_mhad/RGB/RGB/a4_s4_t3_color.avi,UTD_s4,train,Clap,41,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s4_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s4_t4_color.avi,public/utd_mhad/RGB/RGB/a4_s4_t4_color.avi,UTD_s4,train,Clap,42,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s4_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s5_t1_color.avi,public/utd_mhad/RGB/RGB/a4_s5_t1_color.avi,UTD_s5,train,Clap,39,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s5_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s5_t2_color.avi,public/utd_mhad/RGB/RGB/a4_s5_t2_color.avi,UTD_s5,train,Clap,36,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s5_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s5_t3_color.avi,public/utd_mhad/RGB/RGB/a4_s5_t3_color.avi,UTD_s5,train,Clap,46,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s5_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s5_t4_color.avi,public/utd_mhad/RGB/RGB/a4_s5_t4_color.avi,UTD_s5,train,Clap,48,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s5_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s6_t1_color.avi,public/utd_mhad/RGB/RGB/a4_s6_t1_color.avi,UTD_s6,train,Clap,61,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s6_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s6_t2_color.avi,public/utd_mhad/RGB/RGB/a4_s6_t2_color.avi,UTD_s6,train,Clap,60,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s6_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s6_t3_color.avi,public/utd_mhad/RGB/RGB/a4_s6_t3_color.avi,UTD_s6,train,Clap,58,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s6_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s6_t4_color.avi,public/utd_mhad/RGB/RGB/a4_s6_t4_color.avi,UTD_s6,train,Clap,53,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s6_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s7_t1_color.avi,public/utd_mhad/RGB/RGB/a4_s7_t1_color.avi,UTD_s7,train,Clap,49,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s7_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s7_t2_color.avi,public/utd_mhad/RGB/RGB/a4_s7_t2_color.avi,UTD_s7,train,Clap,53,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s7_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s7_t3_color.avi,public/utd_mhad/RGB/RGB/a4_s7_t3_color.avi,UTD_s7,train,Clap,51,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s7_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s7_t4_color.avi,public/utd_mhad/RGB/RGB/a4_s7_t4_color.avi,UTD_s7,train,Clap,46,public:UTD-MHAD,data\capture_segments\train\Clap\a4_s7_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s8_t1_color.avi,public/utd_mhad/RGB/RGB/a4_s8_t1_color.avi,UTD_s8,val,Clap,53,public:UTD-MHAD,data\capture_segments\val\Clap\a4_s8_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s8_t2_color.avi,public/utd_mhad/RGB/RGB/a4_s8_t2_color.avi,UTD_s8,val,Clap,56,public:UTD-MHAD,data\capture_segments\val\Clap\a4_s8_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s8_t3_color.avi,public/utd_mhad/RGB/RGB/a4_s8_t3_color.avi,UTD_s8,val,Clap,45,public:UTD-MHAD,data\capture_segments\val\Clap\a4_s8_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a4_s8_t4_color.avi,public/utd_mhad/RGB/RGB/a4_s8_t4_color.avi,UTD_s8,val,Clap,49,public:UTD-MHAD,data\capture_segments\val\Clap\a4_s8_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s1_t1_color.avi,public/utd_mhad/RGB/RGB/a6_s1_t1_color.avi,UTD_s1,train,Arm Cross,50,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s1_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s1_t2_color.avi,public/utd_mhad/RGB/RGB/a6_s1_t2_color.avi,UTD_s1,train,Arm Cross,58,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s1_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s1_t3_color.avi,public/utd_mhad/RGB/RGB/a6_s1_t3_color.avi,UTD_s1,train,Arm Cross,62,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s1_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s1_t4_color.avi,public/utd_mhad/RGB/RGB/a6_s1_t4_color.avi,UTD_s1,train,Arm Cross,59,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s1_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s2_t1_color.avi,public/utd_mhad/RGB/RGB/a6_s2_t1_color.avi,UTD_s2,train,Arm Cross,45,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s2_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s2_t2_color.avi,public/utd_mhad/RGB/RGB/a6_s2_t2_color.avi,UTD_s2,train,Arm Cross,38,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s2_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s2_t3_color.avi,public/utd_mhad/RGB/RGB/a6_s2_t3_color.avi,UTD_s2,train,Arm Cross,43,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s2_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s2_t4_color.avi,public/utd_mhad/RGB/RGB/a6_s2_t4_color.avi,UTD_s2,train,Arm Cross,41,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s2_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s3_t1_color.avi,public/utd_mhad/RGB/RGB/a6_s3_t1_color.avi,UTD_s3,train,Arm Cross,45,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s3_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s3_t2_color.avi,public/utd_mhad/RGB/RGB/a6_s3_t2_color.avi,UTD_s3,train,Arm Cross,45,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s3_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s3_t3_color.avi,public/utd_mhad/RGB/RGB/a6_s3_t3_color.avi,UTD_s3,train,Arm Cross,44,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s3_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s3_t4_color.avi,public/utd_mhad/RGB/RGB/a6_s3_t4_color.avi,UTD_s3,train,Arm Cross,46,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s3_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s4_t1_color.avi,public/utd_mhad/RGB/RGB/a6_s4_t1_color.avi,UTD_s4,train,Arm Cross,45,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s4_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s4_t2_color.avi,public/utd_mhad/RGB/RGB/a6_s4_t2_color.avi,UTD_s4,train,Arm Cross,41,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s4_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s4_t3_color.avi,public/utd_mhad/RGB/RGB/a6_s4_t3_color.avi,UTD_s4,train,Arm Cross,41,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s4_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s4_t4_color.avi,public/utd_mhad/RGB/RGB/a6_s4_t4_color.avi,UTD_s4,train,Arm Cross,41,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s4_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s5_t1_color.avi,public/utd_mhad/RGB/RGB/a6_s5_t1_color.avi,UTD_s5,train,Arm Cross,56,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s5_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s5_t2_color.avi,public/utd_mhad/RGB/RGB/a6_s5_t2_color.avi,UTD_s5,train,Arm Cross,56,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s5_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s5_t3_color.avi,public/utd_mhad/RGB/RGB/a6_s5_t3_color.avi,UTD_s5,train,Arm Cross,47,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s5_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s5_t4_color.avi,public/utd_mhad/RGB/RGB/a6_s5_t4_color.avi,UTD_s5,train,Arm Cross,55,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s5_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s6_t1_color.avi,public/utd_mhad/RGB/RGB/a6_s6_t1_color.avi,UTD_s6,train,Arm Cross,52,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s6_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s6_t2_color.avi,public/utd_mhad/RGB/RGB/a6_s6_t2_color.avi,UTD_s6,train,Arm Cross,56,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s6_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s6_t3_color.avi,public/utd_mhad/RGB/RGB/a6_s6_t3_color.avi,UTD_s6,train,Arm Cross,55,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s6_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s6_t4_color.avi,public/utd_mhad/RGB/RGB/a6_s6_t4_color.avi,UTD_s6,train,Arm Cross,59,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s6_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s7_t1_color.avi,public/utd_mhad/RGB/RGB/a6_s7_t1_color.avi,UTD_s7,train,Arm Cross,46,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s7_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s7_t2_color.avi,public/utd_mhad/RGB/RGB/a6_s7_t2_color.avi,UTD_s7,train,Arm Cross,49,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s7_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s7_t3_color.avi,public/utd_mhad/RGB/RGB/a6_s7_t3_color.avi,UTD_s7,train,Arm Cross,51,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s7_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s7_t4_color.avi,public/utd_mhad/RGB/RGB/a6_s7_t4_color.avi,UTD_s7,train,Arm Cross,55,public:UTD-MHAD,data\capture_segments\train\Arm Cross\a6_s7_t4_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s8_t1_color.avi,public/utd_mhad/RGB/RGB/a6_s8_t1_color.avi,UTD_s8,val,Arm Cross,49,public:UTD-MHAD,data\capture_segments\val\Arm Cross\a6_s8_t1_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s8_t2_color.avi,public/utd_mhad/RGB/RGB/a6_s8_t2_color.avi,UTD_s8,val,Arm Cross,52,public:UTD-MHAD,data\capture_segments\val\Arm Cross\a6_s8_t2_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s8_t3_color.avi,public/utd_mhad/RGB/RGB/a6_s8_t3_color.avi,UTD_s8,val,Arm Cross,38,public:UTD-MHAD,data\capture_segments\val\Arm Cross\a6_s8_t3_color__01.npz
+public/utd_mhad/RGB/RGB/a6_s8_t4_color.avi,public/utd_mhad/RGB/RGB/a6_s8_t4_color.avi,UTD_s8,val,Arm Cross,47,public:UTD-MHAD,data\capture_segments\val\Arm Cross\a6_s8_t4_color__01.npz

@@ -1,0 +1,45 @@
+{
+  "tag": "E-A2_utd3_loso",
+  "classes": [
+    "Arm Sweep",
+    "Clap",
+    "Arm Cross"
+  ],
+  "people": [
+    "UTD_s1",
+    "UTD_s2",
+    "UTD_s3",
+    "UTD_s4",
+    "UTD_s5",
+    "UTD_s6",
+    "UTD_s7",
+    "UTD_s8"
+  ],
+  "target_fps": "source",
+  "model": "scripts/p3_train_mlp.ActionMLP",
+  "epochs": 30,
+  "lr": 0.001,
+  "batch": 16,
+  "seed": 42,
+  "mean_accuracy": 0.9913235294117647,
+  "std_accuracy": 0.015259434656000909,
+  "min_accuracy": 0.96,
+  "pooled_macro_f1": 0.9880952380952381,
+  "pooled_confusion": [
+    [
+      98,
+      0,
+      0
+    ],
+    [
+      0,
+      55,
+      0
+    ],
+    [
+      0,
+      2,
+      55
+    ]
+  ]
+}

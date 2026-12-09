@@ -1,0 +1,3452 @@
+{
+ "E-A4": {
+  "0.2": {
+   "acc": 0.96875,
+   "std": 0.05983919423477113,
+   "macro_f1": 0.9583288117200217,
+   "confusion": [
+    [
+     192,
+     0,
+     0
+    ],
+    [
+     0,
+     91,
+     5
+    ],
+    [
+     0,
+     7,
+     89
+    ]
+   ]
+  },
+  "0.4": {
+   "acc": 0.9739583333333334,
+   "std": 0.053875418920773965,
+   "macro_f1": 0.9652740097666846,
+   "confusion": [
+    [
+     192,
+     0,
+     0
+    ],
+    [
+     0,
+     90,
+     6
+    ],
+    [
+     0,
+     4,
+     92
+    ]
+   ]
+  },
+  "0.67": {
+   "acc": 0.9765625,
+   "std": 0.047091513854232096,
+   "macro_f1": 0.9687423687423687,
+   "confusion": [
+    [
+     192,
+     0,
+     0
+    ],
+    [
+     0,
+     90,
+     6
+    ],
+    [
+     0,
+     3,
+     93
+    ]
+   ]
+  },
+  "1.0": {
+   "acc": 0.9817708333333334,
+   "std": 0.04934191489973025,
+   "macro_f1": 0.975662094255059,
+   "confusion": [
+    [
+     192,
+     0,
+     0
+    ],
+    [
+     0,
+     89,
+     7
+    ],
+    [
+     0,
+     0,
+     96
+    ]
+   ]
+  },
+  "2.0": {
+   "acc": 0.9635416666666666,
+   "std": 0.06228260803698645,
+   "macro_f1": 0.9513677811550152,
+   "confusion": [
+    [
+     192,
+     0,
+     0
+    ],
+    [
+     0,
+     87,
+     9
+    ],
+    [
+     0,
+     5,
+     91
+    ]
+   ]
+  }
+ },
+ "E-A5": {
+  "raw33@1.0": {
+   "acc": 0.9817708333333334,
+   "std": 0.04934191489973025,
+   "macro_f1": 0.975662094255059,
+   "confusion": [
+    [
+     192,
+     0,
+     0
+    ],
+    [
+     0,
+     89,
+     7
+    ],
+    [
+     0,
+     0,
+     96
+    ]
+   ]
+  },
+  "upper@1.0": {
+   "acc": 0.9921875,
+   "std": 0.020669932117692115,
+   "macro_f1": 0.9895807895807897,
+   "confusion": [
+    [
+     192,
+     0,
+     0
+    ],
+    [
+     0,
+     93,
+     3
+    ],
+    [
+     0,
+     0,
+     96
+    ]
+   ]
+  },
+  "rel@1.0": {
+   "acc": 1.0,
+   "std": 0.0,
+   "macro_f1": 1.0,
+   "confusion": [
+    [
+     192,
+     0,
+     0
+    ],
+    [
+     0,
+     96,
+     0
+    ],
+    [
+     0,
+     0,
+     96
+    ]
+   ]
+  },
+  "raw33@0.4": {
+   "acc": 0.9739583333333334,
+   "std": 0.053875418920773965,
+   "macro_f1": 0.9652740097666846,
+   "confusion": [
+    [
+     192,
+     0,
+     0
+    ],
+    [
+     0,
+     90,
+     6
+    ],
+    [
+     0,
+     4,
+     92
+    ]
+   ]
+  },
+  "upper@0.4": {
+   "acc": 1.0,
+   "std": 0.0,
+   "macro_f1": 1.0,
+   "confusion": [
+    [
+     192,
+     0,
+     0
+    ],
+    [
+     0,
+     96,
+     0
+    ],
+    [
+     0,
+     0,
+     96
+    ]
+   ]
+  },
+  "rel@0.4": {
+   "acc": 1.0,
+   "std": 0.0,
+   "macro_f1": 1.0,
+   "confusion": [
+    [
+     192,
+     0,
+     0
+    ],
+    [
+     0,
+     96,
+     0
+    ],
+    [
+     0,
+     0,
+     96
+    ]
+   ]
+  }
+ },
+ "E-T1": {
+  "raw33@0.67": {
+   "known": 8,
+   "correct": 5,
+   "per_segment": [
+    {
+     "segment": "V3_01",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 0.9999987483024597,
+     "dur_s": 2.39
+    },
+    {
+     "segment": "V3_02",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.999299943447113,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_03",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9998052716255188,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_04",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_05",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.64
+    },
+    {
+     "segment": "V3_06",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_07",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_08",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.94
+    },
+    {
+     "segment": "V3_09",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_10",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_12",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_13",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_14",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_15",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_17",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999980926513672,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_19",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_20",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_21",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_22",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.5165642499923706,
+     "dur_s": 0.71
+    },
+    {
+     "segment": "V3_23",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_24",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_25",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_26",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_27",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_28",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_30",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_31",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_32",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_33",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_34",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.99986332654953,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_35",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_36",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_37",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9999998211860657,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_38",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_41",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_42",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_43",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_44",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_45",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.8879511952400208,
+     "dur_s": 0.44
+    },
+    {
+     "segment": "V3_46",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_47",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9999990463256836,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_48",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_49",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_50",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.2
+    },
+    {
+     "segment": "V3_51",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.37
+    },
+    {
+     "segment": "V3_52",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_53",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_54",
+     "truth": "Clap",
+     "pred": "Arm Cross",
+     "conf": 0.9974381327629089,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_55",
+     "truth": "Side Reach",
+     "pred": "Arm Cross",
+     "conf": 0.9998466372489929,
+     "dur_s": 0.24
+    }
+   ],
+   "ood_predictions": {
+    "Clap": 39,
+    "Arm Sweep": 1,
+    "Arm Cross": 1
+   },
+   "mean_conf_known": 0.9996797665953636,
+   "mean_conf_ood": 0.9854469837211981
+  },
+  "upper@0.67": {
+   "known": 8,
+   "correct": 5,
+   "per_segment": [
+    {
+     "segment": "V3_01",
+     "truth": "Neutral",
+     "pred": "Arm Cross",
+     "conf": 0.999990701675415,
+     "dur_s": 2.39
+    },
+    {
+     "segment": "V3_02",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_03",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.9999933838844299,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_04",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_05",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9998061060905457,
+     "dur_s": 0.64
+    },
+    {
+     "segment": "V3_06",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9460282325744629,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_07",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9970857501029968,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_08",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 0.9989094138145447,
+     "dur_s": 0.94
+    },
+    {
+     "segment": "V3_09",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.999999463558197,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_10",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999186992645264,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_12",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 0.9999958872795105,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_13",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_14",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_15",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999883770942688,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_17",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_19",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_20",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9998819231987,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_21",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999992251396179,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_22",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9902263283729553,
+     "dur_s": 0.71
+    },
+    {
+     "segment": "V3_23",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.7315428853034973,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_24",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9999535083770752,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_25",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.8279247879981995,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_26",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9981476664543152,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_27",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9996531009674072,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_28",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9998663067817688,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_30",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9999977946281433,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_31",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9999682903289795,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_32",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.6368448138237,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_33",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9999716877937317,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_34",
+     "truth": "Arm Raise",
+     "pred": "Arm Cross",
+     "conf": 0.8349129557609558,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_35",
+     "truth": "Arm Lower",
+     "pred": "Arm Cross",
+     "conf": 0.603999674320221,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_36",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9768228530883789,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_37",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9076191782951355,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_38",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 0.42046666145324707,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_41",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999971985816956,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_42",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9993517994880676,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_43",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 0.9999493956565857,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_44",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 0.9999804496765137,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_45",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.9828087687492371,
+     "dur_s": 0.44
+    },
+    {
+     "segment": "V3_46",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9999647736549377,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_47",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.8712982535362244,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_48",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.998435914516449,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_49",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9999690055847168,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_50",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9502675533294678,
+     "dur_s": 0.2
+    },
+    {
+     "segment": "V3_51",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9978888034820557,
+     "dur_s": 0.37
+    },
+    {
+     "segment": "V3_52",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9999935030937195,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_53",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9999906420707703,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_54",
+     "truth": "Clap",
+     "pred": "Arm Sweep",
+     "conf": 0.9812526702880859,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_55",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9999990463256836,
+     "dur_s": 0.24
+    }
+   ],
+   "ood_predictions": {
+    "Arm Cross": 3,
+    "Arm Sweep": 8,
+    "Clap": 30
+   },
+   "mean_conf_known": 0.9973732978105545,
+   "mean_conf_ood": 0.9432116354384074
+  },
+  "rel@0.67": {
+   "known": 8,
+   "correct": 4,
+   "per_segment": [
+    {
+     "segment": "V3_01",
+     "truth": "Neutral",
+     "pred": "Arm Cross",
+     "conf": 0.9999818801879883,
+     "dur_s": 2.39
+    },
+    {
+     "segment": "V3_02",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.9999999403953552,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_03",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.9994421005249023,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_04",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.9939775466918945,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_05",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.9609623551368713,
+     "dur_s": 0.64
+    },
+    {
+     "segment": "V3_06",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_07",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_08",
+     "truth": "Neutral",
+     "pred": "Arm Sweep",
+     "conf": 0.9939925670623779,
+     "dur_s": 0.94
+    },
+    {
+     "segment": "V3_09",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999669194221497,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_10",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.7064366936683655,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_12",
+     "truth": "Arm Cross",
+     "pred": "Arm Sweep",
+     "conf": 0.5887102484703064,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_13",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 0.9958478808403015,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_14",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.7358595728874207,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_15",
+     "truth": "Arm Lower",
+     "pred": "Arm Cross",
+     "conf": 0.8803760409355164,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_17",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_19",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_20",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.7171005606651306,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_21",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9977189898490906,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_22",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.999755859375,
+     "dur_s": 0.71
+    },
+    {
+     "segment": "V3_23",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.9999804496765137,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_24",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.8887732625007629,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_25",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.9914459586143494,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_26",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.7550041079521179,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_27",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9840360283851624,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_28",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.6130498051643372,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_30",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9349861741065979,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_31",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.7645518183708191,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_32",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9973695874214172,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_33",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9970614314079285,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_34",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.6153445839881897,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_35",
+     "truth": "Arm Lower",
+     "pred": "Arm Cross",
+     "conf": 0.9938685894012451,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_36",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 0.9999594688415527,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_37",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 0.9999998211860657,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_38",
+     "truth": "Neutral",
+     "pred": "Arm Sweep",
+     "conf": 0.9998784065246582,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_41",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9995144009590149,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_42",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.7059260010719299,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_43",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 0.9920682907104492,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_44",
+     "truth": "Forward Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9818108677864075,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_45",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.5856382250785828,
+     "dur_s": 0.44
+    },
+    {
+     "segment": "V3_46",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.7328915596008301,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_47",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.5437117218971252,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_48",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9997000694274902,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_49",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9835378527641296,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_50",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9609778523445129,
+     "dur_s": 0.2
+    },
+    {
+     "segment": "V3_51",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.5523210763931274,
+     "dur_s": 0.37
+    },
+    {
+     "segment": "V3_52",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.978844165802002,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_53",
+     "truth": "Clap",
+     "pred": "Arm Sweep",
+     "conf": 0.6127858757972717,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_54",
+     "truth": "Clap",
+     "pred": "Arm Sweep",
+     "conf": 0.6137575507164001,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_55",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.6506449580192566,
+     "dur_s": 0.24
+    }
+   ],
+   "ood_predictions": {
+    "Arm Cross": 3,
+    "Arm Sweep": 30,
+    "Clap": 8
+   },
+   "mean_conf_known": 0.763099268078804,
+   "mean_conf_ood": 0.899872560326646
+  },
+  "raw33@1.0": {
+   "known": 8,
+   "correct": 6,
+   "per_segment": [
+    {
+     "segment": "V3_01",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 0.9996852874755859,
+     "dur_s": 2.39
+    },
+    {
+     "segment": "V3_02",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.7261345386505127,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_03",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9181258678436279,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_04",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_05",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.64
+    },
+    {
+     "segment": "V3_06",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9999977946281433,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_07",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9999497532844543,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_08",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 0.9999995231628418,
+     "dur_s": 0.94
+    },
+    {
+     "segment": "V3_09",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_10",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_12",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_13",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_14",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_15",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_17",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9568824768066406,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_19",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9996537566184998,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_20",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_21",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999995231628418,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_22",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.6666650176048279,
+     "dur_s": 0.71
+    },
+    {
+     "segment": "V3_23",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_24",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_25",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_26",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999993443489075,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_27",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_28",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999998211860657,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_30",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_31",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_32",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9998840689659119,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_33",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9999997019767761,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_34",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.8719953894615173,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_35",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999813437461853,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_36",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9999513626098633,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_37",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9894960522651672,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_38",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_41",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_42",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_43",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_44",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_45",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.6666676998138428,
+     "dur_s": 0.44
+    },
+    {
+     "segment": "V3_46",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_47",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.6689047813415527,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_48",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.999995231628418,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_49",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_50",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9999942779541016,
+     "dur_s": 0.2
+    },
+    {
+     "segment": "V3_51",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9999658465385437,
+     "dur_s": 0.37
+    },
+    {
+     "segment": "V3_52",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9998911023139954,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_53",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_54",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.5016224384307861,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_55",
+     "truth": "Side Reach",
+     "pred": "Arm Cross",
+     "conf": 0.5604572892189026,
+     "dur_s": 0.24
+    }
+   ],
+   "ood_predictions": {
+    "Clap": 40,
+    "Arm Cross": 1
+   },
+   "mean_conf_known": 0.9376984983682632,
+   "mean_conf_ood": 0.9518124708315221
+  },
+  "upper@1.0": {
+   "known": 8,
+   "correct": 5,
+   "per_segment": [
+    {
+     "segment": "V3_01",
+     "truth": "Neutral",
+     "pred": "Arm Cross",
+     "conf": 0.9999933838844299,
+     "dur_s": 2.39
+    },
+    {
+     "segment": "V3_02",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_03",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.9999964237213135,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_04",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_05",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9998179078102112,
+     "dur_s": 0.64
+    },
+    {
+     "segment": "V3_06",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.8575887680053711,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_07",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9672374725341797,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_08",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 0.9936943650245667,
+     "dur_s": 0.94
+    },
+    {
+     "segment": "V3_09",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999969601631165,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_10",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9996970295906067,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_12",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 0.999993622303009,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_13",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 0.9999998211860657,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_14",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_15",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999027252197266,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_17",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_19",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_20",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999959468841553,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_21",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999950528144836,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_22",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9395639896392822,
+     "dur_s": 0.71
+    },
+    {
+     "segment": "V3_23",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.9516279101371765,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_24",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9999465346336365,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_25",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9977625012397766,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_26",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9994096755981445,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_27",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999732971191406,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_28",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999003410339355,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_30",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9999948143959045,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_31",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9994892477989197,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_32",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.6602938771247864,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_33",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9999730587005615,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_34",
+     "truth": "Arm Raise",
+     "pred": "Arm Cross",
+     "conf": 0.8535463213920593,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_35",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.7107527256011963,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_36",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9668583869934082,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_37",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.728850781917572,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_38",
+     "truth": "Neutral",
+     "pred": "Arm Sweep",
+     "conf": 0.8668105602264404,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_41",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999883770942688,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_42",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9993658065795898,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_43",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 0.9998599886894226,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_44",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 0.999945342540741,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_45",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.6506052017211914,
+     "dur_s": 0.44
+    },
+    {
+     "segment": "V3_46",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9996313452720642,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_47",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.9414390921592712,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_48",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9939129948616028,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_49",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.999871551990509,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_50",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9369016289710999,
+     "dur_s": 0.2
+    },
+    {
+     "segment": "V3_51",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9888331294059753,
+     "dur_s": 0.37
+    },
+    {
+     "segment": "V3_52",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9999661445617676,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_53",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9999725222587585,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_54",
+     "truth": "Clap",
+     "pred": "Arm Sweep",
+     "conf": 0.9869108200073242,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_55",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9999963641166687,
+     "dur_s": 0.24
+    }
+   ],
+   "ood_predictions": {
+    "Arm Cross": 2,
+    "Arm Sweep": 10,
+    "Clap": 29
+   },
+   "mean_conf_known": 0.99686299264431,
+   "mean_conf_ood": 0.9515843871163159
+  },
+  "rel@1.0": {
+   "known": 8,
+   "correct": 4,
+   "per_segment": [
+    {
+     "segment": "V3_01",
+     "truth": "Neutral",
+     "pred": "Arm Cross",
+     "conf": 0.9999725818634033,
+     "dur_s": 2.39
+    },
+    {
+     "segment": "V3_02",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.9999999403953552,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_03",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.9999976754188538,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_04",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.6247658729553223,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_05",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.9982360005378723,
+     "dur_s": 0.64
+    },
+    {
+     "segment": "V3_06",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 0.9999987483024597,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_07",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_08",
+     "truth": "Neutral",
+     "pred": "Arm Sweep",
+     "conf": 0.9980691075325012,
+     "dur_s": 0.94
+    },
+    {
+     "segment": "V3_09",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9998407959938049,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_10",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.7307143211364746,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_12",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 0.8080529570579529,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_13",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 0.9960934519767761,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_14",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.8021218180656433,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_15",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.43651413917541504,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_17",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_19",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_20",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.9081888794898987,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_21",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9925090670585632,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_22",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.9999693036079407,
+     "dur_s": 0.71
+    },
+    {
+     "segment": "V3_23",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.9999959468841553,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_24",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.7611791491508484,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_25",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9334928393363953,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_26",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.7640230059623718,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_27",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9931733012199402,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_28",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.9264574646949768,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_30",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.8724820613861084,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_31",
+     "truth": "Clap",
+     "pred": "Arm Sweep",
+     "conf": 0.5412046313285828,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_32",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9940069317817688,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_33",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9191387295722961,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_34",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.7078000903129578,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_35",
+     "truth": "Arm Lower",
+     "pred": "Arm Cross",
+     "conf": 0.9699754118919373,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_36",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 0.9999999403953552,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_37",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_38",
+     "truth": "Neutral",
+     "pred": "Arm Sweep",
+     "conf": 0.999975860118866,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_41",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9994499087333679,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_42",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.786317765712738,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_43",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 0.987768828868866,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_44",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 0.8445394039154053,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_45",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.5504032969474792,
+     "dur_s": 0.44
+    },
+    {
+     "segment": "V3_46",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.836982250213623,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_47",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.7977140545845032,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_48",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9989643692970276,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_49",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.7720707058906555,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_50",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9910478591918945,
+     "dur_s": 0.2
+    },
+    {
+     "segment": "V3_51",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.856942355632782,
+     "dur_s": 0.37
+    },
+    {
+     "segment": "V3_52",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9999659657478333,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_53",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9983873963356018,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_54",
+     "truth": "Clap",
+     "pred": "Arm Sweep",
+     "conf": 0.6024599671363831,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_55",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.7746076583862305,
+     "dur_s": 0.24
+    }
+   ],
+   "ood_predictions": {
+    "Arm Cross": 2,
+    "Arm Sweep": 26,
+    "Clap": 13
+   },
+   "mean_conf_known": 0.81075319647789,
+   "mean_conf_ood": 0.9021840546189285
+  },
+  "raw33@2.0": {
+   "known": 8,
+   "correct": 6,
+   "per_segment": [
+    {
+     "segment": "V3_01",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 0.9999998211860657,
+     "dur_s": 2.39
+    },
+    {
+     "segment": "V3_02",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.5819150805473328,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_03",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9984865188598633,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_04",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_05",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.64
+    },
+    {
+     "segment": "V3_06",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9999281764030457,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_07",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9999995231628418,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_08",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 0.998930037021637,
+     "dur_s": 0.94
+    },
+    {
+     "segment": "V3_09",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_10",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_12",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_13",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_14",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_15",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.7443535923957825,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_17",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.6669080853462219,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_19",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_20",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999999403953552,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_21",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9651069641113281,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_22",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.6634362936019897,
+     "dur_s": 0.71
+    },
+    {
+     "segment": "V3_23",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9999998211860657,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_24",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_25",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999979138374329,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_26",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999998211860657,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_27",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999971389770508,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_28",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999998211860657,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_30",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_31",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9999931454658508,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_32",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.8510487079620361,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_33",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.8718734383583069,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_34",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_35",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999944567680359,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_36",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9999275207519531,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_37",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.999950110912323,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_38",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 0.9999871253967285,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_41",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_42",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_43",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 0.9999998211860657,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_44",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_45",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.754558265209198,
+     "dur_s": 0.44
+    },
+    {
+     "segment": "V3_46",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9999997019767761,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_47",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.6972334980964661,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_48",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_49",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9942378997802734,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_50",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9999797940254211,
+     "dur_s": 0.2
+    },
+    {
+     "segment": "V3_51",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9996776580810547,
+     "dur_s": 0.37
+    },
+    {
+     "segment": "V3_52",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.8081544041633606,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_53",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 1.0,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_54",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.6679311394691467,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_55",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.7187584042549133,
+     "dur_s": 0.24
+    }
+   ],
+   "ood_predictions": {
+    "Clap": 39,
+    "Arm Sweep": 2
+   },
+   "mean_conf_known": 0.9417141377925873,
+   "mean_conf_ood": 0.9377719643639355
+  },
+  "upper@2.0": {
+   "known": 8,
+   "correct": 5,
+   "per_segment": [
+    {
+     "segment": "V3_01",
+     "truth": "Neutral",
+     "pred": "Arm Cross",
+     "conf": 0.9999247193336487,
+     "dur_s": 2.39
+    },
+    {
+     "segment": "V3_02",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_03",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.9998238682746887,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_04",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999868869781494,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_05",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9966900944709778,
+     "dur_s": 0.64
+    },
+    {
+     "segment": "V3_06",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 0.9923932552337646,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_07",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.9663137793540955,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_08",
+     "truth": "Neutral",
+     "pred": "Clap",
+     "conf": 0.8989948630332947,
+     "dur_s": 0.94
+    },
+    {
+     "segment": "V3_09",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999885559082031,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_10",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999980330467224,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_12",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 0.9986123442649841,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_13",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 0.999844491481781,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_14",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9999990463256836,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_15",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.6479862332344055,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_17",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_19",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_20",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9985761046409607,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_21",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.97981858253479,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_22",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.897003173828125,
+     "dur_s": 0.71
+    },
+    {
+     "segment": "V3_23",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.9538369178771973,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_24",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9967628121376038,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_25",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.990505039691925,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_26",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9592044949531555,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_27",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9966607093811035,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_28",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9909752011299133,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_30",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9997860789299011,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_31",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9987942576408386,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_32",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9759745001792908,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_33",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9997811317443848,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_34",
+     "truth": "Arm Raise",
+     "pred": "Arm Cross",
+     "conf": 0.8463513851165771,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_35",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.7312417030334473,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_36",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.5079967379570007,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_37",
+     "truth": "Arm Wave",
+     "pred": "Clap",
+     "conf": 0.975459635257721,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_38",
+     "truth": "Neutral",
+     "pred": "Arm Sweep",
+     "conf": 0.9999287724494934,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_41",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9998824000358582,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_42",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9999930262565613,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_43",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 0.9741457104682922,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_44",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 0.9913367629051208,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_45",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9962276816368103,
+     "dur_s": 0.44
+    },
+    {
+     "segment": "V3_46",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9302144050598145,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_47",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.9078032374382019,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_48",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9950723052024841,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_49",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.8074095249176025,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_50",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.5601208806037903,
+     "dur_s": 0.2
+    },
+    {
+     "segment": "V3_51",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9748604893684387,
+     "dur_s": 0.37
+    },
+    {
+     "segment": "V3_52",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9965673089027405,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_53",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9995972514152527,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_54",
+     "truth": "Clap",
+     "pred": "Arm Sweep",
+     "conf": 0.9955317378044128,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_55",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9998555183410645,
+     "dur_s": 0.24
+    }
+   ],
+   "ood_predictions": {
+    "Arm Cross": 2,
+    "Arm Sweep": 10,
+    "Clap": 29
+   },
+   "mean_conf_known": 0.9685915559530258,
+   "mean_conf_ood": 0.9433926634672212
+  },
+  "rel@2.0": {
+   "known": 8,
+   "correct": 5,
+   "per_segment": [
+    {
+     "segment": "V3_01",
+     "truth": "Neutral",
+     "pred": "Arm Cross",
+     "conf": 0.9995411038398743,
+     "dur_s": 2.39
+    },
+    {
+     "segment": "V3_02",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.9999987483024597,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_03",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.997677743434906,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_04",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9703629612922668,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_05",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.9953941702842712,
+     "dur_s": 0.64
+    },
+    {
+     "segment": "V3_06",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 0.999994695186615,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_07",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 0.995782196521759,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_08",
+     "truth": "Neutral",
+     "pred": "Arm Sweep",
+     "conf": 0.9979841113090515,
+     "dur_s": 0.94
+    },
+    {
+     "segment": "V3_09",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.993966817855835,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_10",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.9991970658302307,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_12",
+     "truth": "Arm Cross",
+     "pred": "Arm Sweep",
+     "conf": 0.7549570202827454,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_13",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 0.7522027492523193,
+     "dur_s": 0.34
+    },
+    {
+     "segment": "V3_14",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.5440153479576111,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_15",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.7834539413452148,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_17",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_19",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 1.0,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_20",
+     "truth": "Arm Raise",
+     "pred": "Arm Sweep",
+     "conf": 0.9945287704467773,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_21",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.8101466298103333,
+     "dur_s": 0.57
+    },
+    {
+     "segment": "V3_22",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.9904079437255859,
+     "dur_s": 0.71
+    },
+    {
+     "segment": "V3_23",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.9999449849128723,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_24",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.7330965995788574,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_25",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9707164168357849,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_26",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.49840331077575684,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_27",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9806925654411316,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_28",
+     "truth": "Arm Lower",
+     "pred": "Arm Sweep",
+     "conf": 0.4574301242828369,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_30",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.980091392993927,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_31",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9036818146705627,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_32",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9776508212089539,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_33",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9759305119514465,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_34",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9213575720787048,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_35",
+     "truth": "Arm Lower",
+     "pred": "Arm Cross",
+     "conf": 0.9167472720146179,
+     "dur_s": 0.54
+    },
+    {
+     "segment": "V3_36",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 0.9990039467811584,
+     "dur_s": 0.61
+    },
+    {
+     "segment": "V3_37",
+     "truth": "Arm Wave",
+     "pred": "Arm Sweep",
+     "conf": 0.9496211409568787,
+     "dur_s": 0.67
+    },
+    {
+     "segment": "V3_38",
+     "truth": "Neutral",
+     "pred": "Arm Sweep",
+     "conf": 0.9998820424079895,
+     "dur_s": 0.51
+    },
+    {
+     "segment": "V3_41",
+     "truth": "Arm Raise",
+     "pred": "Clap",
+     "conf": 0.9949259161949158,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_42",
+     "truth": "Arm Lower",
+     "pred": "Clap",
+     "conf": 0.7606611847877502,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_43",
+     "truth": "Arm Cross",
+     "pred": "Clap",
+     "conf": 0.730276882648468,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_44",
+     "truth": "Forward Reach",
+     "pred": "Clap",
+     "conf": 0.8180975914001465,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_45",
+     "truth": "Side Lean",
+     "pred": "Clap",
+     "conf": 0.9683260917663574,
+     "dur_s": 0.44
+    },
+    {
+     "segment": "V3_46",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.6029736399650574,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_47",
+     "truth": "Side Lean",
+     "pred": "Arm Sweep",
+     "conf": 0.7249942421913147,
+     "dur_s": 0.4
+    },
+    {
+     "segment": "V3_48",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.9450673460960388,
+     "dur_s": 0.24
+    },
+    {
+     "segment": "V3_49",
+     "truth": "Clap",
+     "pred": "Arm Sweep",
+     "conf": 0.605665922164917,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_50",
+     "truth": "Side Reach",
+     "pred": "Arm Sweep",
+     "conf": 0.599481999874115,
+     "dur_s": 0.2
+    },
+    {
+     "segment": "V3_51",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9139668941497803,
+     "dur_s": 0.37
+    },
+    {
+     "segment": "V3_52",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9941975474357605,
+     "dur_s": 0.27
+    },
+    {
+     "segment": "V3_53",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9920000433921814,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_54",
+     "truth": "Clap",
+     "pred": "Clap",
+     "conf": 0.9661486744880676,
+     "dur_s": 0.3
+    },
+    {
+     "segment": "V3_55",
+     "truth": "Side Reach",
+     "pred": "Clap",
+     "conf": 0.9590842723846436,
+     "dur_s": 0.24
+    }
+   ],
+   "ood_predictions": {
+    "Arm Cross": 2,
+    "Arm Sweep": 23,
+    "Clap": 16
+   },
+   "mean_conf_known": 0.8553284704685211,
+   "mean_conf_ood": 0.8921244638722118
+  }
+ }
+}

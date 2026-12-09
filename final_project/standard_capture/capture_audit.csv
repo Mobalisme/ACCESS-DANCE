@@ -1,0 +1,31 @@
+﻿action_name,segments,distinct_videos_total,distinct_people,train_videos,val_videos,test_videos,seated_videos,standing_videos,self_recorded_videos,public_videos,meets_5_videos_trainval,has_test_video,videos_still_needed
+Arm Raise,0,0,0,0,0,0,0,0,0,0,False,False,5
+Arm Lower,0,0,0,0,0,0,0,0,0,0,False,False,5
+Side Reach,0,0,0,0,0,0,0,0,0,0,False,False,5
+Forward Reach,0,0,0,0,0,0,0,0,0,0,False,False,5
+Arm Cross,32,32,8,28,4,0,0,32,0,32,True,False,0
+Arm Circle,0,0,0,0,0,0,0,0,0,0,False,False,5
+Arm Wave,0,0,0,0,0,0,0,0,0,0,False,False,5
+Torso Twist,0,0,0,0,0,0,0,0,0,0,False,False,5
+Side Lean,0,0,0,0,0,0,0,0,0,0,False,False,5
+Clap,32,32,8,28,4,0,0,32,0,32,True,False,0
+Neutral,0,0,0,0,0,0,0,0,0,0,False,False,5
+Transition,0,0,0,0,0,0,0,0,0,0,False,False,5
+Arm Sweep,64,64,8,56,8,0,0,64,0,64,True,False,0
+Diagonal Reach,0,0,0,0,0,0,0,0,0,0,False,False,5
+Backward Reach,0,0,0,0,0,0,0,0,0,0,False,False,5
+Elbow Flex,0,0,0,0,0,0,0,0,0,0,False,False,5
+Elbow Extend,0,0,0,0,0,0,0,0,0,0,False,False,5
+Forearm Roll,0,0,0,0,0,0,0,0,0,0,False,False,5
+Wrist Wave,0,0,0,0,0,0,0,0,0,0,False,False,5
+Shoulder Shrug,0,0,0,0,0,0,0,0,0,0,False,False,5
+Shoulder Roll,0,0,0,0,0,0,0,0,0,0,False,False,5
+Forward Lean,0,0,0,0,0,0,0,0,0,0,False,False,5
+Backward Lean,0,0,0,0,0,0,0,0,0,0,False,False,5
+Torso Bounce,0,0,0,0,0,0,0,0,0,0,False,False,5
+Head Nod,0,0,0,0,0,0,0,0,0,0,False,False,5
+Head Turn,0,0,0,0,0,0,0,0,0,0,False,False,5
+Head Tilt,0,0,0,0,0,0,0,0,0,0,False,False,5
+Hand Open,0,0,0,0,0,0,0,0,0,0,False,False,5
+Hand Close,0,0,0,0,0,0,0,0,0,0,False,False,5
+Finger Point,0,0,0,0,0,0,0,0,0,0,False,False,5

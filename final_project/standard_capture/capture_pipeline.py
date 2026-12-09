@@ -141,7 +141,7 @@ def segment(reg, annotations):
         count[(v, label)] += 1
         out = SEGMENTS / split / label / f"{Path(v).stem}__{count[(v, label)]:02d}.npz"
         out.parent.mkdir(parents=True, exist_ok=True)
-        np.savez(out, data=part)
+        np.savez(out, data=part, fps=float(z["fps"]))
         kept.append(dict(video=v, group=reg[v].get("recording_id") or v, person=reg[v]["person_id"], split=split, label=label,
                          frames=n, source=reg[v].get("source", ""), file=str(out.relative_to(ROOT))))
     return kept, skipped
@@ -186,6 +186,19 @@ def audit(args):
     print("written:", out)
 
 
+def resample(motion, fps, target_fps):
+    """Pick frames so consecutive rows are ~1/target_fps s apart (nearest frame; no interpolation)."""
+    if not target_fps or not fps or abs(fps - target_fps) < 0.5:
+        return motion
+    idx = np.round(np.arange(0, len(motion), fps / target_fps)).astype(int)
+    return motion[idx[idx < len(motion)]]
+
+
+def segment_fps(path):
+    z = np.load(path, allow_pickle=True)
+    return float(z["fps"]) if "fps" in z.files else 0.0
+
+
 def windows(motion):
     return [motion[i:i + SEQ_LENGTH].reshape(SEQ_LENGTH, 99)
             for i in range(0, len(motion) - SEQ_LENGTH + 1, STRIDE)]
@@ -222,7 +235,8 @@ def build(args):
         X, y = [], []
         for x in kept:
             if x["split"] == split and x["label"] in labels:
-                w = windows(to_motion(ROOT / x["file"]))
+                f = ROOT / x["file"]
+                w = windows(resample(to_motion(f), segment_fps(f), args.target_fps))
                 X += w
                 y += [labels[x["label"]]] * len(w)
         if not X:
@@ -240,7 +254,7 @@ def build(args):
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(ROOT / x["file"], dst)
     (target / "split_report.json").write_text(json.dumps(dict(
-        windows=report, seq_length=SEQ_LENGTH, stride=STRIDE,
+        windows=report, seq_length=SEQ_LENGTH, stride=STRIDE, target_fps=args.target_fps or "source",
         split_rule="sessions.csv split column; a person may appear in only one split",
         train_people=sorted({reg[x['video']]['person_id'] for x in kept if x['split'] == 'train'}),
         val_people=sorted({reg[x['video']]['person_id'] for x in kept if x['split'] == 'val'}),
@@ -257,6 +271,7 @@ if __name__ == "__main__":
     p.add_argument("--annotations", default=str(HERE / "annotations.csv"))
     p.add_argument("--videos", default=str(DATA / "capture_videos"))
     p.add_argument("--classes", nargs="+", default=[])
+    p.add_argument("--target-fps", type=float, default=0, help="resample every segment to this rate before windowing")
     p.add_argument("--allow-under-5", action="store_true", help="development only; violates the course rule")
     a = p.parse_args()
     if a.command == "build" and len(a.classes) < 3:

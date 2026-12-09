@@ -1,0 +1,30 @@
+{
+  "windows": {
+    "train": {
+      "Arm Sweep": 83,
+      "Clap": 47,
+      "Arm Cross": 50
+    },
+    "val": {
+      "Arm Sweep": 15,
+      "Clap": 8,
+      "Arm Cross": 7
+    }
+  },
+  "seq_length": 30,
+  "stride": 15,
+  "split_rule": "sessions.csv split column; a person may appear in only one split",
+  "train_people": [
+    "UTD_s1",
+    "UTD_s2",
+    "UTD_s3",
+    "UTD_s4",
+    "UTD_s5",
+    "UTD_s6",
+    "UTD_s7"
+  ],
+  "val_people": [
+    "UTD_s8"
+  ],
+  "test_people": []
+}
