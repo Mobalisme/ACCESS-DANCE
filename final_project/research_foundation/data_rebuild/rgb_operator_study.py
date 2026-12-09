@@ -35,6 +35,7 @@ import numpy as np
 import torch
 from torch import nn
 from torch.nn import functional as F
+from pathlib import Path
 
 H = W = 32           # square feature lattice
 HEX_ROWS = 37        # 32 * 2/sqrt(3) rows -> same area on the hex lattice
@@ -54,81 +55,9 @@ def hex_sites():
     return torch.stack((x, y), -1).reshape(-1, 2).float()
 
 
-SQ9 = [(dy, dx) for dy in (-1, 0, 1) for dx in (-1, 0, 1)]
-SQ7 = [t for t in SQ9 if t not in ((-1, 1), (1, -1))]
-# hex taps on offset rows (odd rows shifted right by half a cell): (even-row offset, odd-row offset)
-HEX7 = [((-1, -1), (-1, 0)), ((-1, 0), (-1, 1)), ((0, -1), (0, -1)), ((0, 0), (0, 0)), ((0, 1), (0, 1)),
-        ((1, -1), (1, 0)), ((1, 0), (1, 1))]
-
-
-def neighbours(f, taps, hex_lattice):
-    """Stack of neighbour feature maps, one per tap: (B, K, C, H, W). Zero outside the lattice."""
-    B, C, h, w = f.shape
-    p = F.pad(f, (1, 1, 1, 1))
-    odd = (torch.arange(h, device=f.device) % 2 == 1)[None, None, :, None]
-    out = []
-    for t in taps:
-        if hex_lattice:
-            (ey, ex), (oy, ox) = t
-            even_n = p[:, :, 1 + ey:1 + ey + h, 1 + ex:1 + ex + w]
-            odd_n = p[:, :, 1 + oy:1 + oy + h, 1 + ox:1 + ox + w]
-            out.append(torch.where(odd, odd_n, even_n))
-        else:
-            dy, dx = t
-            out.append(p[:, :, 1 + dy:1 + dy + h, 1 + dx:1 + dx + w])
-    return torch.stack(out, 1)
-
-
-class TapConv(nn.Module):
-    """Linear operator over an explicit tap list (square 9, square 7, hex 7)."""
-    def __init__(self, c, taps, hex_lattice):
-        super().__init__()
-        self.taps, self.hex = taps, hex_lattice
-        self.w = nn.Parameter(torch.randn(len(taps), c, c) / math.sqrt(c * len(taps)))
-        self.b = nn.Parameter(torch.zeros(c))
-
-    def forward(self, f):
-        n = neighbours(f, self.taps, self.hex)
-        return torch.einsum("bkchw,koc->bohw", n, self.w) + self.b[None, :, None, None]
-
-
-class DiffOp(nn.Module):
-    """Ours: centre term + gated neighbour differences (see module docstring)."""
-    def __init__(self, c, taps, hex_lattice):
-        super().__init__()
-        self.taps, self.hex = taps, hex_lattice
-        self.centre = nn.Conv2d(c, c, 1)
-        self.w = nn.Parameter(torch.randn(len(taps), c, c) / math.sqrt(c * len(taps)))
-        self.a = nn.Parameter(torch.ones(c))
-        self.b = nn.Parameter(torch.zeros(c))
-        self.last_energy = None
-
-    def forward(self, f):
-        d = neighbours(f, self.taps, self.hex) - f[:, None]
-        g = torch.sigmoid(self.a[None, None, :, None, None] * d.abs() + self.b[None, None, :, None, None])
-        self.last_energy = d.abs().mean((1, 2)).detach()          # difference energy per site (B,H,W)
-        return self.centre(f) + torch.einsum("bkchw,koc->bohw", d * g, self.w)
-
-
-class Deform(nn.Module):
-    """Deformable conv v1 (Dai et al. 2017): 3x3 taps with learned per-site offsets, bilinear sampling."""
-    def __init__(self, c):
-        super().__init__()
-        self.off = nn.Conv2d(c, 18, 3, padding=1)
-        nn.init.zeros_(self.off.weight); nn.init.zeros_(self.off.bias)
-        self.w = nn.Parameter(torch.randn(9, c, c) / math.sqrt(9 * c))
-        self.b = nn.Parameter(torch.zeros(c))
-
-    def forward(self, f):
-        B, C, h, w = f.shape
-        off = self.off(f).reshape(B, 9, 2, h, w)
-        y, x = torch.meshgrid(torch.arange(h, device=f.device), torch.arange(w, device=f.device), indexing="ij")
-        samples = []
-        for k, (dy, dx) in enumerate(SQ9):
-            gx = (x + dx + off[:, k, 0]) / (w - 1) * 2 - 1
-            gy = (y + dy + off[:, k, 1]) / (h - 1) * 2 - 1
-            samples.append(F.grid_sample(f, torch.stack((gx, gy), -1), align_corners=True, padding_mode="zeros"))
-        return torch.einsum("bkchw,koc->bohw", torch.stack(samples, 1), self.w) + self.b[None, :, None, None]
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1]))     # research_foundation/ -> import hpm
+from hpm.ops import (TapConv, DiffOp, SampledOp, SQ9, SQ7, HEX7, SQ9_F, SQ7_F, HEX_UNIT7)  # noqa: E402
 
 
 class OperatorNet(nn.Module):
@@ -140,8 +69,18 @@ class OperatorNet(nn.Module):
         self.hex = kind in ("C", "E")
         make = {"A": lambda: TapConv(40, SQ9, False), "B": lambda: TapConv(40, SQ7, False),
                 "C": lambda: TapConv(40, HEX7, True), "D": lambda: DiffOp(40, SQ9, False),
-                "E": lambda: DiffOp(40, HEX7, True), "F": lambda: Deform(40)}[kind]
-        self.ops = nn.ModuleList([make(), make()])
+                "E": lambda: DiffOp(40, HEX7, True),
+                "F": lambda: SampledOp(40, SQ9_F, "free"),            # deformable conv v1 (existing)
+                "A3": lambda: TapConv(40, SQ9, False),                # E-V2: deeper/wider control (params ~= F)
+                "F7": lambda: SampledOp(40, SQ7_F, "free"),           # E-V2: deformable, 7 taps
+                "FD": lambda: SampledOp(40, SQ9_F, "free", diff=True),  # E-V2: deformable + gated difference (ours)
+                "F0": lambda: SampledOp(40, SQ9_F, "fixed"),          # E-V3: F's sampling code, positions fixed
+                "DH": lambda: SampledOp(40, HEX_UNIT7, "affine"),     # E-V3: Dynamic Hexagonal, structured (ours)
+                "DHF": lambda: SampledOp(40, HEX_UNIT7, "free"),      # E-V3: hexagon start, free offsets (deformable)
+                "DHD": lambda: SampledOp(40, HEX_UNIT7, "affine", diff=True),
+                "AD2": lambda: SampledOp(40, [(2 * x, 2 * y) for x, y in SQ9_F], "fixed"),   # E-V5: dilated x2 (receptive-field control)
+                "AD4": lambda: SampledOp(40, [(4 * x, 4 * y) for x, y in SQ9_F], "fixed")}[kind]  # E-V5: dilated x4  # E-V3: DH + gated difference (ours)
+        self.ops = nn.ModuleList([make() for _ in range(3 if kind == "A3" else 2)])
         self.sites, self.offset = nn.Conv2d(40, J, 1), nn.Conv2d(40, 2 * J, 1)
         self.register_buffer("site_xy", hex_sites() if self.hex else square_sites())
         if self.hex:   # sampling grid from the 32x32 square features onto hex sites (align_corners coords)
@@ -154,6 +93,7 @@ class OperatorNet(nn.Module):
             f = F.grid_sample(f, self.hex_grid.expand(len(f), -1, -1, -1), align_corners=True)
         for op in self.ops:
             f = F.silu(op(f))
+        self.last_features = f                     # (B,40,h,w) used by selection_study.py (evidence operator)
         n = len(f)
         logits = self.sites(f).flatten(2)
         delta = self.offset(f).reshape(n, J, 2, -1).transpose(2, 3).tanh() * 2
@@ -179,27 +119,126 @@ def to_batch(rows, device):
     return x, y
 
 
-def train(kind, rows, steps, seed, device):
-    torch.manual_seed(seed)
-    rng = np.random.default_rng(seed)
+FLIP = [1, 0, 3, 2, 5, 4, 7, 6]   # l/r swap for shoulders, elbows, wrists, hips
+
+
+def augment(x, y, rng):
+    """E-V7 (a): random horizontal flip (with left/right joint swap), scale 0.8-1.2 and rotation +-20 deg
+    around the crop centre, applied to image and targets together."""
+    n = len(x)
+    flip = torch.as_tensor(rng.random(n) < .5, device=x.device)
+    x = torch.where(flip[:, None, None, None], x.flip(-1), x)
+    y = y.clone()
+    y[flip] = y[flip][:, FLIP]
+    y[flip, :, 0] = 128 - y[flip, :, 0]
+    s = torch.as_tensor(rng.uniform(.8, 1.2, n), dtype=x.dtype, device=x.device)
+    a = torch.as_tensor(np.deg2rad(rng.uniform(-20, 20, n)), dtype=x.dtype, device=x.device)
+    cos, sin = torch.cos(a), torch.sin(a)
+    # output pixel p_out = s R (p_in - c) + c  ->  sample p_in = R^T (p_out - c) / s + c
+    theta = torch.stack([torch.stack([cos / s, sin / s, torch.zeros_like(s)], -1),
+                         torch.stack([-sin / s, cos / s, torch.zeros_like(s)], -1)], 1)
+    grid = F.affine_grid(theta, x.shape, align_corners=False)
+    x = F.grid_sample(x, grid, align_corners=False, padding_mode="zeros")
+    c = 64.0
+    p = y - c
+    y = torch.stack([s[:, None] * (cos[:, None] * p[..., 0] - sin[:, None] * p[..., 1]),
+                     s[:, None] * (sin[:, None] * p[..., 0] + cos[:, None] * p[..., 1])], -1) + c
+    out = (y < 0) | (y > 128)
+    y[out.any(-1)] = float("nan")
+    return x, y
+
+
+def build_net(kind, device):
     if kind == "A0":
         from experiment import CompetitionField          # original Square model (hpm_field_v4)
-        net = CompetitionField().to(device)
-    else:
-        net = OperatorNet(kind).to(device)
-    opt = torch.optim.AdamW(net.parameters(), lr=2e-3)
+        return CompetitionField().to(device)
+    return OperatorNet(kind).to(device)
+
+
+@torch.no_grad()
+def mean_loss(net, rows, device):
+    net.eval()
+    tot, n = 0.0, 0
+    for s in range(0, len(rows), 32):
+        x, y = to_batch(rows[s:s + 32], device)
+        lo, po = net(x, 0.)
+        tot += float(objective(lo, po, y)) * len(x); n += len(x)
     net.train()
-    t0 = time.time()
-    for _ in range(steps):
+    return tot / max(1, n)
+
+
+def train(kind, rows, steps, seed, device, aug=False, cosine=False, eval_every=0, evaluate=None, ckpt_dir=None):
+    """evaluate(net) -> dict is called every eval_every steps (curves); checkpoints go to ckpt_dir."""
+    torch.manual_seed(seed)
+    rng = np.random.default_rng(seed)
+    net = build_net(kind, device)
+    opt = torch.optim.AdamW(net.parameters(), lr=2e-3)
+    sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, steps) if cosine else None
+    net.train()
+    t0, run, curve = time.time(), [], []
+    for step in range(1, steps + 1):
         x, y = to_batch([rows[i] for i in rng.choice(len(rows), size=min(16, len(rows)), replace=False)], device)
+        if aug:
+            x, y = augment(x, y, rng)
         logits, pos = net(x, 0.)
         loss = objective(logits, pos, y)
         if not torch.isfinite(loss):
             raise ValueError("non-finite loss")
         opt.zero_grad(); loss.backward(); opt.step()
+        if sched:
+            sched.step()
+        run.append(float(loss.detach()))
+        if eval_every and (step % eval_every == 0 or step == steps) and evaluate:
+            point = dict(step=step, train_loss=float(np.mean(run[-eval_every:])), lr=opt.param_groups[0]["lr"], **evaluate(net))
+            curve.append(point)
+            net.train()
+            if ckpt_dir:
+                torch.save(net.state_dict(), Path(ckpt_dir) / f"step{step:06d}.pt")
     if device.type == "cuda":
         torch.cuda.synchronize()
-    return net, time.time() - t0
+    sec = time.time() - t0
+    if ckpt_dir:
+        torch.save(net.state_dict(), Path(ckpt_dir) / "final.pt")
+    return net, sec, curve
+
+
+@torch.no_grad()
+def efficiency(net, device):
+    """Peak GPU memory for a 32-crop inference batch and counted FLOPs for one crop
+    (torch FlopCounterMode: matmul/conv/einsum are counted, grid_sample sampling is NOT counted)."""
+    net.eval()
+    x = torch.zeros(32, 3, 128, 128, device=device)
+    mem = None
+    if device.type == "cuda":
+        torch.cuda.reset_peak_memory_stats(device); torch.cuda.synchronize()
+        net(x, 0.); torch.cuda.synchronize()
+        mem = round(torch.cuda.max_memory_allocated(device) / 2 ** 20, 1)
+    flops = None
+    try:
+        from torch.utils.flop_counter import FlopCounterMode
+        with FlopCounterMode(display=False) as fc:
+            net(x[:1], 0.)
+        flops = round(fc.get_total_flops() / 1e6, 1)
+    except Exception:
+        pass
+    net.train()
+    return dict(peak_mem_mb_batch32=mem, mflops_per_crop_counted=flops)
+
+
+@torch.no_grad()
+def tap_reach(net, rows, device):
+    """Mean / 90th-percentile distance (feature cells, 1 cell = 4 crop px) from each site to its taps, per layer."""
+    if not isinstance(net, OperatorNet):
+        return None
+    net.eval(); x, _ = to_batch(rows[:32], device); net(x, 0.)
+    out = []
+    for op in net.ops:
+        if isinstance(op, SampledOp) and op.last_pos is not None:
+            B, K, _, h, w = op.last_pos.shape
+            yy, xx = torch.meshgrid(torch.arange(h, device=op.last_pos.device), torch.arange(w, device=op.last_pos.device), indexing="ij")
+            d = (op.last_pos - torch.stack((xx, yy))[None, None]).norm(dim=2).flatten()
+            out.append(dict(mean=round(float(d.mean()), 2), p90=round(float(d.quantile(.9)), 2)))
+    return out or None
 
 
 @torch.no_grad()
@@ -233,32 +272,51 @@ def crop_metrics(cand, rows):
                 selected_if_available=float((top1[close] <= .05).mean()) if close.any() else None, n=int(len(top1)))
 
 
-def save_diagnostics(net, rows, path, device):
+def save_diagnostics(net, rows, path, device, S=4):
+    """Per crop: top-16 candidates (yellow), chosen point (red), truth (green box); for sampled operators the
+    last layer's taps at the site nearest each joint (grey = initial pattern, cyan = learned); right panel =
+    difference-energy map for difference operators."""
     from PIL import Image, ImageDraw
     x, _ = to_batch(rows, device)
     with torch.no_grad():
         logits, pos = net(x, 0.)
     top = logits.topk(16, dim=-1).indices
     cand = pos.gather(2, top[..., None].expand(-1, -1, -1, 2)).cpu().numpy()
-    energy = None
-    if isinstance(net, OperatorNet) and isinstance(net.ops[-1], DiffOp):
-        energy = net.ops[-1].last_energy.cpu().numpy()
+    energy, pos, base = None, None, None
+    if isinstance(net, OperatorNet):
+        last = net.ops[-1]
+        if isinstance(last, DiffOp):
+            energy = last.last_energy.cpu().numpy()
+        if isinstance(last, SampledOp):
+            pos = last.last_pos.cpu().numpy()                     # (B,K,2,H,W) feature cells
+            base = last.base.cpu().numpy()
+            if last.diff:
+                energy = last.gd.last_energy.cpu().numpy()
     tiles = []
     for i, r in enumerate(rows):
-        im = Image.fromarray(r[0]).resize((256, 256))
+        im = Image.fromarray(r[0]).resize((128 * S, 128 * S))
         dr = ImageDraw.Draw(im)
         for j in range(J):
             for k, (cx, cy) in enumerate(cand[i, j]):
                 rad = 4 if k == 0 else 1.5
                 col = (255, 60, 60) if k == 0 else (255, 220, 0)
-                dr.ellipse([cx * 2 - rad, cy * 2 - rad, cx * 2 + rad, cy * 2 + rad], fill=col)
+                dr.ellipse([cx * S - rad, cy * S - rad, cx * S + rad, cy * S + rad], fill=col)
             if np.isfinite(r[1][j]).all():
-                gx, gy = r[1][j] * 2
+                gx, gy = r[1][j] * S
                 dr.rectangle([gx - 3, gy - 3, gx + 3, gy + 3], outline=(0, 255, 0), width=2)
+                if pos is not None:    # sampling taps of the site nearest this joint: grey = initial, cyan = learned
+                    cx = int(np.clip(round((r[1][j][0] - 1.5) / 4), 0, W - 1)); cy = int(np.clip(round((r[1][j][1] - 1.5) / 4), 0, H - 1))
+                    sx, sy = (cx * 4 + 1.5) * S, (cy * 4 + 1.5) * S
+                    for k in range(pos.shape[1]):
+                        bx, by = ((cx + base[k, 0]) * 4 + 1.5) * S, ((cy + base[k, 1]) * 4 + 1.5) * S
+                        lx, ly = (pos[i, k, 0, cy, cx] * 4 + 1.5) * S, (pos[i, k, 1, cy, cx] * 4 + 1.5) * S
+                        dr.ellipse([bx - 1.5, by - 1.5, bx + 1.5, by + 1.5], fill=(150, 150, 150))
+                        dr.line([sx, sy, lx, ly], fill=(0, 220, 255), width=1)
+                        dr.ellipse([lx - 2, ly - 2, lx + 2, ly + 2], outline=(0, 220, 255))
         row = [np.asarray(im)]
         if energy is not None:
             e = energy[i]; e = (e - e.min()) / (np.ptp(e) + 1e-6)
-            row.append(np.asarray(Image.fromarray((e * 255).astype(np.uint8)).resize((256, 256)).convert("RGB")))
+            row.append(np.asarray(Image.fromarray((e * 255).astype(np.uint8)).resize((128 * S, 128 * S)).convert("RGB")))
         tiles.append(np.concatenate(row, 1))
     Image.fromarray(np.concatenate(tiles, 0)).save(path)
 
@@ -287,13 +345,24 @@ if __name__ == "__main__":
     ap.add_argument("paths", nargs="+", help="<data dir> <out dir>, or just <out dir> with --synthetic")
     ap.add_argument("--steps", type=int, default=3000)
     ap.add_argument("--seeds", type=int, nargs="+", default=[416, 417])
-    ap.add_argument("--conditions", nargs="+", default=["A0", "A", "B", "C", "D", "E", "F"])
+    ap.add_argument("--conditions", nargs="+", default=["A0", "A", "B", "C", "D", "E", "F"],
+                    help="E-V2: A3 F7 FD | E-V3: F0 (F with fixed positions), DH (dynamic hexagon, affine), "
+                         "DHF (hexagon start, free offsets), DHD (DH + gated difference) | E-V5 controls: AD2, AD4 (fixed dilated "
+                         "taps x2 / x4 = larger receptive field without learning positions). Operators: hpm/ops.py")
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--synthetic", action="store_true")
+    ap.add_argument("--augment", action="store_true", help="E-V7: flip / scale / rotation augmentation")
+    ap.add_argument("--cosine", action="store_true", help="E-V7: cosine learning-rate decay")
+    ap.add_argument("--eval-every", type=int, default=0, help="E-V8: record curves (train/val loss, PCK, existence, "
+                    "selection) and save a checkpoint every N steps")
+    ap.add_argument("--holdout-frac", type=float, default=0.0, help="E-V8: fraction of training IMAGES kept out of "
+                    "backbone training as 'select_train' for selection_study.py (selectors learn only from these)")
+    ap.add_argument("--save-ckpt", action="store_true", help="save final (and periodic) checkpoints under <out>/ckpt")
     a = ap.parse_args()
     device = torch.device(a.device if (a.device == "cpu" or torch.cuda.is_available()) else "cpu")
     if a.synthetic:
         out = Path(a.paths[0]); train_rows = synthetic(256, 0); holdout = {"synthetic_dev": synthetic(48, 1)}
+        train_rows = [(r[0], r[1], f"syn{i}", *r[3:]) for i, r in enumerate(train_rows)]
         conds = [c for c in a.conditions if c != "A0"]
     else:
         import sys
@@ -307,15 +376,46 @@ if __name__ == "__main__":
         if (data / "uiw/joints.csv").is_file():
             holdout["uiw_sample_dev"] = public_set(data / "uiw/joints.csv", "test")
         conds = a.conditions
+    select_rows = []
+    if a.holdout_frac > 0:   # split by image id so people from one image stay together
+        import zlib
+        keep = lambda r: (zlib.crc32(str(r[2]).encode()) % 1000) >= a.holdout_frac * 1000
+        select_rows = [r for r in train_rows if not keep(r)]
+        train_rows = [r for r in train_rows if keep(r)]
     out.mkdir(parents=True, exist_ok=False)
     (out / "protocol.json").write_text(json.dumps(dict(train_people=len(train_rows), steps=a.steps, seeds=a.seeds,
+                                                       augment=a.augment, cosine=a.cosine,
                                                        conditions=conds, holdouts=sorted(holdout), device=str(device),
+                                                       select_train_people=len(select_rows), holdout_frac=a.holdout_frac,
+                                                       eval_every=a.eval_every,
                                                        note="UIW is a development set in this study"), indent=1))
     results = []
     for seed in a.seeds:
         for kind in conds:
-            net, sec = train(kind, train_rows, a.steps, seed, device)
+            ck = None
+            if a.save_ckpt or a.eval_every:
+                ck = out / "ckpt" / f"{kind}_seed{seed}"; ck.mkdir(parents=True, exist_ok=True)
+
+            def evaluate(net_):
+                res = {}
+                if select_rows:
+                    res["select_train_loss"] = mean_loss(net_, select_rows, device)
+                for nm, rw in holdout.items():
+                    res[f"{nm}_loss"] = mean_loss(net_, rw, device)
+                    cm = crop_metrics(candidates(net_, rw, device)[0], rw)
+                    res.update({f"{nm}_{k}": v for k, v in cm.items() if k != "n"})
+                return res
+            net, sec, curve = train(kind, train_rows, a.steps, seed, device, a.augment, a.cosine,
+                                    a.eval_every, evaluate, ck)
+            if curve:
+                (out / f"curve_{kind}_seed{seed}.json").write_text(json.dumps(curve, indent=1))
+                last = curve[-1]
+                print(f"    curve {kind} seed {seed}: " + " | ".join(
+                    f"{c['step']}: train {c['train_loss']:.2f} val {c.get('coco2017_val_loss', c.get('synthetic_dev_loss', 0)):.2f} "
+                    f"PCK.1 {c.get('coco2017_val_pck01', c.get('synthetic_dev_pck01', 0)):.3f}" for c in curve), flush=True)
             npar = sum(p.numel() for p in net.parameters())
+            eff = efficiency(net, device)
+            reach = tap_reach(net, list(holdout.values())[0], device)
             for name, rows in holdout.items():
                 cand, ms = candidates(net, rows, device)
                 m = crop_metrics(cand, rows)
@@ -329,10 +429,11 @@ if __name__ == "__main__":
                             pr.update(x_px=str(p[0]), y_px=str(p[1])); preds.append(pr); truth.append(ref)
                     m["official"] = score_pose(truth, preds, "test", "human")["overall"]
                 results.append(dict(condition=kind, seed=seed, data=name, params=npar, train_s=round(sec, 1),
-                                    infer_ms_per_crop=round(ms, 3), **m))
+                                    infer_ms_per_crop=round(ms, 3), tap_reach_cells=reach, **eff, **m))
                 print(f"{kind:3s} seed {seed} {name:16s} PCK@.05 {m['pck005']:.3f} PCK@.1 {m['pck01']:.3f} "
                       f"oracle {m['oracle_within_005']:.3f} select {m['selected_if_available']} "
-                      f"params {npar} {sec:.0f}s", flush=True)
+                      f"params {npar} {sec:.0f}s {ms:.2f}ms/crop mem {eff['peak_mem_mb_batch32']}MB "
+                      f"MFLOPs {eff['mflops_per_crop_counted']}" + (f" reach {reach}" if reach else ""), flush=True)
             if seed == a.seeds[0]:
                 diag = list(holdout.values())[-1][:4]
                 save_diagnostics(net, diag, out / f"diag_{kind}.png", device)
