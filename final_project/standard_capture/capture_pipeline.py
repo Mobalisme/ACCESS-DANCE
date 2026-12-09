@@ -30,6 +30,10 @@ KEYPOINTS = DATA / "capture_keypoints"
 SEGMENTS = DATA / "capture_segments"
 SEQ_LENGTH = 30   # must match scripts/p2_create_dataset.py
 STRIDE = 15
+# 2026-12-09 (F-2): real seated actions last ~0.4 s (12 frames), so a 30-frame minimum dropped 48 of 49.
+# Segments are now kept from MIN_SEG_FRAMES; build() (course baseline) still makes 30-frame windows only,
+# so short segments simply yield no baseline windows and are counted in split_report.json.
+MIN_SEG_FRAMES = 3
 MIN_VIDEOS = 5
 SPLITS = ("train", "val", "test")
 # 2026-12-09 data policy (see DATA_POLICY.md): ACCESS DANCE analyses dance and general movement, not
@@ -134,14 +138,14 @@ def segment(reg, annotations):
         frames = np.flatnonzero((times >= s) & (times < e))   # presentation time, not nominal fps
         part = data[np.isin(data[:, 0], frames)]
         n = len(np.unique(part[:, 0]))
-        if n < SEQ_LENGTH:
-            skipped.append((v, label, f"only {n} detected frames < {SEQ_LENGTH}"))
+        if n < MIN_SEG_FRAMES:
+            skipped.append((v, label, f"only {n} detected frames < {MIN_SEG_FRAMES}"))
             continue
         split = reg[v]["split"]
         count[(v, label)] += 1
         out = SEGMENTS / split / label / f"{Path(v).stem}__{count[(v, label)]:02d}.npz"
         out.parent.mkdir(parents=True, exist_ok=True)
-        np.savez(out, data=part, fps=float(z["fps"]))
+        np.savez(out, data=part, fps=float(z["fps"]), frame_time_s=times[np.unique(part[:, 0]).astype(int)])
         kept.append(dict(video=v, group=reg[v].get("recording_id") or v, person=reg[v]["person_id"], split=split, label=label,
                          frames=n, source=reg[v].get("source", ""), file=str(out.relative_to(ROOT))))
     return kept, skipped
@@ -231,9 +235,12 @@ def build(args):
         print("existing data/dataset moved to", backup.name)
     target.mkdir(parents=True)
     report = {}
+    short = defaultdict(int)
     for split in ("train", "val"):
         X, y = [], []
         for x in kept:
+            if x["split"] == split and x["label"] in labels and int(x["frames"]) < SEQ_LENGTH:
+                short[f"{split}/{x['label']}"] += 1
             if x["split"] == split and x["label"] in labels:
                 f = ROOT / x["file"]
                 w = windows(resample(to_motion(f), segment_fps(f), args.target_fps))
@@ -254,7 +261,7 @@ def build(args):
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(ROOT / x["file"], dst)
     (target / "split_report.json").write_text(json.dumps(dict(
-        windows=report, seq_length=SEQ_LENGTH, stride=STRIDE, target_fps=args.target_fps or "source",
+        windows=report, segments_too_short_for_baseline=dict(short), seq_length=SEQ_LENGTH, stride=STRIDE, target_fps=args.target_fps or "source",
         split_rule="sessions.csv split column; a person may appear in only one split",
         train_people=sorted({reg[x['video']]['person_id'] for x in kept if x['split'] == 'train'}),
         val_people=sorted({reg[x['video']]['person_id'] for x in kept if x['split'] == 'val'}),

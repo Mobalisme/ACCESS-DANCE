@@ -1,4 +1,4 @@
-# ACCESS DANCE 로드맵 — 2026-12-09
+# ACCESS DANCE 로드맵 — 2026-12-09 (오후 갱신: 8·9·10절 추가)
 
 ## 1. 목표
 
@@ -84,3 +84,53 @@ MediaPipe / RTMPose 관절                      HPM-Pose, HPM-Net, Hexagonal, De
 | 12/13 | 검토 후 커밋·푸시·Public 전환, E-class에 MP4 업로드 | 사용자 |
 
 기말 이후 Track B 연구는 계속한다. 순서는 E-P5, 다중 라벨, 경계 검출, 변환 규칙 순이다.
+
+## 8. Track B 연구 구조 (자체 AI)
+
+| 영역 | 질문 | 지금 상태 |
+|---|---|---|
+| 01 이미지 이해 | RGB 정보를 어떻게 나누고 비교하는가 | E-V1: 정사각/육각/차이 연산/적응 샘플링 비교 코드 준비. PC GPU 실행 대기 |
+| 02 공간 이해 | 정보가 어떤 격자와 관계로 존재하는가 | E-V1의 B(이웃 수 통제)와 C(진짜 육각 격자)로 격자 효과를 분리 |
+| 03 신체 이해 | 이미지에서 신체 부위와 관절을 어떻게 발견하는가 | 후보 존재율과 선택률을 분리 측정. 신체 부위 학습(H)은 DensePose 주석 필요 |
+| 04 움직임 이해 | 시간 변화에서 행동과 춤을 어떻게 읽는가 | **HPM-Rel이 효과 증명**(E-B2·B4): 7클래스 96.0%, 원좌표 66.7%. 잡음·반전·템포에도 강함 |
+
+원칙
+- 연산을 하나씩 같은 조건에서 검증한다. 효과가 있는 것만 다음 단계로 넘긴다.
+- 기존 연구(ST-GCN, Relation Network, HexaConv, Deformable Conv)와 우리 연산을 문서에서 구분한다.
+- 효과가 없으면 버린다. 예: 동적 게이트는 정확도 이득이 없었다(E-B2). 쌍 게이트로 "중요 관계 읽어내기"도 아직 실패했다(E-B5).
+
+## 9. 착석 촬영(12/10~11) 후 바로 돌릴 순서
+
+PowerShell에서 `cd C:\Users\smsmv\ACCESS-DANCE\final_project`, conda env `ai_ml_final`.
+
+1. 영상을 `data\capture_videos\`에 넣고 `standard_capture\sessions.csv`에 한 줄씩 적는다. person_id와 split을 적는다(test는 새 사람 또는 새 세션).
+2. `python standard_capture\capture_pipeline.py extract` → 관절 추출
+3. 영상마다 후보를 뽑는다:
+   `python standard_capture\action_candidates.py --keypoints data\capture_keypoints\<이름>.npz --video-id <이름> --person P01 --out standard_capture\results\E-C1_candidates\<이름>.csv`
+4. 검수 클립을 만든다:
+   `python standard_capture\make_review_clips.py --video data\capture_videos\<이름>.mp4 --candidates <3의 csv> --out data\review_clips\<이름>`
+   → `review_sheet.csv`의 accepted_labels를 채운다. 확인된 것을 `annotations.csv`에 status=reviewed로 옮긴다.
+5. `python standard_capture\capture_pipeline.py audit` → 클래스별 영상 5편 조건 확인
+6. `python standard_capture\capture_pipeline.py build --classes Clap "Arm Cross" "Arm Raise" Neutral` → 교수님 베이스라인 데이터. 이후 p3 학습은 그대로 한다.
+7. `python standard_capture\compare_models.py --classes Clap "Arm Cross" "Arm Raise" Neutral --tag E-S1_seated`
+   → 같은 구간·같은 분할에서 비교한다:
+   - 베이스라인(30프레임 창)
+   - 중심 창
+   - 몸통 좌표
+   - 관계 특징
+   - HPM-Rel
+   - 반전 증강
+
+   짧은 동작 재현율과 클래스별 재현율도 함께 나온다.
+
+## 10. 오늘 밤 PC GPU 실행 (Track B, 기말에 영향 없음)
+
+```powershell
+cd C:\Users\smsmv\ACCESS-DANCE\final_project\research_foundation\data_rebuild
+$env:PYTHONUTF8='1'
+$env:Path="C:\Users\smsmv\miniconda3\envs\ai_ml_final\Library\bin;"+$env:Path
+& C:\Users\smsmv\miniconda3\envs\ai_ml_final\python.exe -B rgb_operator_study.py work\run_20261209_123058_346\pose work\opstudy_20261209 --steps 3000 --seeds 416 417
+```
+
+- E-P5(5000장)가 끝났다면 그 run의 `pose` 폴더를 첫 번째 인자로 쓴다.
+- 결과는 `work\opstudy_20261209\operator_results.json`과 `diag_*.png`에 저장된다.
