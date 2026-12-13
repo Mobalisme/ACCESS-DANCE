@@ -1,0 +1,623 @@
+{
+ "note": "end-to-end numbers of the live engine; Kinect = depth-sensor estimate; settings were chosen on take 1 of subjects 1,3,5,7",
+ "sessions": {
+  "..\\..\\data\\live_sessions\\rt_v01d_t3_up25_track": {
+   "meta": {
+    "at": "2026-12-13T08:33:45",
+    "model": "pose_landmarker_full.task",
+    "hpm_ckpt": "research_foundation\\data_rebuild\\work\\ev37_ft\\ckpt\\FD_seed417_up25\\final.pt",
+    "hpm_kind": "FD",
+    "hpm_device": "cuda",
+    "hpm_select": "track",
+    "hpm_kappa": null,
+    "hpm_beta": null,
+    "hpm_filter": "auto",
+    "hpm_box": "full",
+    "realtime": false,
+    "note": "agreement with MediaPipe, not accuracy (no ground truth); MediaPipe on CPU, HPM on the MediaPipe box",
+    "failed": []
+   },
+   "xy": {
+    "videos": 216,
+    "frames": 11296,
+    "skipped_time_match": [],
+    "all subjects": {
+     "side": 0.9696,
+     "side_per_joint": [
+      0.9941,
+      0.9926,
+      0.9819,
+      0.9861,
+      0.9251,
+      0.9332,
+      0.9665,
+      0.9859
+     ],
+     "near_mp": 0.9139,
+     "collapse_mp": 0.0152,
+     "collapse_kin": 0.0171,
+     "contact_mp": 0.5958,
+     "contact_kin": 0.6515,
+     "n_contact": [
+      240,
+      132
+     ],
+     "contact15_mp": 0.6417,
+     "contact15_kin": 0.6894,
+     "contact_median_dist_mp": 0.0394,
+     "contact_median_dist_kin": 0.0448,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0441,
+       "missed_together": 0.4042,
+       "state_wrong": 0.0521,
+       "n_apart": 10547,
+       "n_together": 240,
+       "glued_videos": 11,
+       "videos": 216
+      },
+      "kin": {
+       "false_together": 0.0498,
+       "missed_together": 0.3485,
+       "state_wrong": 0.0534,
+       "n_apart": 10868,
+       "n_together": 132,
+       "glued_videos": 13,
+       "videos": 216
+      }
+     },
+     "mediapipe_side": 0.9946
+    },
+    "subjects 1,3,5,7": {
+     "side": 0.9762,
+     "side_per_joint": [
+      0.9949,
+      0.9918,
+      0.9795,
+      0.9898,
+      0.9426,
+      0.9523,
+      0.9821,
+      0.991
+     ],
+     "near_mp": 0.9215,
+     "collapse_mp": 0.0115,
+     "collapse_kin": 0.0143,
+     "contact_mp": 0.6579,
+     "contact_kin": 0.6212,
+     "n_contact": [
+      152,
+      66
+     ],
+     "contact15_mp": 0.7237,
+     "contact15_kin": 0.6667,
+     "contact_median_dist_mp": 0.028,
+     "contact_median_dist_kin": 0.0308,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0345,
+       "missed_together": 0.3421,
+       "state_wrong": 0.0432,
+       "n_apart": 5221,
+       "n_together": 152,
+       "glued_videos": 5,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.0436,
+       "missed_together": 0.3788,
+       "state_wrong": 0.0476,
+       "n_apart": 5435,
+       "n_together": 66,
+       "glued_videos": 6,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.994
+    },
+    "subjects 2,4,6,8": {
+     "side": 0.9627,
+     "side_per_joint": [
+      0.9934,
+      0.9934,
+      0.9842,
+      0.9825,
+      0.9076,
+      0.914,
+      0.926,
+      0.9725
+     ],
+     "near_mp": 0.9063,
+     "collapse_mp": 0.0188,
+     "collapse_kin": 0.02,
+     "contact_mp": 0.4886,
+     "contact_kin": 0.6818,
+     "n_contact": [
+      88,
+      66
+     ],
+     "contact15_mp": 0.5,
+     "contact15_kin": 0.7121,
+     "contact_median_dist_mp": 0.1354,
+     "contact_median_dist_kin": 0.0477,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0535,
+       "missed_together": 0.5114,
+       "state_wrong": 0.061,
+       "n_apart": 5326,
+       "n_together": 88,
+       "glued_videos": 6,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.056,
+       "missed_together": 0.3182,
+       "state_wrong": 0.0591,
+       "n_apart": 5433,
+       "n_together": 66,
+       "glued_videos": 7,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.9952
+    }
+   },
+   "xy_filtered": {
+    "videos": 216,
+    "frames": 11296,
+    "skipped_time_match": [],
+    "all subjects": {
+     "side": 0.9701,
+     "side_per_joint": [
+      0.9941,
+      0.9934,
+      0.9853,
+      0.9854,
+      0.9273,
+      0.9309,
+      0.9647,
+      0.9871
+     ],
+     "near_mp": 0.8935,
+     "collapse_mp": 0.0124,
+     "collapse_kin": 0.0141,
+     "contact_mp": 0.5833,
+     "contact_kin": 0.6288,
+     "n_contact": [
+      240,
+      132
+     ],
+     "contact15_mp": 0.6333,
+     "contact15_kin": 0.7045,
+     "contact_median_dist_mp": 0.0474,
+     "contact_median_dist_kin": 0.0462,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0351,
+       "missed_together": 0.4167,
+       "state_wrong": 0.0436,
+       "n_apart": 10547,
+       "n_together": 240,
+       "glued_videos": 12,
+       "videos": 216
+      },
+      "kin": {
+       "false_together": 0.0402,
+       "missed_together": 0.3712,
+       "state_wrong": 0.0442,
+       "n_apart": 10868,
+       "n_together": 132,
+       "glued_videos": 16,
+       "videos": 216
+      }
+     },
+     "mediapipe_side": 0.9946
+    },
+    "subjects 1,3,5,7": {
+     "side": 0.9777,
+     "side_per_joint": [
+      0.9943,
+      0.9925,
+      0.9846,
+      0.9891,
+      0.9476,
+      0.9538,
+      0.9747,
+      0.9919
+     ],
+     "near_mp": 0.9015,
+     "collapse_mp": 0.0092,
+     "collapse_kin": 0.0118,
+     "contact_mp": 0.6513,
+     "contact_kin": 0.5909,
+     "n_contact": [
+      152,
+      66
+     ],
+     "contact15_mp": 0.7171,
+     "contact15_kin": 0.6818,
+     "contact_median_dist_mp": 0.0315,
+     "contact_median_dist_kin": 0.061,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0262,
+       "missed_together": 0.3487,
+       "state_wrong": 0.0354,
+       "n_apart": 5221,
+       "n_together": 152,
+       "glued_videos": 6,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.0346,
+       "missed_together": 0.4091,
+       "state_wrong": 0.0391,
+       "n_apart": 5435,
+       "n_together": 66,
+       "glued_videos": 8,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.994
+    },
+    "subjects 2,4,6,8": {
+     "side": 0.9623,
+     "side_per_joint": [
+      0.9938,
+      0.9943,
+      0.986,
+      0.9817,
+      0.907,
+      0.908,
+      0.9387,
+      0.9746
+     ],
+     "near_mp": 0.8855,
+     "collapse_mp": 0.0155,
+     "collapse_kin": 0.0165,
+     "contact_mp": 0.4659,
+     "contact_kin": 0.6667,
+     "n_contact": [
+      88,
+      66
+     ],
+     "contact15_mp": 0.4886,
+     "contact15_kin": 0.7273,
+     "contact_median_dist_mp": 0.1826,
+     "contact_median_dist_kin": 0.0433,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0437,
+       "missed_together": 0.5341,
+       "state_wrong": 0.0517,
+       "n_apart": 5326,
+       "n_together": 88,
+       "glued_videos": 6,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.0458,
+       "missed_together": 0.3333,
+       "state_wrong": 0.0493,
+       "n_apart": 5433,
+       "n_together": 66,
+       "glued_videos": 8,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.9952
+    }
+   }
+  },
+  "..\\..\\data\\live_sessions\\rt_v01d_t3_orig_track": {
+   "meta": {
+    "at": "2026-12-13T08:15:29",
+    "model": "pose_landmarker_full.task",
+    "hpm_ckpt": "research_foundation\\data_rebuild\\work\\opstudy_20261211_v15\\ckpt\\FD_seed417\\final.pt",
+    "hpm_kind": "FD",
+    "hpm_device": "cuda",
+    "hpm_select": "track",
+    "hpm_kappa": null,
+    "hpm_beta": null,
+    "hpm_filter": "auto",
+    "hpm_box": "full",
+    "realtime": false,
+    "note": "agreement with MediaPipe, not accuracy (no ground truth); MediaPipe on CPU, HPM on the MediaPipe box",
+    "failed": []
+   },
+   "xy": {
+    "videos": 216,
+    "frames": 11296,
+    "skipped_time_match": [],
+    "all subjects": {
+     "side": 0.9656,
+     "side_per_joint": [
+      0.9964,
+      0.995,
+      0.9751,
+      0.9912,
+      0.8706,
+      0.9556,
+      0.9865,
+      0.9853
+     ],
+     "near_mp": 0.8995,
+     "collapse_mp": 0.0146,
+     "collapse_kin": 0.0165,
+     "contact_mp": 0.2708,
+     "contact_kin": 0.2879,
+     "n_contact": [
+      240,
+      132
+     ],
+     "contact15_mp": 0.3042,
+     "contact15_kin": 0.3409,
+     "contact_median_dist_mp": 0.1918,
+     "contact_median_dist_kin": 0.2132,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0435,
+       "missed_together": 0.7292,
+       "state_wrong": 0.0588,
+       "n_apart": 10547,
+       "n_together": 240,
+       "glued_videos": 14,
+       "videos": 216
+      },
+      "kin": {
+       "false_together": 0.049,
+       "missed_together": 0.7121,
+       "state_wrong": 0.0569,
+       "n_apart": 10868,
+       "n_together": 132,
+       "glued_videos": 16,
+       "videos": 216
+      }
+     },
+     "mediapipe_side": 0.9946
+    },
+    "subjects 1,3,5,7": {
+     "side": 0.9675,
+     "side_per_joint": [
+      0.9965,
+      0.994,
+      0.976,
+      0.9912,
+      0.8771,
+      0.9564,
+      0.991,
+      0.9935
+     ],
+     "near_mp": 0.8959,
+     "collapse_mp": 0.0146,
+     "collapse_kin": 0.0177,
+     "contact_mp": 0.3158,
+     "contact_kin": 0.3485,
+     "n_contact": [
+      152,
+      66
+     ],
+     "contact15_mp": 0.3684,
+     "contact15_kin": 0.4545,
+     "contact_median_dist_mp": 0.1747,
+     "contact_median_dist_kin": 0.1704,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0435,
+       "missed_together": 0.6842,
+       "state_wrong": 0.0616,
+       "n_apart": 5221,
+       "n_together": 152,
+       "glued_videos": 7,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.0539,
+       "missed_together": 0.6515,
+       "state_wrong": 0.0611,
+       "n_apart": 5435,
+       "n_together": 66,
+       "glued_videos": 9,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.994
+    },
+    "subjects 2,4,6,8": {
+     "side": 0.9636,
+     "side_per_joint": [
+      0.9963,
+      0.9961,
+      0.9742,
+      0.9912,
+      0.8642,
+      0.9549,
+      0.9746,
+      0.9641
+     ],
+     "near_mp": 0.9031,
+     "collapse_mp": 0.0147,
+     "collapse_kin": 0.0151,
+     "contact_mp": 0.1932,
+     "contact_kin": 0.2273,
+     "n_contact": [
+      88,
+      66
+     ],
+     "contact15_mp": 0.1932,
+     "contact15_kin": 0.2273,
+     "contact_median_dist_mp": 0.2122,
+     "contact_median_dist_kin": 0.2433,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0436,
+       "missed_together": 0.8068,
+       "state_wrong": 0.056,
+       "n_apart": 5326,
+       "n_together": 88,
+       "glued_videos": 7,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.044,
+       "missed_together": 0.7727,
+       "state_wrong": 0.0527,
+       "n_apart": 5433,
+       "n_together": 66,
+       "glued_videos": 7,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.9952
+    }
+   },
+   "xy_filtered": {
+    "videos": 216,
+    "frames": 11296,
+    "skipped_time_match": [],
+    "all subjects": {
+     "side": 0.9684,
+     "side_per_joint": [
+      0.9965,
+      0.996,
+      0.9836,
+      0.9914,
+      0.8772,
+      0.9563,
+      0.9871,
+      0.99
+     ],
+     "near_mp": 0.8826,
+     "collapse_mp": 0.0116,
+     "collapse_kin": 0.013,
+     "contact_mp": 0.2625,
+     "contact_kin": 0.2273,
+     "n_contact": [
+      240,
+      132
+     ],
+     "contact15_mp": 0.3292,
+     "contact15_kin": 0.4091,
+     "contact_median_dist_mp": 0.1914,
+     "contact_median_dist_kin": 0.2184,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0346,
+       "missed_together": 0.7375,
+       "state_wrong": 0.0502,
+       "n_apart": 10547,
+       "n_together": 240,
+       "glued_videos": 14,
+       "videos": 216
+      },
+      "kin": {
+       "false_together": 0.039,
+       "missed_together": 0.7727,
+       "state_wrong": 0.0478,
+       "n_apart": 10868,
+       "n_together": 132,
+       "glued_videos": 18,
+       "videos": 216
+      }
+     },
+     "mediapipe_side": 0.9946
+    },
+    "subjects 1,3,5,7": {
+     "side": 0.9706,
+     "side_per_joint": [
+      0.9963,
+      0.9956,
+      0.9855,
+      0.9914,
+      0.8835,
+      0.9582,
+      0.9919,
+      0.9943
+     ],
+     "near_mp": 0.8776,
+     "collapse_mp": 0.0123,
+     "collapse_kin": 0.0151,
+     "contact_mp": 0.2895,
+     "contact_kin": 0.2727,
+     "n_contact": [
+      152,
+      66
+     ],
+     "contact15_mp": 0.3882,
+     "contact15_kin": 0.5455,
+     "contact_median_dist_mp": 0.1752,
+     "contact_median_dist_kin": 0.139,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0366,
+       "missed_together": 0.7105,
+       "state_wrong": 0.0556,
+       "n_apart": 5221,
+       "n_together": 152,
+       "glued_videos": 7,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.046,
+       "missed_together": 0.7273,
+       "state_wrong": 0.0542,
+       "n_apart": 5435,
+       "n_together": 66,
+       "glued_videos": 11,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.994
+    },
+    "subjects 2,4,6,8": {
+     "side": 0.9662,
+     "side_per_joint": [
+      0.9968,
+      0.9965,
+      0.9817,
+      0.9914,
+      0.8708,
+      0.9544,
+      0.9746,
+      0.9789
+     ],
+     "near_mp": 0.8877,
+     "collapse_mp": 0.0108,
+     "collapse_kin": 0.0108,
+     "contact_mp": 0.2159,
+     "contact_kin": 0.1818,
+     "n_contact": [
+      88,
+      66
+     ],
+     "contact15_mp": 0.2273,
+     "contact15_kin": 0.2727,
+     "contact_median_dist_mp": 0.2071,
+     "contact_median_dist_kin": 0.2516,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0327,
+       "missed_together": 0.7841,
+       "state_wrong": 0.0449,
+       "n_apart": 5326,
+       "n_together": 88,
+       "glued_videos": 7,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.032,
+       "missed_together": 0.8182,
+       "state_wrong": 0.0415,
+       "n_apart": 5433,
+       "n_together": 66,
+       "glued_videos": 7,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.9952
+    }
+   }
+  }
+ }
+}

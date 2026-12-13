@@ -1,0 +1,784 @@
+{
+ "note": "end-to-end numbers of the live engine; Kinect = depth-sensor estimate; settings were chosen on take 1 of subjects 1,3,5,7",
+ "sessions": {
+  "..\\..\\data\\live_sessions\\rt_v01c_t2_track_3seeds": {
+   "meta": {
+    "at": "2026-12-13T00:55:37",
+    "model": "pose_landmarker_full.task",
+    "hpm_ckpt": "research_foundation\\data_rebuild\\work\\opstudy_20261211_v15\\ckpt\\FD_seed416\\final.pt,research_foundation\\data_rebuild\\work\\opstudy_20261211_v15\\ckpt\\FD_seed417\\final.pt,research_foundation\\data_rebuild\\work\\opstudy_20261211_v15\\ckpt\\FD_seed418\\final.pt",
+    "hpm_kind": "FD",
+    "hpm_device": "cuda",
+    "hpm_select": "track",
+    "hpm_kappa": null,
+    "hpm_beta": null,
+    "hpm_filter": "auto",
+    "hpm_box": "full",
+    "realtime": false,
+    "note": "agreement with MediaPipe, not accuracy (no ground truth); MediaPipe on CPU, HPM on the MediaPipe box",
+    "failed": []
+   },
+   "xy": {
+    "videos": 216,
+    "frames": 11344,
+    "skipped_time_match": [],
+    "all subjects": {
+     "side": 0.9705,
+     "side_per_joint": [
+      0.9955,
+      0.9936,
+      0.976,
+      0.9888,
+      0.9077,
+      0.9529,
+      0.9892,
+      0.9916
+     ],
+     "near_mp": 0.9061,
+     "collapse_mp": 0.013,
+     "collapse_kin": 0.0159,
+     "contact_mp": 0.4074,
+     "contact_kin": 0.3937,
+     "n_contact": [
+      216,
+      127
+     ],
+     "contact15_mp": 0.4722,
+     "contact15_kin": 0.4724,
+     "contact_median_dist_mp": 0.1667,
+     "contact_median_dist_kin": 0.1573,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0391,
+       "missed_together": 0.5926,
+       "state_wrong": 0.0502,
+       "n_apart": 10578,
+       "n_together": 216,
+       "glued_videos": 13,
+       "videos": 216
+      },
+      "kin": {
+       "false_together": 0.0482,
+       "missed_together": 0.6063,
+       "state_wrong": 0.0546,
+       "n_apart": 10896,
+       "n_together": 127,
+       "glued_videos": 19,
+       "videos": 216
+      }
+     },
+     "mediapipe_side": 0.994
+    },
+    "subjects 1,3,5,7": {
+     "side": 0.9712,
+     "side_per_joint": [
+      0.9931,
+      0.9922,
+      0.9772,
+      0.9892,
+      0.9054,
+      0.9594,
+      0.9892,
+      0.9917
+     ],
+     "near_mp": 0.9097,
+     "collapse_mp": 0.0098,
+     "collapse_kin": 0.0137,
+     "contact_mp": 0.4882,
+     "contact_kin": 0.2963,
+     "n_contact": [
+      127,
+      54
+     ],
+     "contact15_mp": 0.5906,
+     "contact15_kin": 0.4259,
+     "contact_median_dist_mp": 0.112,
+     "contact_median_dist_kin": 0.1577,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0289,
+       "missed_together": 0.5118,
+       "state_wrong": 0.0403,
+       "n_apart": 5233,
+       "n_together": 127,
+       "glued_videos": 5,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.0419,
+       "missed_together": 0.7037,
+       "state_wrong": 0.0484,
+       "n_apart": 5424,
+       "n_together": 54,
+       "glued_videos": 9,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.9941
+    },
+    "subjects 2,4,6,8": {
+     "side": 0.9698,
+     "side_per_joint": [
+      0.9979,
+      0.9949,
+      0.9748,
+      0.9885,
+      0.9099,
+      0.9465,
+      0.9891,
+      0.9913
+     ],
+     "near_mp": 0.9025,
+     "collapse_mp": 0.0161,
+     "collapse_kin": 0.0182,
+     "contact_mp": 0.2921,
+     "contact_kin": 0.4658,
+     "n_contact": [
+      89,
+      73
+     ],
+     "contact15_mp": 0.3034,
+     "contact15_kin": 0.5068,
+     "contact_median_dist_mp": 0.2321,
+     "contact_median_dist_kin": 0.1458,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0492,
+       "missed_together": 0.7079,
+       "state_wrong": 0.06,
+       "n_apart": 5345,
+       "n_together": 89,
+       "glued_videos": 8,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.0545,
+       "missed_together": 0.5342,
+       "state_wrong": 0.0608,
+       "n_apart": 5472,
+       "n_together": 73,
+       "glued_videos": 10,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.994
+    }
+   },
+   "xy_filtered": {
+    "videos": 216,
+    "frames": 11344,
+    "skipped_time_match": [],
+    "all subjects": {
+     "side": 0.972,
+     "side_per_joint": [
+      0.9955,
+      0.9938,
+      0.9807,
+      0.989,
+      0.9124,
+      0.953,
+      0.988,
+      0.991
+     ],
+     "near_mp": 0.891,
+     "collapse_mp": 0.01,
+     "collapse_kin": 0.0128,
+     "contact_mp": 0.4074,
+     "contact_kin": 0.3701,
+     "n_contact": [
+      216,
+      127
+     ],
+     "contact15_mp": 0.463,
+     "contact15_kin": 0.4567,
+     "contact_median_dist_mp": 0.1748,
+     "contact_median_dist_kin": 0.1588,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0303,
+       "missed_together": 0.5926,
+       "state_wrong": 0.0415,
+       "n_apart": 10578,
+       "n_together": 216,
+       "glued_videos": 11,
+       "videos": 216
+      },
+      "kin": {
+       "false_together": 0.0387,
+       "missed_together": 0.6299,
+       "state_wrong": 0.0455,
+       "n_apart": 10896,
+       "n_together": 127,
+       "glued_videos": 17,
+       "videos": 216
+      }
+     },
+     "mediapipe_side": 0.994
+    },
+    "subjects 1,3,5,7": {
+     "side": 0.9733,
+     "side_per_joint": [
+      0.9934,
+      0.9927,
+      0.9815,
+      0.9889,
+      0.9119,
+      0.9617,
+      0.9892,
+      0.9917
+     ],
+     "near_mp": 0.8936,
+     "collapse_mp": 0.0079,
+     "collapse_kin": 0.0117,
+     "contact_mp": 0.5197,
+     "contact_kin": 0.3148,
+     "n_contact": [
+      127,
+      54
+     ],
+     "contact15_mp": 0.5591,
+     "contact15_kin": 0.3889,
+     "contact_median_dist_mp": 0.0868,
+     "contact_median_dist_kin": 0.1589,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0235,
+       "missed_together": 0.4803,
+       "state_wrong": 0.0343,
+       "n_apart": 5233,
+       "n_together": 127,
+       "glued_videos": 5,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.0361,
+       "missed_together": 0.6852,
+       "state_wrong": 0.0425,
+       "n_apart": 5424,
+       "n_together": 54,
+       "glued_videos": 9,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.9941
+    },
+    "subjects 2,4,6,8": {
+     "side": 0.9708,
+     "side_per_joint": [
+      0.9975,
+      0.9949,
+      0.98,
+      0.9892,
+      0.9128,
+      0.9444,
+      0.9848,
+      0.9891
+     ],
+     "near_mp": 0.8884,
+     "collapse_mp": 0.012,
+     "collapse_kin": 0.0138,
+     "contact_mp": 0.2472,
+     "contact_kin": 0.411,
+     "n_contact": [
+      89,
+      73
+     ],
+     "contact15_mp": 0.3258,
+     "contact15_kin": 0.5068,
+     "contact_median_dist_mp": 0.2175,
+     "contact_median_dist_kin": 0.148,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0369,
+       "missed_together": 0.7528,
+       "state_wrong": 0.0486,
+       "n_apart": 5345,
+       "n_together": 89,
+       "glued_videos": 6,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.0413,
+       "missed_together": 0.589,
+       "state_wrong": 0.0485,
+       "n_apart": 5472,
+       "n_together": 73,
+       "glued_videos": 8,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.994
+    }
+   }
+  },
+  "..\\..\\data\\live_sessions\\rt_v01c_t2_track": {
+   "meta": {
+    "at": "2026-12-13T00:14:49",
+    "model": "pose_landmarker_full.task",
+    "hpm_ckpt": "research_foundation\\data_rebuild\\work\\opstudy_20261211_v15\\ckpt\\FD_seed417\\final.pt",
+    "hpm_kind": "FD",
+    "hpm_device": "cuda",
+    "hpm_select": "track",
+    "hpm_kappa": null,
+    "hpm_beta": null,
+    "hpm_filter": "auto",
+    "realtime": false,
+    "note": "agreement with MediaPipe, not accuracy (no ground truth); MediaPipe on CPU, HPM on the MediaPipe box",
+    "failed": []
+   },
+   "xy": {
+    "videos": 216,
+    "frames": 11344,
+    "skipped_time_match": [],
+    "all subjects": {
+     "side": 0.9656,
+     "side_per_joint": [
+      0.9959,
+      0.9943,
+      0.9736,
+      0.9905,
+      0.8706,
+      0.9593,
+      0.9862,
+      0.9868
+     ],
+     "near_mp": 0.8997,
+     "collapse_mp": 0.0157,
+     "collapse_kin": 0.0181,
+     "contact_mp": 0.3796,
+     "contact_kin": 0.4252,
+     "n_contact": [
+      216,
+      127
+     ],
+     "contact15_mp": 0.4074,
+     "contact15_kin": 0.4646,
+     "contact_median_dist_mp": 0.2022,
+     "contact_median_dist_kin": 0.1621,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0467,
+       "missed_together": 0.6204,
+       "state_wrong": 0.0582,
+       "n_apart": 10578,
+       "n_together": 216,
+       "glued_videos": 20,
+       "videos": 216
+      },
+      "kin": {
+       "false_together": 0.0542,
+       "missed_together": 0.5748,
+       "state_wrong": 0.0602,
+       "n_apart": 10896,
+       "n_together": 127,
+       "glued_videos": 24,
+       "videos": 216
+      }
+     },
+     "mediapipe_side": 0.994
+    },
+    "subjects 1,3,5,7": {
+     "side": 0.9666,
+     "side_per_joint": [
+      0.9948,
+      0.9927,
+      0.9756,
+      0.9892,
+      0.8695,
+      0.9633,
+      0.9925,
+      0.9917
+     ],
+     "near_mp": 0.8973,
+     "collapse_mp": 0.0158,
+     "collapse_kin": 0.0185,
+     "contact_mp": 0.4882,
+     "contact_kin": 0.6111,
+     "n_contact": [
+      127,
+      54
+     ],
+     "contact15_mp": 0.5197,
+     "contact15_kin": 0.6667,
+     "contact_median_dist_mp": 0.1044,
+     "contact_median_dist_kin": 0.0398,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0485,
+       "missed_together": 0.5118,
+       "state_wrong": 0.0595,
+       "n_apart": 5233,
+       "n_together": 127,
+       "glued_videos": 11,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.0581,
+       "missed_together": 0.3889,
+       "state_wrong": 0.0613,
+       "n_apart": 5424,
+       "n_together": 54,
+       "glued_videos": 13,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.9941
+    },
+    "subjects 2,4,6,8": {
+     "side": 0.9647,
+     "side_per_joint": [
+      0.997,
+      0.996,
+      0.9716,
+      0.9917,
+      0.8717,
+      0.9554,
+      0.9696,
+      0.9739
+     ],
+     "near_mp": 0.902,
+     "collapse_mp": 0.0156,
+     "collapse_kin": 0.0176,
+     "contact_mp": 0.2247,
+     "contact_kin": 0.2877,
+     "n_contact": [
+      89,
+      73
+     ],
+     "contact15_mp": 0.2472,
+     "contact15_kin": 0.3151,
+     "contact_median_dist_mp": 0.232,
+     "contact_median_dist_kin": 0.199,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0449,
+       "missed_together": 0.7753,
+       "state_wrong": 0.0569,
+       "n_apart": 5345,
+       "n_together": 89,
+       "glued_videos": 9,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.0504,
+       "missed_together": 0.7123,
+       "state_wrong": 0.0592,
+       "n_apart": 5472,
+       "n_together": 73,
+       "glued_videos": 11,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.994
+    }
+   },
+   "xy_filtered": {
+    "videos": 216,
+    "frames": 11344,
+    "skipped_time_match": [],
+    "all subjects": {
+     "side": 0.968,
+     "side_per_joint": [
+      0.9959,
+      0.9951,
+      0.9793,
+      0.991,
+      0.8789,
+      0.9591,
+      0.9844,
+      0.9868
+     ],
+     "near_mp": 0.8841,
+     "collapse_mp": 0.0119,
+     "collapse_kin": 0.014,
+     "contact_mp": 0.3565,
+     "contact_kin": 0.378,
+     "n_contact": [
+      216,
+      127
+     ],
+     "contact15_mp": 0.4074,
+     "contact15_kin": 0.4409,
+     "contact_median_dist_mp": 0.1986,
+     "contact_median_dist_kin": 0.1733,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0363,
+       "missed_together": 0.6435,
+       "state_wrong": 0.0485,
+       "n_apart": 10578,
+       "n_together": 216,
+       "glued_videos": 19,
+       "videos": 216
+      },
+      "kin": {
+       "false_together": 0.0429,
+       "missed_together": 0.622,
+       "state_wrong": 0.0495,
+       "n_apart": 10896,
+       "n_together": 127,
+       "glued_videos": 23,
+       "videos": 216
+      }
+     },
+     "mediapipe_side": 0.994
+    },
+    "subjects 1,3,5,7": {
+     "side": 0.9687,
+     "side_per_joint": [
+      0.9948,
+      0.9941,
+      0.9811,
+      0.989,
+      0.8768,
+      0.9631,
+      0.9909,
+      0.9934
+     ],
+     "near_mp": 0.8809,
+     "collapse_mp": 0.0122,
+     "collapse_kin": 0.0148,
+     "contact_mp": 0.4803,
+     "contact_kin": 0.537,
+     "n_contact": [
+      127,
+      54
+     ],
+     "contact15_mp": 0.5197,
+     "contact15_kin": 0.6296,
+     "contact_median_dist_mp": 0.1313,
+     "contact_median_dist_kin": 0.0636,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.039,
+       "missed_together": 0.5197,
+       "state_wrong": 0.0504,
+       "n_apart": 5233,
+       "n_together": 127,
+       "glued_videos": 9,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.0478,
+       "missed_together": 0.463,
+       "state_wrong": 0.0518,
+       "n_apart": 5424,
+       "n_together": 54,
+       "glued_videos": 11,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.9941
+    },
+    "subjects 2,4,6,8": {
+     "side": 0.9672,
+     "side_per_joint": [
+      0.997,
+      0.9961,
+      0.9775,
+      0.9929,
+      0.8808,
+      0.955,
+      0.9674,
+      0.9696
+     ],
+     "near_mp": 0.8872,
+     "collapse_mp": 0.0117,
+     "collapse_kin": 0.0133,
+     "contact_mp": 0.1798,
+     "contact_kin": 0.2603,
+     "n_contact": [
+      89,
+      73
+     ],
+     "contact15_mp": 0.2472,
+     "contact15_kin": 0.3014,
+     "contact_median_dist_mp": 0.2169,
+     "contact_median_dist_kin": 0.2018,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.0337,
+       "missed_together": 0.8202,
+       "state_wrong": 0.0466,
+       "n_apart": 5345,
+       "n_together": 89,
+       "glued_videos": 10,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.038,
+       "missed_together": 0.7397,
+       "state_wrong": 0.0472,
+       "n_apart": 5472,
+       "n_together": 73,
+       "glued_videos": 12,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.994
+    }
+   }
+  },
+  "..\\..\\data\\live_sessions\\rt_v01c_t2_top1": {
+   "meta": {
+    "at": "2026-12-12T23:58:11",
+    "model": "pose_landmarker_full.task",
+    "hpm_ckpt": "research_foundation\\data_rebuild\\work\\opstudy_20261211_v15\\ckpt\\FD_seed417\\final.pt",
+    "hpm_kind": "FD",
+    "hpm_device": "cuda",
+    "hpm_select": "top1",
+    "hpm_kappa": null,
+    "hpm_beta": null,
+    "hpm_filter": "auto",
+    "realtime": false,
+    "note": "agreement with MediaPipe, not accuracy (no ground truth); MediaPipe on CPU, HPM on the MediaPipe box",
+    "failed": []
+   },
+   "xy": {
+    "videos": 216,
+    "frames": 11344,
+    "skipped_time_match": [],
+    "all subjects": {
+     "side": 0.9016,
+     "side_per_joint": [
+      0.9726,
+      0.9798,
+      0.9085,
+      0.9735,
+      0.6695,
+      0.8815,
+      0.9549,
+      0.9543
+     ],
+     "near_mp": 0.8487,
+     "collapse_mp": 0.1539,
+     "collapse_kin": 0.1543,
+     "contact_mp": 0.4676,
+     "contact_kin": 0.5039,
+     "n_contact": [
+      216,
+      127
+     ],
+     "contact15_mp": 0.5602,
+     "contact15_kin": 0.5906,
+     "contact_median_dist_mp": 0.1058,
+     "contact_median_dist_kin": 0.0991,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.3842,
+       "missed_together": 0.5324,
+       "state_wrong": 0.3872,
+       "n_apart": 10578,
+       "n_together": 216,
+       "glued_videos": 102,
+       "videos": 216
+      },
+      "kin": {
+       "false_together": 0.3832,
+       "missed_together": 0.4961,
+       "state_wrong": 0.3845,
+       "n_apart": 10896,
+       "n_together": 127,
+       "glued_videos": 106,
+       "videos": 216
+      }
+     },
+     "mediapipe_side": 0.994
+    },
+    "subjects 1,3,5,7": {
+     "side": 0.9123,
+     "side_per_joint": [
+      0.9826,
+      0.9865,
+      0.9272,
+      0.986,
+      0.6429,
+      0.915,
+      0.9684,
+      0.9726
+     ],
+     "near_mp": 0.8548,
+     "collapse_mp": 0.1345,
+     "collapse_kin": 0.1325,
+     "contact_mp": 0.4252,
+     "contact_kin": 0.5185,
+     "n_contact": [
+      127,
+      54
+     ],
+     "contact15_mp": 0.5669,
+     "contact15_kin": 0.6667,
+     "contact_median_dist_mp": 0.1116,
+     "contact_median_dist_kin": 0.0946,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.378,
+       "missed_together": 0.5748,
+       "state_wrong": 0.3826,
+       "n_apart": 5233,
+       "n_together": 127,
+       "glued_videos": 48,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.3713,
+       "missed_together": 0.4815,
+       "state_wrong": 0.3724,
+       "n_apart": 5424,
+       "n_together": 54,
+       "glued_videos": 50,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.9941
+    },
+    "subjects 2,4,6,8": {
+     "side": 0.8906,
+     "side_per_joint": [
+      0.9628,
+      0.9731,
+      0.8901,
+      0.9612,
+      0.6959,
+      0.8483,
+      0.9196,
+      0.9065
+     ],
+     "near_mp": 0.8426,
+     "collapse_mp": 0.173,
+     "collapse_kin": 0.1769,
+     "contact_mp": 0.5281,
+     "contact_kin": 0.4932,
+     "n_contact": [
+      89,
+      73
+     ],
+     "contact15_mp": 0.5506,
+     "contact15_kin": 0.5342,
+     "contact_median_dist_mp": 0.0768,
+     "contact_median_dist_kin": 0.1021,
+     "wrist_pair": {
+      "mp": {
+       "false_together": 0.3903,
+       "missed_together": 0.4719,
+       "state_wrong": 0.3916,
+       "n_apart": 5345,
+       "n_together": 89,
+       "glued_videos": 54,
+       "videos": 108
+      },
+      "kin": {
+       "false_together": 0.3949,
+       "missed_together": 0.5068,
+       "state_wrong": 0.3964,
+       "n_apart": 5472,
+       "n_together": 73,
+       "glued_videos": 56,
+       "videos": 108
+      }
+     },
+     "mediapipe_side": 0.994
+    }
+   }
+  }
+ }
+}

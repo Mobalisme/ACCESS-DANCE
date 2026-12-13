@@ -1,0 +1,68 @@
+{
+ "note": "2026-12-12 E-V18s: controls for E-V17 at window R=6 (is the learned-sampling gain from learned positions, extra parameters or tap distance?), then the val1000 CHECK (no model is run on the test set). Same data/steps/seeds/protocol as E-V17. New output dirs only.",
+ "steps": [
+  {
+   "name": "v18s_tap_stats",
+   "minutes": 2,
+   "done_if": "work/tap_stats_FB6_v17.json",
+   "note": "where FB6 (E-V17) taps go, from TRAIN crops only -> taps for MF6 / MR6",
+   "cmd": [
+    "{py}",
+    "-B",
+    "tap_stats.py",
+    "work/pose_coco5000",
+    "work/opstudy_20261211_v17/ckpt",
+    "work/tap_stats_FB6_v17.json"
+   ]
+  },
+  {
+   "name": "v18s_sampling_controls",
+   "minutes": 40,
+   "done_if": "work/opstudy_20261212_v18s/ckpt/MR6_seed418/final.pt",
+   "stop_on_error": true,
+   "note": "AD6 fixed | AD6F fixed + learnable feature branch (params = FB6) | RS6 random fixed taps in the window | FB6 learned | FB6@32 learned, params ~= AD6 | MF6 fixed at FB6's mean learned positions | MR6 fixed at FB6's mean direction x mean distance",
+   "cmd": [
+    "{py}",
+    "-B",
+    "rgb_operator_study.py",
+    "work/pose_coco5000",
+    "work/opstudy_20261212_v18s",
+    "--steps",
+    "12000",
+    "--seeds",
+    "416",
+    "417",
+    "418",
+    "--augment",
+    "--holdout-frac",
+    "0.1",
+    "--eval-every",
+    "3000",
+    "--save-ckpt",
+    "--resume",
+    "--taps-json",
+    "work/tap_stats_FB6_v17.json",
+    "--conditions",
+    "AD6",
+    "AD6F",
+    "RS6",
+    "FB6",
+    "FB6@32",
+    "MF6",
+    "MR6"
+   ]
+  },
+  {
+   "name": "val1000_protocol_check_only",
+   "minutes": 2,
+   "done_if": "work/final_eval_check_20261212/check.json",
+   "note": "CHECK ONLY: overlap, crop rule, visibility, checkpoint sha256. Does NOT run any model on val1000",
+   "cmd": [
+    "{py}",
+    "-B",
+    "eval_independent.py",
+    "work/final_eval_check_20261212"
+   ]
+  }
+ ]
+}

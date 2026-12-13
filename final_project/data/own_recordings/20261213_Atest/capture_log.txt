@@ -1,0 +1,12 @@
+2026-12-13T09:07:33  === own_capture.py v1 (2026-12-13)  묶음 Atest (development)  폴더 C:\Users\smsmv\ACCESS-DANCE\final_project\data\own_recordings\20261213_Atest
+2026-12-13T09:07:38  카메라 0 [DSHOW] 1280x720  실제 15.0 fps (요청 1280x720 30.0 fps)
+2026-12-13T09:07:42  카메라 0 [DSHOW] 640x480  실제 15.0 fps (요청 640x480 30.0 fps)
+2026-12-13T09:07:43  주의: 프레임 속도가 낮습니다(14.98 fps). 방이 어두우면 카메라가 스스로 느려지니 조명을 더 켜 보세요.
+2026-12-13T09:10:57  === own_capture.py v1.1 (2026-12-13)  묶음 Atest (development)  폴더 C:\Users\smsmv\ACCESS-DANCE\final_project\data\own_recordings\20261213_Atest
+2026-12-13T09:11:02  카메라 0 [DSHOW MJPG] 1280x720  실제 15.0 fps (요청 1280x720 30 fps) · 화면 밝기 142/255
+2026-12-13T09:11:07  카메라 0 [DSHOW MJPG] 640x480  실제 15.0 fps (요청 640x480 30 fps) · 화면 밝기 144/255
+2026-12-13T09:11:10  카메라 0 [MSMF 22] 1280x720  실제 28.8 fps (요청 1280x720 30 fps) · 화면 밝기 150/255
+2026-12-13T09:11:26  녹화 시작: A00_check_t1.mp4  (카메라 확인)
+2026-12-13T09:11:36  저장: A00_check_t1.mp4  301프레임 10.0초 30.1 fps  가장 긴 끊김 80 ms
+2026-12-13T09:11:40  === 끝. 필수 0/0개 완료 · 모두 완료  (선택 0/0)
+2026-12-13T09:11:40      폴더: C:\Users\smsmv\ACCESS-DANCE\final_project\data\own_recordings\20261213_Atest   다시 실행하면 남은 것부터 이어집니다.

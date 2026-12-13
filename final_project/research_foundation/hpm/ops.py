@@ -14,6 +14,11 @@ ORIGIN of each operator (keep this honest when reporting):
                                                                                        (affine/rotation-constrained deformable
                                                                                        kernels) may exist - check literature
   SampledOp(diff=True)    sampled neighbours enter through gated differences           ours (adaptive difference, "FD")
+  SampledOp(mode="rot"|"scale"|"rotscale")  structured deformation ablations (DH-02/03)  ours (ablations)
+  SampledOp(gate="none"|"magdir")           difference ablations (FD-01/02)              ours (ablations)
+  SampledOp(mode="free", max_off=r)         deformable taps limited to +-r cells per axis    control (E-V17: learned vs fixed
+                                                                                       sampling at the same search window)
+  Bases: SQ9_F, SQ7_F, HEX_UNIT7, CIRCLE9 (8 on a unit circle + centre), TRI4 (3 + centre)
 """
 import math
 import torch
@@ -83,25 +88,58 @@ class DiffOp(_GatedDiff):
         return self.combine(f, neighbours(f, self.taps, self.hex), self.w)
 
 
+CIRCLE9 = [(0.0, 0.0)] + [(math.cos(k * math.pi / 4), math.sin(k * math.pi / 4)) for k in range(8)]
+TRI4 = [(0.0, 0.0)] + [(math.cos(math.pi / 2 + k * 2 * math.pi / 3), math.sin(math.pi / 2 + k * 2 * math.pi / 3)) for k in range(3)]
+
+# per-site deformation of the base tap pattern; number of channels the offset predictor outputs
+_MODE_CH = {"fixed": 0, "rot": 1, "scale": 1, "rotscale": 2, "affine": 4}
+
+
 class SampledOp(nn.Module):
-    """Bilinear sampling at base taps (x, y in feature cells) moved per site.
-    mode: "free" (2K learned offsets), "fixed" (no movement), "affine" (taps -> A(p) @ tap, A = I + dA)."""
-    def __init__(self, c, taps=SQ9_F, mode="free", diff=False):
+    """Bilinear sampling at base taps (x, y in feature cells) moved per site, then a linear or
+    difference-based combination.
+
+    mode   "free"     2K learned offsets per site                         (Deformable Conv v1 - existing)
+           "fixed"    no movement (= ordinary conv on the base taps)       (control)
+           "affine"   taps -> (I + dA(p)) @ tap, 4 numbers per site         (ours: Dynamic Hexagonal, DH)
+           "rot"      taps rotated by theta(p) only                         (DH-02 ablation)
+           "scale"    taps scaled by exp(s(p)) only                         (DH-03 ablation)
+           "rotscale" rotation + isotropic scale (similarity)               (DH ablation)
+    diff   False      y = sum_k W_k f(p + t_k) + b
+           True       y = W_c f(p) + sum_k W_k g(d_k),  d_k = f(p + t_k) - f(p)          (ours: FD / DHD)
+    gate   "sigmoid"  g(d) = d * sigmoid(a|d| + b)          per-channel, input-dependent (default, E-V2..V9)
+           "none"     g(d) = d                               FD-01: linear, equivalent to a conv on samples
+           "magdir"   W_k+ relu(d) + W_k- relu(-d)           FD-02: increases and decreases weighted apart
+    Sampling: all K taps are sampled with ONE grid_sample call on a (B, K*H, W) grid, so the feature map
+    is never copied K times (E-V10; the E-V2..V9 code used repeat_interleave, kept as _sample_legacy).
+    """
+    def __init__(self, c, taps=SQ9_F, mode="free", diff=False, gate="sigmoid", max_off=None, feat_branch=False):
         super().__init__()
-        self.mode, self.diff = mode, diff
+        self.mode, self.diff, self.gate = mode, diff, gate
+        self.max_off = max_off        # "free" only: learned offsets squashed to (-max_off, max_off) per axis (E-V17)
         self.register_buffer("base", torch.tensor(taps, dtype=torch.float32))          # (K, 2)
         K = len(taps)
-        if mode == "free":
-            self.off = nn.Conv2d(c, 2 * K, 3, padding=1)
-        elif mode == "affine":
-            self.off = nn.Conv2d(c, 4, 3, padding=1)
-        if mode != "fixed":
+        ch = 2 * K if mode == "free" else _MODE_CH[mode]
+        if ch:
+            self.off = nn.Conv2d(c, ch, 3, padding=1)
             nn.init.zeros_(self.off.weight); nn.init.zeros_(self.off.bias)
         self.w = nn.Parameter(torch.randn(K, c, c) / math.sqrt(K * c))
         self.b = nn.Parameter(torch.zeros(c))
         if diff:
             self.gd = _GatedDiff(c)
+            if gate == "magdir":
+                self.w_neg = nn.Parameter(torch.randn(K, c, c) / math.sqrt(K * c))
+        # E-V18s parameter control for FIXED sampling: a learnable feature branch that costs (almost) the same
+        # number of parameters as the 3x3 offset predictor of "free" mode, but adds features instead of moving
+        # taps: 3x3 conv c->h, 1x1 conv h->c (zero-initialised, so training starts from the plain fixed op).
+        self.fb = None
+        if feat_branch:
+            target = c * 2 * K * 9 + 2 * K                                    # params of the free-mode offset conv
+            h = min(range(1, 4 * K), key=lambda h: abs(c * h * 9 + h + h * c + c - target))
+            self.fb = nn.Sequential(nn.Conv2d(c, h, 3, padding=1), nn.SiLU(), nn.Conv2d(h, c, 1))
+            nn.init.zeros_(self.fb[2].weight); nn.init.zeros_(self.fb[2].bias)
         self.last_pos = None          # (B, K, 2, H, W) sampled positions in feature cells (for diagnostics)
+        self.legacy = False           # True -> old repeat_interleave sampling (equivalence tests only)
 
     def positions(self, f):
         B, _, h, w = f.shape
@@ -110,25 +148,53 @@ class SampledOp(nn.Module):
         site = torch.stack((x, y))[None, None]                                         # (1,1,2,H,W)
         base = self.base[None, :, :, None, None]                                       # (1,K,2,1,1)
         if self.mode == "fixed":
-            rel = base.expand(B, -1, -1, h, w)
-        elif self.mode == "free":
-            rel = base + self.off(f).reshape(B, -1, 2, h, w)
+            return site + base.expand(B, -1, -1, h, w)
+        if self.mode == "free":
+            o = self.off(f).reshape(B, -1, 2, h, w)
+            if self.max_off:
+                o = self.max_off * torch.tanh(o / self.max_off)
+            return site + base + o
+        o = self.off(f)
+        if self.mode == "affine":
+            A = torch.eye(2, device=f.device, dtype=f.dtype)[None, :, :, None, None] + o.reshape(B, 2, 2, h, w)
         else:
-            dA = self.off(f).reshape(B, 2, 2, h, w)
-            A = torch.eye(2, device=f.device, dtype=f.dtype)[None, :, :, None, None] + dA
-            rel = torch.einsum("bijhw,kj->bkihw", A, self.base)
-        return site + rel
+            th = o[:, 0] if self.mode in ("rot", "rotscale") else torch.zeros_like(o[:, 0])
+            sc = torch.exp(o[:, -1]) if self.mode in ("scale", "rotscale") else torch.ones_like(o[:, 0])
+            c_, s_ = torch.cos(th) * sc, torch.sin(th) * sc
+            A = torch.stack([torch.stack([c_, -s_], 1), torch.stack([s_, c_], 1)], 1)    # (B,2,2,H,W)
+        return site + torch.einsum("bijhw,kj->bkihw", A, self.base)
+
+    def _sample(self, f, grid):
+        """grid (B,K,H,W,2) -> (B,K,C,H,W) with one grid_sample, no feature copy."""
+        B, K, h, w, _ = grid.shape
+        n = F.grid_sample(f, grid.reshape(B, K * h, w, 2), align_corners=True, padding_mode="zeros")
+        return n.reshape(B, f.shape[1], K, h, w).transpose(1, 2)
+
+    def _sample_legacy(self, f, grid):
+        B, K, h, w, _ = grid.shape
+        n = F.grid_sample(f.repeat_interleave(K, 0), grid.reshape(B * K, h, w, 2), align_corners=True,
+                          padding_mode="zeros")
+        return n.reshape(B, K, f.shape[1], h, w)
 
     def forward(self, f):
+        y = self._forward(f)
+        return y if self.fb is None else y + self.fb(f)
+
+    def _forward(self, f):
         B, C, h, w = f.shape
         pos = self.positions(f)
         self.last_pos = pos.detach()
         gx = pos[:, :, 0] / (w - 1) * 2 - 1
         gy = pos[:, :, 1] / (h - 1) * 2 - 1
         grid = torch.stack((gx, gy), -1)                                                # (B,K,H,W,2)
-        K = grid.shape[1]
-        n = F.grid_sample(f.repeat_interleave(K, 0), grid.reshape(B * K, h, w, 2), align_corners=True,
-                          padding_mode="zeros").reshape(B, K, C, h, w)
-        if self.diff:
+        n = (self._sample_legacy if self.legacy else self._sample)(f, grid)
+        if not self.diff:
+            return torch.einsum("bkchw,koc->bohw", n, self.w) + self.b[None, :, None, None]
+        if self.gate == "sigmoid":
             return self.gd.combine(f, n, self.w)
-        return torch.einsum("bkchw,koc->bohw", n, self.w) + self.b[None, :, None, None]
+        d = n - f[:, None]
+        self.gd.last_energy = d.abs().mean((1, 2)).detach()
+        if self.gate == "none":
+            return self.gd.centre(f) + torch.einsum("bkchw,koc->bohw", d, self.w)
+        return (self.gd.centre(f) + torch.einsum("bkchw,koc->bohw", F.relu(d), self.w)
+                + torch.einsum("bkchw,koc->bohw", F.relu(-d), self.w_neg))

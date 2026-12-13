@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACCESS DANCE Studio</title>
+<style>
+/* VOICE: a rehearsal studio — warm, calm, encouraging; the character is the star, controls stay quiet
+   IDEA: a practice-room mirror with a floor line; the learner watches an original character, never the idol
+   PICTURE: the stage canvas with the character (standing or on a chair), filling most of the first screen
+   COLOUR+TYPE: studio floor #f3efe8, ink #1c1b19; standing = coral #e2603a, seated = blue #2f6fdb; Pretendard/system
+   LAYOUT: source column (narrow) | stage (wide) ; stacks under 900px */
+:root{color-scheme:light dark;--bg:light-dark(#f3efe8,#151412);--card:light-dark(#fffdf9,#1f1d1a);--ink:light-dark(#1c1b19,#efebe4);
+--mute:light-dark(#76706a,#a39d95);--line:light-dark(#e1dbd2,#34302b);--stand:#e2603a;--seat:#2f6fdb;--ok:#2e9d62}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Segoe UI",system-ui,sans-serif}
+button,select,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;padding:18px max(3vw,16px) 6px}
+header h1{margin:0;font-size:22px;letter-spacing:.01em}
+header p{margin:0;color:var(--mute)}
+.steps{display:flex;flex-wrap:wrap;gap:8px;padding:6px max(3vw,16px) 14px}
+.steps span{padding:4px 12px;border-radius:99px;border:1px solid var(--line);color:var(--mute);font-size:13px}
+.steps span.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:16px;padding:0 max(3vw,16px) 16px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.card h2{font-size:15px;margin:0 0 10px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 14px;cursor:pointer;min-height:44px}
+.btn:hover{border-color:var(--ink)}.btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:transparent;padding:9px 16px;cursor:pointer;min-height:44px}
+.seg button.on[data-m=standing]{background:var(--stand);color:#fff}.seg button.on[data-m=seated]{background:var(--seat);color:#fff}
+.preview{position:relative;background:#000;border-radius:12px;overflow:hidden;aspect-ratio:16/10}
+.preview video,.preview canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.preview .cover{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#bbb;font-size:13px;text-align:center;padding:16px;background:#111}
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+.stat div{background:var(--bg);border-radius:10px;padding:6px 8px}
+.stat small{display:block;color:var(--mute);font-size:12px}.stat b{font-variant-numeric:tabular-nums}
+.note{color:var(--mute);font-size:13px;margin:8px 0 0}
+label.chk{display:inline-flex;gap:6px;align-items:center;cursor:pointer;min-height:44px}
+input[type=file]{display:none}
+</style>
+<header><h1>ACCESS DANCE Studio</h1><p>배우고 싶은 춤을 분석해서, 기립·착석 캐릭터와 함께 연습합니다</p></header>
+<div class="steps"><span id="st1" class="on">1 춤 고르기</span><span id="st2">2 동작 분석</span><span id="st3">3 캐릭터와 연습</span></div>
+
+<main>
+<section class="card" aria-label="배울 춤">
+  <h2>1. 배울 춤</h2>
+  <div class="row">
+    <button class="btn" id="bShare">탭·화면 공유 (유튜브 등)</button>
+    <label class="btn" for="fVideo">영상 파일 열기</label><input type="file" id="fVideo" accept="video/*">
+    <label class="btn" for="fClip">저장한 안무 열기</label><input type="file" id="fClip" accept=".json,application/json">
+  </div>
+  <p class="note" style="margin-top:0">유튜브: 영상을 <b>다른 탭</b>에서 열고, 공유 창에서 그 탭을 고르세요. 이 탭을 고르면 화면이 겹쳐 보입니다.</p>
+  <div class="row"><span>자세</span>
+    <div class="seg" id="mode"><button data-m="standing" class="on">기립</button><button data-m="seated">착석</button></div>
+  </div>
+  <!-- 2026-12-11: group (Standing Group) is out of the project scope. The code below is kept, not deleted; the UI is switched off. -->
+  <div class="row" id="crowdRow" hidden style="display:none"><span>인원</span>
+    <div class="seg" id="crowd"><button data-g="solo" class="on">개인</button><button data-g="group">군무</button></div>
+    <select id="maxP" class="btn" aria-label="최대 인원" disabled><option value="2">최대 2명</option><option value="3" selected>최대 3명</option><option value="5">최대 5명</option></select>
+  </div>
+  <div class="preview"><video id="src" playsinline muted></video><canvas id="ov"></canvas>
+    <div class="cover" id="srcCover">공유한 화면이나 영상이 여기에 보입니다.<br>원본은 이 기기 밖으로 나가지 않고 저장되지도 않습니다.</div></div>
+  <div class="row">
+    <button class="btn primary" id="bAnalyze" disabled>분석 시작</button>
+    <label class="chk"><input type="checkbox" id="hideSrc"> 원본 가리기</label>
+    <button class="btn" id="bRoi" disabled title="공유한 화면에서 영상(예: 유튜브 플레이어)이 있는 부분만 분석합니다">영상 영역 고르기</button>
+    <button class="btn" id="bRoiClear" style="display:none">영역 해제</button>
+    <label class="chk" title="영상 파일일 때: 재생 속도와 상관없이 일정 간격으로 한 프레임씩 빠짐없이 분석합니다"><input type="checkbox" id="precise" checked> 빠짐없이 분석</label>
+    <select id="rate" class="btn" aria-label="분석 간격" title="빠짐없이 분석할 때의 간격"><option value="30" selected>초당 30장</option><option value="15">초당 15장 (빠름)</option></select>
+  </div>
+  <div class="stat"><div><small>분석 fps</small><b id="sFps">–</b></div><div><small>추론 ms</small><b id="sMs">–</b></div><div><small>프레임</small><b id="sN">0</b></div></div>
+  <p class="note" id="engineNote">엔진: 준비 전</p>
+  <div id="engineWarn" role="alert" style="display:none;border:2px solid #c0392b;color:#c0392b;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:600"></div>
+</section>
+
+<style>
+.stagecard{display:flex;flex-direction:column;gap:10px}
+.stagewrap{position:relative;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,light-dark(#fbf8f3,#1b1a18) 0 72%,light-dark(#e9e2d6,#24211d) 72%);min-height:420px;flex:1}
+#stage{position:absolute;inset:0;width:100%;height:100%}
+.badge{position:absolute;left:12px;top:12px;padding:3px 10px;border-radius:99px;color:#fff;font-size:13px}
+.pip{position:absolute;right:12px;bottom:12px;width:min(30%,220px);aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#000;display:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.pip video,.pip canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+.score{position:absolute;right:12px;top:12px;text-align:right;display:none}
+.score b{font-size:40px;line-height:1;font-variant-numeric:tabular-nums}.score small{display:block;color:var(--mute)}
+.empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mute);font-size:15px;pointer-events:none}
+.count{position:absolute;left:50%;top:12px;transform:translateX(-50%);text-align:center;display:none}
+.count b{font-size:34px;line-height:1;font-variant-numeric:tabular-nums}.count small{display:block;color:var(--mute);font-size:12px}
+.hint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:4px 14px;font-size:14px;display:none;white-space:nowrap}
+.timeline{display:flex;gap:10px;align-items:center}
+.chip{border:2px solid var(--c);background:transparent;color:var(--c);border-radius:99px;padding:6px 14px;min-height:40px;font-weight:700;cursor:pointer}
+.chip.on{background:var(--c);color:#fff}
+.gwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px}@media(max-width:700px){.gwrap{grid-template-columns:minmax(0,1fr)}}
+#gForm{width:100%;height:170px;background:var(--bg);border-radius:10px;display:block}
+#gSync table{width:100%;border-collapse:collapse;font-size:13px}#gSync th,#gSync td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left}#gSync th{white-space:nowrap}#gSync td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.timeline input[type=range]{flex:1;accent-color:var(--ink)}
+.time{font-variant-numeric:tabular-nums;color:var(--mute);min-width:92px;text-align:right}
+</style>
+<section class="card stagecard" aria-label="연습 무대">
+  <h2>3. 캐릭터와 연습</h2>
+  <div class="stagewrap"><canvas id="stage"></canvas><div class="empty" id="empty">왼쪽에서 춤 영상을 고르고 분석하면<br>여기서 캐릭터가 그 춤을 춥니다</div><span class="badge" id="badge" style="background:var(--stand)">기립</span>
+    <div class="score" id="score"><b id="scoreV">–</b><small>따라하기 점수</small></div>
+    <div class="count" id="count"><b id="countV">1</b><small id="countL">동작에서 추정한 박자</small></div>
+    <div class="hint" id="hint"></div>
+    <div class="pip" id="pip"><video id="cam" playsinline muted></video><canvas id="camOv"></canvas></div></div>
+  <div class="timeline"><button class="btn primary" id="bPlay" disabled>재생</button>
+    <input type="range" id="scrub" min="0" max="1000" value="0" disabled aria-label="시간">
+    <span class="time" id="tm">0.0 / 0.0 s</span></div>
+  <div class="row">
+    <select id="speed" class="btn" aria-label="속도"><option value="0.5">0.5배</option><option value="0.75">0.75배</option><option value="1" selected>1배</option></select>
+    <button class="btn" id="bA" disabled>구간 시작 A</button><button class="btn" id="bB" disabled>구간 끝 B</button><button class="btn" id="bAB" disabled>구간 해제</button>
+    <label class="chk"><input type="checkbox" id="mirror" checked> 거울 모드</label>
+    <label class="chk">시점 <input type="range" id="yaw" min="-90" max="90" value="20" aria-label="시점"></label>
+  </div>
+  <div class="row">
+    <button class="btn" id="bCam">내 웹캠으로 따라하기</button>
+    <button class="btn primary" id="bLive" disabled title="배울 춤(화면 공유·영상 파일)과 내 웹캠을 동시에 분석해 실시간으로 비교합니다">실시간 동시 따라하기 (영상 + 웹캠)</button>
+    <button class="btn" id="bLiveSave" disabled>동시 분석 기록 저장 (.json)</button>
+    <label class="chk">따라하는 사람
+      <select id="learnerSrc" class="btn" aria-label="따라하는 사람 입력">
+        <option value="cam" selected>웹캠</option><option value="file">영상 파일 (웹캠 대신)</option><option value="none">없음 (기준 영상만 실시간 분석)</option>
+      </select></label>
+    <input type="file" id="fLearner" accept="video/*" style="display:none">
+    <span class="note" id="learnerName"></span>
+    <label class="chk" title="검수용: 원본 화면 + 스켈레톤 작은 이미지(가로 320px)를 몇 초마다와 장면 전환 때 저장합니다. 기본 꺼짐. 이 PC에만 저장되고 공유하지 마세요(원본 영상은 창작자의 것)."><input type="checkbox" id="reviewSnap"> 검수용 장면 저장</label>
+    <select id="snapEvery" class="btn" aria-label="검수용 장면 간격"><option value="1">1초마다</option><option value="2" selected>2초마다</option><option value="5">5초마다</option></select>
+    <label class="chk"><input type="checkbox" id="music" checked> 원본 소리 함께 (영상 파일일 때)</label>
+    <button class="btn" id="bSave" disabled>안무 저장 (.json)</button>
+  </div>
+  <p class="note" id="liveStat" style="display:none;font-variant-numeric:tabular-nums"></p>
+  <div id="groupPanel" style="display:none">
+    <h2 style="margin-top:6px">군무에서 배울 댄서 고르기</h2>
+    <p class="note" style="margin:0">댄서를 고르면 그 사람의 안무만 뽑아 캐릭터가 추고, 웹캠 비교·구간 반복·속도 조절도 그 사람 기준으로 합니다.</p>
+    <div class="row" id="gChips" aria-label="연습할 사람"></div>
+    <div class="row"><button class="btn" id="bSaveOne" disabled>고른 댄서 안무만 저장 (.json)</button></div>
+    <details><summary class="note">군무 관계 분석 (참고)</summary>
+    <div class="gwrap"><div><small class="note">대형과 이동 경로 (영상 화면 기준, 실제 무대 거리 아님)</small><canvas id="gForm"></canvas></div><div id="gSync"></div></div>
+    </details>
+  </div>
+  <p class="note">연습 화면에는 원본 인물이 아니라 자체 캐릭터만 나옵니다. 착석 모드에서는 상체 움직임만 캐릭터에 반영하고 다리는 앉은 자세로 고정합니다(기립 안무를 착석 안무로 바꾸는 변환은 아직 하지 않습니다). 웹캠 점수는 팔·몸통 각도 비교로 계산한 실험 기능입니다.</p>
+</section>
+</main>
+<footer style="padding:0 max(3vw,16px) 24px;color:var(--mute);font-size:13px">분석은 이 브라우저 안에서만 이루어집니다(MediaPipe Pose Landmarker). 공유한 화면·영상과 웹캠 영상은 저장하거나 전송하지 않으며, 안무 저장은 관절 좌표만 담습니다. 다른 사람의 안무와 음악에는 각 창작자의 권리가 있으니 저장한 안무 파일을 공개·배포하지 마세요.</footer>
+
+<script>
+{
+// ---------------- skeleton (COCO-17, same as motion_core) ----------------
+const MAP = [0,2,5,7,8,11,12,13,14,15,16,23,24,25,26,27,28];
+const J = {nose:0,leye:1,reye:2,lear:3,rear:4,lsh:5,rsh:6,lel:7,rel:8,lwr:9,rwr:10,lhip:11,rhip:12,lkn:13,rkn:14,lan:15,ran:16};
+const LOWER = [13,14,15,16];
+const $ = id => document.getElementById(id);
+const V = {sub:(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]], add:(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]], mul:(a,s)=>[a[0]*s,a[1]*s,a[2]*s],
+  dot:(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2], cross:(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],
+  len:a=>Math.hypot(a[0],a[1],a[2]), mid:(a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2]};
+V.norm = a => V.mul(a, 1/(V.len(a)||1));
+const ang = (u,v) => Math.acos(Math.max(-1,Math.min(1,V.dot(u,v)/((V.len(u)*V.len(v))||1))))*180/Math.PI;
+
+// ---------------- pose engines: Tasks API first, legacy package as fallback ----------------
+const TV = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.2.3";
+const MODEL = "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task";
+const LEGACY = "https://cdn.jsdelivr.net/npm/@mediapipe/pose@0.5.1675469404/";
+let tasksMod = null, legacyLoaded = null;
+async function makeEngine(n=1){
+  if (window.__ADS_ENGINE) return window.__ADS_ENGINE(n);           // test hook (synthetic dancers)
+  try {
+    tasksMod = tasksMod || await import(TV + "/vision_bundle.mjs");
+    const files = await tasksMod.FilesetResolver.forVisionTasks(TV + "/wasm");
+    let lm;
+    try { lm = await tasksMod.PoseLandmarker.createFromOptions(files, {baseOptions:{modelAssetPath:MODEL, delegate:"GPU"}, runningMode:"VIDEO", numPoses:n}); }
+    catch(e){ lm = await tasksMod.PoseLandmarker.createFromOptions(files, {baseOptions:{modelAssetPath:MODEL, delegate:"CPU"}, runningMode:"VIDEO", numPoses:n}); }
+    let lastTs = -1;
+    return {name:`Pose Landmarker (Tasks, full${n>1?`, 최대 ${n}명`:""})`, multi:true, detect:async (el)=>{
+      let ts = performance.now(); if (ts <= lastTs) ts = lastTs + 1; lastTs = ts;
+      const r = lm.detectForVideo(el, ts);                // poses come in no guaranteed order: identity is tracked below
+      return (r.landmarks||[]).map((img,i)=>({img, world:r.worldLandmarks[i]}));
+    }, close:()=>lm.close()};
+  } catch(e) {
+    console.warn("Tasks engine unavailable, using legacy pose package:", e);
+    legacyLoaded = legacyLoaded || new Promise((ok,bad)=>{const s=document.createElement("script"); s.src=LEGACY+"pose.js"; s.crossOrigin="anonymous"; s.onload=ok; s.onerror=bad; document.head.appendChild(s);});
+    await legacyLoaded;
+    const pose = new window.Pose({locateFile:f=>LEGACY+f});
+    pose.setOptions({modelComplexity:1, smoothLandmarks:true, minDetectionConfidence:0.5, minTrackingConfidence:0.5});
+    let res = null; pose.onResults(r=>{res=r});
+    await pose.initialize();
+    return {name:"MediaPipe Pose (legacy, full · 1명만)", multi:false, fallback:String(e&&e.message||e), detect:async (el)=>{
+      res = null; await pose.send({image:el});
+      if (!res || !res.poseLandmarks) return [];
+      return [{img:res.poseLandmarks, world:res.poseWorldLandmarks}];
+    }, close:()=>pose.close()};
+  }
+}
+
+// ---------------- causal post-processing: One-Euro + calibration (port of motion_core/stream.py) ----------------
+class OneEuro { constructor(mc=0.5,beta=5,dc=1){this.mc=mc;this.beta=beta;this.dc=dc;this.x=null;}
+  static a(c,dt){const tau=1/(2*Math.PI*c);return 1/(1+tau/dt)}
+  f(x,t){ if(!this.x){this.x=x.slice();this.dx=x.map(()=>0);this.t=t;return x.slice()}
+    const dt=Math.max(t-this.t,1e-3), ad=OneEuro.a(this.dc,dt);
+    for(let i=0;i<x.length;i++){ if(!Number.isFinite(x[i]))continue; const d=(x[i]-this.x[i])/dt; this.dx[i]=ad*d+(1-ad)*this.dx[i];
+      const a=OneEuro.a(this.mc+this.beta*Math.abs(this.dx[i]),dt); this.x[i]=a*x[i]+(1-a)*this.x[i]; }
+    this.t=t; return this.x.slice(); } }
+
+class Tracker {
+  constructor(){ this.filt=new OneEuro(); this.calib=[]; this.R=null; this.o=null; this.t0=null; this.sw=0.35; }
+  // returns {p:[17][3]|null per joint (canonical, y up), c:[17], img:[17][2]} or {calibrating}
+  push(res, t){
+    if (this.t0===null) this.t0=t;
+    if (!res) return null;
+    const raw=[], c=[], img=[];
+    for (const k of MAP){ const w=res.world[k], im=res.img[k]; raw.push(w.x,-w.y,-w.z); /* MediaPipe world (x right, y down, z away) -> right-handed, y up */ c.push(w.visibility ?? im.visibility ?? 1); img.push([im.x,im.y]); }
+    const f=this.filt.f(raw,t); const P=[]; for(let j=0;j<17;j++) P.push([f[3*j],f[3*j+1],f[3*j+2]]);
+    // which way the body faces the camera, from the model's own 3D output (0 = facing camera, +-180 = back to camera).
+    // Recorded for analysis only: in a true back view the model may still label the body as facing front (12/12 test).
+    const sd=V.add(V.sub(P[J.lsh],P[J.rsh]),V.sub(P[J.lhip],P[J.rhip])), upv=V.sub(V.mid(P[J.lsh],P[J.rsh]),V.mid(P[J.lhip],P[J.rhip])), fw=V.cross(sd,upv);
+    const yaw=Math.atan2(fw[0],fw[2])*180/Math.PI;
+    if (!this.R){ // body frame from roughly frontal frames only: a frame taken mid-turn would rotate everything after it (12/12 YouTube test)
+      const isw=Math.hypot(img[J.lsh][0]-img[J.rsh][0], img[J.lsh][1]-img[J.rsh][1]),
+            itr=Math.hypot((img[J.lsh][0]+img[J.rsh][0]-img[J.lhip][0]-img[J.rhip][0])/2, (img[J.lsh][1]+img[J.rsh][1]-img[J.lhip][1]-img[J.rhip][1])/2);
+      const frontal = !(itr>0) || isw >= 0.4*itr || t-this.t0 > 4;
+      if (c[J.lsh]>=0.5&&c[J.rsh]>=0.5&&frontal) this.calib.push({P,c});
+      if (t-this.t0 >= 1.0 && this.calib.length>=5) this.calibrate(); else return {calibrating:true, img, c, yaw}; }
+    const p = P.map((q,j)=> c[j] < 0.35 ? null : this.apply(q));
+    return {p, c, img, yaw};
+  }
+  calibrate(){ // same rule as motion_core.post.body_frame: hips if seen in most frames, otherwise shoulders
+    const n=this.calib.length, hipOk=this.calib.filter(f=>f.c[J.lhip]>=0.5&&f.c[J.rhip]>=0.5).length;
+    let up=[0,0,0], side=[0,0,0], o=[0,0,0], sw=0, neckM=[0,0,0];
+    for(const f of this.calib){ const P=f.P, neck=V.mid(P[J.lsh],P[J.rsh]); neckM=V.add(neckM,neck); sw+=V.len(V.sub(P[J.lsh],P[J.rsh])); }
+    neckM=V.mul(neckM,1/n); this.sw=sw/n; this.mode = hipOk>=n/2 ? "hips" : "shoulders";
+    if (this.mode==="hips"){ for(const f of this.calib){ const P=f.P, pel=V.mid(P[J.lhip],P[J.rhip]);
+        up=V.add(up,V.sub(V.mid(P[J.lsh],P[J.rsh]),pel)); side=V.add(side,V.sub(P[J.lhip],P[J.rhip])); o=V.add(o,pel); } o=V.mul(o,1/n); }
+    else { up=[0,1,0]; for(const f of this.calib) side=V.add(side,V.sub(f.P[J.lsh],f.P[J.rsh])); o=V.sub(neckM,V.mul(up,1.3*this.sw)); }
+    up=V.norm(up); side=V.norm(V.sub(side,V.mul(up,V.dot(side,up)))); const fwd=V.cross(side,up); // x = dancer's left, y up, z = facing
+    this.R=[side,up,fwd]; this.o=o; }
+  apply(q){ const d=V.sub(q,this.o); return [V.dot(this.R[0],d),V.dot(this.R[1],d),V.dot(this.R[2],d)]; }
+}
+
+function angles(p){ // same definitions as motion_core.features (upper body); pelvis unseen -> measure against "up"
+  const g=j=>p[j]; if([J.lsh,J.rsh,J.lel,J.rel,J.lwr,J.rwr].some(j=>!p[j])) return null;
+  const neck=V.mid(g(J.lsh),g(J.rsh)), hasPel=!!(p[J.lhip]&&p[J.rhip]), tr=hasPel?V.sub(neck,V.mid(g(J.lhip),g(J.rhip))):[0,1,0], dn=V.mul(tr,-1);
+  return {l_elbow:ang(V.sub(g(J.lsh),g(J.lel)),V.sub(g(J.lwr),g(J.lel))), r_elbow:ang(V.sub(g(J.rsh),g(J.rel)),V.sub(g(J.rwr),g(J.rel))),
+    l_arm:ang(V.sub(g(J.lel),g(J.lsh)),dn), r_arm:ang(V.sub(g(J.rel),g(J.rsh)),dn), trunk:hasPel?ang(tr,[0,1,0]):null};
+}
+
+// ---------------- state ----------------
+const S = {mode:"standing", srcKind:null, engine:null, analyzing:false, tracker:null, clip:null,
+  playing:false, t:0, A:null, B:null, last:null, cam:null, camEngine:null, camTracker:null, camBuf:[], scoreEma:null};
+const src=$("src"), ov=$("ov"), stage=$("stage");
+
+function setStep(n){ [1,2,3].forEach(i=>$("st"+i).classList.toggle("on",i===n)); }
+function setMode(m){ S.mode=m; document.querySelectorAll("#mode button").forEach(b=>b.classList.toggle("on",b.dataset.m===m));
+  $("crowdRow").style.display = "none"; if (S.groupMode && !S.G) setGroup(false); // group mode is out of scope (kept in code, never shown)
+  $("badge").textContent = m==="seated"?"착석":"기립"; $("badge").style.background = m==="seated"?"var(--seat)":"var(--stand)";
+  if (S.clip) S.clip.posture = m; }
+document.querySelectorAll("#mode button").forEach(b=>b.onclick=()=>setMode(b.dataset.m));
+
+async function ensureEngine(){ const n = S.groupMode ? +$("maxP").value : 1;
+  if(!S.engine || S.engineN!==n){ if(S.engine&&S.engine.close) try{S.engine.close()}catch(e){}
+    $("engineNote").textContent="엔진 불러오는 중… (처음 한 번은 수십 초 걸릴 수 있음)"; S.engine=await makeEngine(n); S.engineN=n; }
+  $("engineNote").textContent = "엔진: " + S.engine.name + " · 이 기기에서 실행 · 기존 AI(MediaPipe) 서비스 경로 — 독자 HPM 모델은 아직 웹에 연동되지 않았고 연구용 Python(live --hpm-ckpt)에서만 실행됩니다"; showEngineWarn(); return S.engine; }
+function showEngineWarn(){ const w=$("engineWarn"), e=S.engine; if(!w) return;
+  if (e && !e.multi && S.groupMode){ w.style.display="block";
+    w.textContent=`군무 분석 불가: 다인원 엔진(Tasks)을 불러오지 못해 구버전 1인 엔진으로 자동 전환됐습니다. 지금은 화면에서 가장 큰 1명만 분석합니다.${e.fallback?" (원인: "+e.fallback.slice(0,120)+")":""} 인터넷 연결과 브라우저(GPU/WebAssembly 지원)를 확인한 뒤 다시 시도하세요.`; }
+  else if (e && e.fallback){ w.style.display="block"; w.textContent=`구버전 1인 엔진으로 전환됨(Tasks 엔진 불러오기 실패). 개인 분석은 되지만 결과가 Tasks 엔진과 다를 수 있습니다.`; }
+  else w.style.display="none"; }
+
+$("bShare").onclick = async () => {
+  try { const st = await navigator.mediaDevices.getDisplayMedia({video:{frameRate:30}, audio:false});
+    stopSource(); src.srcObject = st; S.srcKind="screen"; await src.play(); $("srcCover").style.display="none"; $("bAnalyze").disabled=false; sourceReady(); setStep(2);
+    st.getVideoTracks()[0].onended = () => { if (S.analyzing) stopAnalyze(); };
+  } catch(e){ $("engineNote").textContent = "화면 공유가 취소되었거나 이 브라우저에서 지원되지 않습니다."; }
+};
+$("fVideo").onchange = e => { const f=e.target.files[0]; if(!f) return; stopSource();
+  src.srcObject=null; src.src=URL.createObjectURL(f); S.srcKind="file"; S.srcName=f.name; src.muted=true; src.currentTime=0;
+  $("srcCover").style.display="none"; $("bAnalyze").disabled=false; sourceReady(); setStep(2); };
+function stopSource(){ if (src.srcObject){ src.srcObject.getTracks().forEach(t=>t.stop()); src.srcObject=null; } }
+$("hideSrc").onchange = e => { src.style.visibility = e.target.checked?"hidden":"visible"; };
+
+// ---------------- analysis loop (step 2) ----------------
+$("bAnalyze").onclick = () => { if (LIVE.on){ $("engineNote").textContent="실시간 동시 따라하기를 먼저 끝내 주세요."; return; } S.analyzing ? stopAnalyze() : startAnalyze(); };
+async function startAnalyze(){
+  await ensureEngine(); S.analyzing=true; S.tracker=new Tracker(); S.playing=false;
+  S.G = S.groupMode ? {mt:new MultiTracker(), trk:{}, persons:{}, anchors:{}, liveId:null} : null; S.groupDoc=null; renderGroupPanel();
+  if (S.groupMode && !S.engine.multi) $("engineNote").textContent += " · 이 엔진은 1명만 찾습니다(군무 분석에는 Tasks 엔진 필요)";
+  S.clip={format:"access-dance-web-clip/0.1", posture:S.mode, joints:Object.keys(J), frames:[],
+    roi:S.roi, provenance:{source_type:S.srcKind==="screen"?"screen_capture":"user_upload", source_name:S.srcKind==="file"?S.srcName:"", allowed_use:"research",
+      note:"joint coordinates estimated by MediaPipe; the choreography belongs to its creator"}};
+  $("bAnalyze").textContent="분석 정지";
+  if (S.srcKind==="file" && $("precise").checked) return analyzeFrames();
+  if (S.srcKind==="file"){ src.currentTime=0; src.playbackRate=1; await src.play(); }
+  let fpsEma=null, lastT=null, lastVT=-1;
+  const step = async () => {
+    if (!S.analyzing) return;
+    if (S.srcKind==="file" && src.ended){ stopAnalyze(); return; }
+    const vt = S.srcKind==="file" ? src.currentTime : performance.now()/1000;
+    if (src.readyState>=2 && vt!==lastVT){ lastVT=vt;
+      const t0=performance.now(); const r=await detectSrc(S.engine); const ms=performance.now()-t0;
+      processResult(r, vt);
+      const now=performance.now()/1000; if(lastT){const f=1/Math.max(now-lastT,1e-3); fpsEma=fpsEma?0.9*fpsEma+0.1*f:f;} lastT=now;
+      $("sFps").textContent=fpsEma?fpsEma.toFixed(1):"–"; $("sMs").textContent=ms.toFixed(0); $("sN").textContent=frameCountText(); }
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+async function analyzeFrames(){ // every 1/30 s of a file, independent of how fast this computer is
+  src.pause(); const dur=src.duration||0, step=1/(+$("rate").value||30); let n=0, t0=performance.now(), msSum=0;
+  const seek = t => new Promise(ok => { src.addEventListener("seeked", ok, {once:true}); src.currentTime=t; });
+  for (let vt=0; vt<dur && S.analyzing; vt+=step){
+    await seek(vt); const a=performance.now(); const r=await detectSrc(S.engine); const ms=performance.now()-a; msSum+=ms; n++;
+    processResult(r, vt);
+    $("sFps").textContent=(n/((performance.now()-t0)/1000)).toFixed(1); $("sMs").textContent=ms.toFixed(0);
+    $("sN").textContent=`${frameCountText()} · ${Math.round(vt/dur*100)}%`;
+  }
+  if (S.analyzing) stopAnalyze();
+}
+function stopAnalyze(){ S.analyzing=false; $("bAnalyze").textContent="다시 분석"; if (S.srcKind==="file") src.pause();
+  if (S.srcKind==="screen"){ stopSource(); $("srcCover").style.display="flex"; $("srcCover").innerHTML="화면 공유를 끝냈습니다.<br>다시 분석하려면 탭·화면 공유를 눌러 주세요."; $("bAnalyze").disabled=true; }
+  S.live=null; if (S.G) finishGroup(); else finishClip(); }
+function finishClip(){ const c=S.clip; if(!c || c.frames.length<10){ $("engineNote").textContent="분석된 동작이 너무 짧습니다(사람이 보이지 않았을 수 있음)."; return; }
+  const t0=c.frames[0].t; c.offset=t0; c.frames.forEach(f=>f.t=+(f.t-t0).toFixed(4)); c.duration=c.frames[c.frames.length-1].t;
+  c.fps=+((c.frames.length-1)/Math.max(c.duration,1e-3)).toFixed(2);
+  // body scale for the character and floor height
+  const sws=c.frames.map(f=>f.p[J.lsh]&&f.p[J.rsh]?V.len(V.sub(f.p[J.lsh],f.p[J.rsh])):null).filter(Boolean).sort((a,b)=>a-b);
+  c.sw=sws.length?sws[sws.length>>1]:0.35;
+  c.tempo=clipTempo(c); c.frame_mode=S.tracker&&S.tracker.mode;
+  if (c.frame_mode==="shoulders") $("engineNote").textContent += " · 엉덩이가 화면 밖이라 어깨 기준으로 분석";
+  $("engineNote").textContent += (c.tempo && c.tempo.strength>=0.3) ? ` · 동작 템포(추정) ${c.tempo.bpm} BPM` : " · 반복되는 박자를 찾지 못함";
+  readyPractice(); }
+function clipTempo(c){ // autocorrelation of upper-body speed -> BPM; speed minima (pauses) -> beat phase
+  const F=c.frames, n=F.length; if (n < 90) return null;
+  const dt=c.duration/(n-1), sp=[];
+  for (let i=1;i<n;i++){ let s=0,k=0; for (let j=0;j<=10;j++){ const a=F[i].p[j], b=F[i-1].p[j]; if(a&&b){ s+=V.len(V.sub(a,b))/dt; k++; } } sp.push(k? s/k/c.sw : NaN); }
+  const ok=sp.filter(Number.isFinite), mean=ok.reduce((a,b)=>a+b,0)/Math.max(ok.length,1);
+  const x=sp.map(v=>Number.isFinite(v)?v-mean:0), lo=Math.round(60/180/dt), hi=Math.round(60/60/dt);
+  let c0=0; for(const v of x) c0+=v*v; if (!c0) return null;
+  const ac=L=>{ let a=0; for(let i=0;i+L<x.length;i++) a+=x[i]*x[i+L]; return a/c0; };
+  let best=-1, lag=0; // a real tempo is a local peak inside the range, not its edge
+  for (let L=Math.max(lo,2); L<=Math.min(hi,x.length-3); L++){ const a=ac(L); if (a>ac(L-1) && a>=ac(L+1) && a>best){ best=a; lag=L; } }
+  if (!lag) return null;
+  const P=lag*dt, bpm=60/P;
+  const sm=x.map((v,i)=>(x[i-1]??v)*0.25+v*0.5+(x[i+1]??v)*0.25), mins=[];
+  for (let i=1;i<sm.length-1;i++) if (sm[i]<sm[i-1] && sm[i]<=sm[i+1] && (!mins.length || (i-mins[mins.length-1])*dt>0.2)) mins.push(i);
+  let phase=0, bestS=-1e9; for (let k=0;k<40;k++){ const ph=P*k/40; let sc=0; for(const m of mins) sc+=Math.cos(2*Math.PI*((m+1)*dt-ph)/P); if(sc>bestS){bestS=sc; phase=ph;} }
+  return {bpm:+bpm.toFixed(1), strength:+best.toFixed(2), phase:+phase.toFixed(3), period:+P.toFixed(4),
+          note:"estimated from the motion; may be half or double the music tempo"};
+}
+function readyPractice(){ if (S.srcKind){ $("hideSrc").checked=true; src.style.visibility="hidden"; }
+  ["bPlay","scrub","bA","bB","bAB","bSave"].forEach(id=>$(id).disabled=false); S.t=0; S.A=S.B=null; setStep(3); setMode(S.clip.posture||S.mode); }
+
+function drawOverlay(out){ const w=ov.width=ov.clientWidth*devicePixelRatio, h=ov.height=ov.clientHeight*devicePixelRatio, x=ov.getContext("2d"); x.clearRect(0,0,w,h);
+  if(!out){ drawRoi(x); return; } const vw=src.videoWidth||16, vh=src.videoHeight||9, s=Math.min(w/vw,h/vh), ox=(w-vw*s)/2, oy=(h-vh*s)/2;
+  x.lineWidth=3*devicePixelRatio; x.strokeStyle=S.mode==="seated"?"#2f6fdb":"#e2603a";
+  const P=out.img.map(q=>[ox+q[0]*vw*s, oy+q[1]*vh*s]);
+  for(const [a,b] of BONES){ if(S.mode==="seated"&&(LOWER.includes(a)||LOWER.includes(b))) continue; x.beginPath(); x.moveTo(...P[a]); x.lineTo(...P[b]); x.stroke(); }
+  if(out.calibrating){ x.fillStyle="#fff"; x.font=`${14*devicePixelRatio}px sans-serif`; x.fillText("보정 중: 1초 동안 정면을 봐 주세요",12,24*devicePixelRatio); }
+  drawRoi(x); }
+// hips out of view is normal for a close webcam or a seated dancer behind a desk: the tracker then uses the shoulders
+const BONES=[[5,6],[11,12],[5,11],[6,12],[5,7],[7,9],[6,8],[8,10],[11,13],[13,15],[12,14],[14,16]];
+
+// ---------------- solo / group: turning detector output into clip frames ----------------
+function poseBox(res){ const xs=[],ys=[]; for(const k of MAP){ const q=res.img[k]; if(q && (q.visibility??1)>=0.3){ xs.push(q.x); ys.push(q.y); } }
+  if (xs.length<3) return null; const x0=Math.min(...xs), x1=Math.max(...xs), y0=Math.min(...ys), y1=Math.max(...ys), px=(x1-x0)*0.08, py=(y1-y0)*0.08;
+  return [x0-px, y0-py, x1+px, y1+py]; }
+function largest(r){ if(!r||!r.length) return null; let best=null, ba=-1; for(const p of r){ const b=poseBox(p); const a=b?(b[2]-b[0])*(b[3]-b[1]):0; if(a>ba){ba=a; best=p;} } return best; }
+function frameCountText(){ if(!S.G) return S.clip.frames.length; const ids=Object.keys(S.G.persons); return `${ids.length}명 · ${ids.reduce((a,i)=>a+S.G.persons[i].length,0)}`; }
+function processResult(r, vt){
+  if (S.G) return processGroup(r, vt);
+  const out=S.tracker.push(largest(r), vt); drawOverlay(out);
+  if (out && !out.calibrating){ S.clip.frames.push({t:vt, p:out.p.map(q=>q&&q.map(v=>+v.toFixed(4))), c:out.c.map(v=>+v.toFixed(2))}); S.live=out.p; }
+}
+
+// ---------------- Standing Group: session IDs that survive crossings (port of motion_core/group.py) ----------------
+const COLORS=["#e2603a","#2f6fdb","#2e9d62","#9b51c4","#c99212","#1fa3b5","#777777"];
+const colorOf = id => COLORS[(parseInt(id.slice(1),10)-1)%COLORS.length];
+function iou(a,b){ const ix=Math.max(0,Math.min(a[2],b[2])-Math.max(a[0],b[0])), iy=Math.max(0,Math.min(a[3],b[3])-Math.max(a[1],b[1])), I=ix*iy;
+  const U=(a[2]-a[0])*(a[3]-a[1])+(b[2]-b[0])*(b[3]-b[1])-I; return U>0?I/U:0; }
+class MultiTracker { // order of detections is never trusted; IDs are session-local labels (no face / name identity)
+  constructor(){ this.tracks=[]; this.next=1; this.events=[]; }
+  pred(tr,t){ const dt=t-tr.t, k=dt<0.5?dt:0.5+0.5*(dt-0.5)/(1+dt), sx=tr.vel[0]*k, sy=tr.vel[1]*k;
+    return {box:[tr.box[0]+sx,tr.box[1]+sy,tr.box[2]+sx,tr.box[3]+sy], xy:tr.xy.map(q=>[q[0]+sx,q[1]+sy])}; }
+  cost(tr,d,t){ const p=this.pred(tr,t), h=Math.max(tr.box[3]-tr.box[1],1e-3); let s=0,n=0;
+    for(let j=0;j<17;j++) if(d.c[j]>=0.3 && tr.c[j]>=0.3){ s+=Math.hypot(d.xy[j][0]-p.xy[j][0], d.xy[j][1]-p.xy[j][1]); n++; }
+    const kp = n>=3 ? s/n/h : 1, size=Math.abs(Math.log((d.box[3]-d.box[1]+1e-3)/h));
+    return 0.35*(1-iou(p.box,d.box)) + 0.5*Math.min(kp,2) + 0.15*Math.min(size,2); }
+  update(t, dets){
+    const live=this.tracks.filter(x=>x.state!=="ended"), out={}, cand=[];
+    live.forEach((tr,i)=>dets.forEach((d,j)=>cand.push([this.cost(tr,d,t),i,j])));
+    cand.sort((a,b)=>a[0]-b[0]); const ut=new Set(), ud=new Set();
+    for (const [c,i,j] of cand){ if(ut.has(i)||ud.has(j)) continue; const tr=live[i]; if (c > (tr.state==="active"?1.0:1.6)) continue;
+      const d=dets[j], dt=Math.max(t-tr.t,1e-3), nc=[(d.box[0]+d.box[2])/2,(d.box[1]+d.box[3])/2], oc=[(tr.box[0]+tr.box[2])/2,(tr.box[1]+tr.box[3])/2];
+      const v=[(nc[0]-oc[0])/dt,(nc[1]-oc[1])/dt]; tr.vel = tr.state==="active" ? [0.6*tr.vel[0]+0.4*v[0],0.6*tr.vel[1]+0.4*v[1]] : [v[0]*0.5,v[1]*0.5];
+      if (tr.state==="lost") this.events.push([t,"found",tr.id]);
+      Object.assign(tr,{xy:d.xy,c:d.c,box:d.box,t,state:"active",lost:null}); out[tr.id]=d; ut.add(i); ud.add(j); }
+    live.forEach((tr,i)=>{ if(!ut.has(i) && tr.state==="active"){ tr.state="lost"; tr.lost=t; this.events.push([t,"lost",tr.id]); } });
+    dets.forEach((d,j)=>{ if(ud.has(j)) return; const id="P"+String(this.next++).padStart(2,"0");
+      this.tracks.push({id,xy:d.xy,c:d.c,box:d.box,t,vel:[0,0],state:"active",lost:null}); this.events.push([t,"new",id]); out[id]=d; });
+    this.tracks.forEach(tr=>{ if(tr.state==="lost" && t-tr.lost>2.0){ tr.state="ended"; this.events.push([t,"ended",tr.id]); } });
+    return out; }
+}
+function processGroup(r, vt){
+  const G=S.G, dets=[];
+  for (const res of (r||[])){ const box=poseBox(res); if(!box) continue;
+    dets.push({raw:res, box, xy:MAP.map(k=>[res.img[k].x,res.img[k].y]), c:MAP.map(k=>res.img[k].visibility??1)}); }
+  const assigned=G.mt.update(vt, dets), ids=Object.keys(assigned).sort();
+  for (const id of ids){ const d=assigned[id]; G.trk[id] = G.trk[id] || new Tracker();
+    const out=G.trk[id].push(d.raw, vt);
+    const okh = d.c[J.lhip]>=0.5 && d.c[J.rhip]>=0.5, a = okh ? [(d.xy[J.lhip][0]+d.xy[J.rhip][0])/2,(d.xy[J.lhip][1]+d.xy[J.rhip][1])/2] : [(d.box[0]+d.box[2])/2, d.box[3]];
+    (G.anchors[id]=G.anchors[id]||[]).push([vt,+a[0].toFixed(4),+a[1].toFixed(4),+(d.box[3]-d.box[1]).toFixed(4)]);
+    if (out && !out.calibrating){ (G.persons[id]=G.persons[id]||[]).push({t:vt, p:out.p.map(q=>q&&q.map(v=>+v.toFixed(4))), c:out.c.map(v=>+v.toFixed(2))});
+      if (!G.liveId || !assigned[G.liveId]) G.liveId=id; if (id===G.liveId){ S.live=out.p; S.liveSw=G.trk[id].sw; } } }
+  drawGroupOverlay(assigned);
+}
+function drawGroupOverlay(assigned){ const w=ov.width=ov.clientWidth*devicePixelRatio, h=ov.height=ov.clientHeight*devicePixelRatio, x=ov.getContext("2d"); x.clearRect(0,0,w,h);
+  const vw=src.videoWidth||16, vh=src.videoHeight||9, s=Math.min(w/vw,h/vh), ox=(w-vw*s)/2, oy=(h-vh*s)/2, X=q=>[ox+q[0]*vw*s, oy+q[1]*vh*s];
+  x.lineWidth=3*devicePixelRatio; x.font=`bold ${13*devicePixelRatio}px sans-serif`;
+  for (const [id,d] of Object.entries(assigned)){ x.strokeStyle=x.fillStyle=colorOf(id);
+    for (const [a,b] of BONES){ if(d.c[a]<0.3||d.c[b]<0.3) continue; x.beginPath(); x.moveTo(...X(d.xy[a])); x.lineTo(...X(d.xy[b])); x.stroke(); }
+    const tl=X([d.box[0],d.box[1]]); x.fillText(id, tl[0], Math.max(14*devicePixelRatio, tl[1]-4)); } }
+
+// ---------------- group results: per-person clips, synchrony with lag / mirroring, formation ----------------
+const SK=["l_elbow","r_elbow","l_arm","r_arm","trunk","l_wx","l_wy","l_wz","r_wx","r_wy","r_wz"];
+const SMIR={l_elbow:"r_elbow",r_elbow:"l_elbow",l_arm:"r_arm",r_arm:"l_arm",trunk:"trunk",l_wx:"r_wx",r_wx:"l_wx",l_wy:"r_wy",r_wy:"l_wy",l_wz:"r_wz",r_wz:"l_wz"};
+function syncFeatures(p, sw){ const a=angles(p); if(!a) return null; const o={l_elbow:a.l_elbow,r_elbow:a.r_elbow,l_arm:a.l_arm,r_arm:a.r_arm,trunk:a.trunk??NaN};
+  for (const sd of ["l","r"]){ const w=p[sd==="l"?J.lwr:J.rwr], sh=p[sd==="l"?J.lsh:J.rsh]; ["x","y","z"].forEach((ax,i)=>o[`${sd}_w${ax}`]=(w&&sh)?(w[i]-sh[i])/sw*30:NaN); }
+  return o; }
+function syncTable(clip, grid){ const F=clip.frames, out={}; SK.forEach(k=>out[k]=new Float64Array(grid.length).fill(NaN)); let j=0;
+  grid.forEach((t,i)=>{ while(j+1<F.length && F[j+1].t<=t) j++; const f=F[j]; if(!f || Math.abs(f.t-t)>0.1) return; const v=syncFeatures(f.p, clip.sw); if(!v) return; SK.forEach(k=>out[k][i]=v[k]); });
+  return out; }
+function corr(x,y){ let mx=0,my=0; for(let i=0;i<x.length;i++){mx+=x[i];my+=y[i];} mx/=x.length; my/=y.length; let sxy=0,sxx=0,syy=0;
+  for(let i=0;i<x.length;i++){ const a=x[i]-mx,b=y[i]-my; sxy+=a*b; sxx+=a*a; syy+=b*b; } const d=Math.sqrt(sxx*syy); return d>0?sxy/d:NaN; }
+function stdOf(v){ const a=[...v].filter(Number.isFinite); if(a.length<2) return 0; const m=a.reduce((p,q)=>p+q,0)/a.length; return Math.sqrt(a.reduce((p,q)=>p+(q-m)*(q-m),0)/a.length); }
+function pairSync(A,B,fps,mirror){ const other=k=>{ if(!mirror) return B[k]; const v=B[SMIR[k]]; return (k==="l_wx"||k==="r_wx")?v.map(q=>-q):v; };
+  const keys=SK.filter(k=>stdOf(A[k])>=8||stdOf(other(k))>=8); if(!keys.length) return null; const L=Math.round(fps), rows=[];
+  for (let lag=-L; lag<=L; lag++){ const cs=[]; for (const k of keys){ const a=A[k], b=other(k), x=[], y=[];
+      for (let i=0;i<a.length;i++){ const j=i+lag; if(j<0||j>=b.length) continue; if(Number.isFinite(a[i])&&Number.isFinite(b[j])){ x.push(a[i]); y.push(b[j]); } }
+      if (x.length>=2*fps){ const c=corr(x,y); if(Number.isFinite(c)) cs.push(c); } }
+    if (cs.length) rows.push([lag, cs.reduce((p,q)=>p+q,0)/cs.length]); }
+  if (!rows.length) return null; const cb=Math.max(...rows.map(r=>r[1]));
+  const best=rows.filter(r=>r[1]>=cb-0.02).sort((a,b)=>Math.abs(a[0])-Math.abs(b[0]))[0], z=rows.find(r=>r[0]===0);
+  return {lag:+(best[0]/fps).toFixed(2), corr:+best[1].toFixed(2), corr0:z?+z[1].toFixed(2):null}; }
+// HPM-Phase (plain band DTW, same rules as motion_core/phase.py): speed differences removed for the SHAPE reading;
+// the original timing offset is returned separately and never discarded.
+function phaseAlign(A,B,fps,mirror){ const other=k=>{ if(!mirror) return B[k]; const v=B[SMIR[k]]; return (k==="l_wx"||k==="r_wx")?v.map(q=>-q):v; };
+  const keys=SK.filter(k=>stdOf(A[k])>=8||stdOf(other(k))>=8); if(!keys.length) return null;
+  const Xa=keys.map(k=>A[k]), Xb=keys.map(k=>other(k)), N=A[keys[0]].length;
+  const span=X=>{ let lo=-1,hi=-1; for(let i=0;i<N;i++){ if(X.some(c=>Number.isFinite(c[i]))){ if(lo<0) lo=i; hi=i+1; } } return [lo,hi]; };
+  const [la,ha]=span(Xa), [lb,hb]=span(Xb); if(la<0||lb<0||ha-la<2*fps||hb-lb<2*fps) return null;
+  const Ta=ha-la, Tb=hb-lb, L=Math.round(fps)+1, K=keys.length;
+  const cost=(i,j)=>{ let s=0,n=0; for(let k=0;k<K;k++){ const d=(Xa[k][la+i]-Xb[k][lb+j])/30; if(Number.isFinite(d)){ s+=Math.min(d*d,4); n++; } } return n?s/n:1; };
+  const lo=new Int32Array(Ta), hi=new Int32Array(Ta);
+  for(let i=0;i<Ta;i++){ const c=Math.round(i*(Tb-1)/Math.max(Ta-1,1)); lo[i]=Math.max(0,c-L); hi[i]=Math.min(Tb,c+L+1); }
+  const D=[]; for(let i=0;i<Ta;i++){ const row=new Float64Array(hi[i]-lo[i]).fill(Infinity); D.push(row);
+    for(let j=lo[i];j<hi[i];j++){ const c=cost(i,j); let m=Infinity;
+      if(i===0&&j===0) m=0;
+      if(i>0){ if(j>=lo[i-1]&&j<hi[i-1]) m=Math.min(m,D[i-1][j-lo[i-1]]); if(j-1>=lo[i-1]&&j-1<hi[i-1]) m=Math.min(m,D[i-1][j-1-lo[i-1]]); }
+      if(j>lo[i]) m=Math.min(m,row[j-1-lo[i]]); row[j-lo[i]]=c+m; } }
+  if(!Number.isFinite(D[Ta-1][Tb-1-lo[Ta-1]])) return null;
+  let i=Ta-1, j=Tb-1; const pa=[i], pb=[j]; const get=(i,j)=>(j>=lo[i]&&j<hi[i])?D[i][j-lo[i]]:Infinity;
+  while(i>0||j>0){ const c=[[i>0&&j>0?get(i-1,j-1):Infinity,i-1,j-1],[i>0?get(i-1,j):Infinity,i-1,j],[j>0?get(i,j-1):Infinity,i,j-1]].sort((a,b)=>a[0]-b[0])[0];
+    if(!Number.isFinite(c[0])) break; i=c[1]; j=c[2]; pa.push(i); pb.push(j); }
+  pa.reverse(); pb.reverse();
+  const cs=[]; for(let k=0;k<K;k++){ const x=[],y=[]; for(let q=0;q<pa.length;q++){ const a=Xa[k][la+pa[q]], b=Xb[k][lb+pb[q]]; if(Number.isFinite(a)&&Number.isFinite(b)){x.push(a);y.push(b);} }
+    if(x.length>=5){ const c=corr(x,y); if(Number.isFinite(c)) cs.push(c); } }
+  const offs=pa.map((a,q)=>((pb[q]+lb)-(a+la))/fps).sort((a,b)=>a-b);
+  const n=pa.length, s0=Math.floor(.1*n), s1=Math.max(Math.floor(.9*n),s0+2); let sx=0,sy=0,sxx=0,sxy=0,m=0;
+  for(let q=s0;q<Math.min(s1,n);q++){ sx+=pa[q]; sy+=pb[q]; sxx+=pa[q]*pa[q]; sxy+=pa[q]*pb[q]; m++; }
+  const slope=(m*sxy-sx*sy)/Math.max(m*sxx-sx*sx,1e-9);
+  return {shape:cs.length?+(cs.reduce((p,q)=>p+q,0)/cs.length).toFixed(2):null, offset:+offs[offs.length>>1].toFixed(2), tempo:+slope.toFixed(2)}; }
+function groupSync(clips){ const ids=Object.keys(clips); if(ids.length<2) return [];
+  const end=Math.max(...ids.map(i=>clips[i].frames[clips[i].frames.length-1].t)), fps=30, grid=[]; for(let t=0;t<=end;t+=1/fps) grid.push(t);
+  const T={}; ids.forEach(i=>T[i]=syncTable(clips[i],grid)); const out=[];
+  for (let a=0;a<ids.length;a++) for (let b=a+1;b<ids.length;b++){ const s1=pairSync(T[ids[a]],T[ids[b]],fps,false), s2=pairSync(T[ids[a]],T[ids[b]],fps,true);
+    if(!s1&&!s2) continue; const mir = !s1 || (s2 && s2.corr>s1.corr), r=mir?s2:s1;
+    const ph=phaseAlign(T[ids[a]],T[ids[b]],fps,mir), shape=ph?ph.shape:null;
+    let note;
+    if (shape!=null && shape>=0.8){ note=`같은 동작${mir?" (좌우 대칭)":""}`;
+      if (Math.abs(ph.offset)>=0.2) note+=`, ${ids[b]}가 ${Math.abs(ph.offset)}초 ${ph.offset>0?"늦음":"빠름"} (기준 안무 없이 의도한 캐논인지 실수인지는 판단하지 않음)`;
+      if (Math.abs(ph.tempo-1)>=0.15) note+=`, 속도 다름`; }
+    else if (shape!=null && shape<0.5) note="다른 동작 (다른 안무·역할일 수 있음)"; else note="일부 비슷한 동작";
+    out.push({a:ids[a], b:ids[b], relation:mir?"mirror":"same", ...r, shape, offset:ph?ph.offset:null, tempo:ph?ph.tempo:null, note}); }
+  return out; }
+function finishGroup(){ const G=S.G, ids=Object.keys(G.persons).filter(i=>G.persons[i].length>=10).sort();
+  if (!ids.length){ $("engineNote").textContent="추적된 사람이 없거나 너무 짧습니다."; return; }
+  const off=Math.min(...ids.map(i=>G.persons[i][0].t)), clips={};
+  for (const id of ids){ const fr=G.persons[id].map(f=>({...f, t:+(f.t-off).toFixed(4)}));
+    const c={format:"access-dance-web-clip/0.1", posture:"standing", person:id, joints:Object.keys(J), frames:fr, offset:off,
+      duration:fr[fr.length-1].t, provenance:S.clip.provenance};
+    const sws=fr.map(f=>f.p[J.lsh]&&f.p[J.rsh]?V.len(V.sub(f.p[J.lsh],f.p[J.rsh])):null).filter(Boolean).sort((a,b)=>a-b); c.sw=sws.length?sws[sws.length>>1]:0.35;
+    c.tempo=clipTempo(c); c.frame_mode=G.trk[id].mode; clips[id]=c; }
+  const anchors={}; ids.forEach(i=>anchors[i]=(G.anchors[i]||[]).map(a=>[+(a[0]-off).toFixed(4),a[1],a[2],a[3]]));
+  S.groupDoc={format:"access-dance-web-group/0.1", posture:"standing", offset:off, persons:ids, clips, anchors,
+    id_events:G.mt.events.map(e=>[+(e[0]-off).toFixed(3),e[1],e[2]]), sync:groupSync(clips), provenance:S.clip.provenance,
+    space:"anchors are image coordinates (0..1) and person box height; not metric stage positions",
+    engine:{name:S.engine&&S.engine.name, multi:!!(S.engine&&S.engine.multi), fallback:(S.engine&&S.engine.fallback)||null},
+    identity_note:"P01.. are session-local labels; no face or name identity is used"};
+  $("engineNote").textContent += ` · ${ids.length}명 추적, ID 이벤트 ${G.mt.events.length}건`;
+  selectPerson(ids[0]); renderGroupPanel(); }
+function selectPerson(id){ S.clip=S.groupDoc.clips[id]; S.selId=id; readyPractice(); if($("bSaveOne")) $("bSaveOne").disabled=false;
+  document.querySelectorAll("#gChips button").forEach(b=>b.classList.toggle("on",b.dataset.id===id)); }
+function renderGroupPanel(){ const g=S.groupDoc; $("groupPanel").style.display=g?"block":"none"; if(!g) return;
+  $("gChips").innerHTML=g.persons.map(id=>`<button class="chip${id===S.selId?" on":""}" data-id="${id}" style="--c:${colorOf(id)}">${id}</button>`).join("");
+  document.querySelectorAll("#gChips button").forEach(b=>b.onclick=()=>selectPerson(b.dataset.id));
+  const rel={same:"같은 방향", mirror:"좌우 대칭"};
+  const fmt=v=>v==null?"–":v, sg=v=>v==null?"–":(v>0?"+":"")+v+"s";
+  $("gSync").innerHTML = g.sync.length ? `<table><thead><tr><th>두 사람</th><th>관계</th><th title="속도 차이를 시간 정렬(DTW)로 맞춘 뒤 팔 각도·손목 경로 모양 비교">동작 모양</th><th title="같은 순간끼리 그대로 비교">그대로 비교</th><th title="원래 타이밍 차이(보정하지 않음)">시간차</th><th title="두 번째 사람 시간 / 첫 번째 사람 시간">속도 비</th><th>해석</th></tr></thead><tbody>${
+    g.sync.map(r=>`<tr><td><b style="color:${colorOf(r.a)}">${r.a}</b>·<b style="color:${colorOf(r.b)}">${r.b}</b></td><td>${rel[r.relation]}</td><td class="num">${fmt(r.shape??r.corr)}</td><td class="num">${fmt(r.corr0)}</td><td class="num">${sg(r.offset??r.lag)}</td><td class="num">${fmt(r.tempo)}</td><td>${r.note}</td></tr>`).join("")}</tbody></table>
+    <p class="note">하나의 점수로 합치지 않고 따로 보여줍니다. 동작 모양은 속도 차이를 맞춘 뒤의 비교(−1~1), 그대로 비교는 같은 순간끼리 비교, 시간차는 원래 타이밍 차이(+면 두 번째 사람이 늦음)입니다. 위치·거리는 화면 기준이며 실제 무대 거리가 아닙니다.</p>` : `<p class="note">두 명 이상이 충분히 길게 추적되지 않았습니다.</p>`; }
+function drawFormation(){ const g=S.groupDoc, c=$("gForm"); if(!g||!c) return; const x=c.getContext("2d"), d=devicePixelRatio, W=c.width=c.clientWidth*d, H=c.height=c.clientHeight*d;
+  x.clearRect(0,0,W,H); const pad=14*d, all=[].concat(...Object.values(g.anchors)); if(!all.length) return;
+  let x0=Math.min(...all.map(a=>a[1])), x1=Math.max(...all.map(a=>a[1])), y0=Math.min(...all.map(a=>a[2])), y1=Math.max(...all.map(a=>a[2]));
+  const sp=Math.max(x1-x0,y1-y0,0.1), cx=(x0+x1)/2, cy=(y0+y1)/2, sc=Math.min(W,H*1.6)/(sp*1.3), P=a=>[W/2+(a[1]-cx)*sc, H/2+(a[2]-cy)*sc*0.6];
+  x.strokeStyle="rgba(120,110,100,.25)"; x.setLineDash([4*d,4*d]); x.beginPath(); x.moveTo(pad,H-pad); x.lineTo(W-pad,H-pad); x.stroke(); x.setLineDash([]);
+  x.font=`${11*d}px sans-serif`; x.fillStyle="rgba(120,110,100,.8)"; x.fillText("카메라 쪽", W/2-24*d, H-3*d);
+  for (const id of g.persons){ const A=g.anchors[id]; if(!A.length) continue; x.strokeStyle=colorOf(id); x.globalAlpha=0.35; x.lineWidth=2*d; x.beginPath();
+    A.forEach((a,i)=>{ const q=P(a); i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]); }); x.stroke(); x.globalAlpha=1;
+    let k=0; while(k+1<A.length && A[k+1][0]<=S.t) k++; const q=P(A[k]); x.fillStyle=colorOf(id); x.beginPath(); x.arc(q[0],q[1],(id===S.selId?8:6)*d,0,Math.PI*2); x.fill();
+    x.fillStyle="#fff"; x.font=`bold ${9*d}px sans-serif`; x.fillText(id.slice(1), q[0]-6*d, q[1]+3*d); } }
+function setGroup(on){ S.groupMode=on; document.querySelectorAll("#crowd button").forEach(b=>b.classList.toggle("on",(b.dataset.g==="group")===on)); $("maxP").disabled=!on; showEngineWarn(); }
+document.querySelectorAll("#crowd button").forEach(b=>b.onclick=()=>setGroup(b.dataset.g==="group"));
+
+// ---------------- the character (original design: rounded capsule body, faceless head) ----------------
+function frameAt(t){ const F=S.clip.frames; let lo=0,hi=F.length-1; while(lo<hi){const m=(lo+hi+1)>>1; if(F[m].t<=t) lo=m; else hi=m-1;} return F[lo]; }
+function poseForCharacter(p, posture, sw){
+  const q=p.map(v=>v?v.slice():null); if(!q[J.lsh]||!q[J.rsh]) return null;
+  if(!q[J.lhip]||!q[J.rhip]){ // hips out of view: place them under the shoulders so the body can still be drawn
+    const neck=V.mid(q[J.lsh],q[J.rsh]), pe=V.sub(neck,[0,1.3*sw,0]); q[J.lhip]=V.add(pe,[sw*0.32,0,0]); q[J.rhip]=V.add(pe,[-sw*0.32,0,0]);
+    if(posture!=="seated"){ [[J.lkn,J.lan,1],[J.rkn,J.ran,-1]].forEach(([k,a,sg])=>{ if(!q[k]) q[k]=V.add(pe,[sg*sw*0.32,-1.2*sw,0]); if(!q[a]) q[a]=V.add(pe,[sg*sw*0.32,-2.4*sw,0]); }); } }
+  const lh=q[J.lhip], rh=q[J.rhip], pel=V.mid(lh,rh);
+  if (posture==="seated"){ // upper body from data, pelvis pinned to the chair seat, legs in a fixed sitting pose
+    for(let j=0;j<17;j++) if(q[j]) q[j]=V.sub(q[j],[pel[0],pel[1],pel[2]]);
+    const hipW=Math.max(V.len(V.sub(lh,rh))/2, sw*0.3), thigh=sw*1.15, shin=sw*1.2;
+    q[J.lhip]=[hipW,0,0]; q[J.rhip]=[-hipW,0,0];            // +x = the dancer's left
+    q[J.lkn]=[hipW,0,thigh]; q[J.rkn]=[-hipW,0,thigh]; q[J.lan]=[hipW,-shin,thigh+sw*0.05]; q[J.ran]=[-hipW,-shin,thigh+sw*0.05];
+  }
+  return q;
+}
+function drawCharacter(q, posture, sw, ghost){
+  const c=stage, x=c.getContext("2d"), dpr=devicePixelRatio, W=c.width=c.clientWidth*dpr, H=c.height=c.clientHeight*dpr;
+  x.clearRect(0,0,W,H); $("empty").style.display = q ? "none" : "flex"; if(!q) return;
+  const mir=$("mirror").checked, th=(+$("yaw").value)*Math.PI/180, cs=Math.cos(th), sn=Math.sin(th);
+  // canonical +x = the dancer's left. Seen from the front their left is on the viewer's right; the mirror view flips it
+  const proj = v => { const X=(mir?-1:1)*v[0], Z=v[2]; const xr=X*cs+Z*sn, zr=-X*sn+Z*cs; return [xr, v[1], zr]; };
+  const floorY = posture==="seated" ? -sw*1.2 : Math.min(...[J.lan,J.ran].map(j=>q[j]?q[j][1]:0));
+  const top = Math.max(...q.filter(Boolean).map(v=>v[1]))+sw*0.5, span=Math.max(top-floorY, sw*3);
+  const scale = (H*0.70)/span, cx=W/2, groundPx=H*0.86, D=span*2.6, eyeY=floorY+span*0.55; // pinhole camera in front of the dancer
+  const S2 = v => { const r=proj(v), k=D/Math.max(D-r[2], 0.2); return [cx + r[0]*scale*k, groundPx-(eyeY-floorY)*scale-(r[1]-eyeY)*scale*k, r[2]]; };
+  const hex = (S.groupDoc && S.selId && !S.analyzing) ? colorOf(S.selId) : null;          // group: the selected dancer's colour
+  const col = hex ? [1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)) : posture==="seated" ? [47,111,219] : [226,96,58];
+  const shade = (k,a=1)=>`rgba(${col.map(v=>Math.round(v*k)).join(",")},${a})`;
+  // floor shadow
+  x.fillStyle="rgba(0,0,0,.10)"; x.beginPath(); x.ellipse(cx, groundPx+4*dpr, sw*scale*1.1, sw*scale*0.22, 0, 0, Math.PI*2); x.fill();
+  // chair (seated)
+  if (posture==="seated"){ const seat=[[-sw*0.75,-sw*0.12,-sw*0.35],[sw*0.75,-sw*0.12,-sw*0.35],[sw*0.75,-sw*0.12,sw*1.05],[-sw*0.75,-sw*0.12,sw*1.05]].map(S2);
+    x.fillStyle="rgba(120,110,100,.35)"; x.beginPath(); seat.forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])); x.closePath(); x.fill();
+    const back=[[-sw*0.75,-sw*0.12,-sw*0.4],[sw*0.75,-sw*0.12,-sw*0.4],[sw*0.75,sw*1.3,-sw*0.45],[-sw*0.75,sw*1.3,-sw*0.45]].map(S2);
+    x.fillStyle="rgba(120,110,100,.22)"; x.beginPath(); back.forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])); x.closePath(); x.fill();
+    x.strokeStyle="rgba(120,110,100,.5)"; x.lineWidth=4*dpr; [[-0.7,-0.3],[0.7,-0.3],[-0.7,1.0],[0.7,1.0]].forEach(([a,b])=>{const t=S2([a*sw,-sw*0.12,b*sw]),u=S2([a*sw,floorY,b*sw]);x.beginPath();x.moveTo(t[0],t[1]);x.lineTo(u[0],u[1]);x.stroke();}); }
+  const P=q.map(v=>v?S2(v):null), limbW=sw*scale*0.22;
+  // draw order: far to near
+  const parts=[];
+  const limb=(a,b,w,k)=>{ if(P[a]&&P[b]) parts.push({z:(P[a][2]+P[b][2])/2, draw:()=>{x.strokeStyle=shade(k); x.lineWidth=w; x.lineCap="round"; x.beginPath(); x.moveTo(P[a][0],P[a][1]); x.lineTo(P[b][0],P[b][1]); x.stroke();}}); };
+  const seatedLeg = posture==="seated" ? 0.62 : 1;
+  [[J.lhip,J.lkn],[J.lkn,J.lan],[J.rhip,J.rkn],[J.rkn,J.ran]].forEach(([a,b],i)=>limb(a,b,limbW*1.15,(i<2?0.78:0.9)*seatedLeg+(1-seatedLeg)*1.25));
+  [[J.lsh,J.lel],[J.lel,J.lwr],[J.rsh,J.rel],[J.rel,J.rwr]].forEach(([a,b],i)=>limb(a,b,limbW*(i%2?0.85:1),i<2?0.8:0.95));
+  if (P[J.lsh]&&P[J.rsh]&&P[J.lhip]&&P[J.rhip]) parts.push({z:(P[J.lsh][2]+P[J.rhip][2])/2, draw:()=>{
+    const pts=[P[J.lsh],P[J.rsh],P[J.rhip],P[J.lhip]]; x.fillStyle=shade(1.0); x.strokeStyle=shade(1.0); x.lineWidth=limbW*0.9; x.lineJoin="round";
+    x.beginPath(); pts.forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])); x.closePath(); x.fill(); x.stroke(); }});
+  const head = (q[J.lear]&&q[J.rear]) ? V.mid(q[J.lear],q[J.rear]) : q[J.nose];
+  if (head){ const hc=V.add(head,[0,sw*0.08,0]), hp=S2(hc), r=sw*scale*0.42, hr=sw*0.42;
+    if (q[J.lsh]&&q[J.rsh]){ const nk=S2(V.mid(q[J.lsh],q[J.rsh])); parts.push({z:(nk[2]+hp[2])/2, draw:()=>{x.strokeStyle=shade(0.92); x.lineWidth=limbW*0.9; x.lineCap="round"; x.beginPath(); x.moveTo(nk[0],nk[1]); x.lineTo(hp[0],hp[1]); x.stroke();}}); }
+    // facing: from the ears' midpoint towards the nose; eyes are drawn only on the side that faces the viewer
+    let fwd = (q[J.nose]&&q[J.lear]&&q[J.rear]) ? V.sub(q[J.nose],V.mid(q[J.lear],q[J.rear])) : [0,0,1]; fwd[1]*=0.3; fwd=V.norm(fwd);
+    const side = (q[J.lear]&&q[J.rear]) ? V.norm(V.sub(q[J.rear],q[J.lear])) : [1,0,0];
+    const eyes=[-1,1].map(k=>S2(V.add(V.add(hc,V.mul(fwd,hr*0.82)),V.add(V.mul(side,k*hr*0.34),[0,hr*0.08,0]))));
+    const facing = eyes[0][2]+eyes[1][2] > 2*hp[2];
+    parts.push({z:hp[2]+0.01, draw:()=>{
+      x.fillStyle=shade(1.08); x.beginPath(); x.arc(hp[0],hp[1],r,0,Math.PI*2); x.fill();
+      x.fillStyle="rgba(255,255,255,.22)"; x.beginPath(); x.arc(hp[0]-r*0.3,hp[1]-r*0.38,r*0.26,0,Math.PI*2); x.fill();
+      if (facing){ x.fillStyle="rgba(28,27,25,.85)"; eyes.forEach(e=>{ x.beginPath(); x.ellipse(e[0],e[1],r*0.09,r*0.14,0,0,Math.PI*2); x.fill(); }); } }}); }
+  [J.lwr,J.rwr].forEach(j=>{ if(P[j]) parts.push({z:P[j][2]+0.005, draw:()=>{x.fillStyle=shade(1.12); x.beginPath(); x.arc(P[j][0],P[j][1],limbW*0.62,0,Math.PI*2); x.fill();}}); });
+  parts.sort((a,b)=>a.z-b.z).forEach(p=>p.draw()); // far first
+}
+
+// ---------------- practice playback (step 3) ----------------
+const useAudio = () => !!(S.clip && S.srcKind==="file" && $("music").checked && src.src && !S.analyzing);
+function syncAudio(){ // the character runs on its own clock; the source video only follows it for sound
+  if (!useAudio()){ if (!src.paused && !S.analyzing) src.pause(); return; }
+  const want=S.clip.offset+S.t, rate=+$("speed").value;
+  if (src.playbackRate!==rate) src.playbackRate=rate;
+  if (Math.abs(src.currentTime-want)>0.25) src.currentTime=want;
+  if (src.paused){ src.muted=false; src.play().catch(()=>{}); }
+}
+$("bPlay").onclick = () => { S.playing=!S.playing; $("bPlay").textContent=S.playing?"일시정지":"재생"; S.last=null; if(!S.playing) src.pause(); };
+$("scrub").oninput = e => { if(!S.clip) return; S.t = e.target.value/1000*S.clip.duration; if (useAudio()) src.currentTime=S.clip.offset+S.t; };
+$("music").onchange = () => { if(!$("music").checked) src.pause(); };
+$("bA").onclick=()=>{S.A=S.t; $("bA").textContent=`A ${S.A.toFixed(1)}s`}; $("bB").onclick=()=>{S.B=S.t; $("bB").textContent=`B ${S.B.toFixed(1)}s`};
+$("bAB").onclick=()=>{S.A=S.B=null; $("bA").textContent="구간 시작 A"; $("bB").textContent="구간 끝 B"};
+$("bSave").onclick = () => { const doc=S.groupDoc||S.clip, blob=new Blob([JSON.stringify(doc)],{type:"application/json"}); const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob); a.download=`dance_${S.groupDoc?"group":S.clip.posture}_${new Date().toISOString().slice(0,19).replace(/[:T]/g,"")}.json`; a.click(); };
+$("bSaveOne").onclick = () => { if(!S.groupDoc||!S.selId) return; const c=S.groupDoc.clips[S.selId];
+  const doc={...c, extracted_from:"group", group_person:S.selId, engine:S.groupDoc.engine,
+    note:"one dancer extracted from a group video; same clip format as a solo analysis (input for later standing->seated research)"};
+  const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([JSON.stringify(doc)],{type:"application/json"}));
+  a.download=`dance_${S.selId}_${new Date().toISOString().slice(0,19).replace(/[:T]/g,"")}.json`; a.click(); };
+$("fClip").onchange = async e => { const f=e.target.files[0]; if(!f) return; try{ const c=JSON.parse(await f.text());
+  if (c.format==="access-dance-web-group/0.1"){ $("engineNote").textContent="군무 파일은 현재 Studio 범위(기립 개인·착석 개인) 밖이라 열지 않습니다. 파일은 그대로 보존됩니다."; return; }
+  S.groupDoc=null; renderGroupPanel();
+  if(!c.frames||!c.frames.length) throw new Error("frames 없음"); S.clip=c; c.duration=c.duration??c.frames[c.frames.length-1].t; c.sw=c.sw||0.35; c.offset=c.offset||0; if(!c.tempo) c.tempo=clipTempo(c);
+  S.srcKind=null; readyPractice(); }catch(err){ $("engineNote").textContent="안무 파일을 읽지 못했습니다: "+err.message; } };
+
+function tick(ts){
+  if (LIVE.on){ liveFrame(ts); requestAnimationFrame(tick); return; }
+  if (S.clip && !S.analyzing){
+    const dur=S.clip.duration, lo=S.A??0, hi=(S.B!=null&&S.B>lo)?S.B:dur;
+    if (S.playing){
+      if (S.last!=null) S.t += Math.min((ts-S.last)/1000, 0.1)*(+$("speed").value);
+      if (S.t>hi || S.t<lo){ S.t=lo; if (useAudio()) src.currentTime=S.clip.offset+lo; }
+      syncAudio();
+    }
+    S.last=ts; const f=frameAt(S.t), tp=S.clip.tempo;
+    if (tp && tp.strength>=0.3){ $("count").style.display="block"; const k=Math.floor((S.t-tp.phase)/tp.period);
+      $("countV").textContent=((k%8)+8)%8+1; $("countL").textContent=`${tp.bpm} BPM · 동작에서 추정한 박자`; } else $("count").style.display="none";
+    drawCharacter(poseForCharacter(f.p, S.clip.posture, S.clip.sw), S.clip.posture, S.clip.sw);
+    $("scrub").value=Math.round(S.t/Math.max(dur,1e-3)*1000); $("tm").textContent=`${S.t.toFixed(1)} / ${dur.toFixed(1)} s`;
+  } else if (S.analyzing && S.live){ const sw=S.G?(S.liveSw||0.35):S.tracker.sw; drawCharacter(poseForCharacter(S.live, S.mode, sw), S.mode, sw); }
+  if (S.groupDoc && !S.analyzing) drawFormation();
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+
+// ---------------- follow along with the webcam (experimental score) ----------------
+$("bCam").onclick = async () => {
+  if (LIVE.on) return;
+  if (S.cam){ S.cam.getTracks().forEach(t=>t.stop()); S.cam=null; $("pip").style.display=$("score").style.display=$("hint").style.display="none"; $("bCam").textContent="내 웹캠으로 따라하기"; return; }
+  try { S.cam = await navigator.mediaDevices.getUserMedia({video:{width:640,height:480}, audio:false}); }
+  catch(e){ $("engineNote").textContent="웹캠을 쓸 수 없습니다(권한 거부 또는 장치 없음)."; return; }
+  const cam=$("cam"); cam.srcObject=S.cam; await cam.play(); $("pip").style.display=$("score").style.display="block"; $("bCam").textContent="웹캠 끄기";
+  if (!S.camEngine){ $("engineNote").textContent="웹캠용 엔진 불러오는 중…"; S.camEngine=await makeEngine(); $("engineNote").textContent="엔진: "+S.camEngine.name+" · 이 기기에서 실행"; }
+  S.camTracker=new Tracker(); let lastVT=-1;
+  const loop = async () => { if(!S.cam) return;
+    if (cam.readyState>=2 && cam.currentTime!==lastVT){ lastVT=cam.currentTime;
+      const r=largest(await S.camEngine.detect(cam)), out=S.camTracker.push(r, performance.now()/1000); drawCam(out); if(out&&!out.calibrating) score(out.p); }
+    requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+};
+function drawCam(out){ const c=$("camOv"), x=c.getContext("2d"); c.width=c.clientWidth; c.height=c.clientHeight; x.clearRect(0,0,c.width,c.height);
+  if(!out) return; x.strokeStyle="#ffffff"; x.lineWidth=3; for(const [a,b] of BONES){ const A=out.img[a],B=out.img[b]; x.beginPath(); x.moveTo(A[0]*c.width,A[1]*c.height); x.lineTo(B[0]*c.width,B[1]*c.height); x.stroke(); }
+  if(out.calibrating){ x.fillStyle="#fff"; x.font="12px sans-serif"; x.save(); x.scale(-1,1); x.fillText("보정 중",-c.width+8,16); x.restore(); } }
+function score(p){
+  if (!S.clip || !S.playing) return; const me=angles(p); if(!me) return;
+  // mirror mode: copy the same side; facing mode: teacher's left = your right
+  const swap = !$("mirror").checked, mine = swap ? {l_elbow:me.r_elbow,r_elbow:me.l_elbow,l_arm:me.r_arm,r_arm:me.l_arm,trunk:me.trunk} : me;
+  let best=null; // learner lags: compare with the last 0.6 s of the teacher
+  for (let dt=0; dt<=0.6; dt+=0.1){ const f=frameAt(Math.max(0,S.t-dt)), tp=angles(f.p); if(!tp) continue;
+    const keys=["l_elbow","r_elbow","l_arm","r_arm","trunk"].filter(k=>tp[k]!=null&&mine[k]!=null), d=keys.map(k=>Math.abs(tp[k]-mine[k])), m=d.reduce((a,b)=>a+b)/d.length;
+    if(!best||m<best.m) best={m,d,keys,tp,dt}; }
+  if(!best) return; const s=100*Math.exp(-best.m/30); S.scoreEma = S.scoreEma==null?s:0.85*S.scoreEma+0.15*s;
+  S.lagEma = S.lagEma==null ? best.dt : 0.9*S.lagEma+0.1*best.dt;          // timing kept apart from the posture score
+  $("scoreV").textContent=Math.round(S.scoreEma); $("scoreV").style.color = S.scoreEma>70?"var(--ok)":"inherit";
+  const i=best.d.indexOf(Math.max(...best.d)), k=best.keys[i];
+  const sideL = k.startsWith("l_"), side = sideL ? "왼" : "오른", label = k==="trunk" ? "몸통 기울기" : (k.includes("elbow") ? `${side}쪽 팔꿈치` : `${side}팔 높이`);
+  const more = best.tp[k] > mine[k];
+  const msg = k.includes("arm") ? `${label}: ${more?"더 들어요":"조금 내려요"}` : k.includes("elbow") ? `${label}: ${more?"더 펴요":"더 굽혀요"}` : `${label}: ${more?"더 기울여요":"바로 세워요"}`;
+  const late = S.lagEma>=0.25 ? ` · 타이밍: 약 ${S.lagEma.toFixed(1)}초 늦어요` : "";
+  $("hint").style.display = (best.d[i]>25 || late) ? "block" : "none"; $("hint").textContent = (best.d[i]>25 ? msg : "자세 좋아요") + late;
+}
+// ---------------- region of the shared screen: analyse only the video area (e.g. the YouTube player) ----------------
+S.roi = null; const roiCan = document.createElement("canvas");
+function sourceReady(){ $("bRoi").disabled=false; $("bLive").disabled=false; }
+function frameEl(){ if(!S.roi || !src.videoWidth) return src; const vw=src.videoWidth, vh=src.videoHeight, r=S.roi;
+  const sx=Math.round(r[0]*vw), sy=Math.round(r[1]*vh), w=Math.max(16,Math.round((r[2]-r[0])*vw)), h=Math.max(16,Math.round((r[3]-r[1])*vh));
+  if (roiCan.width!==w || roiCan.height!==h){ roiCan.width=w; roiCan.height=h; }
+  roiCan.getContext("2d").drawImage(src, sx, sy, w, h, 0, 0, w, h); roiCan.currentTime = src.currentTime; return roiCan; }
+function unRoi(res){ if(!S.roi || !res) return res; const r=S.roi, w=r[2]-r[0], h=r[3]-r[1];   // back to whole-frame coordinates
+  return res.map(p=>({...p, img:p.img.map(q=>({...q, x:r[0]+q.x*w, y:r[1]+q.y*h}))})); }
+async function detectSrc(eng){ return unRoi(await eng.detect(frameEl())); }
+function toVideo(ev){ const b=ov.getBoundingClientRect(), vw=src.videoWidth||16, vh=src.videoHeight||9, s=Math.min(b.width/vw,b.height/vh), ox=(b.width-vw*s)/2, oy=(b.height-vh*s)/2;
+  return [Math.min(1,Math.max(0,(ev.clientX-b.left-ox)/(vw*s))), Math.min(1,Math.max(0,(ev.clientY-b.top-oy)/(vh*s)))]; }
+function drawRoi(x){ const r=S.roiDrag||S.roi; if(!r) return; const w=ov.width, h=ov.height, vw=src.videoWidth||16, vh=src.videoHeight||9, s=Math.min(w/vw,h/vh), ox=(w-vw*s)/2, oy=(h-vh*s)/2;
+  const x0=Math.min(r[0],r[2]), y0=Math.min(r[1],r[3]), x1=Math.max(r[0],r[2]), y1=Math.max(r[1],r[3]);
+  x.save(); x.setLineDash([8,6]); x.strokeStyle="#ffd400"; x.lineWidth=2*devicePixelRatio; x.strokeRect(ox+x0*vw*s, oy+y0*vh*s, (x1-x0)*vw*s, (y1-y0)*vh*s); x.restore(); }
+function redrawRoi(){ ov.width=ov.clientWidth*devicePixelRatio; ov.height=ov.clientHeight*devicePixelRatio; const x=ov.getContext("2d"); x.clearRect(0,0,ov.width,ov.height); drawRoi(x); }
+$("bRoi").onclick = () => { if (S.analyzing){ $("engineNote").textContent="분석을 멈춘 뒤 영역을 고르세요."; return; }
+  S.roiPick=true; ov.style.cursor="crosshair"; src.style.visibility="visible"; $("hideSrc").checked=false;
+  $("engineNote").textContent="미리보기에서 춤 영상이 나오는 부분(예: 유튜브 플레이어)을 드래그해서 고르세요."; };
+ov.addEventListener("pointerdown", e => { if(!S.roiPick) return; const p=toVideo(e); S.roiDrag=[p[0],p[1],p[0],p[1]]; ov.setPointerCapture(e.pointerId); });
+ov.addEventListener("pointermove", e => { if(!S.roiDrag) return; const p=toVideo(e); S.roiDrag[2]=p[0]; S.roiDrag[3]=p[1]; redrawRoi(); });
+ov.addEventListener("pointerup", () => { if(!S.roiDrag) return; const r=S.roiDrag; S.roiDrag=null; S.roiPick=false; ov.style.cursor="";
+  const q=[Math.min(r[0],r[2]),Math.min(r[1],r[3]),Math.max(r[0],r[2]),Math.max(r[1],r[3])].map(v=>+v.toFixed(4));
+  if (q[2]-q[0]<0.05 || q[3]-q[1]<0.05){ $("engineNote").textContent="영역이 너무 작습니다. 다시 골라 주세요."; }
+  else { setRoi(q); }
+  redrawRoi(); });
+function setRoi(q){ S.roi=q; $("bRoiClear").style.display=q?"":"none";
+  $("engineNote").textContent = q ? `분석 영역: 가로 ${Math.round(q[0]*100)}–${Math.round(q[2]*100)}%, 세로 ${Math.round(q[1]*100)}–${Math.round(q[3]*100)}% (이 부분만 분석합니다)` : "분석 영역 해제: 화면 전체를 분석합니다"; }
+$("bRoiClear").onclick = () => { setRoi(null); redrawRoi(); };
+
+// ---------------- live follow: the reference (shared screen / video file) and the webcam, analysed at the same time ----------------
+// Reference and learner each get their own engine and tracker. Every learner frame is compared with the reference of the
+// last 1.5 s (the learner lags). Pauses, seeks, speed changes and scene cuts of the reference are detected and logged;
+// timing is not updated while the reference is still (paused video or a held pose). Nothing is stored except joint coordinates.
+const LIVE = {on:false};
+const LKEYS = ["l_elbow","r_elbow","l_arm","r_arm","trunk"];
+function pctl(a, q){ const v=a.filter(Number.isFinite).sort((x,y)=>x-y); if(!v.length) return null; return v[Math.min(v.length-1, Math.round(q/100*(v.length-1)))]; }
+function rateIn(ts, now, win=2){ let k=0; for(let i=ts.length-1;i>=0 && ts[i]>now-win;i--) k++; return k/win; }
+const r3 = p => p.map(q=>q&&q.map(v=>+v.toFixed(3)));
+// A Web Worker clock.  When the Studio window is covered or minimised (e.g. while the user works in the YouTube window),
+// Chrome stops frame callbacks and throttles page timers, and analysis used to stop for minutes (12/12 test: gaps of 48-122 s).
+// Messages from a worker keep arriving, so the worker takes over whenever frame callbacks have gone quiet.
+let TICKER = null;
+function ticker(){ if (TICKER) return TICKER;
+  try { const b=new Blob(["let h=null;onmessage=e=>{clearInterval(h);h=null;if(e.data>0)h=setInterval(()=>postMessage(0),e.data)}"],{type:"text/javascript"});
+    TICKER=new Worker(URL.createObjectURL(b)); TICKER.subs=new Set(); TICKER.onmessage=()=>{ for (const f of [...TICKER.subs]) f(); }; }
+  catch(e){ TICKER=null; }
+  return TICKER; }
+function onNewFrame(el, fn, side){ // one analysis per new video frame; never two at once for the same stream
+  const st={busy:false, lastCb:performance.now()};
+  const run=(meta, via)=>{ if (!LIVE.on || st.busy) return; st.busy=true;
+    if (via==="worker") LIVE.viaWorker[side]=(LIVE.viaWorker[side]||0)+1;
+    fn(meta).catch(e=>console.warn(e)).finally(()=>{ st.busy=false; }); };
+  if (el.requestVideoFrameCallback){ const go=(now, meta)=>{ if (!LIVE.on) return; st.lastCb=performance.now(); run(meta, "frame"); el.requestVideoFrameCallback(go); };
+    el.requestVideoFrameCallback(go); }
+  else { let last=-1; const go=()=>{ if (!LIVE.on) return; st.lastCb=performance.now();
+      if (el.readyState>=2 && el.currentTime!==last){ last=el.currentTime; run(null, "frame"); } requestAnimationFrame(go); };
+    requestAnimationFrame(go); }
+  const tk=ticker();
+  if (tk){ const w=()=>{ if (!LIVE.on){ tk.subs.delete(w); if (!tk.subs.size) tk.postMessage(0); return; }
+      if (performance.now()-st.lastCb > 150 && el.readyState>=2 && !el.paused && (el.srcObject || el.currentTime!==st.lastT)){ st.lastT=el.currentTime; run(null, "worker"); } };
+    tk.subs.add(w); tk.postMessage(33); } }
+document.addEventListener("visibilitychange", () => { if (LIVE.on) liveEvent(document.hidden ? "studio_hidden" : "studio_visible"); });
+function frameSkips(side, meta){ const L=LIVE; if(!meta || meta.presentedFrames==null) return;
+  if (L.lastPF[side]!=null && meta.presentedFrames > L.lastPF[side]+1) L.skip[side] += meta.presentedFrames-L.lastPF[side]-1;
+  L.lastPF[side]=meta.presentedFrames; }
+function liveEvent(type, extra){ const L=LIVE; if(!L.on) return; L.events.push({t:+(performance.now()/1000-L.t0).toFixed(3), type, ...(extra||{})}); }
+function liveReset(reason){ const L=LIVE, old=L.ref; L.ref=new Tracker();
+  // keep the body frame already measured: recalibrating needs 1 s of a front view, and a cut is often found mid-turn,
+  // which used to freeze the analysis 1-2 s per turn and could leave the frame rotated (12/12 test: 14 gaps, 32 s of 204 s)
+  if (old && old.R){ L.ref.R=old.R; L.ref.o=old.o; L.ref.sw=old.sw; L.ref.mode=old.mode; }
+  L.buf=[]; L.lagEma=null; L.refImg=null; L.cuts++; liveEvent(reason); L.snapNow=reason; L.lastCut=performance.now()/1000; }
+const THUMB=document.createElement("canvas"); THUMB.width=32; THUMB.height=24;
+function roiThumb(){ // tiny grey picture of the analysed region, for picture cuts (not used for anything else, not stored)
+  try { const el=frameEl(), vw=el.videoWidth||el.width, vh=el.videoHeight||el.height; if(!vw) return null; const r=S.roi||[0,0,1,1];
+    const x=THUMB.getContext("2d",{willReadFrequently:true}); x.drawImage(el, r[0]*vw, r[1]*vh, Math.max(2,(r[2]-r[0])*vw), Math.max(2,(r[3]-r[1])*vh), 0,0,32,24);
+    const d=x.getImageData(0,0,32,24).data, g=new Float32Array(768); for(let i=0;i<768;i++) g[i]=(d[4*i]+d[4*i+1]+d[4*i+2])/3; return g; } catch(e){ return null; } }
+
+const SNAPCAN = document.createElement("canvas");
+function takeSnap(out, reason){ const L=LIVE; if (!src.videoWidth) return;
+  if (L.snaps.length >= 900){ L.snapTrunc=true; return; }
+  const vw=src.videoWidth, vh=src.videoHeight, r=S.roi||[0,0,1,1];
+  const sx=r[0]*vw, sy=r[1]*vh, sw=Math.max(8,(r[2]-r[0])*vw), sh=Math.max(8,(r[3]-r[1])*vh), W=320, H=Math.max(16,Math.round(W*sh/sw));
+  SNAPCAN.width=W; SNAPCAN.height=H; const x=SNAPCAN.getContext("2d"); x.drawImage(src,sx,sy,sw,sh,0,0,W,H);
+  if (out && out.img){ const P=out.img.map(q=>[(q[0]-r[0])/(r[2]-r[0])*W, (q[1]-r[1])/(r[3]-r[1])*H]);
+    x.lineWidth=2; x.strokeStyle="#e2603a";
+    for (const [a,b] of BONES){ if (S.mode==="seated"&&(LOWER.includes(a)||LOWER.includes(b))) continue; x.beginPath(); x.moveTo(...P[a]); x.lineTo(...P[b]); x.stroke(); }
+    x.fillStyle="#2f6fdb"; for (const k of [J.lsh,J.lel,J.lwr,J.lhip]){ x.beginPath(); x.arc(P[k][0],P[k][1],3.5,0,7); x.fill(); }   // LEFT joints blue: left/right can be checked by eye
+    x.fillStyle="#ffd400"; for (const k of [J.rsh,J.rel,J.rwr,J.rhip]){ x.beginPath(); x.arc(P[k][0],P[k][1],3.5,0,7); x.fill(); } }
+  const ts=(performance.now()/1000-L.t0);
+  x.fillStyle="rgba(0,0,0,.6)"; x.fillRect(0,0,W,16); x.fillStyle="#fff"; x.font="11px sans-serif";
+  x.fillText(`${ts.toFixed(1)}s  ${reason}${out?"":"  (사람 없음)"}  파랑=왼쪽 노랑=오른쪽`,4,12);
+  L.snaps.push({t:+ts.toFixed(3), reason, person:!!out, jpg:SNAPCAN.toDataURL("image/jpeg",0.72)}); }
+function snapDue(t){ const L=LIVE; return $("reviewSnap").checked && (L.snapNow || t-L.lastSnap >= +$("snapEvery").value); }
+async function refStep(meta){
+  const L=LIVE, a=performance.now(), r=largest(await detectSrc(S.engine)), ms=performance.now()-a, t=performance.now()/1000;
+  if (!L.on) return;
+  L.n.ref++; L.perf.ref.push(+ms.toFixed(2)); L.ts.ref.push(t); frameSkips("ref", meta);
+  if (!r){ L.miss.ref++; if (L.refLost==null) L.refLost=t; drawOverlay(null);
+    if (snapDue(t)){ takeSnap(null, L.snapNow||"interval"); L.lastSnap=t; L.snapNow=null; } return; }
+  const img=MAP.map(k=>r.img[k]);
+  const swImg=Math.hypot(img[J.lsh].x-img[J.rsh].x, img[J.lsh].y-img[J.rsh].y) || 0.05;
+  // body size for the jump test: shoulder width shrinks to ~0 when the dancer turns side-on, so it must not be the only scale
+  // (12/12 test: every turn was reported as a scene cut).  Use the larger of shoulder width, hip width and 0.6 x torso length.
+  const mid=(a,b)=>({x:(img[a].x+img[b].x)/2, y:(img[a].y+img[b].y)/2}), ns=mid(J.lsh,J.rsh), nh=mid(J.lhip,J.rhip);
+  const bodyImg=Math.max(swImg, Math.hypot(img[J.lhip].x-img[J.rhip].x, img[J.lhip].y-img[J.rhip].y), 0.6*Math.hypot(ns.x-nh.x, ns.y-nh.y), 0.03);
+  // scene cut / jump: the person comes back after >0.5 s, the picture in the region changes at once, or the whole body moves
+  // more than one body size in one step.  At most one cut per 0.7 s.
+  const th=roiThumb(); let pic=0; if (th && L.thumb && t-L.thumbT<0.25){ for(let i=0;i<768;i++) pic+=Math.abs(th[i]-L.thumb[i]); pic/=768; }
+  if (th){ L.thumb=th; L.thumbT=t; }
+  let cut = (L.refLost!=null && t-L.refLost>0.5) || pic > 38;
+  if (!cut && L.refImg && t-L.refImgT<0.25){ const d=[];
+    for (let j=0;j<13;j++) if ((img[j].visibility??1)>=0.5) d.push(Math.hypot(img[j].x-L.refImg[j].x, img[j].y-L.refImg[j].y));
+    d.sort((x,y)=>x-y); if (d.length>=4 && d[d.length>>1] > bodyImg) cut=true; }
+  L.refLost=null;
+  if (cut && !(L.lastCut && t-L.lastCut < 0.7)) liveReset("scene_cut_or_jump");
+  if (L.refImg && t>L.refImgT){ let mv=0; for(let j=0;j<13;j++) mv+=Math.hypot(img[j].x-L.refImg[j].x, img[j].y-L.refImg[j].y);
+    const sp=mv/13/swImg/(t-L.refImgT); L.motion = 0.8*L.motion + 0.2*Math.min(sp, 10); }
+  L.refImg=img; L.refImgT=t;
+  const out=L.ref.push(r, t); drawOverlay(out);
+  if (snapDue(t)){ takeSnap(out, L.snapNow||"interval"); L.lastSnap=t; L.snapNow=null; }
+  if (out && !out.calibrating){ L.refP=out.p; L.buf.push({t, a:angles(out.p)}); while (L.buf.length && L.buf[0].t < t-3) L.buf.shift();
+    if (L.rec.ref.length < L.recMax) L.rec.ref.push({t:+(t-L.t0).toFixed(3), p:r3(out.p),
+        img:out.img.map(q=>[+q[0].toFixed(4),+q[1].toFixed(4)]), c:out.c.map(v=>+(+v).toFixed(2)), yaw_cam:+out.yaw.toFixed(1)}); else L.truncated=true; }
+}
+async function camStep(meta){
+  const L=LIVE, cam=$("cam"), a=performance.now(), r=largest(await S.camEngine.detect(cam)), ms=performance.now()-a, t=performance.now()/1000;
+  if (!L.on) return;
+  L.n.cam++; L.perf.cam.push(+ms.toFixed(2)); L.ts.cam.push(t); frameSkips("cam", meta);
+  if (meta && meta.captureTime) L.perf.lat.push(+(performance.now()-meta.captureTime).toFixed(1));   // camera capture -> result ready
+  const out=L.me.push(r, t); drawCam(out);
+  if (!r){ L.miss.cam++; L.state="웹캠에서 사람을 찾지 못했어요"; return; }
+  if (!out || out.calibrating){ L.state="내 자세 보정 중: 1초 동안 정면을 봐 주세요"; return; }
+  if (L.rec.me.length < L.recMax) L.rec.me.push({t:+(t-L.t0).toFixed(3), p:r3(out.p)}); else L.truncated=true;
+  liveCompare(out.p, t);
+}
+function nearestRef(t){ const B=LIVE.buf; let best=null, bd=1e9; for (const f of B){ const d=Math.abs(f.t-t); if (d<bd){ bd=d; best=f; } } return bd<=0.15 ? best : null; }
+function liveCompare(p, t){
+  const L=LIVE;
+  if (!L.buf.length || t-L.buf[L.buf.length-1].t > 0.5){ L.state = L.refP ? "기준 영상이 멈춰 있어요 (일시정지·버퍼링·장면 전환)" : "기준 영상에서 사람을 찾는 중"; return; }
+  const me=angles(p); if (!me){ L.state="두 팔이 화면에 모두 보이게 해 주세요"; return; }
+  const swap = !$("mirror").checked, mine = swap ? {l_elbow:me.r_elbow,r_elbow:me.l_elbow,l_arm:me.r_arm,r_arm:me.l_arm,trunk:me.trunk} : me;
+  let best=null; const all=[];
+  for (let k=0;k<=15;k++){ const dt=k/10, f=nearestRef(t-dt); if (!f || !f.a) continue;
+    const ks=LKEYS.filter(q=>f.a[q]!=null && mine[q]!=null); if (ks.length<4) continue;
+    const d=ks.map(q=>Math.abs(f.a[q]-mine[q])), m=d.reduce((x,y)=>x+y)/d.length; all.push(m);
+    if (!best || m<best.m) best={m, d, ks, tp:f.a, dt}; }
+  if (!best) return;
+  const s=100*Math.exp(-best.m/30); L.scoreEma = L.scoreEma==null ? s : 0.85*L.scoreEma+0.15*s;
+  const still = L.motion < 0.15, contrast = Math.max(...all)-best.m;
+  if (!still && contrast > 8) L.lagEma = L.lagEma==null ? best.dt : 0.9*L.lagEma+0.1*best.dt;   // timing only from moving, unambiguous moments
+  if (L.rec.cmp.length < L.recMax) L.rec.cmp.push({t:+(t-L.t0).toFixed(3), score:+s.toFixed(1), diff_deg:+best.m.toFixed(1), lag_s:best.dt, still, contrast_deg:+contrast.toFixed(1)});
+  const i=best.d.indexOf(Math.max(...best.d)), k=best.ks[i];
+  const side = k.startsWith("l_") ? "왼" : "오른", label = k==="trunk" ? "몸통 기울기" : (k.includes("elbow") ? `${side}쪽 팔꿈치` : `${side}팔 높이`);
+  const more = best.tp[k] > mine[k];
+  const msg = k.includes("arm") ? `${label}: ${more?"더 들어요":"조금 내려요"}` : k.includes("elbow") ? `${label}: ${more?"더 펴요":"더 굽혀요"}` : `${label}: ${more?"더 기울여요":"바로 세워요"}`;
+  L.state = (best.d[i]>25 ? msg : "자세 좋아요") + (L.lagEma!=null && L.lagEma>=0.25 ? ` · 타이밍: 약 ${L.lagEma.toFixed(1)}초 늦어요` : "") + (still ? " · 기준 동작이 멈춰 있음" : "");
+}
+function liveFrame(ts){ const L=LIVE, now=performance.now()/1000; L.ts.render.push(now); if (L.ts.render.length>4000) L.ts.render.splice(0,2000);
+  const sw=L.ref.sw||0.35; drawCharacter(L.refP ? poseForCharacter(L.refP, S.mode, sw) : null, S.mode, sw);
+  if (L.scoreEma!=null){ $("scoreV").textContent=Math.round(L.scoreEma); $("scoreV").style.color = L.scoreEma>70?"var(--ok)":"inherit"; }
+  $("hint").style.display = L.state ? "block" : "none"; $("hint").textContent = L.state || "";
+  if (now - (L.lastStat||0) > 0.5){ L.lastStat=now; $("liveStat").textContent = liveStatText(now); } }
+function liveStatText(now){ const L=LIVE, f=v=>v==null?"–":(+v).toFixed(v>=10?0:1), rt=L.perf.ref.slice(-300), ct=L.perf.cam.slice(-300), lt=L.perf.lat.slice(-300);
+  return `기준 분석 ${f(rateIn(L.ts.ref,now))} fps · ${f(pctl(rt,50))} ms (P95 ${f(pctl(rt,95))}) · 사람 못 찾음 ${L.n.ref?Math.round(100*L.miss.ref/L.n.ref):0}%`
+    + (L.learner==="none" ? "" : ` | ${L.learner==="cam"?"웹캠":"따라하는 영상"} 분석 ${f(rateIn(L.ts.cam,now))} fps · ${f(pctl(ct,50))} ms (P95 ${f(pctl(ct,95))})`)
+    + ` | 화면 ${f(rateIn(L.ts.render,now))} fps` + (L.learner==="cam" ? ` | 웹캠 촬영→결과 ${f(pctl(lt,50))} ms (P95 ${f(pctl(lt,95))})` : "")
+    + ` | 놓친 프레임 기준 ${L.skip.ref} · 웹캠 ${L.skip.cam} | 장면 전환·점프 ${L.cuts}회 | ${((now-L.t0)/60).toFixed(1)}분`; }
+function liveSummary(){ const L=LIVE, dur=performance.now()/1000-L.t0, r1=v=>v==null?null:+v.toFixed(1);
+  const side = k => ({frames_analysed:L.n[k], analysis_fps:r1(L.n[k]/Math.max(dur,1e-3)), infer_ms_median:r1(pctl(L.perf[k],50)), infer_ms_p95:r1(pctl(L.perf[k],95)),
+    frames_skipped:L.skip[k], skip_rate:L.n[k]+L.skip[k] ? +(L.skip[k]/(L.n[k]+L.skip[k])).toFixed(4) : null,
+    person_missing_rate:L.n[k] ? +(L.miss[k]/L.n[k]).toFixed(4) : null});
+  const sc=L.rec.cmp.map(c=>c.score), lg=L.rec.cmp.filter(c=>!c.still && c.contrast_deg>8).map(c=>c.lag_s);
+  const gaps=k=>{ const a=L.ts[k]; let g=0; for(let i=1;i<a.length;i++) g=Math.max(g,a[i]-a[i-1]); return r1(g); };
+  return {duration_s:r1(dur), reference:{...side("ref"), frames_via_worker:L.viaWorker.ref||0, longest_gap_s:gaps("ref")},
+    webcam:{...side("cam"), frames_via_worker:L.viaWorker.cam||0, longest_gap_s:gaps("cam")}, render_fps:r1(L.ts.render.length>1 ? (L.ts.render.length-1)/Math.max(L.ts.render[L.ts.render.length-1]-L.ts.render[0],1e-3) : null),
+    webcam_capture_to_result_ms:{median:r1(pctl(L.perf.lat,50)), p95:r1(pctl(L.perf.lat,95)), n:L.perf.lat.length},
+    scene_cuts_or_jumps:L.cuts, events:L.events.length, score_mean:sc.length?r1(sc.reduce((a,b)=>a+b)/sc.length):null,
+    lag_s_median:pctl(lg,50), compared_frames:L.rec.cmp.length, truncated:!!L.truncated,
+    note:"MediaPipe in the browser for both streams; render_fps = page drawing rate; capture_to_result only where the browser reports the camera capture time"}; }
+
+async function startLive(){
+  if (!(src.srcObject || src.src)){ $("engineNote").textContent="먼저 1단계에서 화면 공유나 영상 파일을 고르세요."; return; }
+  if (S.analyzing){ $("engineNote").textContent="분석을 멈춘 뒤 시작하세요."; return; }
+  if (S.cam) await $("bCam").onclick();                       // the practice webcam is replaced by the live one
+  S.playing=false; $("bPlay").textContent="재생"; $("bLive").disabled=true;
+  await ensureEngine();
+  const lsrc=$("learnerSrc").value, cam=$("cam");
+  if (lsrc==="cam"){
+    let stream; try { stream = await navigator.mediaDevices.getUserMedia({video:{width:640,height:480}, audio:false}); }
+    catch(e){ $("engineNote").textContent="웹캠을 쓸 수 없습니다(권한 거부 또는 장치 없음). '따라하는 사람'을 '영상 파일' 또는 '없음'으로 바꿔 시작할 수 있습니다."; $("bLive").disabled=false; return; }
+    cam.removeAttribute("src"); cam.srcObject=stream; await cam.play(); S.liveCam=stream;
+  } else if (lsrc==="file"){
+    if (!S.learnerURL){ $("engineNote").textContent="'따라하는 사람' 영상 파일을 먼저 고르세요."; $("bLive").disabled=false; $("fLearner").click(); return; }
+    cam.srcObject=null; cam.src=S.learnerURL; cam.loop=true; cam.muted=true; cam.currentTime=0; await cam.play().catch(()=>{});
+  }
+  if (lsrc!=="none" && !S.camEngine){ $("engineNote").textContent="따라하는 사람용 엔진 불러오는 중…"; S.camEngine=await makeEngine(); }
+  Object.assign(LIVE, {on:true, t0:performance.now()/1000, ref:new Tracker(), me:new Tracker(), buf:[], refP:null, refImg:null, refImgT:0, refLost:null,
+    motion:1, scoreEma:null, lagEma:null, cuts:0, state:"", lastStat:0, recMax:40000, truncated:false,
+    perf:{ref:[],cam:[],lat:[]}, ts:{ref:[],cam:[],render:[]}, skip:{ref:0,cam:0}, lastPF:{ref:null,cam:null}, miss:{ref:0,cam:0}, n:{ref:0,cam:0},
+    events:[], rec:{ref:[],me:[],cmp:[]}, summary:null, snaps:[], lastSnap:-1e9, snapNow:"start", snapTrunc:false, viaWorker:{}});
+  src.style.visibility="visible"; $("hideSrc").checked=false;
+  if (S.srcKind==="file"){ src.playbackRate=+$("speed").value; src.muted=!$("music").checked; if (src.ended) src.currentTime=0; await src.play().catch(()=>{}); }
+  $("pip").style.display = lsrc==="none" ? "none" : "block"; $("score").style.display = lsrc==="none" ? "none" : "block";
+  $("liveStat").style.display="block"; $("count").style.display="none"; LIVE.learner=lsrc;
+  $("bLive").disabled=false; $("bLive").textContent="동시 따라하기 끝내기"; $("bLiveSave").disabled=true; setStep(3);
+  $("engineNote").textContent = `실시간 ${lsrc==="none"?"기준 영상":"동시"} 분석 · 기준: ${S.srcKind==="screen"?"공유한 화면":"영상 파일"}${S.roi?" (고른 영역)":""} · 따라하는 사람: ${{cam:"웹캠",file:"영상 파일 "+(S.learnerName||""),none:"없음"}[lsrc]} · 엔진 ${S.engine.name} · `
+    + "두 영상 모두 이 기기 안에서만 분석하고 저장·전송하지 않습니다";
+  liveEvent("start", {source:S.srcKind, roi:S.roi, learner:lsrc});
+  onNewFrame(src, refStep, "ref"); if (lsrc!=="none") onNewFrame(cam, camStep, "cam");
+}
+function stopLive(){ if (!LIVE.on) return; liveEvent("stop"); LIVE.summary=liveSummary(); LIVE.on=false;
+  if (S.liveCam){ S.liveCam.getTracks().forEach(t=>t.stop()); S.liveCam=null; }
+  if (LIVE.learner==="file") $("cam").pause();
+  if (S.srcKind==="file") src.pause();
+  $("pip").style.display=$("score").style.display=$("hint").style.display="none";
+  $("bLive").textContent="실시간 동시 따라하기 (영상 + 웹캠)"; $("bLiveSave").disabled=false;
+  const s=LIVE.summary; $("liveStat").textContent = `끝 (${s.duration_s}초): 기준 ${s.reference.analysis_fps} fps · ${s.reference.infer_ms_median} ms (P95 ${s.reference.infer_ms_p95}) · 놓친 프레임 ${s.reference.frames_skipped} · 사람 못 찾음 ${Math.round((s.reference.person_missing_rate||0)*100)}% · 가장 긴 멈춤 ${s.reference.longest_gap_s}초 · 창이 가려진 동안 분석 ${s.reference.frames_via_worker}장`
+    + (LIVE.learner==="none" ? "" : ` | 따라하는 사람 ${s.webcam.analysis_fps} fps · 평균 점수 ${s.score_mean??"–"} · 타이밍 중앙값 ${s.lag_s_median??"–"}초`)
+    + ` · 화면 ${s.render_fps} fps · 장면 전환·점프 ${s.scene_cuts_or_jumps}회. 기록 저장 버튼으로 숫자를 받을 수 있습니다.`; }
+$("bLive").onclick = () => LIVE.on ? stopLive() : startLive();
+$("bLiveSave").onclick = async () => { const L=LIVE; if (!L.summary) return;
+  const doc={format:"access-dance-web-live/0.1", reference_posture:S.mode, mirror:$("mirror").checked,
+    source:{kind:S.srcKind, name:S.srcKind==="file"?S.srcName:"", roi:S.roi}, learner:{kind:L.learner, name:L.learner==="file"?(S.learnerName||""):""}, engine:{reference:S.engine&&S.engine.name, webcam:S.camEngine&&S.camEngine.name},
+    summary:L.summary, events:L.events, compare:L.rec.cmp, reference_frames:L.rec.ref, learner_frames:L.rec.me,
+    timing_ms:{reference_infer:L.perf.ref, webcam_infer:L.perf.cam, webcam_capture_to_result:L.perf.lat}, joints:Object.keys(J),
+    provenance:{source_type:S.srcKind==="screen"?"screen_capture":"user_upload", allowed_use:"research",
+      note:"joint coordinates only (MediaPipe estimates); no video or screen image is stored; the choreography belongs to its creator"}};
+  doc.review_frames = L.snaps; doc.review_note = L.snaps.length ? "review-only snapshots (source frame + skeleton, 320 px) kept on this PC; the video belongs to its creator: do not share" : "";
+  doc.review_truncated = !!L.snapTrunc;
+  const D=new Date(), p2=v=>String(v).padStart(2,"0");
+  const name=`live_follow_${D.getFullYear()}${p2(D.getMonth()+1)}${p2(D.getDate())}_${p2(D.getHours())}${p2(D.getMinutes())}${p2(D.getSeconds())}`;
+  $("bLiveSave").disabled=true; $("liveStat").textContent += " · 저장 중…";
+  try {
+    const res = await fetch("/api/save", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({name, doc})});
+    if (!res.ok) throw new Error(res.status);
+    const j = await res.json();
+    $("liveStat").textContent = `저장됨: ${j.folder} (기록 1개${j.images?` + 검수용 장면 ${j.images}장, review.html로 한눈에 보기`:""})`;
+  } catch(e){
+    const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([JSON.stringify(doc)],{type:"application/json"}));
+    a.download=name+".json"; a.click();
+    $("liveStat").textContent = "서버 저장을 쓸 수 없어(서버가 예전 버전) 다운로드 폴더에 " + name + ".json 으로 저장했습니다.";
+  }
+  $("bLiveSave").disabled=false; };
+$("learnerSrc").addEventListener("change", () => { if ($("learnerSrc").value==="file" && !S.learnerURL) $("fLearner").click(); });
+$("fLearner").onchange = e => { const f=e.target.files[0]; if(!f) return; if (S.learnerURL) URL.revokeObjectURL(S.learnerURL);
+  S.learnerURL=URL.createObjectURL(f); S.learnerName=f.name; $("learnerName").textContent="따라하는 영상: "+f.name; $("learnerSrc").value="file"; };
+src.addEventListener("seeked", () => { if (LIVE.on) liveReset("seek"); });
+src.addEventListener("pause", () => { liveEvent("pause"); if (LIVE.on) LIVE.snapNow="pause"; });
+src.addEventListener("play", () => liveEvent("play"));
+src.addEventListener("ratechange", () => liveEvent("rate", {rate:src.playbackRate}));
+$("speed").addEventListener("change", () => { if (LIVE.on && S.srcKind==="file") src.playbackRate=+$("speed").value; });
+
+setMode("standing");
+setGroup(false);   // only Standing Solo / Seated Solo are offered (group code kept but disabled)
+}
+</script>
+</body>
+</html>

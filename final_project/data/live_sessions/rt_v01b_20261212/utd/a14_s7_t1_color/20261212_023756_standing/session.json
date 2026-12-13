@@ -1,0 +1,41 @@
+{
+ "session": "20261212_023756_standing",
+ "posture": "standing",
+ "estimator": "pose_landmarker_tasks(n=1)",
+ "source": "video:a14_s7_t1_color.avi",
+ "files": {
+  "motion_raw": "MediaPipe estimate after the live filter (source axes)",
+  "motion_states.npz": "raw model estimate / filtered / per-joint state (observed, held, missing)",
+  "hpm_pose.npz": "OUR HPM-Pose model: 8 upper-body joints, 2D image coords 0..1, box from the MediaPipe pose; kept separate from MediaPipe"
+ },
+ "hpm": {
+  "model": "HPM-Pose FD",
+  "ckpt": "C:\\Users\\smsmv\\ACCESS-DANCE\\final_project\\research_foundation\\data_rebuild\\work\\opstudy_20261211_v15\\ckpt\\FD_seed416\\final.pt",
+  "device": "cuda",
+  "frames": 63,
+  "median_ms": 3.1433000003744382
+ },
+ "provenance": {
+  "source_type": "public_dataset",
+  "rights": "UTD-MHAD (Chen, Jafari, Kehtarnavaz, ICIP 2015), research use",
+  "allowed_use": "research",
+  "consent": null
+ },
+ "video_saved": true,
+ "post_processed": true,
+ "skipped_frames(video real-time)": null,
+ "realtime_input": false,
+ "frames": 63,
+ "median_ms": {
+  "capture": 0.93,
+  "infer": 13.8,
+  "post": 0.35,
+  "total": 15.1
+ },
+ "p95_total_ms": 16.32,
+ "effective_fps": 15.24,
+ "dropped_frames(gap>1.5x median)": null,
+ "labels_status": "unreviewed (keyboard, during capture)",
+ "machine": "Windows-10-10.0.22631-SP0",
+ "note": "keypoints and labels are model estimates; review before using as training targets"
+}

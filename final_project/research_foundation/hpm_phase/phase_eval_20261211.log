@@ -1,0 +1,39 @@
+P-V01 s5 a_delay_0.3s           corr 0.991 | plain: err 0.0 sim 1.0 adaptive: err 0.0 sim 1.0 relations: err 0.0 sim 1.0 confidence: err 0.0 sim 1.0 phase: err 0.0 sim 1.0
+P-V02 s5 a_delay_0.3s           online offset error mean 0.002 s, p90 0.000 s
+P-V01 s5 b_speed_0.8x           corr 0.206 | plain: err 0.011 sim 0.999 adaptive: err 0.011 sim 0.999 relations: err 0.011 sim 0.999 confidence: err 0.011 sim 0.999 phase: err 0.016 sim 0.995
+P-V01 s5 c_varying_0.7-1.3x     corr 0.731 | plain: err 0.009 sim 0.999 adaptive: err 0.009 sim 0.999 relations: err 0.009 sim 0.999 confidence: err 0.009 sim 0.999 phase: err 0.016 sim 0.996
+P-V02 s5 c_varying_0.7-1.3x     online offset error mean 0.179 s, p90 0.342 s
+P-V01 s5 d_varying+wrong_arm    corr 0.664 | plain: err 0.138 sim 0.878 adaptive: err 0.124 sim 0.869 relations: err 0.107 sim 0.863 confidence: err 0.091 sim 0.873 phase: err 0.074 sim 0.842
+P-V01 s5 e_varying+mirrored     corr 0.731 | plain: err 0.009 sim 0.999 adaptive: err 0.009 sim 0.999 relations: err 0.009 sim 0.999 confidence: err 0.009 sim 0.999 phase: err 0.016 sim 0.996
+P-V01 s6 a_delay_0.3s           corr 0.985 | plain: err 0.0 sim 1.0 adaptive: err 0.0 sim 1.0 relations: err 0.0 sim 1.0 confidence: err 0.0 sim 1.0 phase: err 0.0 sim 1.0
+P-V02 s6 a_delay_0.3s           online offset error mean 0.002 s, p90 0.000 s
+P-V01 s6 b_speed_0.8x           corr 0.233 | plain: err 0.011 sim 1.0 adaptive: err 0.011 sim 1.0 relations: err 0.011 sim 1.0 confidence: err 0.011 sim 1.0 phase: err 0.014 sim 0.998
+P-V01 s6 c_varying_0.7-1.3x     corr 0.867 | plain: err 0.009 sim 1.0 adaptive: err 0.009 sim 1.0 relations: err 0.01 sim 1.0 confidence: err 0.009 sim 1.0 phase: err 0.013 sim 0.999
+P-V02 s6 c_varying_0.7-1.3x     online offset error mean 0.166 s, p90 0.335 s
+P-V01 s6 d_varying+wrong_arm    corr 0.712 | plain: err 0.059 sim 0.847 adaptive: err 0.081 sim 0.831 relations: err 0.071 sim 0.801 confidence: err 0.05 sim 0.85 phase: err 0.078 sim 0.83
+P-V01 s6 e_varying+mirrored     corr 0.867 | plain: err 0.009 sim 1.0 adaptive: err 0.009 sim 1.0 relations: err 0.01 sim 1.0 confidence: err 0.009 sim 1.0 phase: err 0.013 sim 0.999
+P-V01 s7 a_delay_0.3s           corr 0.994 | plain: err 0.0 sim 1.0 adaptive: err 0.0 sim 1.0 relations: err 0.0 sim 1.0 confidence: err 0.0 sim 1.0 phase: err 0.0 sim 1.0
+P-V02 s7 a_delay_0.3s           online offset error mean 0.005 s, p90 0.017 s
+P-V01 s7 b_speed_0.8x           corr 0.094 | plain: err 0.011 sim 0.999 adaptive: err 0.011 sim 0.999 relations: err 0.011 sim 0.999 confidence: err 0.011 sim 0.999 phase: err 0.015 sim 0.996
+P-V01 s7 c_varying_0.7-1.3x     corr 0.803 | plain: err 0.01 sim 0.999 adaptive: err 0.01 sim 0.999 relations: err 0.01 sim 0.999 confidence: err 0.01 sim 0.999 phase: err 0.015 sim 0.997
+P-V02 s7 c_varying_0.7-1.3x     online offset error mean 0.145 s, p90 0.252 s
+P-V01 s7 d_varying+wrong_arm    corr 0.661 | plain: err 0.094 sim 0.833 adaptive: err 0.09 sim 0.831 relations: err 0.103 sim 0.821 confidence: err 0.087 sim 0.831 phase: err 0.142 sim 0.826
+P-V01 s7 e_varying+mirrored     corr 0.803 | plain: err 0.01 sim 0.999 adaptive: err 0.01 sim 0.999 relations: err 0.01 sim 0.999 confidence: err 0.01 sim 0.999 phase: err 0.015 sim 0.997
+P-V01 s8 a_delay_0.3s           corr 0.985 | plain: err 0.0 sim 1.0 adaptive: err 0.0 sim 1.0 relations: err 0.0 sim 1.0 confidence: err 0.0 sim 1.0 phase: err 0.0 sim 1.0
+P-V02 s8 a_delay_0.3s           online offset error mean 0.003 s, p90 0.000 s
+P-V01 s8 b_speed_0.8x           corr 0.135 | plain: err 0.011 sim 1.0 adaptive: err 0.011 sim 1.0 relations: err 0.011 sim 1.0 confidence: err 0.011 sim 1.0 phase: err 0.018 sim 0.997
+P-V01 s8 c_varying_0.7-1.3x     corr 0.852 | plain: err 0.009 sim 1.0 adaptive: err 0.009 sim 1.0 relations: err 0.009 sim 1.0 confidence: err 0.009 sim 1.0 phase: err 0.013 sim 0.999
+P-V02 s8 c_varying_0.7-1.3x     online offset error mean 0.159 s, p90 0.320 s
+P-V01 s8 d_varying+wrong_arm    corr 0.649 | plain: err 0.087 sim 0.783 adaptive: err 0.08 sim 0.782 relations: err 0.086 sim 0.754 confidence: err 0.074 sim 0.783 phase: err 0.09 sim 0.771
+P-V01 s8 e_varying+mirrored     corr 0.852 | plain: err 0.009 sim 1.0 adaptive: err 0.009 sim 1.0 relations: err 0.009 sim 1.0 confidence: err 0.009 sim 1.0 phase: err 0.013 sim 0.999
+P-V03 corr        AUC same-vs-different action 0.878  mean same 0.754 diff 0.41  same@different speed 0.65 (n=86, AUC vs diff 0.798)
+P-V03 plain       AUC same-vs-different action 0.911  mean same 0.909 diff 0.512  same@different speed 0.91 (n=86, AUC vs diff 0.912)
+P-V03 adaptive    AUC same-vs-different action 0.914  mean same 0.904 diff 0.506  same@different speed 0.908 (n=86, AUC vs diff 0.918)
+P-V03 relations   AUC same-vs-different action 0.918  mean same 0.899 diff 0.499  same@different speed 0.895 (n=86, AUC vs diff 0.913)
+P-V03 confidence  AUC same-vs-different action 0.911  mean same 0.91 diff 0.512  same@different speed 0.911 (n=86, AUC vs diff 0.912)
+P-V03 phase       AUC same-vs-different action 0.901  mean same 0.898 diff 0.499  same@different speed 0.901 (n=86, AUC vs diff 0.903)
+P-V03 corr        AUC - plain DTW AUC = {'mean': -0.034, 'ci95': [-0.05, -0.017]}
+P-V03 adaptive    AUC - plain DTW AUC = {'mean': 0.003, 'ci95': [-0.001, 0.007]}
+P-V03 relations   AUC - plain DTW AUC = {'mean': 0.007, 'ci95': [0.0, 0.014]}
+P-V03 confidence  AUC - plain DTW AUC = {'mean': 0.0, 'ci95': [-0.001, 0.001]}
+P-V03 phase       AUC - plain DTW AUC = {'mean': -0.01, 'ci95': [-0.015, -0.005]}

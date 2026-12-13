@@ -1,0 +1,954 @@
+{
+ "meta": {
+  "reference": "MediaPipe Pose Landmarker conf>=0.5 (NOT ground truth)",
+  "near_torso": 0.15,
+  "ckpt": "/home/claude/rtt/ck/final.pt",
+  "mediapipe": "re-run pose_landmarker_full.task",
+  "mirrored_input": true,
+  "kind": "FD",
+  "device": "cpu",
+  "videos": 16,
+  "note": "distances in torso lengths per video; top-K = 16 highest-probability sites of the same forward pass"
+ },
+ "summary": {
+  "all": {
+   "n": 6568,
+   "top1_near_rate": 0.5788672350791717,
+   "top16_near_rate": 0.970006090133983,
+   "wrong": 2766,
+   "of_wrong_selection_failure": 0.9287780187997108,
+   "of_wrong_generation_failure": 0.07122198120028922,
+   "of_wrong_pulled_to_other_side": 0.5426608821402747,
+   "of_wrong_duplicate_with_other_side": 0.6453362255965293,
+   "of_wrong_hit_rank_median": 3.0,
+   "of_wrong_flip_fixes": 0.4237165582067968,
+   "dup_rate_all": 0.45554202192448234,
+   "dup_when_reference_also_close": 0.6521739130434783,
+   "dup_when_reference_apart": 0.45274861025324276
+  },
+  "left_shoulder": {
+   "n": 821,
+   "top1_near_rate": 0.8258221680876979,
+   "top16_near_rate": 1.0,
+   "wrong": 143,
+   "of_wrong_selection_failure": 1.0,
+   "of_wrong_generation_failure": 0.0,
+   "of_wrong_pulled_to_other_side": 0.8321678321678322,
+   "of_wrong_duplicate_with_other_side": 0.2867132867132867,
+   "of_wrong_hit_rank_median": 1.0,
+   "of_wrong_flip_fixes": 0.3356643356643357,
+   "dup_rate_all": 0.33495736906211937,
+   "dup_when_reference_also_close": null,
+   "dup_when_reference_apart": 0.33495736906211937
+  },
+  "right_shoulder": {
+   "n": 821,
+   "top1_near_rate": 0.5736906211936662,
+   "top16_near_rate": 0.9963459196102314,
+   "wrong": 350,
+   "of_wrong_selection_failure": 0.9914285714285714,
+   "of_wrong_generation_failure": 0.008571428571428572,
+   "of_wrong_pulled_to_other_side": 0.9285714285714286,
+   "of_wrong_duplicate_with_other_side": 0.6742857142857143,
+   "of_wrong_hit_rank_median": 3.0,
+   "of_wrong_flip_fixes": 0.4057142857142857,
+   "dup_rate_all": 0.33495736906211937,
+   "dup_when_reference_also_close": null,
+   "dup_when_reference_apart": 0.33495736906211937
+  },
+  "left_elbow": {
+   "n": 821,
+   "top1_near_rate": 0.7527405602923264,
+   "top16_near_rate": 0.9829476248477467,
+   "wrong": 203,
+   "of_wrong_selection_failure": 0.9310344827586207,
+   "of_wrong_generation_failure": 0.06896551724137931,
+   "of_wrong_pulled_to_other_side": 0.33497536945812806,
+   "of_wrong_duplicate_with_other_side": 0.5024630541871922,
+   "of_wrong_hit_rank_median": 2.0,
+   "of_wrong_flip_fixes": 0.2413793103448276,
+   "dup_rate_all": 0.5907429963459196,
+   "dup_when_reference_also_close": null,
+   "dup_when_reference_apart": 0.5907429963459196
+  },
+  "right_elbow": {
+   "n": 821,
+   "top1_near_rate": 0.1961023142509135,
+   "top16_near_rate": 0.9354445797807551,
+   "wrong": 660,
+   "of_wrong_selection_failure": 0.9196969696969697,
+   "of_wrong_generation_failure": 0.0803030303030303,
+   "of_wrong_pulled_to_other_side": 0.6227272727272727,
+   "of_wrong_duplicate_with_other_side": 0.6742424242424242,
+   "of_wrong_hit_rank_median": 3.0,
+   "of_wrong_flip_fixes": 0.6651515151515152,
+   "dup_rate_all": 0.5907429963459196,
+   "dup_when_reference_also_close": null,
+   "dup_when_reference_apart": 0.5907429963459196
+  },
+  "left_wrist": {
+   "n": 821,
+   "top1_near_rate": 0.7064555420219245,
+   "top16_near_rate": 0.9403166869671132,
+   "wrong": 241,
+   "of_wrong_selection_failure": 0.7966804979253111,
+   "of_wrong_generation_failure": 0.2033195020746888,
+   "of_wrong_pulled_to_other_side": 0.3360995850622407,
+   "of_wrong_duplicate_with_other_side": 0.5892116182572614,
+   "of_wrong_hit_rank_median": 3.0,
+   "of_wrong_flip_fixes": 0.1037344398340249,
+   "dup_rate_all": 0.42509135200974424,
+   "dup_when_reference_also_close": 0.6521739130434783,
+   "dup_when_reference_apart": 0.41161290322580646
+  },
+  "right_wrist": {
+   "n": 821,
+   "top1_near_rate": 0.5237515225334958,
+   "top16_near_rate": 0.9171741778319124,
+   "wrong": 391,
+   "of_wrong_selection_failure": 0.8260869565217391,
+   "of_wrong_generation_failure": 0.17391304347826086,
+   "of_wrong_pulled_to_other_side": 0.5677749360613811,
+   "of_wrong_duplicate_with_other_side": 0.7365728900255755,
+   "of_wrong_hit_rank_median": 3.0,
+   "of_wrong_flip_fixes": 0.36828644501278773,
+   "dup_rate_all": 0.42509135200974424,
+   "dup_when_reference_also_close": 0.6521739130434783,
+   "dup_when_reference_apart": 0.41161290322580646
+  },
+  "left_hip": {
+   "n": 821,
+   "top1_near_rate": 0.584652862362972,
+   "top16_near_rate": 0.9987819732034104,
+   "wrong": 341,
+   "of_wrong_selection_failure": 0.9970674486803519,
+   "of_wrong_generation_failure": 0.002932551319648094,
+   "of_wrong_pulled_to_other_side": 0.10850439882697947,
+   "of_wrong_duplicate_with_other_side": 0.5806451612903226,
+   "of_wrong_hit_rank_median": 2.0,
+   "of_wrong_flip_fixes": 0.20821114369501467,
+   "dup_rate_all": 0.4713763702801462,
+   "dup_when_reference_also_close": null,
+   "dup_when_reference_apart": 0.4713763702801462
+  },
+  "right_hip": {
+   "n": 821,
+   "top1_near_rate": 0.46772228989037756,
+   "top16_near_rate": 0.9890377588306942,
+   "wrong": 437,
+   "of_wrong_selection_failure": 0.9794050343249427,
+   "of_wrong_generation_failure": 0.020594965675057208,
+   "of_wrong_pulled_to_other_side": 0.5446224256292906,
+   "of_wrong_duplicate_with_other_side": 0.7620137299771167,
+   "of_wrong_hit_rank_median": 2.0,
+   "of_wrong_flip_fixes": 0.5812356979405034,
+   "dup_rate_all": 0.4713763702801462,
+   "dup_when_reference_also_close": null,
+   "dup_when_reference_apart": 0.4713763702801462
+  }
+ },
+ "by_action": {
+  "a1 swipe left": {
+   "right_elbow_top1_near": 0.15625,
+   "left_elbow_top1_near": 0.7291666666666666
+  },
+  "a2 swipe right": {
+   "right_elbow_top1_near": 0.18627450980392157,
+   "left_elbow_top1_near": 0.8235294117647058
+  },
+  "a3 wave": {
+   "right_elbow_top1_near": 0.415929203539823,
+   "left_elbow_top1_near": 0.8849557522123894
+  },
+  "a4 clap": {
+   "right_elbow_top1_near": 0.08737864077669903,
+   "left_elbow_top1_near": 0.7475728155339806
+  },
+  "a5 throw": {
+   "right_elbow_top1_near": 0.10377358490566038,
+   "left_elbow_top1_near": 0.8301886792452831
+  },
+  "a6 arm cross": {
+   "right_elbow_top1_near": 0.23529411764705882,
+   "left_elbow_top1_near": 0.5882352941176471
+  },
+  "a7 basketball shoot": {
+   "right_elbow_top1_near": 0.08421052631578947,
+   "left_elbow_top1_near": 0.7578947368421053
+  },
+  "a8 draw x": {
+   "right_elbow_top1_near": 0.2692307692307692,
+   "left_elbow_top1_near": 0.6442307692307693
+  }
+ },
+ "videos": {
+  "a1_s1_t1_color": {
+   "frames": 42,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007140941937298825,
+    "roundtrip_max_px": 8.450049293173834e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 94.36149597167969,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.029309727251529694,
+    "right_shoulder": 0.021795257925987244,
+    "left_elbow": 0.8520287871360779,
+    "right_elbow": 0.8518909215927124,
+    "left_wrist": 0.0783335417509079,
+    "right_wrist": 0.10067849606275558,
+    "left_hip": 0.11488112807273865,
+    "right_hip": 0.06347037851810455
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.14285714285714285,
+    "right_shoulder": 0.16666666666666666,
+    "left_elbow": 0.9047619047619048,
+    "right_elbow": 0.8095238095238095,
+    "left_wrist": 0.3333333333333333,
+    "right_wrist": 0.35714285714285715,
+    "left_hip": 0.2857142857142857,
+    "right_hip": 0.11904761904761904
+   },
+   "C_shoulder_index_ok_rate": 0.8214285714285714,
+   "action": "swipe left",
+   "summary_all": {
+    "n": 336,
+    "top1_near_rate": 0.7142857142857143,
+    "top16_near_rate": 0.9702380952380952,
+    "wrong": 96,
+    "of_wrong_selection_failure": 0.8958333333333334,
+    "of_wrong_generation_failure": 0.10416666666666667,
+    "of_wrong_pulled_to_other_side": 0.8020833333333334,
+    "of_wrong_duplicate_with_other_side": 0.7083333333333334,
+    "of_wrong_hit_rank_median": 2.0,
+    "of_wrong_flip_fixes": 0.6145833333333334,
+    "dup_rate_all": 0.3869047619047619,
+    "dup_when_reference_also_close": null,
+    "dup_when_reference_apart": 0.3869047619047619
+   }
+  },
+  "a1_s6_t1_color": {
+   "frames": 54,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007609829772263765,
+    "roundtrip_max_px": 8.621348939641393e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 102.25743865966797,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.15045684576034546,
+    "right_shoulder": 0.12387916445732117,
+    "left_elbow": 0.2088804841041565,
+    "right_elbow": 0.2559882700443268,
+    "left_wrist": 0.15547284483909607,
+    "right_wrist": 0.1805935800075531,
+    "left_hip": 0.053121887147426605,
+    "right_hip": 0.1059451699256897
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.5,
+    "right_shoulder": 0.48148148148148145,
+    "left_elbow": 0.7037037037037037,
+    "right_elbow": 0.7592592592592593,
+    "left_wrist": 0.5555555555555556,
+    "right_wrist": 0.6296296296296297,
+    "left_hip": 0.2037037037037037,
+    "right_hip": 0.42592592592592593
+   },
+   "C_shoulder_index_ok_rate": 0.6018518518518519,
+   "action": "swipe left",
+   "summary_all": {
+    "n": 432,
+    "top1_near_rate": 0.5208333333333334,
+    "top16_near_rate": 0.9884259259259259,
+    "wrong": 207,
+    "of_wrong_selection_failure": 0.9758454106280193,
+    "of_wrong_generation_failure": 0.024154589371980676,
+    "of_wrong_pulled_to_other_side": 0.6086956521739131,
+    "of_wrong_duplicate_with_other_side": 0.5942028985507246,
+    "of_wrong_hit_rank_median": 3.0,
+    "of_wrong_flip_fixes": 0.45893719806763283,
+    "dup_rate_all": 0.4861111111111111,
+    "dup_when_reference_also_close": null,
+    "dup_when_reference_apart": 0.4861111111111111
+   }
+  },
+  "a2_s1_t1_color": {
+   "frames": 46,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007168958254624158,
+    "roundtrip_max_px": 9.377748270367192e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 94.65534973144531,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.05166009068489075,
+    "right_shoulder": 0.022904474288225174,
+    "left_elbow": 0.9312615394592285,
+    "right_elbow": 0.839332640171051,
+    "left_wrist": 0.04379981756210327,
+    "right_wrist": 0.10122141242027283,
+    "left_hip": 0.11693445593118668,
+    "right_hip": 0.04767303168773651
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.043478260869565216,
+    "right_shoulder": 0.043478260869565216,
+    "left_elbow": 0.8913043478260869,
+    "right_elbow": 0.7608695652173914,
+    "left_wrist": 0.1956521739130435,
+    "right_wrist": 0.21739130434782608,
+    "left_hip": 0.30434782608695654,
+    "right_hip": 0.08695652173913043
+   },
+   "C_shoulder_index_ok_rate": 0.8478260869565217,
+   "action": "swipe right",
+   "summary_all": {
+    "n": 368,
+    "top1_near_rate": 0.7690217391304348,
+    "top16_near_rate": 0.9836956521739131,
+    "wrong": 85,
+    "of_wrong_selection_failure": 0.9294117647058824,
+    "of_wrong_generation_failure": 0.07058823529411765,
+    "of_wrong_pulled_to_other_side": 0.7529411764705882,
+    "of_wrong_duplicate_with_other_side": 0.8352941176470589,
+    "of_wrong_hit_rank_median": 3.0,
+    "of_wrong_flip_fixes": 0.47058823529411764,
+    "dup_rate_all": 0.3804347826086957,
+    "dup_when_reference_also_close": null,
+    "dup_when_reference_apart": 0.3804347826086957
+   }
+  },
+  "a2_s6_t1_color": {
+   "frames": 56,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007695048310173055,
+    "roundtrip_max_px": 9.78091485137611e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 104.86784362792969,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.08437962830066681,
+    "right_shoulder": 0.09186843782663345,
+    "left_elbow": 0.18247374892234802,
+    "right_elbow": 0.2736600637435913,
+    "left_wrist": 0.1674744188785553,
+    "right_wrist": 0.1673593372106552,
+    "left_hip": 0.07431966066360474,
+    "right_hip": 0.10421018302440643
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.4107142857142857,
+    "right_shoulder": 0.39285714285714285,
+    "left_elbow": 0.7142857142857143,
+    "right_elbow": 0.7142857142857143,
+    "left_wrist": 0.6071428571428571,
+    "right_wrist": 0.5535714285714286,
+    "left_hip": 0.30357142857142855,
+    "right_hip": 0.4107142857142857
+   },
+   "C_shoulder_index_ok_rate": 0.7142857142857143,
+   "action": "swipe right",
+   "summary_all": {
+    "n": 448,
+    "top1_near_rate": 0.5736607142857143,
+    "top16_near_rate": 0.9799107142857143,
+    "wrong": 191,
+    "of_wrong_selection_failure": 0.9528795811518325,
+    "of_wrong_generation_failure": 0.04712041884816754,
+    "of_wrong_pulled_to_other_side": 0.5759162303664922,
+    "of_wrong_duplicate_with_other_side": 0.5654450261780105,
+    "of_wrong_hit_rank_median": 3.0,
+    "of_wrong_flip_fixes": 0.42408376963350786,
+    "dup_rate_all": 0.41517857142857145,
+    "dup_when_reference_also_close": null,
+    "dup_when_reference_apart": 0.41517857142857145
+   }
+  },
+  "a3_s1_t1_color": {
+   "frames": 51,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007222247465203205,
+    "roundtrip_max_px": 8.808380044911246e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 94.69471740722656,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.04290670529007912,
+    "right_shoulder": 0.03623652085661888,
+    "left_elbow": 0.9318714141845703,
+    "right_elbow": 0.8242838978767395,
+    "left_wrist": 0.05879039689898491,
+    "right_wrist": 0.09821948409080505,
+    "left_hip": 0.10393968969583511,
+    "right_hip": 0.0567813478410244
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.0,
+    "right_shoulder": 0.0784313725490196,
+    "left_elbow": 0.8823529411764706,
+    "right_elbow": 0.6078431372549019,
+    "left_wrist": 0.3137254901960784,
+    "right_wrist": 0.2549019607843137,
+    "left_hip": 0.39215686274509803,
+    "right_hip": 0.0196078431372549
+   },
+   "C_shoulder_index_ok_rate": 0.7352941176470589,
+   "action": "wave",
+   "summary_all": {
+    "n": 408,
+    "top1_near_rate": 0.6911764705882353,
+    "top16_near_rate": 0.9975490196078431,
+    "wrong": 126,
+    "of_wrong_selection_failure": 0.9920634920634921,
+    "of_wrong_generation_failure": 0.007936507936507936,
+    "of_wrong_pulled_to_other_side": 0.746031746031746,
+    "of_wrong_duplicate_with_other_side": 0.8174603174603174,
+    "of_wrong_hit_rank_median": 3.0,
+    "of_wrong_flip_fixes": 0.3333333333333333,
+    "dup_rate_all": 0.5,
+    "dup_when_reference_also_close": null,
+    "dup_when_reference_apart": 0.5
+   }
+  },
+  "a3_s6_t1_color": {
+   "frames": 62,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007535249266463021,
+    "roundtrip_max_px": 8.076890011921023e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 104.52642822265625,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.13905327022075653,
+    "right_shoulder": 0.1940251588821411,
+    "left_elbow": 0.16499237716197968,
+    "right_elbow": 0.1463172435760498,
+    "left_wrist": 0.16465219855308533,
+    "right_wrist": 0.19963806867599487,
+    "left_hip": 0.2677948474884033,
+    "right_hip": 0.36893486976623535
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.3870967741935484,
+    "right_shoulder": 0.5645161290322581,
+    "left_elbow": 0.7096774193548387,
+    "right_elbow": 0.45161290322580644,
+    "left_wrist": 0.7741935483870968,
+    "right_wrist": 0.7258064516129032,
+    "left_hip": 0.6129032258064516,
+    "right_hip": 0.7258064516129032
+   },
+   "C_shoulder_index_ok_rate": 0.6129032258064516,
+   "action": "wave",
+   "summary_all": {
+    "n": 496,
+    "top1_near_rate": 0.6290322580645161,
+    "top16_near_rate": 0.9556451612903226,
+    "wrong": 184,
+    "of_wrong_selection_failure": 0.8804347826086957,
+    "of_wrong_generation_failure": 0.11956521739130435,
+    "of_wrong_pulled_to_other_side": 0.8260869565217391,
+    "of_wrong_duplicate_with_other_side": 0.8097826086956522,
+    "of_wrong_hit_rank_median": 2.0,
+    "of_wrong_flip_fixes": 0.5,
+    "dup_rate_all": 0.6008064516129032,
+    "dup_when_reference_also_close": null,
+    "dup_when_reference_apart": 0.6008064516129032
+   }
+  },
+  "a4_s1_t1_color": {
+   "frames": 42,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.000709862137834231,
+    "roundtrip_max_px": 9.105651315621799e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 94.3431396484375,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.019567791372537613,
+    "right_shoulder": 0.0344252809882164,
+    "left_elbow": 0.8220353126525879,
+    "right_elbow": 0.8385674953460693,
+    "left_wrist": 0.12194310128688812,
+    "right_wrist": 0.11956274509429932,
+    "left_hip": 0.30180978775024414,
+    "right_hip": 0.11495952308177948
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.0,
+    "right_shoulder": 0.16666666666666666,
+    "left_elbow": 0.7619047619047619,
+    "right_elbow": 0.9761904761904762,
+    "left_wrist": 0.40476190476190477,
+    "right_wrist": 0.30952380952380953,
+    "left_hip": 0.6666666666666666,
+    "right_hip": 0.47619047619047616
+   },
+   "C_shoulder_index_ok_rate": 0.9404761904761905,
+   "action": "clap",
+   "summary_all": {
+    "n": 336,
+    "top1_near_rate": 0.5982142857142857,
+    "top16_near_rate": 0.9851190476190477,
+    "wrong": 135,
+    "of_wrong_selection_failure": 0.9629629629629629,
+    "of_wrong_generation_failure": 0.037037037037037035,
+    "of_wrong_pulled_to_other_side": 0.35555555555555557,
+    "of_wrong_duplicate_with_other_side": 0.5407407407407407,
+    "of_wrong_hit_rank_median": 3.0,
+    "of_wrong_flip_fixes": 0.4444444444444444,
+    "dup_rate_all": 0.32142857142857145,
+    "dup_when_reference_also_close": 0.5,
+    "dup_when_reference_apart": 0.3148148148148148
+   }
+  },
+  "a4_s6_t1_color": {
+   "frames": 61,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007558062206953764,
+    "roundtrip_max_px": 8.279048628878627e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 102.17948150634766,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.12276441603899002,
+    "right_shoulder": 0.5185186266899109,
+    "left_elbow": 0.20887602865695953,
+    "right_elbow": 0.6333454251289368,
+    "left_wrist": 0.1147225871682167,
+    "right_wrist": 0.18128329515457153,
+    "left_hip": 0.2702125310897827,
+    "right_hip": 0.27977705001831055
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.4426229508196721,
+    "right_shoulder": 0.5901639344262295,
+    "left_elbow": 0.8032786885245902,
+    "right_elbow": 0.7213114754098361,
+    "left_wrist": 0.39344262295081966,
+    "right_wrist": 0.5901639344262295,
+    "left_hip": 0.5409836065573771,
+    "right_hip": 0.8688524590163934
+   },
+   "C_shoulder_index_ok_rate": 0.4672131147540984,
+   "action": "clap",
+   "summary_all": {
+    "n": 488,
+    "top1_near_rate": 0.4139344262295082,
+    "top16_near_rate": 0.9200819672131147,
+    "wrong": 286,
+    "of_wrong_selection_failure": 0.8636363636363636,
+    "of_wrong_generation_failure": 0.13636363636363635,
+    "of_wrong_pulled_to_other_side": 0.513986013986014,
+    "of_wrong_duplicate_with_other_side": 0.5594405594405595,
+    "of_wrong_hit_rank_median": 2.0,
+    "of_wrong_flip_fixes": 0.4405594405594406,
+    "dup_rate_all": 0.4959016393442623,
+    "dup_when_reference_also_close": 0.3333333333333333,
+    "dup_when_reference_apart": 0.502127659574468
+   }
+  },
+  "a5_s1_t1_color": {
+   "frames": 52,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007157876389101148,
+    "roundtrip_max_px": 1.0348957260930547e-05
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 93.0810546875,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.0839926078915596,
+    "right_shoulder": 0.12118177115917206,
+    "left_elbow": 0.8369183540344238,
+    "right_elbow": 0.8567413091659546,
+    "left_wrist": 0.08533307909965515,
+    "right_wrist": 0.11680696904659271,
+    "left_hip": 0.10873806476593018,
+    "right_hip": 0.06861497461795807
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.057692307692307696,
+    "right_shoulder": 0.4230769230769231,
+    "left_elbow": 0.7884615384615384,
+    "right_elbow": 0.8076923076923077,
+    "left_wrist": 0.2692307692307692,
+    "right_wrist": 0.15384615384615385,
+    "left_hip": 0.4230769230769231,
+    "right_hip": 0.17307692307692307
+   },
+   "C_shoulder_index_ok_rate": 0.7980769230769231,
+   "action": "throw",
+   "summary_all": {
+    "n": 416,
+    "top1_near_rate": 0.6490384615384616,
+    "top16_near_rate": 0.9951923076923077,
+    "wrong": 146,
+    "of_wrong_selection_failure": 0.9863013698630136,
+    "of_wrong_generation_failure": 0.0136986301369863,
+    "of_wrong_pulled_to_other_side": 0.589041095890411,
+    "of_wrong_duplicate_with_other_side": 0.7671232876712328,
+    "of_wrong_hit_rank_median": 3.0,
+    "of_wrong_flip_fixes": 0.4657534246575342,
+    "dup_rate_all": 0.4807692307692308,
+    "dup_when_reference_also_close": null,
+    "dup_when_reference_apart": 0.4807692307692308
+   }
+  },
+  "a5_s6_t1_color": {
+   "frames": 54,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007612773042637855,
+    "roundtrip_max_px": 8.068949810535742e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 101.41471862792969,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.11030885577201843,
+    "right_shoulder": 0.22233334183692932,
+    "left_elbow": 0.18301329016685486,
+    "right_elbow": 0.20325124263763428,
+    "left_wrist": 0.15726815164089203,
+    "right_wrist": 0.15521842241287231,
+    "left_hip": 0.08409298956394196,
+    "right_hip": 0.13488739728927612
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.42592592592592593,
+    "right_shoulder": 0.5925925925925926,
+    "left_elbow": 0.7222222222222222,
+    "right_elbow": 0.7962962962962963,
+    "left_wrist": 0.5185185185185185,
+    "right_wrist": 0.6111111111111112,
+    "left_hip": 0.3888888888888889,
+    "right_hip": 0.4444444444444444
+   },
+   "C_shoulder_index_ok_rate": 0.5740740740740741,
+   "action": "throw",
+   "summary_all": {
+    "n": 432,
+    "top1_near_rate": 0.5046296296296297,
+    "top16_near_rate": 0.9629629629629629,
+    "wrong": 214,
+    "of_wrong_selection_failure": 0.9252336448598131,
+    "of_wrong_generation_failure": 0.07476635514018691,
+    "of_wrong_pulled_to_other_side": 0.5887850467289719,
+    "of_wrong_duplicate_with_other_side": 0.5607476635514018,
+    "of_wrong_hit_rank_median": 2.0,
+    "of_wrong_flip_fixes": 0.4252336448598131,
+    "dup_rate_all": 0.5092592592592593,
+    "dup_when_reference_also_close": null,
+    "dup_when_reference_apart": 0.5092592592592593
+   }
+  },
+  "a6_s1_t1_color": {
+   "frames": 50,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007081980118528008,
+    "roundtrip_max_px": 8.376366480433717e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 95.96968841552734,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.10380972921848297,
+    "right_shoulder": 0.07040286064147949,
+    "left_elbow": 0.48999667167663574,
+    "right_elbow": 0.6972585916519165,
+    "left_wrist": 0.08754304051399231,
+    "right_wrist": 0.1652728021144867,
+    "left_hip": 0.2785249650478363,
+    "right_hip": 0.3905143439769745
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.06,
+    "right_shoulder": 0.06,
+    "left_elbow": 0.58,
+    "right_elbow": 0.54,
+    "left_wrist": 0.26,
+    "right_wrist": 0.54,
+    "left_hip": 0.56,
+    "right_hip": 0.76
+   },
+   "C_shoulder_index_ok_rate": 0.97,
+   "action": "arm cross",
+   "summary_all": {
+    "n": 400,
+    "top1_near_rate": 0.495,
+    "top16_near_rate": 0.99,
+    "wrong": 202,
+    "of_wrong_selection_failure": 0.9801980198019802,
+    "of_wrong_generation_failure": 0.019801980198019802,
+    "of_wrong_pulled_to_other_side": 0.15841584158415842,
+    "of_wrong_duplicate_with_other_side": 0.7475247524752475,
+    "of_wrong_hit_rank_median": 3.0,
+    "of_wrong_flip_fixes": 0.26732673267326734,
+    "dup_rate_all": 0.455,
+    "dup_when_reference_also_close": 0.5454545454545454,
+    "dup_when_reference_apart": 0.4497354497354497
+   }
+  },
+  "a6_s6_t1_color": {
+   "frames": 52,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007549787502891073,
+    "roundtrip_max_px": 9.417036253012157e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 103.89910888671875,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.11893145740032196,
+    "right_shoulder": 0.07110417634248734,
+    "left_elbow": 0.15808135271072388,
+    "right_elbow": 0.24962300062179565,
+    "left_wrist": 0.13959255814552307,
+    "right_wrist": 0.13116076588630676,
+    "left_hip": 0.09841957688331604,
+    "right_hip": 0.06425783038139343
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.38461538461538464,
+    "right_shoulder": 0.34615384615384615,
+    "left_elbow": 0.6346153846153846,
+    "right_elbow": 0.7692307692307693,
+    "left_wrist": 0.3269230769230769,
+    "right_wrist": 0.38461538461538464,
+    "left_hip": 0.1346153846153846,
+    "right_hip": 0.4230769230769231
+   },
+   "C_shoulder_index_ok_rate": 0.7596153846153846,
+   "action": "arm cross",
+   "summary_all": {
+    "n": 416,
+    "top1_near_rate": 0.5745192307692307,
+    "top16_near_rate": 0.9711538461538461,
+    "wrong": 177,
+    "of_wrong_selection_failure": 0.9322033898305084,
+    "of_wrong_generation_failure": 0.06779661016949153,
+    "of_wrong_pulled_to_other_side": 0.3954802259887006,
+    "of_wrong_duplicate_with_other_side": 0.7005649717514124,
+    "of_wrong_hit_rank_median": 3.0,
+    "of_wrong_flip_fixes": 0.4519774011299435,
+    "dup_rate_all": 0.4567307692307692,
+    "dup_when_reference_also_close": 0.9,
+    "dup_when_reference_apart": 0.4095744680851064
+   }
+  },
+  "a7_s1_t1_color": {
+   "frames": 47,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007244465232361108,
+    "roundtrip_max_px": 9.736415421457423e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 94.0684814453125,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.08977661281824112,
+    "right_shoulder": 0.03936037793755531,
+    "left_elbow": 0.8676983118057251,
+    "right_elbow": 0.8378146290779114,
+    "left_wrist": 0.3796265423297882,
+    "right_wrist": 0.12594476342201233,
+    "left_hip": 0.2867755591869354,
+    "right_hip": 0.0814063772559166
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.19148936170212766,
+    "right_shoulder": 0.2553191489361702,
+    "left_elbow": 0.7446808510638298,
+    "right_elbow": 0.851063829787234,
+    "left_wrist": 0.5957446808510638,
+    "right_wrist": 0.3404255319148936,
+    "left_hip": 0.574468085106383,
+    "right_hip": 0.46808510638297873
+   },
+   "C_shoulder_index_ok_rate": 0.9468085106382979,
+   "action": "basketball shoot",
+   "summary_all": {
+    "n": 376,
+    "top1_near_rate": 0.5372340425531915,
+    "top16_near_rate": 0.925531914893617,
+    "wrong": 174,
+    "of_wrong_selection_failure": 0.8390804597701149,
+    "of_wrong_generation_failure": 0.16091954022988506,
+    "of_wrong_pulled_to_other_side": 0.25287356321839083,
+    "of_wrong_duplicate_with_other_side": 0.6206896551724138,
+    "of_wrong_hit_rank_median": 3.5,
+    "of_wrong_flip_fixes": 0.29310344827586204,
+    "dup_rate_all": 0.39893617021276595,
+    "dup_when_reference_also_close": null,
+    "dup_when_reference_apart": 0.39893617021276595
+   }
+  },
+  "a7_s6_t1_color": {
+   "frames": 48,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007543607789557427,
+    "roundtrip_max_px": 9.778257052062145e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 106.24542999267578,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.0767899751663208,
+    "right_shoulder": 0.6111186146736145,
+    "left_elbow": 0.15644627809524536,
+    "right_elbow": 0.8244950175285339,
+    "left_wrist": 0.1320858597755432,
+    "right_wrist": 0.14819681644439697,
+    "left_hip": 0.27659496665000916,
+    "right_hip": 0.25244659185409546
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.16666666666666666,
+    "right_shoulder": 0.7708333333333334,
+    "left_elbow": 0.5625,
+    "right_elbow": 0.6666666666666666,
+    "left_wrist": 0.4375,
+    "right_wrist": 0.4791666666666667,
+    "left_hip": 0.6666666666666666,
+    "right_hip": 0.625
+   },
+   "C_shoulder_index_ok_rate": 0.5,
+   "action": "basketball shoot",
+   "summary_all": {
+    "n": 384,
+    "top1_near_rate": 0.4296875,
+    "top16_near_rate": 0.9427083333333334,
+    "wrong": 219,
+    "of_wrong_selection_failure": 0.8995433789954338,
+    "of_wrong_generation_failure": 0.1004566210045662,
+    "of_wrong_pulled_to_other_side": 0.5616438356164384,
+    "of_wrong_duplicate_with_other_side": 0.5707762557077626,
+    "of_wrong_hit_rank_median": 3.0,
+    "of_wrong_flip_fixes": 0.4337899543378995,
+    "dup_rate_all": 0.5260416666666666,
+    "dup_when_reference_also_close": null,
+    "dup_when_reference_apart": 0.5260416666666666
+   }
+  },
+  "a8_s1_t1_color": {
+   "frames": 43,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007064847353224953,
+    "roundtrip_max_px": 8.168293220478517e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 93.71733856201172,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.07780749350786209,
+    "right_shoulder": 0.047114353626966476,
+    "left_elbow": 0.8515352010726929,
+    "right_elbow": 0.838501513004303,
+    "left_wrist": 0.08576375246047974,
+    "right_wrist": 0.10934896767139435,
+    "left_hip": 0.10765726864337921,
+    "right_hip": 0.064582958817482
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.046511627906976744,
+    "right_shoulder": 0.09302325581395349,
+    "left_elbow": 0.8837209302325582,
+    "right_elbow": 0.7441860465116279,
+    "left_wrist": 0.3023255813953488,
+    "right_wrist": 0.3953488372093023,
+    "left_hip": 0.37209302325581395,
+    "right_hip": 0.11627906976744186
+   },
+   "C_shoulder_index_ok_rate": 0.9186046511627907,
+   "action": "draw x",
+   "summary_all": {
+    "n": 344,
+    "top1_near_rate": 0.7325581395348837,
+    "top16_near_rate": 0.9825581395348837,
+    "wrong": 92,
+    "of_wrong_selection_failure": 0.9347826086956522,
+    "of_wrong_generation_failure": 0.06521739130434782,
+    "of_wrong_pulled_to_other_side": 0.6195652173913043,
+    "of_wrong_duplicate_with_other_side": 0.7282608695652174,
+    "of_wrong_hit_rank_median": 2.0,
+    "of_wrong_flip_fixes": 0.5217391304347826,
+    "dup_rate_all": 0.36627906976744184,
+    "dup_when_reference_also_close": null,
+    "dup_when_reference_apart": 0.36627906976744184
+   }
+  },
+  "a8_s6_t1_color": {
+   "frames": 61,
+   "C0": {
+    "crop_mean_abs_diff_0to1": 0.0007644674624316394,
+    "roundtrip_max_px": 9.872232496377364e-06
+   },
+   "A_replay_max_px": null,
+   "A_replay_median_px": null,
+   "B_order_max_px": 0.0,
+   "torso_px": 103.85630798339844,
+   "C_flip_disagree_median": {
+    "left_shoulder": 0.08618759363889694,
+    "right_shoulder": 0.5485622882843018,
+    "left_elbow": 0.1556171178817749,
+    "right_elbow": 0.17721779644489288,
+    "left_wrist": 0.1642463207244873,
+    "right_wrist": 0.12410282343626022,
+    "left_hip": 0.06432738155126572,
+    "right_hip": 0.2550676465034485
+   },
+   "C_flip_disagree_rate_gt_near": {
+    "left_shoulder": 0.2786885245901639,
+    "right_shoulder": 0.5737704918032787,
+    "left_elbow": 0.5573770491803278,
+    "right_elbow": 0.5737704918032787,
+    "left_wrist": 0.5409836065573771,
+    "right_wrist": 0.39344262295081966,
+    "left_hip": 0.36065573770491804,
+    "right_hip": 0.5737704918032787
+   },
+   "C_shoulder_index_ok_rate": 0.639344262295082,
+   "action": "draw x",
+   "summary_all": {
+    "n": 488,
+    "top1_near_rate": 0.5245901639344263,
+    "top16_near_rate": 0.9795081967213115,
+    "wrong": 232,
+    "of_wrong_selection_failure": 0.9568965517241379,
+    "of_wrong_generation_failure": 0.04310344827586207,
+    "of_wrong_pulled_to_other_side": 0.625,
+    "of_wrong_duplicate_with_other_side": 0.5301724137931034,
+    "of_wrong_hit_rank_median": 2.0,
+    "of_wrong_flip_fixes": 0.3879310344827586,
+    "dup_rate_all": 0.4180327868852459,
+    "dup_when_reference_also_close": null,
+    "dup_when_reference_apart": 0.4180327868852459
+   }
+  }
+ }
+}

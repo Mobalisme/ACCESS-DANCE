@@ -29,11 +29,13 @@ class Grid:
     """Map crop pixels to grid_sample coordinates for a map that covers the 128 px crop."""
     def __init__(self, kind):
         self.kind = kind
-        self.align = kind == "features"
+        self.align = kind in ("features", "stem1")
 
     def __call__(self, px):
         if self.kind == "rgb":                                     # 128x128 image, pixel i spans [i, i+1)
             return px / 64.0 - 1.0
+        if self.kind == "stem1":                                   # 64x64 first stem layer, centre of cell i at 2i + 0.5
+            return (px - 0.5) / 2.0 / 63.0 * 2 - 1
         return (px - 1.5) / 4.0 / 31.0 * 2 - 1                     # 32x32 feature sites at 4i + 1.5
 
 
@@ -54,3 +56,39 @@ def path_evidence(feat, p, q, to_grid, n=8, width=0.15, min_w=3.0):
     E = (u[:, :, :-1] * u[:, :, 1:]).sum(-1).mean(-1)
     R = 0.5 * ((u * l).sum(-1) + (u * r).sum(-1)).mean(-1)
     return E, R
+
+
+def cross_section(feat, p, q, to_grid, m=6, offsets=3, unit=0.08, min_unit=2.0, raw_edges=False):
+    """Cross-Section Operator (ours, E-V12).  For a proposed connection p -> q, sample feature profiles
+    PERPENDICULAR to the segment at m positions t in [0.15, 0.85] and at offsets o*u, o = -offsets..offsets,
+    with u = max(min_unit, unit * |q - p|) taken from the CANDIDATE length (never from ground truth).
+    Returns (B, P, 2*offsets + 2 [+1]) features:
+      coherence     mean_m cos(v[m,0], v[m+1,0])            the centre line looks like itself along the limb
+      contrast[o]   mean_m cos(v[m,0], v[m,+-o]), o=1..K    how similarity decays sideways (a width profile)
+      symmetry[o]   mean_m cos(v[m,+o], v[m,-o]), o=2..K    both sides look alike (limb on uniform background)
+      edge          mean_m max_o |v[m,o+1] - v[m,o]| on raw values (only with raw_edges=True, e.g. RGB)
+    The selector learns which offsets and which maps matter; nothing fixes a body width.
+    Relation to prior work: profile sampling across a curve is the classic idea behind active shape models
+    and ridge/vesselness filters; PAF integrates a supervised field ALONG the segment.  Here unsupervised
+    profiles across the segment feed a learned pair score."""
+    B, P, _ = p.shape
+    t = torch.linspace(0.15, 0.85, m, device=p.device, dtype=p.dtype)
+    d = q - p
+    L = d.norm(dim=-1, keepdim=True).clamp_min(1e-3)
+    nrm = torch.stack((-d[..., 1], d[..., 0]), -1) / L
+    u = (unit * L).clamp_min(min_unit)
+    o = torch.arange(-offsets, offsets + 1, device=p.device, dtype=p.dtype)                 # (O,)
+    pts = p[:, :, None, None] + t[None, None, :, None, None] * d[:, :, None, None] \
+        + (o[None, None, None, :, None] * u[:, :, None, None]) * nrm[:, :, None, None]          # (B,P,m,O,2)
+    raw = sample(feat, pts.reshape(B, -1, 2), to_grid).reshape(B, P, m, len(o), -1)
+    v = F.normalize(raw, dim=-1)
+    c = offsets                                                                               # index of o = 0
+    coh = (v[:, :, :-1, c] * v[:, :, 1:, c]).sum(-1).mean(-1, keepdim=True)
+    contrast = torch.stack([0.5 * ((v[:, :, :, c] * v[:, :, :, c + k]).sum(-1) + (v[:, :, :, c] * v[:, :, :, c - k]).sum(-1)).mean(-1)
+                            for k in range(1, offsets + 1)], -1)
+    sym = torch.stack([(v[:, :, :, c + k] * v[:, :, :, c - k]).sum(-1).mean(-1) for k in range(2, offsets + 1)], -1)
+    out = [coh, contrast, sym]
+    if raw_edges:
+        step = (raw[:, :, :, 1:] - raw[:, :, :, :-1]).norm(dim=-1)                          # (B,P,m,O-1)
+        out.append(step.amax(-1).mean(-1, keepdim=True))
+    return torch.cat(out, -1)

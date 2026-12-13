@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACCESS DANCE · Motion Viewer</title>
+<style>
+  :root{--bg:#f6f4ef;--ink:#1d1c1a;--mute:#77736b;--line:#dedad1;--card:#fffdf8;--stand:#d9572b;--seat:#2b6fd9;--off:#c9c4b9}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "Pretendard","Apple SD Gothic Neo","Segoe UI",system-ui,sans-serif}
+  header{display:flex;align-items:baseline;gap:16px;padding:18px 24px 8px}
+  header h1{font-size:18px;margin:0;letter-spacing:.02em}
+  header span{color:var(--mute)}
+  .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:6px 24px 14px;border-bottom:1px solid var(--line)}
+  button,select,label.file{font:inherit;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 12px;cursor:pointer}
+  button.primary{background:var(--ink);color:#fff;border-color:var(--ink);min-width:72px}
+  input[type=range]{accent-color:var(--ink)}
+  #scrub{flex:1;min-width:200px}
+  .time{font-variant-numeric:tabular-nums;color:var(--mute);min-width:96px;text-align:right}
+  label.file input{display:none}
+  main{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:16px;padding:16px 24px}
+  .pane{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .pane .head{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line)}
+  .tag{font-size:12px;padding:2px 8px;border-radius:99px;color:#fff}
+  .tag.standing{background:var(--stand)} .tag.seated{background:var(--seat)}
+  .stage{height:380px;position:relative;cursor:grab}
+  .stage:active{cursor:grabbing}
+  .beat{position:absolute;right:12px;top:10px;width:14px;height:14px;border-radius:50%;background:var(--off);transition:background .08s}
+  .chart{height:120px;border-top:1px solid var(--line)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line)}
+  .stats div{background:var(--card);padding:8px 12px}
+  .stats b{display:block;font-size:16px;font-variant-numeric:tabular-nums}
+  .stats small{color:var(--mute)}
+  .empty{display:flex;align-items:center;justify-content:center;height:100%;color:var(--mute)}
+  footer{padding:0 24px 24px;color:var(--mute);font-size:12px}
+</style>
+</head>
+<body>
+<header><h1>ACCESS DANCE · Motion Viewer</h1><span>기립 · 착석 모션을 같은 형식으로 재생하고 비교</span></header>
+<div class="bar">
+  <button id="play" class="primary">재생</button>
+  <input id="scrub" type="range" min="0" max="1000" value="0">
+  <span class="time" id="time">0.00 s</span>
+  <select id="rate"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select>
+  <select id="series"></select>
+  <label class="file">왼쪽 열기<input type="file" id="fileA" accept=".json"></label>
+  <label class="file">오른쪽 열기<input type="file" id="fileB" accept=".json"></label>
+</div>
+<main id="panes"></main>
+<footer>파일: <code>python -m motion_core build ... --viewer</code>가 만드는 <code>*.viewer.json</code>. 회색 관절은 분석에서 제외된 관절입니다(착석: 무릎·발목). 오른쪽 위 점은 음악 박자(BPM이 있을 때)입니다. 드래그로 시점을 돌리고 휠로 확대합니다.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const DEMO = __DEMO__;
+const SERIES_LABEL = {upper_speed:"상체 속도 (어깨너비/초)", l_elbow:"왼 팔꿈치 각도", r_elbow:"오른 팔꿈치 각도",
+  l_arm_elev:"왼팔 들기 각도", r_arm_elev:"오른팔 들기 각도", trunk_tilt:"몸통 기울기", trunk_twist:"몸통 비틀림",
+  l_knee:"왼 무릎 각도", r_knee:"오른 무릎 각도"};
+const sel = document.getElementById('series');
+Object.entries(SERIES_LABEL).forEach(([k,v])=>{const o=document.createElement('option');o.value=k;o.textContent=v;sel.appendChild(o)});
+
+let panes = [null, null], playing=false, t=0, last=null;
+const mainEl = document.getElementById('panes');
+
+function makePane(slot, doc){
+  const el = document.createElement('section'); el.className='pane';
+  const color = doc.posture==='seated' ? 0x2b6fd9 : 0xd9572b;
+  el.innerHTML = `<div class="head"><strong>${doc.title}</strong><span class="tag ${doc.posture}">${doc.posture==='seated'?'착석':'기립'}</span></div>
+    <div class="stage"><div class="beat"></div></div><canvas class="chart"></canvas><div class="stats"></div>`;
+  const stage = el.querySelector('.stage'), chart = el.querySelector('.chart');
+  const renderer = new THREE.WebGLRenderer({antialias:true, alpha:true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2)); stage.appendChild(renderer.domElement);
+  const scene = new THREE.Scene();
+  const cam = new THREE.PerspectiveCamera(35, 1, 0.01, 50);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xbdb6a6, 1.0));
+  const grid = new THREE.GridHelper(4, 16, 0xcfc9bc, 0xe6e1d6); scene.add(grid);
+  const tracked = new Set(doc.tracked);
+  const jointMat = new THREE.MeshLambertMaterial({color}), offMat = new THREE.MeshLambertMaterial({color:0xc9c4b9});
+  const boneMat = new THREE.MeshLambertMaterial({color:0x2a2826}), boneOff = new THREE.MeshLambertMaterial({color:0xd6d1c6});
+  const balls = doc.joints.map((_,j)=>{const m=new THREE.Mesh(new THREE.SphereGeometry(j<5?0.022:0.03,16,12), tracked.has(j)?jointMat:offMat); scene.add(m); return m});
+  const sticks = doc.bones.map(([a,b])=>{const m=new THREE.Mesh(new THREE.CylinderGeometry(0.013,0.013,1,10), (tracked.has(a)&&tracked.has(b))?boneMat:boneOff); scene.add(m); return m});
+  // floor height: lowest tracked-or-not ankle over the clip
+  let minY = Infinity; doc.frames.forEach(fr=>fr.forEach(p=>{if(p&&p[1]<minY)minY=p[1]})); grid.position.y = isFinite(minY)?minY-0.03:-1;
+  const box=center(doc); let az=0.5, el_=0.18, dist=Math.max(2,box.size*2.4);
+  let drag=null; stage.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY,az,el_];stage.setPointerCapture(e.pointerId)});
+  stage.addEventListener('pointermove',e=>{if(!drag)return;az=drag[2]-(e.clientX-drag[0])*0.01;el_=Math.max(-0.2,Math.min(1.3,drag[3]+(e.clientY-drag[1])*0.01))});
+  stage.addEventListener('pointerup',()=>drag=null);
+  stage.addEventListener('wheel',e=>{e.preventDefault();dist=Math.max(1.2,Math.min(8,dist*(1+e.deltaY*0.001)))},{passive:false});
+  const s = doc.summary||{};
+  const rom = (k)=>{const r=(s.range_of_motion_deg||{})[k];return r?`${r[0]}–${r[1]}°`:'—'};
+  const tempo = s.motion_tempo&&s.motion_tempo.bpm ? `${s.motion_tempo.bpm}` : '—';
+  el.querySelector('.stats').innerHTML =
+    `<div><small>길이</small><b>${s.duration_s??'—'} s</b></div>
+     <div><small>동작 템포(추정)</small><b>${tempo} BPM</b></div>
+     <div><small>박자 정렬</small><b>${s.beat_alignment??'—'}</b></div>
+     <div><small>왼팔 들기 범위</small><b>${rom('l_arm_elev')}</b></div>
+     <div><small>오른팔 들기 범위</small><b>${rom('r_arm_elev')}</b></div>
+     <div><small>관절 누락 비율</small><b>${s.missing_ratio_tracked!=null?(s.missing_ratio_tracked*100).toFixed(1)+'%':'—'}</b></div>`;
+  const pane = {doc, el, stage, chart, renderer, scene, cam, balls, sticks, dur:(doc.frames.length-1)/doc.fps,
+    view:()=>({az,el:el_,dist})};
+  const old = panes[slot]; if(old){old.renderer.dispose(); old.el.remove()}
+  panes[slot]=pane;
+  if(slot===0 && mainEl.firstChild) mainEl.insertBefore(el, mainEl.firstChild); else mainEl.appendChild(el);
+  resize(); return pane;
+}
+
+function center(doc){ // centre and size of the whole clip's bounding box
+  const lo=[Infinity,Infinity,Infinity], hi=[-Infinity,-Infinity,-Infinity];
+  doc.frames.forEach(fr=>fr.forEach(p=>{if(p)for(let i=0;i<3;i++){lo[i]=Math.min(lo[i],p[i]);hi[i]=Math.max(hi[i],p[i])}}));
+  if(!isFinite(lo[0]))return {c:[0,0,0],size:2};
+  return {c:lo.map((v,i)=>(v+hi[i])/2), size:Math.max(hi[0]-lo[0],hi[1]-lo[1],hi[2]-lo[2])};
+}
+
+function drawPane(p, time){
+  const f = Math.min(p.doc.frames.length-1, Math.max(0, Math.round(time*p.doc.fps)));
+  const fr = p.doc.frames[f];
+  p.balls.forEach((b,j)=>{const q=fr[j]; b.visible=!!q; if(q) b.position.set(q[0],q[1],q[2])});
+  p.sticks.forEach((s,i)=>{const [a,b]=p.doc.bones[i];const A=fr[a],B=fr[b]; s.visible=!!(A&&B); if(!(A&&B))return;
+    const va=new THREE.Vector3(...A), vb=new THREE.Vector3(...B), d=vb.clone().sub(va), L=d.length();
+    s.position.copy(va).add(vb).multiplyScalar(0.5); s.scale.set(1,L,1);
+    s.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0), d.normalize())});
+  p.c = p.c || center(p.doc).c; const v=p.view();
+  p.cam.position.set(p.c[0]+v.dist*Math.sin(v.az)*Math.cos(v.el), p.c[1]+v.dist*Math.sin(v.el), p.c[2]+v.dist*Math.cos(v.az)*Math.cos(v.el));
+  p.cam.lookAt(p.c[0],p.c[1],p.c[2]); p.renderer.render(p.scene,p.cam);
+  // beat light
+  const bpm = p.doc.music&&p.doc.music.bpm, dot=p.stage.querySelector('.beat');
+  if(bpm){const per=60/bpm, ph=((time-(p.doc.music.offset_s||0))%per+per)%per; dot.style.background = (ph<0.08||per-ph<0.04)?(p.doc.posture==='seated'?'#2b6fd9':'#d9572b'):'#c9c4b9'} else dot.style.display='none';
+  drawChart(p, f);
+}
+
+function drawChart(p, f){
+  const c=p.chart, ctx=c.getContext('2d'), W=c.width=c.clientWidth*devicePixelRatio, H=c.height=c.clientHeight*devicePixelRatio;
+  const ys=p.doc.series[sel.value]||[]; ctx.clearRect(0,0,W,H);
+  const vals=ys.filter(v=>v!=null); ctx.font=`${11*devicePixelRatio}px sans-serif`; ctx.fillStyle='#77736b';
+  if(!vals.length){ctx.fillText(p.doc.posture==='seated'&&/knee/.test(sel.value)?'착석: 하체는 분석하지 않음':'값 없음',10*devicePixelRatio,20*devicePixelRatio);return}
+  let lo=Math.min(...vals),hi=Math.max(...vals); if(hi-lo<1e-6){hi+=1;lo-=1}
+  const pad=8*devicePixelRatio, X=i=>pad+(W-2*pad)*i/(ys.length-1), Y=v=>H-pad-(H-2*pad)*(v-lo)/(hi-lo);
+  ctx.fillText(`${SERIES_LABEL[sel.value]}  ${lo.toFixed(1)} – ${hi.toFixed(1)}`, pad, 14*devicePixelRatio);
+  ctx.strokeStyle=p.doc.posture==='seated'?'#2b6fd9':'#d9572b'; ctx.lineWidth=1.5*devicePixelRatio; ctx.beginPath(); let pen=false;
+  ys.forEach((v,i)=>{if(v==null){pen=false;return} pen?ctx.lineTo(X(i),Y(v)):ctx.moveTo(X(i),Y(v)); pen=true}); ctx.stroke();
+  ctx.strokeStyle='#1d1c1a'; ctx.lineWidth=1*devicePixelRatio; ctx.beginPath(); ctx.moveTo(X(f),pad); ctx.lineTo(X(f),H-pad); ctx.stroke();
+}
+
+function resize(){panes.forEach(p=>{if(!p)return;const w=p.stage.clientWidth,h=p.stage.clientHeight;p.renderer.setSize(w,h);p.cam.aspect=w/h;p.cam.updateProjectionMatrix()})}
+addEventListener('resize',resize);
+const maxDur=()=>Math.max(0.01,...panes.filter(Boolean).map(p=>p.dur));
+const scrub=document.getElementById('scrub'), timeEl=document.getElementById('time'), playBtn=document.getElementById('play');
+scrub.addEventListener('input',()=>{t=scrub.value/1000*maxDur()});
+playBtn.addEventListener('click',()=>{playing=!playing;playBtn.textContent=playing?'정지':'재생';last=null});
+function loop(ts){
+  if(playing){if(last!=null){t+=(ts-last)/1000*parseFloat(document.getElementById('rate').value); if(t>maxDur())t=0} last=ts}
+  panes.forEach(p=>p&&drawPane(p,Math.min(t,p.dur)));
+  scrub.value=Math.round(t/maxDur()*1000); timeEl.textContent=t.toFixed(2)+' s'; requestAnimationFrame(loop);
+}
+function openFile(input, slot){input.addEventListener('change',()=>{const f=input.files[0];if(!f)return;
+  f.text().then(s=>{try{makePane(slot,JSON.parse(s));t=0}catch(e){alert('viewer.json 형식이 아닙니다: '+e.message)}})})}
+openFile(document.getElementById('fileA'),0); openFile(document.getElementById('fileB'),1);
+sel.value='upper_speed';
+if(typeof THREE==='undefined'){mainEl.innerHTML='<div class="empty">three.js를 불러오지 못했습니다(인터넷 연결 확인).</div>'}
+else{ makePane(0,DEMO[0]); makePane(1,DEMO[1]); requestAnimationFrame(loop) }
+</script>
+</body>
+</html>

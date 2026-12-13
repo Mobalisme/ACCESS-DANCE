@@ -1,0 +1,530 @@
+{
+ "experiment": "E-V28 HPM-Motion Filter",
+ "videos": 216,
+ "fps": 15.0,
+ "select_subjects": [
+  "s1",
+  "s3",
+  "s5",
+  "s7"
+ ],
+ "report_subjects": [
+  "s2",
+  "s4",
+  "s6",
+  "s8"
+ ],
+ "reference": "UTD-MHAD Kinect v1 skeleton (depth-sensor estimate, not ground truth), time matched by DTW",
+ "input": "HPM top-1 joints from RT-V01b sessions (MediaPipe box), causal filters",
+ "results": {
+  "none": {
+   "params_chosen_on_select": {},
+   "select": {
+    "shoulders": {
+     "err": 0.1443,
+     "jitter": 0.0557,
+     "jitter_mediapipe": 0.0049,
+     "side_ok": 0.8946
+    },
+    "elbows": {
+     "err": 0.3148,
+     "jitter": 0.1139,
+     "jitter_mediapipe": 0.0114,
+     "side_ok": 0.6933
+    },
+    "wrists": {
+     "err": 0.3401,
+     "jitter": 0.0918,
+     "jitter_mediapipe": 0.0168,
+     "side_ok": 0.7984
+    },
+    "hips": {
+     "err": 0.0874,
+     "jitter": 0.0398,
+     "jitter_mediapipe": 0.0043,
+     "side_ok": 0.8732
+    },
+    "wrist_lag_frames": 1.76,
+    "wrist_peak_ratio": 2.779,
+    "err_all": 0.2061
+   },
+   "report": {
+    "shoulders": {
+     "err": 0.1444,
+     "jitter": 0.0428,
+     "jitter_mediapipe": 0.0041,
+     "side_ok": 0.7618
+    },
+    "elbows": {
+     "err": 0.3486,
+     "jitter": 0.1023,
+     "jitter_mediapipe": 0.0108,
+     "side_ok": 0.5799
+    },
+    "wrists": {
+     "err": 0.3536,
+     "jitter": 0.1199,
+     "jitter_mediapipe": 0.0151,
+     "side_ok": 0.7639
+    },
+    "hips": {
+     "err": 0.1085,
+     "jitter": 0.0565,
+     "jitter_mediapipe": 0.0045,
+     "side_ok": 0.7396
+    },
+    "wrist_lag_frames": 1.8,
+    "wrist_peak_ratio": 3.994,
+    "err_all": 0.2322
+   }
+  },
+  "ema": {
+   "params_chosen_on_select": {
+    "a": 0.8
+   },
+   "select": {
+    "shoulders": {
+     "err": 0.1458,
+     "jitter": 0.0437,
+     "jitter_mediapipe": 0.0049,
+     "side_ok": 0.8957
+    },
+    "elbows": {
+     "err": 0.3258,
+     "jitter": 0.0936,
+     "jitter_mediapipe": 0.0114,
+     "side_ok": 0.693
+    },
+    "wrists": {
+     "err": 0.3449,
+     "jitter": 0.072,
+     "jitter_mediapipe": 0.0168,
+     "side_ok": 0.8002
+    },
+    "hips": {
+     "err": 0.0857,
+     "jitter": 0.0318,
+     "jitter_mediapipe": 0.0043,
+     "side_ok": 0.8742
+    },
+    "wrist_lag_frames": 1.75,
+    "wrist_peak_ratio": 2.12,
+    "err_all": 0.213
+   },
+   "report": {
+    "shoulders": {
+     "err": 0.1484,
+     "jitter": 0.037,
+     "jitter_mediapipe": 0.0041,
+     "side_ok": 0.7619
+    },
+    "elbows": {
+     "err": 0.3845,
+     "jitter": 0.0861,
+     "jitter_mediapipe": 0.0108,
+     "side_ok": 0.5802
+    },
+    "wrists": {
+     "err": 0.3651,
+     "jitter": 0.0974,
+     "jitter_mediapipe": 0.0151,
+     "side_ok": 0.766
+    },
+    "hips": {
+     "err": 0.1067,
+     "jitter": 0.0433,
+     "jitter_mediapipe": 0.0045,
+     "side_ok": 0.7403
+    },
+    "wrist_lag_frames": 1.71,
+    "wrist_peak_ratio": 3.015,
+    "err_all": 0.2419
+   }
+  },
+  "one_euro": {
+   "params_chosen_on_select": {
+    "min_cutoff": 4.0,
+    "beta": 3.0
+   },
+   "select": {
+    "shoulders": {
+     "err": 0.1452,
+     "jitter": 0.0351,
+     "jitter_mediapipe": 0.0049,
+     "side_ok": 0.8948
+    },
+    "elbows": {
+     "err": 0.3246,
+     "jitter": 0.0832,
+     "jitter_mediapipe": 0.0114,
+     "side_ok": 0.6931
+    },
+    "wrists": {
+     "err": 0.3434,
+     "jitter": 0.0628,
+     "jitter_mediapipe": 0.0168,
+     "side_ok": 0.8001
+    },
+    "hips": {
+     "err": 0.0847,
+     "jitter": 0.0255,
+     "jitter_mediapipe": 0.0043,
+     "side_ok": 0.8739
+    },
+    "wrist_lag_frames": 1.73,
+    "wrist_peak_ratio": 2.243,
+    "err_all": 0.2115
+   },
+   "report": {
+    "shoulders": {
+     "err": 0.1477,
+     "jitter": 0.0301,
+     "jitter_mediapipe": 0.0041,
+     "side_ok": 0.7615
+    },
+    "elbows": {
+     "err": 0.3768,
+     "jitter": 0.0765,
+     "jitter_mediapipe": 0.0108,
+     "side_ok": 0.5799
+    },
+    "wrists": {
+     "err": 0.3623,
+     "jitter": 0.0886,
+     "jitter_mediapipe": 0.0151,
+     "side_ok": 0.7657
+    },
+    "hips": {
+     "err": 0.1064,
+     "jitter": 0.0357,
+     "jitter_mediapipe": 0.0045,
+     "side_ok": 0.7405
+    },
+    "wrist_lag_frames": 1.78,
+    "wrist_peak_ratio": 3.282,
+    "err_all": 0.2404
+   }
+  },
+  "kalman_cv": {
+   "params_chosen_on_select": {
+    "q": 1000.0,
+    "r": 0.5
+   },
+   "select": {
+    "shoulders": {
+     "err": 0.1447,
+     "jitter": 0.0538,
+     "jitter_mediapipe": 0.0049,
+     "side_ok": 0.895
+    },
+    "elbows": {
+     "err": 0.3181,
+     "jitter": 0.1193,
+     "jitter_mediapipe": 0.0114,
+     "side_ok": 0.6932
+    },
+    "wrists": {
+     "err": 0.3414,
+     "jitter": 0.0885,
+     "jitter_mediapipe": 0.0168,
+     "side_ok": 0.7983
+    },
+    "hips": {
+     "err": 0.0876,
+     "jitter": 0.0389,
+     "jitter_mediapipe": 0.0043,
+     "side_ok": 0.8733
+    },
+    "wrist_lag_frames": 1.78,
+    "wrist_peak_ratio": 2.496,
+    "err_all": 0.2082
+   },
+   "report": {
+    "shoulders": {
+     "err": 0.1461,
+     "jitter": 0.0454,
+     "jitter_mediapipe": 0.0041,
+     "side_ok": 0.762
+    },
+    "elbows": {
+     "err": 0.3616,
+     "jitter": 0.1086,
+     "jitter_mediapipe": 0.0108,
+     "side_ok": 0.58
+    },
+    "wrists": {
+     "err": 0.3561,
+     "jitter": 0.122,
+     "jitter_mediapipe": 0.0151,
+     "side_ok": 0.7647
+    },
+    "hips": {
+     "err": 0.1083,
+     "jitter": 0.0548,
+     "jitter_mediapipe": 0.0045,
+     "side_ok": 0.7394
+    },
+    "wrist_lag_frames": 1.75,
+    "wrist_peak_ratio": 3.521,
+    "err_all": 0.2353
+   }
+  },
+  "gate+none": {
+   "params_chosen_on_select": {
+    "g": 0.6
+   },
+   "select": {
+    "shoulders": {
+     "err": 0.1439,
+     "jitter": 0.0496,
+     "jitter_mediapipe": 0.0049,
+     "side_ok": 0.8996
+    },
+    "elbows": {
+     "err": 0.3089,
+     "jitter": 0.091,
+     "jitter_mediapipe": 0.0114,
+     "side_ok": 0.7083
+    },
+    "wrists": {
+     "err": 0.3402,
+     "jitter": 0.0727,
+     "jitter_mediapipe": 0.0168,
+     "side_ok": 0.8085
+    },
+    "hips": {
+     "err": 0.0874,
+     "jitter": 0.0397,
+     "jitter_mediapipe": 0.0043,
+     "side_ok": 0.8734
+    },
+    "wrist_lag_frames": 1.85,
+    "wrist_peak_ratio": 2.071,
+    "err_all": 0.2049
+   },
+   "report": {
+    "shoulders": {
+     "err": 0.1438,
+     "jitter": 0.0356,
+     "jitter_mediapipe": 0.0041,
+     "side_ok": 0.7662
+    },
+    "elbows": {
+     "err": 0.3422,
+     "jitter": 0.0757,
+     "jitter_mediapipe": 0.0108,
+     "side_ok": 0.5851
+    },
+    "wrists": {
+     "err": 0.3524,
+     "jitter": 0.102,
+     "jitter_mediapipe": 0.0151,
+     "side_ok": 0.7704
+    },
+    "hips": {
+     "err": 0.1084,
+     "jitter": 0.0563,
+     "jitter_mediapipe": 0.0045,
+     "side_ok": 0.7401
+    },
+    "wrist_lag_frames": 1.81,
+    "wrist_peak_ratio": 3.089,
+    "err_all": 0.2306
+   }
+  },
+  "gate+ema": {
+   "params_chosen_on_select": {
+    "a": 0.8,
+    "g": 0.6
+   },
+   "select": {
+    "shoulders": {
+     "err": 0.1443,
+     "jitter": 0.0395,
+     "jitter_mediapipe": 0.0049,
+     "side_ok": 0.8999
+    },
+    "elbows": {
+     "err": 0.3135,
+     "jitter": 0.0719,
+     "jitter_mediapipe": 0.0114,
+     "side_ok": 0.7085
+    },
+    "wrists": {
+     "err": 0.343,
+     "jitter": 0.0589,
+     "jitter_mediapipe": 0.0168,
+     "side_ok": 0.8106
+    },
+    "hips": {
+     "err": 0.0857,
+     "jitter": 0.0318,
+     "jitter_mediapipe": 0.0043,
+     "side_ok": 0.8744
+    },
+    "wrist_lag_frames": 1.86,
+    "wrist_peak_ratio": 1.667,
+    "err_all": 0.2071
+   },
+   "report": {
+    "shoulders": {
+     "err": 0.1461,
+     "jitter": 0.0302,
+     "jitter_mediapipe": 0.0041,
+     "side_ok": 0.7663
+    },
+    "elbows": {
+     "err": 0.3612,
+     "jitter": 0.0628,
+     "jitter_mediapipe": 0.0108,
+     "side_ok": 0.5845
+    },
+    "wrists": {
+     "err": 0.3605,
+     "jitter": 0.081,
+     "jitter_mediapipe": 0.0151,
+     "side_ok": 0.7711
+    },
+    "hips": {
+     "err": 0.1067,
+     "jitter": 0.0431,
+     "jitter_mediapipe": 0.0045,
+     "side_ok": 0.7407
+    },
+    "wrist_lag_frames": 1.77,
+    "wrist_peak_ratio": 2.49,
+    "err_all": 0.2367
+   }
+  },
+  "gate+one_euro": {
+   "params_chosen_on_select": {
+    "min_cutoff": 1.0,
+    "beta": 3.0,
+    "g": 0.6
+   },
+   "select": {
+    "shoulders": {
+     "err": 0.1426,
+     "jitter": 0.02,
+     "jitter_mediapipe": 0.0049,
+     "side_ok": 0.8974
+    },
+    "elbows": {
+     "err": 0.3134,
+     "jitter": 0.045,
+     "jitter_mediapipe": 0.0114,
+     "side_ok": 0.7084
+    },
+    "wrists": {
+     "err": 0.3421,
+     "jitter": 0.0342,
+     "jitter_mediapipe": 0.0168,
+     "side_ok": 0.8103
+    },
+    "hips": {
+     "err": 0.0832,
+     "jitter": 0.0157,
+     "jitter_mediapipe": 0.0043,
+     "side_ok": 0.8745
+    },
+    "wrist_lag_frames": 1.81,
+    "wrist_peak_ratio": 1.623,
+    "err_all": 0.2054
+   },
+   "report": {
+    "shoulders": {
+     "err": 0.1446,
+     "jitter": 0.0165,
+     "jitter_mediapipe": 0.0041,
+     "side_ok": 0.765
+    },
+    "elbows": {
+     "err": 0.3581,
+     "jitter": 0.0398,
+     "jitter_mediapipe": 0.0108,
+     "side_ok": 0.5843
+    },
+    "wrists": {
+     "err": 0.36,
+     "jitter": 0.0567,
+     "jitter_mediapipe": 0.0151,
+     "side_ok": 0.7709
+    },
+    "hips": {
+     "err": 0.1061,
+     "jitter": 0.0228,
+     "jitter_mediapipe": 0.0045,
+     "side_ok": 0.7441
+    },
+    "wrist_lag_frames": 1.78,
+    "wrist_peak_ratio": 2.561,
+    "err_all": 0.235
+   }
+  },
+  "gate+kalman_cv": {
+   "params_chosen_on_select": {
+    "q": 1000.0,
+    "r": 0.5,
+    "g": 0.6
+   },
+   "select": {
+    "shoulders": {
+     "err": 0.1436,
+     "jitter": 0.0489,
+     "jitter_mediapipe": 0.0049,
+     "side_ok": 0.8998
+    },
+    "elbows": {
+     "err": 0.3086,
+     "jitter": 0.088,
+     "jitter_mediapipe": 0.0114,
+     "side_ok": 0.7081
+    },
+    "wrists": {
+     "err": 0.3405,
+     "jitter": 0.0705,
+     "jitter_mediapipe": 0.0168,
+     "side_ok": 0.8089
+    },
+    "hips": {
+     "err": 0.0876,
+     "jitter": 0.0388,
+     "jitter_mediapipe": 0.0043,
+     "side_ok": 0.8735
+    },
+    "wrist_lag_frames": 1.94,
+    "wrist_peak_ratio": 1.933,
+    "err_all": 0.2045
+   },
+   "report": {
+    "shoulders": {
+     "err": 0.1446,
+     "jitter": 0.0384,
+     "jitter_mediapipe": 0.0041,
+     "side_ok": 0.7663
+    },
+    "elbows": {
+     "err": 0.3447,
+     "jitter": 0.078,
+     "jitter_mediapipe": 0.0108,
+     "side_ok": 0.5848
+    },
+    "wrists": {
+     "err": 0.3525,
+     "jitter": 0.1004,
+     "jitter_mediapipe": 0.0151,
+     "side_ok": 0.7707
+    },
+    "hips": {
+     "err": 0.1082,
+     "jitter": 0.0546,
+     "jitter_mediapipe": 0.0045,
+     "side_ok": 0.7399
+    },
+    "wrist_lag_frames": 1.78,
+    "wrist_peak_ratio": 2.871,
+    "err_all": 0.2307
+   }
+  }
+ }
+}

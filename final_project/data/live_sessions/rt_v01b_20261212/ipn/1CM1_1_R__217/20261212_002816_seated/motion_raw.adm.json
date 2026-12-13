@@ -1,0 +1,65 @@
+{
+ "format": "access-dance-motion/0.1",
+ "joints": [
+  "nose",
+  "l_eye",
+  "r_eye",
+  "l_ear",
+  "r_ear",
+  "l_shoulder",
+  "r_shoulder",
+  "l_elbow",
+  "r_elbow",
+  "l_wrist",
+  "r_wrist",
+  "l_hip",
+  "r_hip",
+  "l_knee",
+  "r_knee",
+  "l_ankle",
+  "r_ankle"
+ ],
+ "posture": "seated",
+ "source": "20261212_002816_seated",
+ "origin": "mediapipe_world_live",
+ "fps": 30.0,
+ "frames": 450,
+ "tracked": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "music": {},
+ "chair": {},
+ "labels": [],
+ "provenance": {
+  "source_type": "public_dataset",
+  "rights": "IPN Hand CC BY 4.0 (Benitez-Garcia et al., ICPR 2020)",
+  "allowed_use": "research",
+  "consent": null
+ },
+ "meta": {
+  "live": {
+   "frame_mode": "shoulders",
+   "one_euro": [
+    0.5,
+    5.0
+   ],
+   "post_ms_median": 0.4156500017415965
+  }
+ }
+}

@@ -29,7 +29,7 @@ Run (PC, conda env ai_ml_final), from research_foundation/data_rebuild:
   python rgb_operator_study.py work/<data dir> work/<new out dir> --steps 3000 --seeds 416 417
 Smoke test without data (CPU):  python rgb_operator_study.py --synthetic smoke_out --steps 20 --device cpu
 """
-import argparse, json, math, time
+import argparse, json, math, re, sys, time
 from pathlib import Path
 import numpy as np
 import torch
@@ -57,42 +57,162 @@ def hex_sites():
 
 import sys as _sys
 _sys.path.insert(0, str(Path(__file__).resolve().parents[1]))     # research_foundation/ -> import hpm
-from hpm.ops import (TapConv, DiffOp, SampledOp, SQ9, SQ7, HEX7, SQ9_F, SQ7_F, HEX_UNIT7)  # noqa: E402
+from hpm.ops import (TapConv, DiffOp, SampledOp, SQ9, SQ7, HEX7, SQ9_F, SQ7_F, HEX_UNIT7, CIRCLE9, TRI4)  # noqa: E402
+
+
+def parse_arch(kind):
+    """E-V38 (2026-12-13): optional architecture suffix after the width.
+        'FD@64x4'   width 64, 4 operator layers on the 32x32 lattice (residual, with GroupNorm)
+        'FD@64x4u'  the same plus a coarse context path: the same operator on 16x16 and 8x8 copies of the features,
+                    added back before the 32x32 layers, so a site can use the whole person (raised / extended arms)
+    Returns (operator, width, depth or None, context).  Without a suffix nothing changes: depth None means the
+    original 2 layers (3 for A3) without residuals, and every earlier checkpoint loads and computes exactly as before."""
+    base, _, rest = kind.partition("@")
+    if not rest:
+        return base, 40, None, False
+    m = re.fullmatch(r"(\d+)(?:x(\d+))?(u?)", rest)
+    if not m:
+        raise ValueError(f"kind must look like FD, FD@48, FD@64x4 or FD@64x4u: {kind}")
+    w = int(m.group(1))
+    if w % 4:
+        raise ValueError(f"width must be a multiple of 4: {kind}")
+    depth = int(m.group(2)) if m.group(2) else None
+    if depth is not None and not 1 <= depth <= 12:
+        raise ValueError(f"depth must be 1..12: {kind}")
+    return base, w, depth, bool(m.group(3))
+
+
+def parse_kind(kind):
+    """'FD' -> ('FD', 40);  'FD@48' -> ('FD', 48): same operator with a different channel width (E-V16
+    parameter-matched controls).  Width must be a multiple of 4.  (An E-V38 suffix such as 'x4u' is read by parse_arch.)"""
+    base, w, _, _ = parse_arch(kind)
+    return base, w
+
+
+def gn_groups(c):
+    """GroupNorm groups for width c: the divisor whose group size is closest to 8 channels
+    (40 -> 5 groups as in all earlier runs; 32 -> 4; 52 -> 13 groups of 4)."""
+    return min((g for g in range(1, c + 1) if c % g == 0), key=lambda g: (abs(c // g - 8), g))
+
+
+TAPS_JSON = None          # set by --taps-json (E-V18s MF6 / MR6): per-seed, per-layer tap statistics of FB6
+_BUILD = {"layer": 0}
+
+
+def random_taps(R):
+    """E-V18s RS6: centre tap + 8 taps uniform in [-R, R]^2, drawn ONCE from the run seed (torch.initial_seed(),
+    set by train() right before build_net), never learned.  Stored in the op's 'base' buffer -> in the ckpt."""
+    g = torch.Generator().manual_seed(int(torch.initial_seed()) * 31 + _BUILD["layer"])
+    _BUILD["layer"] += 1
+    t = (torch.rand(8, 2, generator=g) * 2 - 1) * R
+    return [(0.0, 0.0)] + [tuple(map(float, v)) for v in t]
+
+
+def learned_taps(key):
+    """E-V18s: fixed taps taken from the trained FB6 of the SAME seed (tap_stats.py on TRAIN crops):
+    'mean_xy'    each tap at the mean learned offset vector (where the taps go on average)
+    'dir_x_dist' each tap along its mean direction at its mean distance (matches the learned reach)"""
+    if TAPS_JSON is None:
+        raise ValueError("MF6/MR6 need --taps-json (from tap_stats.py)")
+    stats = json.loads(Path(TAPS_JSON).read_text())
+    stats = stats.get("stats", stats)
+    seed = str(int(torch.initial_seed()))
+    layer = _BUILD["layer"]; _BUILD["layer"] += 1
+    return [tuple(v) for v in stats[seed][str(layer)][key]]
 
 
 class OperatorNet(nn.Module):
     def __init__(self, kind):
         super().__init__()
         self.kind = kind
+        _BUILD["layer"] = 0                   # per-layer taps (RS6 / MF6 / MR6) are numbered from 0 in every net
+        kind, c = parse_kind(kind)
+        _, _, depth, context = parse_arch(self.kind)          # E-V38 suffix; (None, False) for every earlier kind
+        self.width = c
         self.stem = nn.Sequential(nn.Conv2d(3, 24, 5, 2, 2), nn.GroupNorm(4, 24), nn.SiLU(),
-                                  nn.Conv2d(24, 40, 3, 2, 1), nn.GroupNorm(5, 40), nn.SiLU())
+                                  nn.Conv2d(24, c, 3, 2, 1), nn.GroupNorm(gn_groups(c), c), nn.SiLU())
         self.hex = kind in ("C", "E")
-        make = {"A": lambda: TapConv(40, SQ9, False), "B": lambda: TapConv(40, SQ7, False),
-                "C": lambda: TapConv(40, HEX7, True), "D": lambda: DiffOp(40, SQ9, False),
-                "E": lambda: DiffOp(40, HEX7, True),
-                "F": lambda: SampledOp(40, SQ9_F, "free"),            # deformable conv v1 (existing)
-                "A3": lambda: TapConv(40, SQ9, False),                # E-V2: deeper/wider control (params ~= F)
-                "F7": lambda: SampledOp(40, SQ7_F, "free"),           # E-V2: deformable, 7 taps
-                "FD": lambda: SampledOp(40, SQ9_F, "free", diff=True),  # E-V2: deformable + gated difference (ours)
-                "F0": lambda: SampledOp(40, SQ9_F, "fixed"),          # E-V3: F's sampling code, positions fixed
-                "DH": lambda: SampledOp(40, HEX_UNIT7, "affine"),     # E-V3: Dynamic Hexagonal, structured (ours)
-                "DHF": lambda: SampledOp(40, HEX_UNIT7, "free"),      # E-V3: hexagon start, free offsets (deformable)
-                "DHD": lambda: SampledOp(40, HEX_UNIT7, "affine", diff=True),
-                "AD2": lambda: SampledOp(40, [(2 * x, 2 * y) for x, y in SQ9_F], "fixed"),   # E-V5: dilated x2 (receptive-field control)
-                "AD4": lambda: SampledOp(40, [(4 * x, 4 * y) for x, y in SQ9_F], "fixed")}[kind]  # E-V5: dilated x4  # E-V3: DH + gated difference (ours)
-        self.ops = nn.ModuleList([make() for _ in range(3 if kind == "A3" else 2)])
-        self.sites, self.offset = nn.Conv2d(40, J, 1), nn.Conv2d(40, 2 * J, 1)
+        make = {"A": lambda: TapConv(c, SQ9, False), "B": lambda: TapConv(c, SQ7, False),
+                "C": lambda: TapConv(c, HEX7, True), "D": lambda: DiffOp(c, SQ9, False),
+                "E": lambda: DiffOp(c, HEX7, True),
+                "F": lambda: SampledOp(c, SQ9_F, "free"),            # deformable conv v1 (existing)
+                "A3": lambda: TapConv(c, SQ9, False),                # E-V2: deeper/wider control (params ~= F)
+                "F7": lambda: SampledOp(c, SQ7_F, "free"),           # E-V2: deformable, 7 taps
+                "FD": lambda: SampledOp(c, SQ9_F, "free", diff=True),  # E-V2: deformable + gated difference (ours)
+                "F0": lambda: SampledOp(c, SQ9_F, "fixed"),          # E-V3: F's sampling code, positions fixed
+                "DH": lambda: SampledOp(c, HEX_UNIT7, "affine"),     # E-V3: Dynamic Hexagonal, structured (ours)
+                "DHF": lambda: SampledOp(c, HEX_UNIT7, "free"),      # E-V3: hexagon start, free offsets (deformable)
+                "DHD": lambda: SampledOp(c, HEX_UNIT7, "affine", diff=True),
+                # E-V11 FD ablations (one change each, relative to FD)
+                "FD01": lambda: SampledOp(c, SQ9_F, "free", diff=True, gate="none"),     # no gate (linear differences)
+                "FD02": lambda: SampledOp(c, SQ9_F, "free", diff=True, gate="magdir"),   # increases / decreases apart
+                "FD04": lambda: SampledOp(c, SQ9_F, "fixed", diff=True),                 # positions fixed, gate kept
+                # E-V11 DH ablations (one change each, relative to DH = hexagon + full 2x2 deformation)
+                "DHsq": lambda: SampledOp(c, SQ9_F, "affine"),       # square start pattern
+                "DHci": lambda: SampledOp(c, CIRCLE9, "affine"),     # circle (8 + centre) start pattern
+                "DHtr": lambda: SampledOp(c, TRI4, "affine"),        # triangle (3 + centre) start pattern
+                "DHrot": lambda: SampledOp(c, HEX_UNIT7, "rot"),     # rotation only
+                "DHsc": lambda: SampledOp(c, HEX_UNIT7, "scale"),    # isotropic scale only
+                "DHrs": lambda: SampledOp(c, HEX_UNIT7, "rotscale"), # rotation + scale (no shear / anisotropy)
+                "AD2": lambda: SampledOp(c, [(2 * x, 2 * y) for x, y in SQ9_F], "fixed"),   # E-V5: dilated x2 (receptive-field control)
+                "AD4": lambda: SampledOp(c, [(4 * x, 4 * y) for x, y in SQ9_F], "fixed"),
+                # E-V17: learned vs fixed sampling inside the SAME search window [-R, R]^2 around the site.
+                # ADR = fixed 3x3 taps dilated by R (taps on the window border); FBR = learned free offsets
+                # starting from the 3x3 pattern, each limited to +-(R-1) cells, so no tap can leave [-R, R]^2.
+                "AD6": lambda: SampledOp(c, [(6 * x, 6 * y) for x, y in SQ9_F], "fixed"),
+                "FB2": lambda: SampledOp(c, SQ9_F, "free", max_off=1.0),
+                "FB4": lambda: SampledOp(c, SQ9_F, "free", max_off=3.0),
+                "FB6": lambda: SampledOp(c, SQ9_F, "free", max_off=5.0),
+                # E-V18s controls for E-V17 (window R = 6): is the gain from learned positions, extra parameters,
+                # or tap distance?
+                "AD6F": lambda: SampledOp(c, [(6 * x, 6 * y) for x, y in SQ9_F], "fixed", feat_branch=True),
+                "RS6": lambda: SampledOp(c, random_taps(6.0), "fixed"),
+                "MF6": lambda: SampledOp(c, learned_taps("mean_xy"), "fixed"),
+                "MR6": lambda: SampledOp(c, learned_taps("dir_x_dist"), "fixed")}[kind]
+        self._op_index = 0
+        self.ops = nn.ModuleList([make() for _ in range(depth or (3 if kind == "A3" else 2))])
+        self.sites, self.offset = nn.Conv2d(c, J, 1), nn.Conv2d(c, 2 * J, 1)
+        # E-V38 variants only (created after the modules above, so earlier kinds initialise exactly as before)
+        self.residual, self.context = depth is not None or context, context
+        if self.residual:
+            self.norms = nn.ModuleList([nn.GroupNorm(gn_groups(c), c) for _ in self.ops])
+        if context:
+            if self.hex:
+                raise ValueError("the context path is defined for the square lattice only")
+            down = lambda: nn.Sequential(nn.Conv2d(c, c, 3, 2, 1), nn.GroupNorm(gn_groups(c), c), nn.SiLU())
+            self.down1, self.down2 = down(), down()                      # 32x32 -> 16x16 -> 8x8
+            self.ctx1, self.ctx2 = nn.ModuleList([make(), make()]), nn.ModuleList([make(), make()])
+            self.cnorm1 = nn.ModuleList([nn.GroupNorm(gn_groups(c), c) for _ in self.ctx1])
+            self.cnorm2 = nn.ModuleList([nn.GroupNorm(gn_groups(c), c) for _ in self.ctx2])
+            self.up2, self.up1 = nn.Conv2d(c, c, 1), nn.Conv2d(c, c, 1)  # zero start: training begins from the plain net
+            for m in (self.up2, self.up1):
+                nn.init.zeros_(m.weight); nn.init.zeros_(m.bias)
         self.register_buffer("site_xy", hex_sites() if self.hex else square_sites())
         if self.hex:   # sampling grid from the 32x32 square features onto hex sites (align_corners coords)
             u = (self.site_xy - 1.5) / 4 / (W - 1) * 2 - 1
             self.register_buffer("hex_grid", u.reshape(1, HEX_ROWS, W, 2))
 
     def forward(self, image, strength=0.):
-        f = self.stem(image)
+        f1 = self.stem[:3](image)
+        self.last_stem1 = f1                       # (B,24,64,64) first stem layer, used by the Cross-Section operator
+        f = self.stem[3:](f1)
         if self.hex:
             f = F.grid_sample(f, self.hex_grid.expand(len(f), -1, -1, -1), align_corners=True)
-        for op in self.ops:
-            f = F.silu(op(f))
+        if self.context:                           # E-V38: the same operator on coarser copies, added back (whole-person context)
+            g1 = self.down1(f)
+            for op, nm in zip(self.ctx1, self.cnorm1):
+                g1 = g1 + F.silu(nm(op(g1)))
+            g2 = self.down2(g1)
+            for op, nm in zip(self.ctx2, self.cnorm2):
+                g2 = g2 + F.silu(nm(op(g2)))
+            g1 = g1 + self.up2(F.interpolate(g2, size=g1.shape[-2:], mode="bilinear", align_corners=False))
+            f = f + self.up1(F.interpolate(g1, size=f.shape[-2:], mode="bilinear", align_corners=False))
+        if self.residual:
+            for op, nm in zip(self.ops, self.norms):
+                f = f + F.silu(nm(op(f)))
+        else:
+            for op in self.ops:
+                f = F.silu(op(f))
         self.last_features = f                     # (B,40,h,w) used by selection_study.py (evidence operator)
         n = len(f)
         logits = self.sites(f).flatten(2)
@@ -148,11 +268,19 @@ def augment(x, y, rng):
     return x, y
 
 
+LEGACY_SAMPLING = False   # set by --legacy-sampling (E-V10b): use the E-V2..V9 repeat_interleave sampling path
+
+
 def build_net(kind, device):
+    _BUILD["layer"] = 0
     if kind == "A0":
         from experiment import CompetitionField          # original Square model (hpm_field_v4)
         return CompetitionField().to(device)
-    return OperatorNet(kind).to(device)
+    net = OperatorNet(kind).to(device)
+    for m in net.modules():
+        if isinstance(m, SampledOp):
+            m.legacy = LEGACY_SAMPLING
+    return net
 
 
 @torch.no_grad()
@@ -203,16 +331,23 @@ def train(kind, rows, steps, seed, device, aug=False, cosine=False, eval_every=0
 
 
 @torch.no_grad()
-def efficiency(net, device):
-    """Peak GPU memory for a 32-crop inference batch and counted FLOPs for one crop
-    (torch FlopCounterMode: matmul/conv/einsum are counted, grid_sample sampling is NOT counted)."""
+def efficiency(net, device, reps=50):
+    """Inference cost for a 32-crop float32 batch after 5 warm-up passes, synchronised timing:
+    ms per batch, crops/s, peak GPU memory; counted FLOPs for one crop (grid_sample sampling NOT counted)."""
     net.eval()
     x = torch.zeros(32, 3, 128, 128, device=device)
+    for _ in range(5):
+        net(x, 0.)
     mem = None
     if device.type == "cuda":
-        torch.cuda.reset_peak_memory_stats(device); torch.cuda.synchronize()
-        net(x, 0.); torch.cuda.synchronize()
+        torch.cuda.synchronize(); torch.cuda.reset_peak_memory_stats(device)
+    t0 = time.perf_counter()
+    for _ in range(reps):
+        net(x, 0.)
+    if device.type == "cuda":
+        torch.cuda.synchronize()
         mem = round(torch.cuda.max_memory_allocated(device) / 2 ** 20, 1)
+    ms = (time.perf_counter() - t0) * 1000 / reps
     flops = None
     try:
         from torch.utils.flop_counter import FlopCounterMode
@@ -222,7 +357,8 @@ def efficiency(net, device):
     except Exception:
         pass
     net.train()
-    return dict(peak_mem_mb_batch32=mem, mflops_per_crop_counted=flops)
+    return dict(peak_mem_mb_batch32=mem, ms_per_batch32=round(ms, 3), crops_per_s=round(32000 / ms),
+                mflops_per_crop_counted=flops, device=str(device))
 
 
 @torch.no_grad()
@@ -358,7 +494,14 @@ if __name__ == "__main__":
     ap.add_argument("--holdout-frac", type=float, default=0.0, help="E-V8: fraction of training IMAGES kept out of "
                     "backbone training as 'select_train' for selection_study.py (selectors learn only from these)")
     ap.add_argument("--save-ckpt", action="store_true", help="save final (and periodic) checkpoints under <out>/ckpt")
+    ap.add_argument("--taps-json", help="E-V18s MF6/MR6: tap statistics from tap_stats.py")
+    ap.add_argument("--legacy-sampling", action="store_true", help="E-V10b: old repeat_interleave sampling path "
+                    "(numerically the same operator; use if tests_sampling_v10b says NOT EQUIVALENT)")
+    ap.add_argument("--resume", action="store_true", help="reuse an existing out dir: skip (condition, seed) pairs "
+                    "whose results are already in operator_results.json (protocol must match)")
     a = ap.parse_args()
+    LEGACY_SAMPLING = a.legacy_sampling
+    TAPS_JSON = a.taps_json
     device = torch.device(a.device if (a.device == "cpu" or torch.cuda.is_available()) else "cpu")
     if a.synthetic:
         out = Path(a.paths[0]); train_rows = synthetic(256, 0); holdout = {"synthetic_dev": synthetic(48, 1)}
@@ -382,16 +525,29 @@ if __name__ == "__main__":
         keep = lambda r: (zlib.crc32(str(r[2]).encode()) % 1000) >= a.holdout_frac * 1000
         select_rows = [r for r in train_rows if not keep(r)]
         train_rows = [r for r in train_rows if keep(r)]
-    out.mkdir(parents=True, exist_ok=False)
+    results = []
+    if a.resume and (out / "protocol.json").is_file():
+        old_proto = json.loads((out / "protocol.json").read_text())
+        for key in ("steps", "augment", "cosine", "holdout_frac", "eval_every", "legacy_sampling"):
+            if old_proto.get(key, False if key == "legacy_sampling" else None) != getattr(a, key):
+                sys.exit(f"--resume refused: {key} differs from the existing run ({old_proto.get(key)} vs {getattr(a, key)})")
+        if (out / "operator_results.json").is_file():
+            results = json.loads((out / "operator_results.json").read_text())
+        print(f"resuming {out}: {len(results)} result rows kept", flush=True)
+    else:
+        out.mkdir(parents=True, exist_ok=False)
     (out / "protocol.json").write_text(json.dumps(dict(train_people=len(train_rows), steps=a.steps, seeds=a.seeds,
                                                        augment=a.augment, cosine=a.cosine,
                                                        conditions=conds, holdouts=sorted(holdout), device=str(device),
                                                        select_train_people=len(select_rows), holdout_frac=a.holdout_frac,
-                                                       eval_every=a.eval_every,
+                                                       eval_every=a.eval_every, legacy_sampling=a.legacy_sampling, taps_json=a.taps_json,
                                                        note="UIW is a development set in this study"), indent=1))
-    results = []
+    done_pairs = {(r["condition"], r["seed"]) for r in results}
     for seed in a.seeds:
         for kind in conds:
+            if (kind, seed) in done_pairs:
+                print(f"skip {kind} seed {seed}: already in results", flush=True)
+                continue
             ck = None
             if a.save_ckpt or a.eval_every:
                 ck = out / "ckpt" / f"{kind}_seed{seed}"; ck.mkdir(parents=True, exist_ok=True)

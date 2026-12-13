@@ -9,6 +9,8 @@ Selectors (all choose among the same top-K candidates, except S1):
   S3 geometry    tree DP: unary + learned pair model on the pair's geometry (offset, length, edge)
   S4 evidence    tree DP: unary + learned pair model on path evidence only (E/R on RGB and on features)
   S5 geo+evid    tree DP: unary + learned pair model on geometry + path evidence      (HPM Evidence)
+  S6 cross       tree DP: unary + pair model on Cross-Section profiles only (RGB, stem 64x64, final 32x32)
+  S7 geo+cross   tree DP: unary + geometry + Cross-Section   (S7r: RGB profiles only, S7s: stem profiles only)
 Pair models and the weight lam are fitted ONLY on 'select_train' (training images held out from the
 backbone by --holdout-frac in rgb_operator_study.py).  COCO val and UIW are never used for fitting;
 UIW stays a development set.
@@ -30,7 +32,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 sys.path.insert(0, str(HERE))
 import rgb_operator_study as R                       # noqa: E402
-from hpm.evidence import path_evidence, Grid          # noqa: E402
+from hpm.evidence import path_evidence, cross_section, Grid   # noqa: E402
 from hpm.selection import TREE, tree_dp               # noqa: E402
 
 SCALE = 128 / 1.25                                     # person box max side in crop px
@@ -58,7 +60,10 @@ def candidate_pack(net, rows, device, K):
             geo = torch.cat([d, d.norm(dim=-1, keepdim=True)], -1)
             Ef, Rf = path_evidence(net.last_features, p, q, Grid("features"))
             Er, Rr = path_evidence(x, p, q, Grid("rgb"))
-            feats.append(torch.cat([geo, torch.stack([Ef, Rf, Er, Rr], -1)], -1))    # (B,K*K,7)
+            cs = torch.cat([cross_section(x, p, q, Grid("rgb"), raw_edges=True),                  # 7
+                            cross_section(net.last_stem1, p, q, Grid("stem1")),                   # 6
+                            cross_section(net.last_features, p, q, Grid("features"))], -1)        # 6
+            feats.append(torch.cat([geo, torch.stack([Ef, Rf, Er, Rr], -1), cs], -1))    # (B,K*K,7+19)
         out["pos"].append(pk.cpu()); out["unary"].append(u.cpu()); out["soft"].append(soft.cpu())
         out["feat"].append(torch.stack(feats, 1).cpu())                       # (B,E,K*K,7)
     return {k: torch.cat(v).numpy() for k, v in out.items()}
@@ -153,10 +158,15 @@ def run_one(net, sets, device, K, seed):
     lab = np.stack([(c[:, a][:, :, None] & c[:, b][:, None]).reshape(len(c), -1) for a, b in TREE], 1)  # (N,E,K*K)
     feat_sel = sel["feat"]
     geo, evid = [0, 1, 2], [3, 4, 5, 6]
+    cross = list(range(7, 26))                         # RGB 7-13, stem1 14-19, final features 20-25
     models = {"S2_length": length_prior(feat_sel, lab),
               "S3_geometry": PairModel(geo).fit(feat_sel, lab, seed).potential,
               "S4_evidence": PairModel(evid, hidden=0).fit(feat_sel, lab, seed).potential,
-              "S5_geo_evidence": PairModel(geo + evid).fit(feat_sel, lab, seed).potential}
+              "S5_geo_evidence": PairModel(geo + evid).fit(feat_sel, lab, seed).potential,
+              "S6_cross": PairModel(cross).fit(feat_sel, lab, seed).potential,                  # Cross-Section only
+              "S7_geo_cross": PairModel(geo + cross).fit(feat_sel, lab, seed).potential,        # geometry + Cross-Section
+              "S7r_geo_cross_rgb": PairModel(geo + cross[:7]).fit(feat_sel, lab, seed).potential,      # RGB profiles only
+              "S7s_geo_cross_stem": PairModel(geo + cross[7:13]).fit(feat_sel, lab, seed).potential}  # stem1 profiles only
     # evidence-only linear weights (interpretable: support E should be +, contradiction R should be -)
     lin = PairModel(evid, hidden=0).fit(feat_sel, lab, seed)
     w = lin.net.weight.detach().numpy()[0][:4] / lin.sd
@@ -189,6 +199,7 @@ if __name__ == "__main__":
     ap.add_argument("--K", type=int, default=16)
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--synthetic", action="store_true")
+    ap.add_argument("--tag", default="", help="suffix for selection_results<tag>.json (earlier results are kept)")
     a = ap.parse_args()
     device = torch.device(a.device if (a.device == "cpu" or torch.cuda.is_available()) else "cpu")
     run = Path(a.paths[-1])
@@ -228,4 +239,4 @@ if __name__ == "__main__":
                     + (f" (+{v['helped']}/-{v['hurt']})" if "helped" in v else "") for n, v in r.items()), flush=True)
             print(f"    lam {lam}  evidence weights (E>0 = support, R<0 = contradiction): "
                   + ", ".join(f"{k} {v:+.2f}" for k, v in w.items()), flush=True)
-            (run / "selection_results.json").write_text(json.dumps(report, indent=1))
+            (run / f"selection_results{a.tag}.json").write_text(json.dumps(report, indent=1))

@@ -1,0 +1,23 @@
+{
+ "note": "2026-12-12, run AFTER gpu_20261212_v18s.json (E-V19). E-V20a error analysis on the DEV sets only (never val1000). The val1000 evaluations are NOT in this queue: they are run by hand once (see ROADMAP 00-C).",
+ "steps": [
+  {
+   "name": "e_v20a_error_analysis_dev",
+   "minutes": 3,
+   "done_if": "work/error_analysis_v15/error_analysis.json",
+   "note": "F, FD, DHD v15 checkpoints x 3 seeds on COCO dev 64 + UIW dev: generation vs selection failure, left-right swap, occlusion, size, view",
+   "cmd": [
+    "{py}",
+    "-B",
+    "error_analysis.py",
+    "work/pose_coco5000",
+    "work/opstudy_20261211_v15",
+    "work/error_analysis_v15",
+    "--conditions",
+    "F",
+    "FD",
+    "DHD"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+"""ACCESS DANCE Studio local server.  python web\\serve.py  ->  http://localhost:8000
+Camera and screen sharing only work on https or localhost, so open the page through this, not as a file.
+Bound to 127.0.0.1: other computers on the network cannot open it."""
+import functools, http.server, pathlib, socketserver, webbrowser
+PORT = 8000
+root = pathlib.Path(__file__).resolve().parent
+handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(root))
+with socketserver.TCPServer(("127.0.0.1", PORT), handler) as httpd:
+    print(f"ACCESS DANCE Studio: http://localhost:{PORT}  (Ctrl+C to stop)")
+    webbrowser.open(f"http://localhost:{PORT}/")
+    httpd.serve_forever()

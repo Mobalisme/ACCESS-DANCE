@@ -1,0 +1,58 @@
+{
+ "session": "20261213_030252_seated",
+ "posture": "seated",
+ "estimator": "pose_landmarker_tasks(n=1)",
+ "source": "video:seated_choreo.mp4",
+ "files": {
+  "motion_raw": "MediaPipe estimate after the live filter (source axes)",
+  "motion_states.npz": "raw model estimate / filtered / per-joint state (observed, held, missing)",
+  "hpm_pose.npz": "OUR HPM-Pose model: 8 upper-body joints, 2D image coords 0..1, box from the MediaPipe pose; kept separate from MediaPipe"
+ },
+ "hpm": {
+  "model": "HPM-Pose FD",
+  "ckpt": "research_foundation\\data_rebuild\\work\\ev35_adapt\\ckpt\\FD_seed417_adapt\\final.pt",
+  "device": "cuda",
+  "select": "track",
+  "box": "full",
+  "select_settings": {
+   "method": "E-V30 modes + E-V32 limb calibration + E-V31 contact-aware tracking",
+   "kappa": 4.0,
+   "beta": 10.0,
+   "limb_calibration": true,
+   "checkpoints_pooled": 1,
+   "evaluation": "development evaluation on UTD-MHAD only (EXPERIMENTS E-V31/E-V32); left/right target 0.98 not reached"
+  },
+  "filter": {
+   "method": "outlier gate + One-Euro (E-V28 choice D)",
+   "min_cutoff": 1.0,
+   "beta": 0.3,
+   "gate_torso": 0.6
+  },
+  "arrays": "xy = selected joints (unfiltered); xy_filtered = gate + One-Euro copy; pair_state = wrist pair 0 apart / 1 together / 2 duplicate suspected",
+  "frames": 5046,
+  "median_ms": 5.829349996929523
+ },
+ "provenance": {
+  "source_type": "video_link",
+  "rights": "",
+  "allowed_use": "research",
+  "consent": null
+ },
+ "video_saved": true,
+ "post_processed": true,
+ "skipped_frames(video real-time)": null,
+ "realtime_input": false,
+ "frames": 5048,
+ "median_ms": {
+  "capture": 0.16,
+  "infer": 14.01,
+  "post": 0.32,
+  "total": 14.54
+ },
+ "p95_total_ms": 15.03,
+ "effective_fps": 29.7,
+ "dropped_frames(gap>1.5x median)": null,
+ "labels_status": "unreviewed (keyboard, during capture)",
+ "machine": "Windows-10-10.0.22631-SP0",
+ "note": "keypoints and labels are model estimates; review before using as training targets"
+}

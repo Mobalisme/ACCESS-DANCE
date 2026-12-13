@@ -1,0 +1,55 @@
+{
+ "summary": {
+  "corr": {
+   "auc": 0.878,
+   "auc_slow_vs_diff": 0.795,
+   "n_slow": 82,
+   "mean_same": 0.754,
+   "mean_diff": 0.41
+  },
+  "sim@0.25": {
+   "auc": 0.907,
+   "auc_slow_vs_diff": 0.902,
+   "n_slow": 82,
+   "mean_same": 0.892,
+   "mean_diff": 0.492
+  },
+  "sim@0.5": {
+   "auc": 0.91,
+   "auc_slow_vs_diff": 0.907,
+   "n_slow": 82,
+   "mean_same": 0.906,
+   "mean_diff": 0.508
+  },
+  "sim@1.0": {
+   "auc": 0.911,
+   "auc_slow_vs_diff": 0.91,
+   "n_slow": 82,
+   "mean_same": 0.91,
+   "mean_diff": 0.513
+  },
+  "sim@1.5": {
+   "auc": 0.911,
+   "auc_slow_vs_diff": 0.91,
+   "n_slow": 82,
+   "mean_same": 0.909,
+   "mean_diff": 0.512
+  },
+  "-cost@1.5": {
+   "auc": 0.897,
+   "auc_slow_vs_diff": 0.888,
+   "n_slow": 82,
+   "mean_same": -0.1,
+   "mean_diff": -0.386
+  },
+  "sim*warp@1.5": {
+   "auc": 0.889,
+   "auc_slow_vs_diff": 0.875,
+   "n_slow": 82,
+   "mean_same": 0.549,
+   "mean_diff": 0.289
+  }
+ },
+ "n_same": 400,
+ "n_diff": 400
+}

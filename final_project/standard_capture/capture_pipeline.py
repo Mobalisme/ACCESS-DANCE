@@ -77,9 +77,6 @@ def extract(args):
     import mediapipe as mp
     reg = sessions(args.sessions)
     KEYPOINTS.mkdir(parents=True, exist_ok=True)
-    pose = mp.solutions.pose.Pose(static_image_mode=False, model_complexity=2, smooth_landmarks=True,
-                                  enable_segmentation=False, min_detection_confidence=0.5,
-                                  min_tracking_confidence=0.5)
     for name in reg:
         src = Path(args.videos) / name
         out = KEYPOINTS / (Path(name).stem + ".npz")
@@ -89,9 +86,13 @@ def extract(args):
         if not src.is_file():
             print("MISSING video", src)
             continue
+        # a new tracker per video, so smoothing never carries over from the previous video (2026-12-10)
+        pose = mp.solutions.pose.Pose(static_image_mode=False, model_complexity=2, smooth_landmarks=True,
+                                      enable_segmentation=False, min_detection_confidence=0.5,
+                                      min_tracking_confidence=0.5)
         cap = cv2.VideoCapture(str(src))
         fps = cap.get(cv2.CAP_PROP_FPS)
-        rows, times, i = [], [], 0
+        rows, times, image_xy, i = [], [], [], 0
         while True:
             ok, frame = cap.read()
             if not ok:
@@ -101,11 +102,16 @@ def extract(args):
             if res.pose_world_landmarks:
                 for j, lm in enumerate(res.pose_world_landmarks.landmark):
                     rows.append((i, j, lm.x, -lm.y, lm.z, lm.visibility))  # same sign convention as p1
+            # 2D image landmarks (normalised 0..1, y down) for the common motion format (motion_core)
+            image_xy.append([(lm.x, lm.y) for lm in res.pose_landmarks.landmark] if res.pose_landmarks
+                            else [(np.nan, np.nan)] * 33)
             times.append(t)
             i += 1
         cap.release()
+        pose.close()
         np.savez(out, data=np.asarray(rows, dtype=np.float64), frame_time_s=np.asarray(times),
-                 fps=fps, frames=i, source=str(src.name))
+                 fps=fps, frames=i, source=str(src.name),
+                 image_xy=np.asarray(image_xy, dtype=np.float32).reshape(i, 33, 2))
         detected = len({r[0] for r in rows})
         print(f"{name}: {i} frames, fps {fps:.2f}, pose detected in {detected} ({detected / max(i, 1):.0%})")
 
