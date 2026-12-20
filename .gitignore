@@ -24,3 +24,7 @@ __pycache__/
 
 # 2026-12-20 final submission: the trained models of the final pipeline are part of the repo
 !/final_project/final_pipeline/models/*.pth
+# 2026-12-20 submission: local recordings, demo exports, screen-share review frames and packed archives stay off the repo
+/final_project/data/own_recordings/
+/final_project/data/live_sessions/web_live/
+/final_project/results_final/demo/
