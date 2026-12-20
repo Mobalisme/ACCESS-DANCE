@@ -1,0 +1,1286 @@
+{
+ "environment": {
+  "python": "3.10.22",
+  "torch": "2.8.0+cu128",
+  "numpy": "1.26.4",
+  "device": "cpu"
+ },
+ "session": "20261220_B",
+ "clip": "B02_test_standing_t1",
+ "posture": "standing",
+ "frames": 4466,
+ "frames_with_pose": 4462,
+ "classes": [
+  "Clap",
+  "Arm Cross",
+  "Arm Raise",
+  "Neutral"
+ ],
+ "n_windows": 296,
+ "scoring": "see the docstring of s4_test.py",
+ "models": {
+  "baseline": {
+   "segment_acc": 0.625,
+   "n_segments": 16,
+   "segment_macro_f1": 0.529040404040404,
+   "window_acc": 0.5096153846153846,
+   "n_scored_windows": 104,
+   "window_macro_f1": 0.4428713292665626,
+   "per_class_window_recall": {
+    "Clap": 0.0,
+    "Arm Cross": 0.4583333333333333,
+    "Arm Raise": 0.5625,
+    "Neutral": 1.0
+   },
+   "confusion_windows": [
+    [
+     0,
+     12,
+     9,
+     3
+    ],
+    [
+     2,
+     11,
+     11,
+     0
+    ],
+    [
+     2,
+     6,
+     18,
+     6
+    ],
+    [
+     0,
+     0,
+     0,
+     24
+    ]
+   ],
+   "confusion_segments": [
+    [
+     0,
+     2,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "segments": [
+    {
+     "step": 1,
+     "prompt": "Neutral",
+     "start_s": 3.0,
+     "end_s": 8.0,
+     "predicted": "Neutral",
+     "confidence": 0.979,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 3,
+     "prompt": "Clap",
+     "start_s": 10.5,
+     "end_s": 15.5,
+     "predicted": "Neutral",
+     "confidence": 0.479,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": false
+    },
+    {
+     "step": 5,
+     "prompt": "Arm Cross",
+     "start_s": 18.0,
+     "end_s": 23.0,
+     "predicted": "Arm Raise",
+     "confidence": 0.895,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": false
+    },
+    {
+     "step": 7,
+     "prompt": "Clap",
+     "start_s": 25.5,
+     "end_s": 30.5,
+     "predicted": "Arm Raise",
+     "confidence": 0.68,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": false
+    },
+    {
+     "step": 9,
+     "prompt": "Arm Cross",
+     "start_s": 33.0,
+     "end_s": 38.0,
+     "predicted": "Arm Raise",
+     "confidence": 0.753,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Cross",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": false
+    },
+    {
+     "step": 11,
+     "prompt": "Arm Raise",
+     "start_s": 40.5,
+     "end_s": 46.5,
+     "predicted": "Arm Raise",
+     "confidence": 0.689,
+     "windows": 8,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Neutral",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 13,
+     "prompt": "Clap",
+     "start_s": 49.0,
+     "end_s": 54.0,
+     "predicted": "Arm Cross",
+     "confidence": 0.905,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross"
+     ],
+     "correct": false
+    },
+    {
+     "step": 15,
+     "prompt": "Arm Cross",
+     "start_s": 56.5,
+     "end_s": 61.5,
+     "predicted": "Arm Cross",
+     "confidence": 0.635,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross"
+     ],
+     "correct": true
+    },
+    {
+     "step": 17,
+     "prompt": "Neutral",
+     "start_s": 64.0,
+     "end_s": 69.0,
+     "predicted": "Neutral",
+     "confidence": 0.98,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 19,
+     "prompt": "Arm Cross",
+     "start_s": 71.5,
+     "end_s": 76.5,
+     "predicted": "Arm Cross",
+     "confidence": 0.688,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Clap",
+      "Clap"
+     ],
+     "correct": true
+    },
+    {
+     "step": 25,
+     "prompt": "Neutral",
+     "start_s": 94.0,
+     "end_s": 99.0,
+     "predicted": "Neutral",
+     "confidence": 0.989,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 27,
+     "prompt": "Arm Raise",
+     "start_s": 101.5,
+     "end_s": 107.5,
+     "predicted": "Arm Raise",
+     "confidence": 0.461,
+     "windows": 8,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Cross",
+      "Neutral",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Cross",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 31,
+     "prompt": "Neutral",
+     "start_s": 117.5,
+     "end_s": 122.5,
+     "predicted": "Neutral",
+     "confidence": 0.985,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 33,
+     "prompt": "Arm Raise",
+     "start_s": 125.0,
+     "end_s": 131.0,
+     "predicted": "Arm Raise",
+     "confidence": 0.435,
+     "windows": 8,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Cross",
+      "Neutral",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Cross",
+      "Neutral",
+      "Arm Cross"
+     ],
+     "correct": true
+    },
+    {
+     "step": 35,
+     "prompt": "Clap",
+     "start_s": 133.5,
+     "end_s": 138.5,
+     "predicted": "Arm Cross",
+     "confidence": 0.807,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross"
+     ],
+     "correct": false
+    },
+    {
+     "step": 37,
+     "prompt": "Arm Raise",
+     "start_s": 141.0,
+     "end_s": 147.0,
+     "predicted": "Arm Raise",
+     "confidence": 0.665,
+     "windows": 8,
+     "window_predictions": [
+      "Arm Raise",
+      "Clap",
+      "Arm Cross",
+      "Arm Raise",
+      "Arm Raise",
+      "Clap",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": true
+    }
+   ],
+   "outside_class_segments": [
+    {
+     "step": 21,
+     "prompt": "Side Reach",
+     "start_s": 79.0,
+     "end_s": 84.0,
+     "predicted": "Neutral",
+     "confidence": 0.694,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Raise",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ]
+    },
+    {
+     "step": 23,
+     "prompt": "Arm Wave",
+     "start_s": 86.5,
+     "end_s": 91.5,
+     "predicted": "Arm Raise",
+     "confidence": 0.508,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross"
+     ]
+    },
+    {
+     "step": 29,
+     "prompt": "Torso Twist",
+     "start_s": 110.0,
+     "end_s": 115.0,
+     "predicted": "Arm Raise",
+     "confidence": 0.571,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Neutral",
+      "Neutral",
+      "Arm Raise",
+      "Neutral"
+     ]
+    }
+   ],
+   "mean_confidence_class_segments": 0.7515625,
+   "mean_confidence_outside_segments": 0.591,
+   "hold_still_windows": 79,
+   "hold_still_called_neutral": 61
+  },
+  "final": {
+   "segment_acc": 0.9375,
+   "n_segments": 16,
+   "segment_macro_f1": 0.9365079365079365,
+   "window_acc": 0.9519230769230769,
+   "n_scored_windows": 104,
+   "window_macro_f1": 0.9465974225110438,
+   "per_class_window_recall": {
+    "Clap": 0.7916666666666666,
+    "Arm Cross": 1.0,
+    "Arm Raise": 1.0,
+    "Neutral": 1.0
+   },
+   "confusion_windows": [
+    [
+     19,
+     1,
+     0,
+     4
+    ],
+    [
+     0,
+     24,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     32,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     24
+    ]
+   ],
+   "confusion_segments": [
+    [
+     3,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "segments": [
+    {
+     "step": 1,
+     "prompt": "Neutral",
+     "start_s": 3.0,
+     "end_s": 8.0,
+     "predicted": "Neutral",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 3,
+     "prompt": "Clap",
+     "start_s": 10.5,
+     "end_s": 15.5,
+     "predicted": "Neutral",
+     "confidence": 0.657,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Clap",
+      "Clap"
+     ],
+     "correct": false
+    },
+    {
+     "step": 5,
+     "prompt": "Arm Cross",
+     "start_s": 18.0,
+     "end_s": 23.0,
+     "predicted": "Arm Cross",
+     "confidence": 0.946,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross"
+     ],
+     "correct": true
+    },
+    {
+     "step": 7,
+     "prompt": "Clap",
+     "start_s": 25.5,
+     "end_s": 30.5,
+     "predicted": "Clap",
+     "confidence": 0.985,
+     "windows": 6,
+     "window_predictions": [
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap"
+     ],
+     "correct": true
+    },
+    {
+     "step": 9,
+     "prompt": "Arm Cross",
+     "start_s": 33.0,
+     "end_s": 38.0,
+     "predicted": "Arm Cross",
+     "confidence": 0.987,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross"
+     ],
+     "correct": true
+    },
+    {
+     "step": 11,
+     "prompt": "Arm Raise",
+     "start_s": 40.5,
+     "end_s": 46.5,
+     "predicted": "Arm Raise",
+     "confidence": 0.996,
+     "windows": 8,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": true
+    },
+    {
+     "step": 13,
+     "prompt": "Clap",
+     "start_s": 49.0,
+     "end_s": 54.0,
+     "predicted": "Clap",
+     "confidence": 0.961,
+     "windows": 6,
+     "window_predictions": [
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap"
+     ],
+     "correct": true
+    },
+    {
+     "step": 15,
+     "prompt": "Arm Cross",
+     "start_s": 56.5,
+     "end_s": 61.5,
+     "predicted": "Arm Cross",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross"
+     ],
+     "correct": true
+    },
+    {
+     "step": 17,
+     "prompt": "Neutral",
+     "start_s": 64.0,
+     "end_s": 69.0,
+     "predicted": "Neutral",
+     "confidence": 0.995,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 19,
+     "prompt": "Arm Cross",
+     "start_s": 71.5,
+     "end_s": 76.5,
+     "predicted": "Arm Cross",
+     "confidence": 0.936,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross"
+     ],
+     "correct": true
+    },
+    {
+     "step": 25,
+     "prompt": "Neutral",
+     "start_s": 94.0,
+     "end_s": 99.0,
+     "predicted": "Neutral",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 27,
+     "prompt": "Arm Raise",
+     "start_s": 101.5,
+     "end_s": 107.5,
+     "predicted": "Arm Raise",
+     "confidence": 0.99,
+     "windows": 8,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": true
+    },
+    {
+     "step": 31,
+     "prompt": "Neutral",
+     "start_s": 117.5,
+     "end_s": 122.5,
+     "predicted": "Neutral",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 33,
+     "prompt": "Arm Raise",
+     "start_s": 125.0,
+     "end_s": 131.0,
+     "predicted": "Arm Raise",
+     "confidence": 0.95,
+     "windows": 8,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": true
+    },
+    {
+     "step": 35,
+     "prompt": "Clap",
+     "start_s": 133.5,
+     "end_s": 138.5,
+     "predicted": "Clap",
+     "confidence": 0.894,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap"
+     ],
+     "correct": true
+    },
+    {
+     "step": 37,
+     "prompt": "Arm Raise",
+     "start_s": 141.0,
+     "end_s": 147.0,
+     "predicted": "Arm Raise",
+     "confidence": 0.988,
+     "windows": 8,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": true
+    }
+   ],
+   "outside_class_segments": [
+    {
+     "step": 21,
+     "prompt": "Side Reach",
+     "start_s": 79.0,
+     "end_s": 84.0,
+     "predicted": "Arm Raise",
+     "confidence": 0.767,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ]
+    },
+    {
+     "step": 23,
+     "prompt": "Arm Wave",
+     "start_s": 86.5,
+     "end_s": 91.5,
+     "predicted": "Arm Raise",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ]
+    },
+    {
+     "step": 29,
+     "prompt": "Torso Twist",
+     "start_s": 110.0,
+     "end_s": 115.0,
+     "predicted": "Neutral",
+     "confidence": 0.922,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ]
+    }
+   ],
+   "mean_confidence_class_segments": 0.9553125,
+   "mean_confidence_outside_segments": 0.8963333333333333,
+   "hold_still_windows": 79,
+   "hold_still_called_neutral": 60
+  },
+  "hpmrel": {
+   "segment_acc": 1.0,
+   "n_segments": 16,
+   "segment_macro_f1": 1.0,
+   "window_acc": 0.9423076923076923,
+   "n_scored_windows": 104,
+   "window_macro_f1": 0.9383858020820268,
+   "per_class_window_recall": {
+    "Clap": 0.75,
+    "Arm Cross": 1.0,
+    "Arm Raise": 1.0,
+    "Neutral": 1.0
+   },
+   "confusion_windows": [
+    [
+     18,
+     0,
+     3,
+     3
+    ],
+    [
+     0,
+     24,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     32,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     24
+    ]
+   ],
+   "confusion_segments": [
+    [
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "segments": [
+    {
+     "step": 1,
+     "prompt": "Neutral",
+     "start_s": 3.0,
+     "end_s": 8.0,
+     "predicted": "Neutral",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 3,
+     "prompt": "Clap",
+     "start_s": 10.5,
+     "end_s": 15.5,
+     "predicted": "Clap",
+     "confidence": 0.445,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Clap",
+      "Clap",
+      "Clap"
+     ],
+     "correct": true
+    },
+    {
+     "step": 5,
+     "prompt": "Arm Cross",
+     "start_s": 18.0,
+     "end_s": 23.0,
+     "predicted": "Arm Cross",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross"
+     ],
+     "correct": true
+    },
+    {
+     "step": 7,
+     "prompt": "Clap",
+     "start_s": 25.5,
+     "end_s": 30.5,
+     "predicted": "Clap",
+     "confidence": 0.891,
+     "windows": 6,
+     "window_predictions": [
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap"
+     ],
+     "correct": true
+    },
+    {
+     "step": 9,
+     "prompt": "Arm Cross",
+     "start_s": 33.0,
+     "end_s": 38.0,
+     "predicted": "Arm Cross",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross"
+     ],
+     "correct": true
+    },
+    {
+     "step": 11,
+     "prompt": "Arm Raise",
+     "start_s": 40.5,
+     "end_s": 46.5,
+     "predicted": "Arm Raise",
+     "confidence": 0.999,
+     "windows": 8,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": true
+    },
+    {
+     "step": 13,
+     "prompt": "Clap",
+     "start_s": 49.0,
+     "end_s": 54.0,
+     "predicted": "Clap",
+     "confidence": 0.624,
+     "windows": 6,
+     "window_predictions": [
+      "Clap",
+      "Arm Raise",
+      "Arm Raise",
+      "Clap",
+      "Clap",
+      "Clap"
+     ],
+     "correct": true
+    },
+    {
+     "step": 15,
+     "prompt": "Arm Cross",
+     "start_s": 56.5,
+     "end_s": 61.5,
+     "predicted": "Arm Cross",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross"
+     ],
+     "correct": true
+    },
+    {
+     "step": 17,
+     "prompt": "Neutral",
+     "start_s": 64.0,
+     "end_s": 69.0,
+     "predicted": "Neutral",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 19,
+     "prompt": "Arm Cross",
+     "start_s": 71.5,
+     "end_s": 76.5,
+     "predicted": "Arm Cross",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross",
+      "Arm Cross"
+     ],
+     "correct": true
+    },
+    {
+     "step": 25,
+     "prompt": "Neutral",
+     "start_s": 94.0,
+     "end_s": 99.0,
+     "predicted": "Neutral",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 27,
+     "prompt": "Arm Raise",
+     "start_s": 101.5,
+     "end_s": 107.5,
+     "predicted": "Arm Raise",
+     "confidence": 1.0,
+     "windows": 8,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": true
+    },
+    {
+     "step": 31,
+     "prompt": "Neutral",
+     "start_s": 117.5,
+     "end_s": 122.5,
+     "predicted": "Neutral",
+     "confidence": 1.0,
+     "windows": 6,
+     "window_predictions": [
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral",
+      "Neutral"
+     ],
+     "correct": true
+    },
+    {
+     "step": 33,
+     "prompt": "Arm Raise",
+     "start_s": 125.0,
+     "end_s": 131.0,
+     "predicted": "Arm Raise",
+     "confidence": 1.0,
+     "windows": 8,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": true
+    },
+    {
+     "step": 35,
+     "prompt": "Clap",
+     "start_s": 133.5,
+     "end_s": 138.5,
+     "predicted": "Clap",
+     "confidence": 0.83,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Raise",
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap"
+     ],
+     "correct": true
+    },
+    {
+     "step": 37,
+     "prompt": "Arm Raise",
+     "start_s": 141.0,
+     "end_s": 147.0,
+     "predicted": "Arm Raise",
+     "confidence": 1.0,
+     "windows": 8,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ],
+     "correct": true
+    }
+   ],
+   "outside_class_segments": [
+    {
+     "step": 21,
+     "prompt": "Side Reach",
+     "start_s": 79.0,
+     "end_s": 84.0,
+     "predicted": "Arm Raise",
+     "confidence": 0.788,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ]
+    },
+    {
+     "step": 23,
+     "prompt": "Arm Wave",
+     "start_s": 86.5,
+     "end_s": 91.5,
+     "predicted": "Arm Raise",
+     "confidence": 0.998,
+     "windows": 6,
+     "window_predictions": [
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ]
+    },
+    {
+     "step": 29,
+     "prompt": "Torso Twist",
+     "start_s": 110.0,
+     "end_s": 115.0,
+     "predicted": "Arm Raise",
+     "confidence": 0.517,
+     "windows": 6,
+     "window_predictions": [
+      "Clap",
+      "Arm Raise",
+      "Clap",
+      "Arm Raise",
+      "Arm Raise",
+      "Arm Raise"
+     ]
+    }
+   ],
+   "mean_confidence_class_segments": 0.9243125,
+   "mean_confidence_outside_segments": 0.7676666666666666,
+   "hold_still_windows": 79,
+   "hold_still_called_neutral": 46
+  }
+ }
+}

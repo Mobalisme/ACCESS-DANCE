@@ -1,0 +1,144 @@
+{
+ "environment": {
+  "python": "3.13.18",
+  "torch": "2.16.0+cu132",
+  "numpy": "2.5.3",
+  "device": "cpu"
+ },
+ "session": "20261220_A",
+ "classes": [
+  "Clap",
+  "Arm Cross",
+  "Arm Raise",
+  "Neutral"
+ ],
+ "span_s": 2.0,
+ "centre_margin_s": 1.0,
+ "stride_s": 0.5,
+ "lead_s": 0.5,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "split": "leave one video per class out (5 folds: the five ways each class was performed)",
+ "n_windows": 190,
+ "n_videos": 20,
+ "windows_per_class": {
+  "Clap": 40,
+  "Arm Cross": 40,
+  "Arm Raise": 70,
+  "Neutral": 40
+ },
+ "results": {
+  "rel": {
+   "window_acc": 0.9,
+   "macro_f1": 0.8882122109798792,
+   "window_acc_per_seed": [
+    0.8789473684210526,
+    0.8894736842105263,
+    0.8947368421052632
+   ],
+   "window_acc_seed_mean": 0.887719298245614,
+   "window_acc_seed_std": 0.006564311204866585,
+   "acc_per_fold": [
+    0.9210526315789473,
+    0.6842105263157895,
+    1.0,
+    0.8947368421052632,
+    1.0
+   ],
+   "per_class_recall": {
+    "Clap": 0.7,
+    "Arm Cross": 0.925,
+    "Arm Raise": 0.9428571428571428,
+    "Neutral": 1.0
+   },
+   "video_acc": 0.9,
+   "videos_wrong": [
+    "A09_clap_slow_big_t1 -> Arm Cross",
+    "A17_clap_turned_left_t1 -> Neutral"
+   ],
+   "confusion": [
+    [
+     28,
+     8,
+     0,
+     4
+    ],
+    [
+     0,
+     37,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     66,
+     4
+    ],
+    [
+     0,
+     0,
+     0,
+     40
+    ]
+   ]
+  },
+  "hpmrel": {
+   "window_acc": 0.9052631578947369,
+   "macro_f1": 0.8901162790697674,
+   "window_acc_per_seed": [
+    0.8947368421052632,
+    0.8263157894736842,
+    0.7578947368421053
+   ],
+   "window_acc_seed_mean": 0.8263157894736842,
+   "window_acc_seed_std": 0.055865555537160196,
+   "acc_per_fold": [
+    0.9473684210526315,
+    0.7368421052631579,
+    1.0,
+    0.8947368421052632,
+    0.9473684210526315
+   ],
+   "per_class_recall": {
+    "Clap": 0.7,
+    "Arm Cross": 0.925,
+    "Arm Raise": 0.9714285714285714,
+    "Neutral": 0.975
+   },
+   "video_acc": 0.95,
+   "videos_wrong": [
+    "A09_clap_slow_big_t1 -> Arm Cross"
+   ],
+   "confusion": [
+    [
+     28,
+     8,
+     0,
+     4
+    ],
+    [
+     2,
+     37,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     68,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     39
+    ]
+   ]
+  }
+ }
+}

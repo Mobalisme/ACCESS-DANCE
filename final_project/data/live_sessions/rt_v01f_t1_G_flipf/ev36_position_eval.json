@@ -1,0 +1,1521 @@
+{
+ "note": "position vs Kinect (depth-sensor estimate, joint definitions differ from COCO); gross = > 0.2 B, close = <= 0.1 B; MediaPipe vs Kinect on the same frames is the yardstick; post-hoc metric (added 2026-12-13)",
+ "sessions": {
+  "rt_v01f_t1_G_flipf": {
+   "meta": {
+    "at": "2026-12-15T16:12:03",
+    "model": "pose_landmarker_full.task",
+    "hpm_ckpt": "C:\\Users\\smsmv\\ACCESS-DANCE\\final_project\\research_foundation\\data_rebuild\\work\\ev38\\ckpt\\G\\final.pt",
+    "hpm_kind": "FD@40x2u",
+    "hpm_device": "cuda",
+    "hpm_select": "track",
+    "hpm_kappa": null,
+    "hpm_beta": null,
+    "hpm_filter": "auto",
+    "hpm_box": "full",
+    "realtime": false,
+    "note": "agreement with MediaPipe, not accuracy (no ground truth); MediaPipe on CPU, HPM on the MediaPipe box",
+    "failed": []
+   },
+   "xy": {
+    "videos": 216,
+    "all subjects": {
+     "frames": 11329,
+     "gross": [
+      0.0036,
+      0.0041,
+      0.0125,
+      0.0132,
+      0.0321,
+      0.0327,
+      0.0029,
+      0.0038
+     ],
+     "gross_mediapipe": [
+      0.0018,
+      0.0026,
+      0.002,
+      0.0058,
+      0.0124,
+      0.0167,
+      0.004,
+      0.0033
+     ],
+     "close": [
+      0.9816,
+      0.985,
+      0.9177,
+      0.9406,
+      0.636,
+      0.5715,
+      0.9832,
+      0.9849
+     ],
+     "close_mediapipe": [
+      0.986,
+      0.9888,
+      0.9508,
+      0.9527,
+      0.7683,
+      0.7991,
+      0.986,
+      0.9868
+     ],
+     "median_dist": [
+      0.0311,
+      0.0356,
+      0.0607,
+      0.0599,
+      0.0868,
+      0.0949,
+      0.0149,
+      0.0135
+     ],
+     "median_dist_mediapipe": [
+      0.0257,
+      0.0255,
+      0.0584,
+      0.0531,
+      0.078,
+      0.0816,
+      0.0138,
+      0.0138
+     ],
+     "gross_all_joints": 0.0131,
+     "gross_all_joints_mediapipe": 0.0061,
+     "arms": {
+      "lwr": {
+       "n_up": 2618,
+       "n_down": 8711,
+       "gross_up": 0.0371,
+       "gross_up_mediapipe": 0.0042,
+       "gross_down": 0.0307,
+       "gross_down_mediapipe": 0.0148,
+       "elbow_gross_up": 0.0202,
+       "gross_up_wrist_was": {
+        "own_hip": 0.3402,
+        "own_elbow": 0.1546,
+        "other_wrist": 0.0103,
+        "below_shoulder": 0.7835
+       }
+      },
+      "rwr": {
+       "n_up": 796,
+       "n_down": 10533,
+       "gross_up": 0.0917,
+       "gross_up_mediapipe": 0.0075,
+       "gross_down": 0.0282,
+       "gross_down_mediapipe": 0.0174,
+       "elbow_gross_up": 0.0503,
+       "gross_up_wrist_was": {
+        "own_hip": 0.1918,
+        "own_elbow": 0.1507,
+        "other_wrist": 0.1507,
+        "below_shoulder": 0.8082
+       }
+      }
+     }
+    },
+    "subjects 1,3,5,7": {
+     "frames": 5544,
+     "gross": [
+      0.0052,
+      0.0054,
+      0.0159,
+      0.0179,
+      0.0373,
+      0.0377,
+      0.0025,
+      0.0043
+     ],
+     "gross_mediapipe": [
+      0.0029,
+      0.0038,
+      0.0032,
+      0.0071,
+      0.0135,
+      0.0206,
+      0.0052,
+      0.0049
+     ],
+     "close": [
+      0.9775,
+      0.9812,
+      0.9039,
+      0.9343,
+      0.592,
+      0.4535,
+      0.9834,
+      0.9863
+     ],
+     "close_mediapipe": [
+      0.9818,
+      0.9848,
+      0.941,
+      0.9479,
+      0.7235,
+      0.7191,
+      0.9832,
+      0.9834
+     ],
+     "median_dist": [
+      0.0336,
+      0.0383,
+      0.0642,
+      0.0649,
+      0.0918,
+      0.1024,
+      0.0154,
+      0.0131
+     ],
+     "median_dist_mediapipe": [
+      0.0272,
+      0.0282,
+      0.062,
+      0.0584,
+      0.082,
+      0.0889,
+      0.0148,
+      0.0146
+     ],
+     "gross_all_joints": 0.0158,
+     "gross_all_joints_mediapipe": 0.0076,
+     "arms": {
+      "lwr": {
+       "n_up": 1306,
+       "n_down": 4238,
+       "gross_up": 0.0467,
+       "gross_up_mediapipe": 0.0069,
+       "gross_down": 0.0345,
+       "gross_down_mediapipe": 0.0156,
+       "elbow_gross_up": 0.023,
+       "gross_up_wrist_was": {
+        "own_hip": 0.1803,
+        "own_elbow": 0.082,
+        "other_wrist": 0.0164,
+        "below_shoulder": 0.7049
+       }
+      },
+      "rwr": {
+       "n_up": 410,
+       "n_down": 5134,
+       "gross_up": 0.078,
+       "gross_up_mediapipe": 0.0024,
+       "gross_down": 0.0345,
+       "gross_down_mediapipe": 0.022,
+       "elbow_gross_up": 0.0634,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0625,
+        "own_elbow": 0.0938,
+        "other_wrist": 0.0938,
+        "below_shoulder": 0.9688
+       }
+      }
+     }
+    },
+    "subjects 2,4,6,8": {
+     "frames": 5785,
+     "gross": [
+      0.0021,
+      0.0029,
+      0.0093,
+      0.0088,
+      0.0271,
+      0.0278,
+      0.0033,
+      0.0033
+     ],
+     "gross_mediapipe": [
+      0.0007,
+      0.0016,
+      0.0009,
+      0.0047,
+      0.0113,
+      0.013,
+      0.0028,
+      0.0017
+     ],
+     "close": [
+      0.9857,
+      0.9886,
+      0.931,
+      0.9466,
+      0.6781,
+      0.6847,
+      0.9831,
+      0.9836
+     ],
+     "close_mediapipe": [
+      0.99,
+      0.9926,
+      0.9603,
+      0.9573,
+      0.8114,
+      0.8758,
+      0.9886,
+      0.99
+     ],
+     "median_dist": [
+      0.0291,
+      0.0333,
+      0.0575,
+      0.0556,
+      0.0834,
+      0.0876,
+      0.0145,
+      0.0139
+     ],
+     "median_dist_mediapipe": [
+      0.0245,
+      0.0236,
+      0.056,
+      0.0488,
+      0.0752,
+      0.0751,
+      0.0124,
+      0.013
+     ],
+     "gross_all_joints": 0.0106,
+     "gross_all_joints_mediapipe": 0.0046,
+     "arms": {
+      "lwr": {
+       "n_up": 1312,
+       "n_down": 4473,
+       "gross_up": 0.0274,
+       "gross_up_mediapipe": 0.0015,
+       "gross_down": 0.0271,
+       "gross_down_mediapipe": 0.0141,
+       "elbow_gross_up": 0.0175,
+       "gross_up_wrist_was": {
+        "own_hip": 0.6111,
+        "own_elbow": 0.2778,
+        "other_wrist": 0.0,
+        "below_shoulder": 0.9167
+       }
+      },
+      "rwr": {
+       "n_up": 386,
+       "n_down": 5399,
+       "gross_up": 0.1062,
+       "gross_up_mediapipe": 0.013,
+       "gross_down": 0.0222,
+       "gross_down_mediapipe": 0.013,
+       "elbow_gross_up": 0.0363,
+       "gross_up_wrist_was": {
+        "own_hip": 0.2927,
+        "own_elbow": 0.1951,
+        "other_wrist": 0.1951,
+        "below_shoulder": 0.6829
+       }
+      }
+     }
+    }
+   },
+   "xy_filtered": {
+    "videos": 216,
+    "all subjects": {
+     "frames": 11329,
+     "gross": [
+      0.0038,
+      0.0039,
+      0.0123,
+      0.0135,
+      0.0359,
+      0.0345,
+      0.0031,
+      0.0027
+     ],
+     "gross_mediapipe": [
+      0.0018,
+      0.0026,
+      0.002,
+      0.0058,
+      0.0124,
+      0.0167,
+      0.004,
+      0.0033
+     ],
+     "close": [
+      0.9785,
+      0.9808,
+      0.9028,
+      0.9339,
+      0.5868,
+      0.5516,
+      0.9835,
+      0.9837
+     ],
+     "close_mediapipe": [
+      0.986,
+      0.9888,
+      0.9508,
+      0.9527,
+      0.7683,
+      0.7991,
+      0.986,
+      0.9868
+     ],
+     "median_dist": [
+      0.0311,
+      0.0355,
+      0.0621,
+      0.0601,
+      0.0918,
+      0.0965,
+      0.0139,
+      0.0129
+     ],
+     "median_dist_mediapipe": [
+      0.0257,
+      0.0255,
+      0.0584,
+      0.0531,
+      0.078,
+      0.0816,
+      0.0138,
+      0.0138
+     ],
+     "gross_all_joints": 0.0137,
+     "gross_all_joints_mediapipe": 0.0061,
+     "arms": {
+      "lwr": {
+       "n_up": 2618,
+       "n_down": 8711,
+       "gross_up": 0.0428,
+       "gross_up_mediapipe": 0.0042,
+       "gross_down": 0.0339,
+       "gross_down_mediapipe": 0.0148,
+       "elbow_gross_up": 0.0191,
+       "gross_up_wrist_was": {
+        "own_hip": 0.1518,
+        "own_elbow": 0.2054,
+        "other_wrist": 0.0357,
+        "below_shoulder": 0.7143
+       }
+      },
+      "rwr": {
+       "n_up": 796,
+       "n_down": 10533,
+       "gross_up": 0.0867,
+       "gross_up_mediapipe": 0.0075,
+       "gross_down": 0.0306,
+       "gross_down_mediapipe": 0.0174,
+       "elbow_gross_up": 0.0528,
+       "gross_up_wrist_was": {
+        "own_hip": 0.1449,
+        "own_elbow": 0.2319,
+        "other_wrist": 0.087,
+        "below_shoulder": 0.7971
+       }
+      }
+     }
+    },
+    "subjects 1,3,5,7": {
+     "frames": 5544,
+     "gross": [
+      0.0058,
+      0.0054,
+      0.0164,
+      0.0184,
+      0.0417,
+      0.0395,
+      0.0031,
+      0.0032
+     ],
+     "gross_mediapipe": [
+      0.0029,
+      0.0038,
+      0.0032,
+      0.0071,
+      0.0135,
+      0.0206,
+      0.0052,
+      0.0049
+     ],
+     "close": [
+      0.9715,
+      0.9766,
+      0.8831,
+      0.9284,
+      0.5404,
+      0.4304,
+      0.9803,
+      0.9814
+     ],
+     "close_mediapipe": [
+      0.9818,
+      0.9848,
+      0.941,
+      0.9479,
+      0.7235,
+      0.7191,
+      0.9832,
+      0.9834
+     ],
+     "median_dist": [
+      0.0332,
+      0.0383,
+      0.0656,
+      0.0653,
+      0.0967,
+      0.1034,
+      0.0141,
+      0.0121
+     ],
+     "median_dist_mediapipe": [
+      0.0272,
+      0.0282,
+      0.062,
+      0.0584,
+      0.082,
+      0.0889,
+      0.0148,
+      0.0146
+     ],
+     "gross_all_joints": 0.0167,
+     "gross_all_joints_mediapipe": 0.0076,
+     "arms": {
+      "lwr": {
+       "n_up": 1306,
+       "n_down": 4238,
+       "gross_up": 0.0505,
+       "gross_up_mediapipe": 0.0069,
+       "gross_down": 0.0389,
+       "gross_down_mediapipe": 0.0156,
+       "elbow_gross_up": 0.023,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0606,
+        "own_elbow": 0.1364,
+        "other_wrist": 0.0606,
+        "below_shoulder": 0.6515
+       }
+      },
+      "rwr": {
+       "n_up": 410,
+       "n_down": 5134,
+       "gross_up": 0.078,
+       "gross_up_mediapipe": 0.0024,
+       "gross_down": 0.0364,
+       "gross_down_mediapipe": 0.022,
+       "elbow_gross_up": 0.0683,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0938,
+        "own_elbow": 0.1875,
+        "other_wrist": 0.0,
+        "below_shoulder": 0.9062
+       }
+      }
+     }
+    },
+    "subjects 2,4,6,8": {
+     "frames": 5785,
+     "gross": [
+      0.0019,
+      0.0024,
+      0.0083,
+      0.0088,
+      0.0304,
+      0.0297,
+      0.0031,
+      0.0022
+     ],
+     "gross_mediapipe": [
+      0.0007,
+      0.0016,
+      0.0009,
+      0.0047,
+      0.0113,
+      0.013,
+      0.0028,
+      0.0017
+     ],
+     "close": [
+      0.9851,
+      0.985,
+      0.9217,
+      0.9392,
+      0.6313,
+      0.6678,
+      0.9865,
+      0.9858
+     ],
+     "close_mediapipe": [
+      0.99,
+      0.9926,
+      0.9603,
+      0.9573,
+      0.8114,
+      0.8758,
+      0.9886,
+      0.99
+     ],
+     "median_dist": [
+      0.0293,
+      0.0331,
+      0.0589,
+      0.0556,
+      0.0873,
+      0.0887,
+      0.0138,
+      0.0134
+     ],
+     "median_dist_mediapipe": [
+      0.0245,
+      0.0236,
+      0.056,
+      0.0488,
+      0.0752,
+      0.0751,
+      0.0124,
+      0.013
+     ],
+     "gross_all_joints": 0.0109,
+     "gross_all_joints_mediapipe": 0.0046,
+     "arms": {
+      "lwr": {
+       "n_up": 1312,
+       "n_down": 4473,
+       "gross_up": 0.0351,
+       "gross_up_mediapipe": 0.0015,
+       "gross_down": 0.0291,
+       "gross_down_mediapipe": 0.0141,
+       "elbow_gross_up": 0.0152,
+       "gross_up_wrist_was": {
+        "own_hip": 0.2826,
+        "own_elbow": 0.3043,
+        "other_wrist": 0.0,
+        "below_shoulder": 0.8043
+       }
+      },
+      "rwr": {
+       "n_up": 386,
+       "n_down": 5399,
+       "gross_up": 0.0959,
+       "gross_up_mediapipe": 0.013,
+       "gross_down": 0.025,
+       "gross_down_mediapipe": 0.013,
+       "elbow_gross_up": 0.0363,
+       "gross_up_wrist_was": {
+        "own_hip": 0.1892,
+        "own_elbow": 0.2703,
+        "other_wrist": 0.1622,
+        "below_shoulder": 0.7027
+       }
+      }
+     }
+    }
+   }
+  },
+  "rt_v01f_t1_G_track": {
+   "meta": {
+    "at": "2026-12-15T15:52:12",
+    "model": "pose_landmarker_full.task",
+    "hpm_ckpt": "C:\\Users\\smsmv\\ACCESS-DANCE\\final_project\\research_foundation\\data_rebuild\\work\\ev38\\ckpt\\G\\final.pt",
+    "hpm_kind": "FD@40x2u",
+    "hpm_device": "cuda",
+    "hpm_select": "track",
+    "hpm_kappa": null,
+    "hpm_beta": null,
+    "hpm_filter": "auto",
+    "hpm_box": "full",
+    "realtime": false,
+    "note": "agreement with MediaPipe, not accuracy (no ground truth); MediaPipe on CPU, HPM on the MediaPipe box",
+    "failed": []
+   },
+   "xy": {
+    "videos": 216,
+    "all subjects": {
+     "frames": 11329,
+     "gross": [
+      0.0035,
+      0.0041,
+      0.0138,
+      0.0132,
+      0.0415,
+      0.0309,
+      0.0025,
+      0.003
+     ],
+     "gross_mediapipe": [
+      0.0018,
+      0.0026,
+      0.002,
+      0.0058,
+      0.0124,
+      0.0167,
+      0.004,
+      0.0033
+     ],
+     "close": [
+      0.9803,
+      0.9833,
+      0.9098,
+      0.9387,
+      0.649,
+      0.5526,
+      0.9835,
+      0.9843
+     ],
+     "close_mediapipe": [
+      0.986,
+      0.9888,
+      0.9508,
+      0.9527,
+      0.7683,
+      0.7991,
+      0.986,
+      0.9868
+     ],
+     "median_dist": [
+      0.0311,
+      0.0355,
+      0.0603,
+      0.0585,
+      0.0865,
+      0.0964,
+      0.0156,
+      0.0151
+     ],
+     "median_dist_mediapipe": [
+      0.0257,
+      0.0255,
+      0.0584,
+      0.0531,
+      0.078,
+      0.0816,
+      0.0138,
+      0.0138
+     ],
+     "gross_all_joints": 0.0141,
+     "gross_all_joints_mediapipe": 0.0061,
+     "arms": {
+      "lwr": {
+       "n_up": 2618,
+       "n_down": 8711,
+       "gross_up": 0.0581,
+       "gross_up_mediapipe": 0.0042,
+       "gross_down": 0.0365,
+       "gross_down_mediapipe": 0.0148,
+       "elbow_gross_up": 0.0233,
+       "gross_up_wrist_was": {
+        "own_hip": 0.3026,
+        "own_elbow": 0.1184,
+        "other_wrist": 0.0263,
+        "below_shoulder": 0.8684
+       }
+      },
+      "rwr": {
+       "n_up": 796,
+       "n_down": 10533,
+       "gross_up": 0.0791,
+       "gross_up_mediapipe": 0.0075,
+       "gross_down": 0.0272,
+       "gross_down_mediapipe": 0.0174,
+       "elbow_gross_up": 0.0465,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0952,
+        "own_elbow": 0.127,
+        "other_wrist": 0.3333,
+        "below_shoulder": 0.7302
+       }
+      }
+     }
+    },
+    "subjects 1,3,5,7": {
+     "frames": 5544,
+     "gross": [
+      0.0051,
+      0.0054,
+      0.0157,
+      0.0179,
+      0.0431,
+      0.037,
+      0.0034,
+      0.0029
+     ],
+     "gross_mediapipe": [
+      0.0029,
+      0.0038,
+      0.0032,
+      0.0071,
+      0.0135,
+      0.0206,
+      0.0052,
+      0.0049
+     ],
+     "close": [
+      0.9764,
+      0.9807,
+      0.893,
+      0.9338,
+      0.6189,
+      0.4269,
+      0.9839,
+      0.9856
+     ],
+     "close_mediapipe": [
+      0.9818,
+      0.9848,
+      0.941,
+      0.9479,
+      0.7235,
+      0.7191,
+      0.9832,
+      0.9834
+     ],
+     "median_dist": [
+      0.0341,
+      0.0372,
+      0.0633,
+      0.0634,
+      0.089,
+      0.1052,
+      0.0164,
+      0.015
+     ],
+     "median_dist_mediapipe": [
+      0.0272,
+      0.0282,
+      0.062,
+      0.0584,
+      0.082,
+      0.0889,
+      0.0148,
+      0.0146
+     ],
+     "gross_all_joints": 0.0163,
+     "gross_all_joints_mediapipe": 0.0076,
+     "arms": {
+      "lwr": {
+       "n_up": 1306,
+       "n_down": 4238,
+       "gross_up": 0.0628,
+       "gross_up_mediapipe": 0.0069,
+       "gross_down": 0.037,
+       "gross_down_mediapipe": 0.0156,
+       "elbow_gross_up": 0.0222,
+       "gross_up_wrist_was": {
+        "own_hip": 0.122,
+        "own_elbow": 0.061,
+        "other_wrist": 0.0244,
+        "below_shoulder": 0.8293
+       }
+      },
+      "rwr": {
+       "n_up": 410,
+       "n_down": 5134,
+       "gross_up": 0.0707,
+       "gross_up_mediapipe": 0.0024,
+       "gross_down": 0.0343,
+       "gross_down_mediapipe": 0.022,
+       "elbow_gross_up": 0.0659,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0345,
+        "own_elbow": 0.1034,
+        "other_wrist": 0.1379,
+        "below_shoulder": 0.9655
+       }
+      }
+     }
+    },
+    "subjects 2,4,6,8": {
+     "frames": 5785,
+     "gross": [
+      0.0021,
+      0.0029,
+      0.0119,
+      0.0088,
+      0.0399,
+      0.0251,
+      0.0016,
+      0.0031
+     ],
+     "gross_mediapipe": [
+      0.0007,
+      0.0016,
+      0.0009,
+      0.0047,
+      0.0113,
+      0.013,
+      0.0028,
+      0.0017
+     ],
+     "close": [
+      0.9841,
+      0.9858,
+      0.9258,
+      0.9435,
+      0.678,
+      0.6729,
+      0.9831,
+      0.9831
+     ],
+     "close_mediapipe": [
+      0.99,
+      0.9926,
+      0.9603,
+      0.9573,
+      0.8114,
+      0.8758,
+      0.9886,
+      0.99
+     ],
+     "median_dist": [
+      0.0288,
+      0.034,
+      0.0575,
+      0.0543,
+      0.084,
+      0.0895,
+      0.015,
+      0.0152
+     ],
+     "median_dist_mediapipe": [
+      0.0245,
+      0.0236,
+      0.056,
+      0.0488,
+      0.0752,
+      0.0751,
+      0.0124,
+      0.013
+     ],
+     "gross_all_joints": 0.0119,
+     "gross_all_joints_mediapipe": 0.0046,
+     "arms": {
+      "lwr": {
+       "n_up": 1312,
+       "n_down": 4473,
+       "gross_up": 0.0534,
+       "gross_up_mediapipe": 0.0015,
+       "gross_down": 0.036,
+       "gross_down_mediapipe": 0.0141,
+       "elbow_gross_up": 0.0244,
+       "gross_up_wrist_was": {
+        "own_hip": 0.5143,
+        "own_elbow": 0.1857,
+        "other_wrist": 0.0286,
+        "below_shoulder": 0.9143
+       }
+      },
+      "rwr": {
+       "n_up": 386,
+       "n_down": 5399,
+       "gross_up": 0.0881,
+       "gross_up_mediapipe": 0.013,
+       "gross_down": 0.0206,
+       "gross_down_mediapipe": 0.013,
+       "elbow_gross_up": 0.0259,
+       "gross_up_wrist_was": {
+        "own_hip": 0.1471,
+        "own_elbow": 0.1471,
+        "other_wrist": 0.5,
+        "below_shoulder": 0.5294
+       }
+      }
+     }
+    }
+   },
+   "xy_filtered": {
+    "videos": 216,
+    "all subjects": {
+     "frames": 11329,
+     "gross": [
+      0.0036,
+      0.004,
+      0.0149,
+      0.0134,
+      0.0474,
+      0.0369,
+      0.0031,
+      0.0028
+     ],
+     "gross_mediapipe": [
+      0.0018,
+      0.0026,
+      0.002,
+      0.0058,
+      0.0124,
+      0.0167,
+      0.004,
+      0.0033
+     ],
+     "close": [
+      0.9748,
+      0.976,
+      0.8816,
+      0.9251,
+      0.5467,
+      0.5173,
+      0.982,
+      0.9829
+     ],
+     "close_mediapipe": [
+      0.986,
+      0.9888,
+      0.9508,
+      0.9527,
+      0.7683,
+      0.7991,
+      0.986,
+      0.9868
+     ],
+     "median_dist": [
+      0.0312,
+      0.0354,
+      0.0627,
+      0.059,
+      0.0954,
+      0.0989,
+      0.0147,
+      0.0144
+     ],
+     "median_dist_mediapipe": [
+      0.0257,
+      0.0255,
+      0.0584,
+      0.0531,
+      0.078,
+      0.0816,
+      0.0138,
+      0.0138
+     ],
+     "gross_all_joints": 0.0158,
+     "gross_all_joints_mediapipe": 0.0061,
+     "arms": {
+      "lwr": {
+       "n_up": 2618,
+       "n_down": 8711,
+       "gross_up": 0.0699,
+       "gross_up_mediapipe": 0.0042,
+       "gross_down": 0.0406,
+       "gross_down_mediapipe": 0.0148,
+       "elbow_gross_up": 0.0214,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0929,
+        "own_elbow": 0.2295,
+        "other_wrist": 0.0219,
+        "below_shoulder": 0.7705
+       }
+      },
+      "rwr": {
+       "n_up": 796,
+       "n_down": 10533,
+       "gross_up": 0.0867,
+       "gross_up_mediapipe": 0.0075,
+       "gross_down": 0.0331,
+       "gross_down_mediapipe": 0.0174,
+       "elbow_gross_up": 0.0452,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0435,
+        "own_elbow": 0.2464,
+        "other_wrist": 0.1304,
+        "below_shoulder": 0.7391
+       }
+      }
+     }
+    },
+    "subjects 1,3,5,7": {
+     "frames": 5544,
+     "gross": [
+      0.0054,
+      0.0061,
+      0.017,
+      0.0184,
+      0.0503,
+      0.0417,
+      0.004,
+      0.0038
+     ],
+     "gross_mediapipe": [
+      0.0029,
+      0.0038,
+      0.0032,
+      0.0071,
+      0.0135,
+      0.0206,
+      0.0052,
+      0.0049
+     ],
+     "close": [
+      0.9681,
+      0.9726,
+      0.8553,
+      0.9179,
+      0.5101,
+      0.3898,
+      0.9787,
+      0.9807
+     ],
+     "close_mediapipe": [
+      0.9818,
+      0.9848,
+      0.941,
+      0.9479,
+      0.7235,
+      0.7191,
+      0.9832,
+      0.9834
+     ],
+     "median_dist": [
+      0.0339,
+      0.0372,
+      0.0655,
+      0.0639,
+      0.0992,
+      0.1076,
+      0.0155,
+      0.014
+     ],
+     "median_dist_mediapipe": [
+      0.0272,
+      0.0282,
+      0.062,
+      0.0584,
+      0.082,
+      0.0889,
+      0.0148,
+      0.0146
+     ],
+     "gross_all_joints": 0.0183,
+     "gross_all_joints_mediapipe": 0.0076,
+     "arms": {
+      "lwr": {
+       "n_up": 1306,
+       "n_down": 4238,
+       "gross_up": 0.072,
+       "gross_up_mediapipe": 0.0069,
+       "gross_down": 0.0437,
+       "gross_down_mediapipe": 0.0156,
+       "elbow_gross_up": 0.0207,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0319,
+        "own_elbow": 0.1702,
+        "other_wrist": 0.0319,
+        "below_shoulder": 0.7447
+       }
+      },
+      "rwr": {
+       "n_up": 410,
+       "n_down": 5134,
+       "gross_up": 0.078,
+       "gross_up_mediapipe": 0.0024,
+       "gross_down": 0.0388,
+       "gross_down_mediapipe": 0.022,
+       "elbow_gross_up": 0.0634,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0,
+        "own_elbow": 0.1875,
+        "other_wrist": 0.0,
+        "below_shoulder": 0.875
+       }
+      }
+     }
+    },
+    "subjects 2,4,6,8": {
+     "frames": 5785,
+     "gross": [
+      0.0019,
+      0.0019,
+      0.013,
+      0.0086,
+      0.0446,
+      0.0323,
+      0.0022,
+      0.0019
+     ],
+     "gross_mediapipe": [
+      0.0007,
+      0.0016,
+      0.0009,
+      0.0047,
+      0.0113,
+      0.013,
+      0.0028,
+      0.0017
+     ],
+     "close": [
+      0.9812,
+      0.9793,
+      0.9068,
+      0.9321,
+      0.5817,
+      0.6394,
+      0.9851,
+      0.985
+     ],
+     "close_mediapipe": [
+      0.99,
+      0.9926,
+      0.9603,
+      0.9573,
+      0.8114,
+      0.8758,
+      0.9886,
+      0.99
+     ],
+     "median_dist": [
+      0.029,
+      0.0337,
+      0.0602,
+      0.0545,
+      0.0921,
+      0.091,
+      0.0141,
+      0.0148
+     ],
+     "median_dist_mediapipe": [
+      0.0245,
+      0.0236,
+      0.056,
+      0.0488,
+      0.0752,
+      0.0751,
+      0.0124,
+      0.013
+     ],
+     "gross_all_joints": 0.0133,
+     "gross_all_joints_mediapipe": 0.0046,
+     "arms": {
+      "lwr": {
+       "n_up": 1312,
+       "n_down": 4473,
+       "gross_up": 0.0678,
+       "gross_up_mediapipe": 0.0015,
+       "gross_down": 0.0378,
+       "gross_down_mediapipe": 0.0141,
+       "elbow_gross_up": 0.0221,
+       "gross_up_wrist_was": {
+        "own_hip": 0.1573,
+        "own_elbow": 0.2921,
+        "other_wrist": 0.0112,
+        "below_shoulder": 0.7978
+       }
+      },
+      "rwr": {
+       "n_up": 386,
+       "n_down": 5399,
+       "gross_up": 0.0959,
+       "gross_up_mediapipe": 0.013,
+       "gross_down": 0.0278,
+       "gross_down_mediapipe": 0.013,
+       "elbow_gross_up": 0.0259,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0811,
+        "own_elbow": 0.2973,
+        "other_wrist": 0.2432,
+        "below_shoulder": 0.6216
+       }
+      }
+     }
+    }
+   }
+  },
+  "rt_v01b_20261212": {
+   "meta": {
+    "at": "2026-12-12T02:43:48",
+    "model": "pose_landmarker_full.task",
+    "hpm_ckpt": "C:\\Users\\smsmv\\ACCESS-DANCE\\final_project\\research_foundation\\data_rebuild\\work\\opstudy_20261211_v15\\ckpt\\FD_seed416\\final.pt",
+    "hpm_kind": "FD",
+    "hpm_device": "cuda",
+    "realtime": false,
+    "note": "agreement with MediaPipe, not accuracy (no ground truth); MediaPipe on CPU, HPM on the MediaPipe box",
+    "failed": []
+   },
+   "xy": {
+    "videos": 216,
+    "all subjects": {
+     "frames": 11329,
+     "gross": [
+      0.1178,
+      0.1426,
+      0.3405,
+      0.4016,
+      0.2652,
+      0.2558,
+      0.0047,
+      0.0054
+     ],
+     "gross_mediapipe": [
+      0.0018,
+      0.0026,
+      0.002,
+      0.0058,
+      0.0124,
+      0.0167,
+      0.004,
+      0.0033
+     ],
+     "close": [
+      0.804,
+      0.8008,
+      0.5597,
+      0.4707,
+      0.5708,
+      0.3479,
+      0.9309,
+      0.7479
+     ],
+     "close_mediapipe": [
+      0.986,
+      0.9888,
+      0.9508,
+      0.9527,
+      0.7683,
+      0.7991,
+      0.986,
+      0.9868
+     ],
+     "median_dist": [
+      0.0398,
+      0.0468,
+      0.0843,
+      0.1075,
+      0.0902,
+      0.1123,
+      0.0263,
+      0.0346
+     ],
+     "median_dist_mediapipe": [
+      0.0257,
+      0.0255,
+      0.0584,
+      0.0531,
+      0.078,
+      0.0816,
+      0.0138,
+      0.0138
+     ],
+     "gross_all_joints": 0.1917,
+     "gross_all_joints_mediapipe": 0.0061,
+     "arms": {
+      "lwr": {
+       "n_up": 2618,
+       "n_down": 8711,
+       "gross_up": 0.5974,
+       "gross_up_mediapipe": 0.0042,
+       "gross_down": 0.1653,
+       "gross_down_mediapipe": 0.0148,
+       "elbow_gross_up": 0.4859,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0691,
+        "own_elbow": 0.0313,
+        "other_wrist": 0.1816,
+        "below_shoulder": 0.9706
+       }
+      },
+      "rwr": {
+       "n_up": 796,
+       "n_down": 10533,
+       "gross_up": 0.6394,
+       "gross_up_mediapipe": 0.0075,
+       "gross_down": 0.2268,
+       "gross_down_mediapipe": 0.0174,
+       "elbow_gross_up": 0.348,
+       "gross_up_wrist_was": {
+        "own_hip": 0.1591,
+        "own_elbow": 0.1198,
+        "other_wrist": 0.112,
+        "below_shoulder": 0.9607
+       }
+      }
+     }
+    },
+    "subjects 1,3,5,7": {
+     "frames": 5544,
+     "gross": [
+      0.0817,
+      0.0803,
+      0.3369,
+      0.3021,
+      0.2964,
+      0.1618,
+      0.004,
+      0.0041
+     ],
+     "gross_mediapipe": [
+      0.0029,
+      0.0038,
+      0.0032,
+      0.0071,
+      0.0135,
+      0.0206,
+      0.0052,
+      0.0049
+     ],
+     "close": [
+      0.8526,
+      0.8663,
+      0.551,
+      0.5355,
+      0.5308,
+      0.381,
+      0.8947,
+      0.8566
+     ],
+     "close_mediapipe": [
+      0.9818,
+      0.9848,
+      0.941,
+      0.9479,
+      0.7235,
+      0.7191,
+      0.9832,
+      0.9834
+     ],
+     "median_dist": [
+      0.0381,
+      0.0485,
+      0.0885,
+      0.0957,
+      0.0961,
+      0.107,
+      0.0269,
+      0.0259
+     ],
+     "median_dist_mediapipe": [
+      0.0272,
+      0.0282,
+      0.062,
+      0.0584,
+      0.082,
+      0.0889,
+      0.0148,
+      0.0146
+     ],
+     "gross_all_joints": 0.1584,
+     "gross_all_joints_mediapipe": 0.0076,
+     "arms": {
+      "lwr": {
+       "n_up": 1306,
+       "n_down": 4238,
+       "gross_up": 0.6654,
+       "gross_up_mediapipe": 0.0069,
+       "gross_down": 0.1826,
+       "gross_down_mediapipe": 0.0156,
+       "elbow_gross_up": 0.4518,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0621,
+        "own_elbow": 0.038,
+        "other_wrist": 0.1461,
+        "below_shoulder": 0.9666
+       }
+      },
+      "rwr": {
+       "n_up": 410,
+       "n_down": 5134,
+       "gross_up": 0.5756,
+       "gross_up_mediapipe": 0.0024,
+       "gross_down": 0.1287,
+       "gross_down_mediapipe": 0.022,
+       "elbow_gross_up": 0.261,
+       "gross_up_wrist_was": {
+        "own_hip": 0.1398,
+        "own_elbow": 0.1398,
+        "other_wrist": 0.1229,
+        "below_shoulder": 0.9534
+       }
+      }
+     }
+    },
+    "subjects 2,4,6,8": {
+     "frames": 5785,
+     "gross": [
+      0.1525,
+      0.2024,
+      0.344,
+      0.497,
+      0.2353,
+      0.3459,
+      0.0054,
+      0.0066
+     ],
+     "gross_mediapipe": [
+      0.0007,
+      0.0016,
+      0.0009,
+      0.0047,
+      0.0113,
+      0.013,
+      0.0028,
+      0.0017
+     ],
+     "close": [
+      0.7573,
+      0.7379,
+      0.568,
+      0.4085,
+      0.6092,
+      0.3162,
+      0.9656,
+      0.6437
+     ],
+     "close_mediapipe": [
+      0.99,
+      0.9926,
+      0.9603,
+      0.9573,
+      0.8114,
+      0.8758,
+      0.9886,
+      0.99
+     ],
+     "median_dist": [
+      0.0411,
+      0.0451,
+      0.0773,
+      0.1889,
+      0.0845,
+      0.1254,
+      0.0259,
+      0.0791
+     ],
+     "median_dist_mediapipe": [
+      0.0245,
+      0.0236,
+      0.056,
+      0.0488,
+      0.0752,
+      0.0751,
+      0.0124,
+      0.013
+     ],
+     "gross_all_joints": 0.2236,
+     "gross_all_joints_mediapipe": 0.0046,
+     "arms": {
+      "lwr": {
+       "n_up": 1312,
+       "n_down": 4473,
+       "gross_up": 0.5297,
+       "gross_up_mediapipe": 0.0015,
+       "gross_down": 0.1489,
+       "gross_down_mediapipe": 0.0141,
+       "elbow_gross_up": 0.5198,
+       "gross_up_wrist_was": {
+        "own_hip": 0.0777,
+        "own_elbow": 0.023,
+        "other_wrist": 0.2259,
+        "below_shoulder": 0.9755
+       }
+      },
+      "rwr": {
+       "n_up": 386,
+       "n_down": 5399,
+       "gross_up": 0.7073,
+       "gross_up_mediapipe": 0.013,
+       "gross_down": 0.3201,
+       "gross_down_mediapipe": 0.013,
+       "elbow_gross_up": 0.4404,
+       "gross_up_wrist_was": {
+        "own_hip": 0.1758,
+        "own_elbow": 0.1026,
+        "other_wrist": 0.1026,
+        "below_shoulder": 0.967
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

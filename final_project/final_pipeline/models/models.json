@@ -1,0 +1,34 @@
+{
+ "environment": {
+  "python": "3.13.18",
+  "torch": "2.16.0+cu132",
+  "numpy": "2.5.3",
+  "device": "cpu"
+ },
+ "session": "20261220_A",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "classes": [
+  "Clap",
+  "Arm Cross",
+  "Arm Raise",
+  "Neutral"
+ ],
+ "models": {
+  "baseline": {
+   "variant": "baseline",
+   "window_s": 1.0
+  },
+  "final": {
+   "variant": "rel",
+   "window_s": 2.0
+  },
+  "hpmrel": {
+   "variant": "hpmrel",
+   "window_s": 2.0
+  }
+ }
+}

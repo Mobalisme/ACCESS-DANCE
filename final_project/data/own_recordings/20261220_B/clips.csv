@@ -1,0 +1,4 @@
+﻿session,role,clip,take,use,kind,posture,framing,label,variant,bands_worn,file,frames,duration_s,fps,longest_gap_ms,status,started_at
+B,"evaluation (kept unseen, scored once)",B00_check,1,1,check,standing,full body,,,True,B00_check_t1.mp4,298,9.968,29.795,48.4,complete,2026-12-20T12:57:05
+B,"evaluation (kept unseen, scored once)",B02_test_standing,1,1,test,standing,full body,,,True,B02_test_standing_t1.mp4,4466,149.97,29.773,48.6,complete,2026-12-20T13:23:13
+B,"evaluation (kept unseen, scored once)",B04_test_seated,1,1,test,seated,full body,,,True,B04_test_seated_t1.mp4,4466,149.985,29.77,48.5,complete,2026-12-20T13:26:12

@@ -85,6 +85,12 @@ def run_one(a, kind, p, folder):
         cmd += ["--hpm-box", a.hpm_box]
     if a.hpm_no_limb:
         cmd += ["--hpm-no-limb"]
+    if a.hpm_flip:
+        cmd += ["--hpm-flip"]
+    if a.hpm_filter_min_cutoff is not None:
+        cmd += ["--hpm-filter-min-cutoff", str(a.hpm_filter_min_cutoff)]
+    if a.hpm_filter_beta is not None:
+        cmd += ["--hpm-filter-beta", str(a.hpm_filter_beta)]
     t0 = time.time()
     r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
     tail = [l for l in (r.stdout + r.stderr).splitlines() if l and not l.startswith(("W0000", "INFO", "WARNING"))][-3:]
@@ -244,6 +250,9 @@ def main():
     ap.add_argument("--hpm-filter", default="auto", choices=["auto", "one_euro", "none"], help="passed to live.py")
     ap.add_argument("--hpm-box", default="full", choices=["full", "upper"], help="passed to live.py (upper = zoom on the upper body, E-V33)")
     ap.add_argument("--hpm-no-limb", action="store_true", help="passed to live.py")
+    ap.add_argument("--hpm-flip", action="store_true", help="passed to live.py (E-V39 mirrored pass)")
+    ap.add_argument("--hpm-filter-min-cutoff", type=float, default=None, help="passed to live.py")
+    ap.add_argument("--hpm-filter-beta", type=float, default=None, help="passed to live.py")
     ap.add_argument("--out", default=str(ROOT / "data" / "live_sessions" / f"rt_v01b_{datetime.now():%Y%m%d}"))
     a = ap.parse_args()
     out = Path(a.out)

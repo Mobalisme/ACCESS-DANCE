@@ -235,6 +235,8 @@ def main():
     ap.add_argument("--no-download", action="store_true", help="only build from images that are already here")
     ap.add_argument("--check-csv", default=str(WORK / "pose_coco5000" / "train2017" / "joints.csv"), help="existing sample to compare with")
     ap.add_argument("--check-n", type=int, default=5000)
+    ap.add_argument("--allow-missing", type=int, default=0, help="go on when at most this many images (none of the first --protect-first) cannot be downloaded; they are left out and listed")
+    ap.add_argument("--protect-first", type=int, default=20000, help="these first images may never be left out (stage 1 and its held-out people)")
     a = ap.parse_args()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -264,11 +266,19 @@ def main():
         if free < need:
             raise SystemExit("STOP: not enough free disk space; use a smaller --images")
         failed = Fetcher(a.base, folder, a.workers).run(files)
-        if failed:
+        if failed > a.allow_missing:
             raise SystemExit(f"STOP: {failed} images could not be downloaded. Run the same command again: only the missing ones are fetched.")
     gone = [n for n in files if not (folder / n).is_file()]
-    if gone:
+    first_check = set(files[:max(a.check_n, a.protect_first)])        # the stage-1 images (and the held-out 'select' people) must all be there
+    if gone and (len(gone) > a.allow_missing or first_check & set(gone)):
         raise SystemExit(f"STOP: {len(gone)} images are not in {folder} (first: {gone[0]})")
+    skipped = []
+    if gone:                                                          # left out, listed in the manifest; the order of the others is unchanged
+        gone_ids = {i for i in order if images[i]["file_name"] in set(gone)}
+        before = len(rows)
+        rows = [r for r in rows if r["image_id"] not in gone_ids]
+        skipped = [dict(file=n, people=before - len(rows)) for n in gone]
+        print(f"note: {len(gone)} image(s) could not be downloaded after repeated tries and are left out ({before - len(rows)} people): {gone}", flush=True)
     if f_crops.exists():                                            # an interrupted build: keep it aside, never overwrite
         f_crops.rename(f_crops.with_name(f_crops.name + f".interrupted_{int(time.time())}"))
     build(rows, folder, f_crops, a.threads)
@@ -284,7 +294,7 @@ def main():
                selection="first N train2017 images by sha256('ACCESS-DANCE/coco-v1/<image id>'), as pose_data.py",
                people_rule="non-crowd person with keypoints, at least one labelled upper-body joint, at least one inside the crop",
                crop="person box x 1.25, 128 x 128, bilinear (PIL decode + cv2.warpAffine), as train_square.public_set",
-               check_first_5000=note, source=a.base, annotation_license="COCO annotations CC BY 4.0",
+               check_first_5000=note, images_left_out=skipped, source=a.base, annotation_license="COCO annotations CC BY 4.0",
                image_license="per image (Flickr), see the annotation file; local use only, not redistributed",
                files=dict(crops=f_crops.name, meta=f_meta.name), seconds=round(time.time() - t0, 1),
                created=time.strftime("%Y-%m-%dT%H:%M:%S"))

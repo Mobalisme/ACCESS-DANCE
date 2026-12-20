@@ -312,6 +312,11 @@ def main():
     ap.add_argument("--hpm-filter", default="auto", choices=["auto", "one_euro", "none"],
                     help="smoothing of the HPM joints (E-V28 choice D: one-frame outlier gate + One-Euro). auto = on with "
                          "--hpm-select track, off otherwise. The unfiltered joints are always saved as well")
+    ap.add_argument("--hpm-flip", action="store_true",
+                    help="--hpm-select track: the network also sees the crop mirrored left-right and both candidate sets are pooled "
+                         "(E-V39; about twice the model time)")
+    ap.add_argument("--hpm-filter-min-cutoff", type=float, default=None, help="One-Euro min cutoff (Hz); default 1.0 (E-V28)")
+    ap.add_argument("--hpm-filter-beta", type=float, default=None, help="One-Euro speed coefficient; default 0.3 (E-V28)")
     ap.add_argument("--replay-group", nargs="+", help="self-test of group mode: several npz played side by side")
     ap.add_argument("--swap", action="store_true", help="--replay-group: the first two dancers swap places")
     ap.add_argument("--dummy-ms", type=float, default=0, help="self-test: pretend inference takes this long")
@@ -654,6 +659,9 @@ def _load_hpm(a):
     sel_name = getattr(a, "hpm_select", "top1")
     if len(ckpts) > 1 and sel_name != "track":
         raise SystemExit("several --hpm-ckpt checkpoints are pooled only with --hpm-select track")
+    flip = bool(getattr(a, "hpm_flip", False))
+    if flip and sel_name != "track":
+        raise SystemExit("--hpm-flip is used only with --hpm-select track")
     nets = []
     for c in ckpts:
         net = ros.OperatorNet(a.hpm_kind)
@@ -672,11 +680,12 @@ def _load_hpm(a):
             limb = None if getattr(a, "hpm_no_limb", False) else {}
             select = HSel.LiveSelector(kappa=kappa, beta=beta, limb=limb)
             sel_info = {"method": "E-V30 modes + E-V32 limb calibration + E-V31 contact-aware tracking", "kappa": kappa, "beta": beta,
-                        "limb_calibration": limb is not None, "checkpoints_pooled": len(ckpts),
+                        "limb_calibration": limb is not None, "checkpoints_pooled": len(ckpts), "mirrored_pass": flip,
                         "evaluation": "development evaluation on UTD-MHAD only (EXPERIMENTS E-V31/E-V32); "
                                       "left/right target 0.98 not reached"}
         if fmode == "one_euro" or (fmode == "auto" and sel_name == "track"):
-            filt = HSel.JointFilter()
+            fkw = {k: v for k, v in (("min_cutoff", getattr(a, "hpm_filter_min_cutoff", None)), ("beta", getattr(a, "hpm_filter_beta", None))) if v is not None}
+            filt = HSel.JointFilter(**fkw)
             filt_info = {"method": "outlier gate + One-Euro (E-V28 choice D)", "min_cutoff": filt.min_cutoff, "beta": filt.beta,
                          "gate_torso": filt.g}
     if sel_name == "structure":
@@ -684,7 +693,7 @@ def _load_hpm(a):
         ev26 = importlib.util.module_from_spec(spec2); spec2.loader.exec_module(ev26)
         w = ev26.SETTINGS["rep0w+side+len"]
         select = lambda cand, prob: ev26.decode(cand, np.log(prob + 1e-6), w)
-    return {"mp": HPMMultiPerson(net, dev), "rows": {}, "kind": a.hpm_kind, "ckpt": a.hpm_ckpt, "device": dev,
+    return {"mp": HPMMultiPerson(net, dev, flip=flip), "rows": {}, "kind": a.hpm_kind, "ckpt": a.hpm_ckpt, "device": dev,
             "select": select, "select_name": sel_name, "select_info": sel_info, "filter": filt, "filter_info": filt_info}
 
 

@@ -1,0 +1,191 @@
+﻿clip,variant,fold,centre_s,true,rel_pred,rel_conf,hpmrel_pred,hpmrel_conf
+A05_clap_normal_t1,normal,0,3.5,Clap,Clap,0.99,Clap,0.958
+A05_clap_normal_t1,normal,0,4.0,Clap,Clap,0.983,Clap,0.959
+A05_clap_normal_t1,normal,0,4.5,Clap,Clap,0.996,Clap,0.986
+A05_clap_normal_t1,normal,0,5.0,Clap,Clap,1.0,Clap,0.994
+A05_clap_normal_t1,normal,0,5.5,Clap,Clap,0.997,Clap,0.992
+A05_clap_normal_t1,normal,0,6.0,Clap,Clap,0.999,Clap,0.99
+A05_clap_normal_t1,normal,0,6.5,Clap,Clap,1.0,Clap,0.996
+A05_clap_normal_t1,normal,0,7.0,Clap,Clap,0.998,Clap,0.995
+A06_armcross_normal_t1,normal,0,3.5,Arm Cross,Arm Cross,0.777,Arm Cross,0.946
+A06_armcross_normal_t1,normal,0,4.0,Arm Cross,Arm Cross,0.994,Arm Cross,0.854
+A06_armcross_normal_t1,normal,0,4.5,Arm Cross,Arm Cross,0.996,Arm Cross,0.776
+A06_armcross_normal_t1,normal,0,5.0,Arm Cross,Arm Cross,0.549,Arm Cross,0.991
+A06_armcross_normal_t1,normal,0,5.5,Arm Cross,Arm Cross,0.922,Arm Cross,0.894
+A06_armcross_normal_t1,normal,0,6.0,Arm Cross,Arm Cross,0.995,Arm Cross,0.875
+A06_armcross_normal_t1,normal,0,6.5,Arm Cross,Arm Cross,0.948,Arm Cross,0.82
+A06_armcross_normal_t1,normal,0,7.0,Arm Cross,Arm Cross,0.898,Arm Cross,0.937
+A07_armraise_both_t1,both,0,3.5,Arm Raise,Clap,0.609,Clap,0.552
+A07_armraise_both_t1,both,0,4.0,Arm Raise,Neutral,1.0,Neutral,0.997
+A07_armraise_both_t1,both,0,4.5,Arm Raise,Neutral,1.0,Arm Raise,0.455
+A07_armraise_both_t1,both,0,5.0,Arm Raise,Arm Raise,0.973,Arm Raise,0.98
+A07_armraise_both_t1,both,0,5.5,Arm Raise,Arm Raise,1.0,Arm Raise,1.0
+A07_armraise_both_t1,both,0,6.0,Arm Raise,Arm Raise,1.0,Arm Raise,1.0
+A07_armraise_both_t1,both,0,6.5,Arm Raise,Arm Raise,1.0,Arm Raise,1.0
+A07_armraise_both_t1,both,0,7.0,Arm Raise,Arm Raise,1.0,Arm Raise,1.0
+A07_armraise_both_t1,both,0,7.5,Arm Raise,Arm Raise,0.992,Arm Raise,0.67
+A07_armraise_both_t1,both,0,8.0,Arm Raise,Arm Raise,1.0,Arm Raise,0.967
+A07_armraise_both_t1,both,0,8.5,Arm Raise,Arm Raise,1.0,Arm Raise,1.0
+A07_armraise_both_t1,both,0,9.0,Arm Raise,Arm Raise,1.0,Arm Raise,1.0
+A07_armraise_both_t1,both,0,9.5,Arm Raise,Arm Raise,1.0,Arm Raise,1.0
+A07_armraise_both_t1,both,0,10.0,Arm Raise,Arm Raise,1.0,Arm Raise,1.0
+A08_neutral_hands_on_lap_t1,hands_on_lap,0,3.5,Neutral,Neutral,0.945,Neutral,0.891
+A08_neutral_hands_on_lap_t1,hands_on_lap,0,4.0,Neutral,Neutral,0.584,Neutral,0.692
+A08_neutral_hands_on_lap_t1,hands_on_lap,0,4.5,Neutral,Neutral,0.58,Neutral,0.625
+A08_neutral_hands_on_lap_t1,hands_on_lap,0,5.0,Neutral,Clap,0.58,Clap,0.562
+A08_neutral_hands_on_lap_t1,hands_on_lap,0,5.5,Neutral,Clap,0.482,Neutral,0.566
+A08_neutral_hands_on_lap_t1,hands_on_lap,0,6.0,Neutral,Neutral,0.66,Neutral,0.652
+A08_neutral_hands_on_lap_t1,hands_on_lap,0,6.5,Neutral,Neutral,0.741,Neutral,0.621
+A08_neutral_hands_on_lap_t1,hands_on_lap,0,7.0,Neutral,Neutral,0.676,Neutral,0.673
+A09_clap_slow_big_t1,slow_big,1,3.5,Clap,Arm Cross,0.933,Arm Cross,0.999
+A09_clap_slow_big_t1,slow_big,1,4.0,Clap,Arm Raise,0.758,Arm Cross,0.999
+A09_clap_slow_big_t1,slow_big,1,4.5,Clap,Arm Cross,0.889,Arm Cross,0.914
+A09_clap_slow_big_t1,slow_big,1,5.0,Clap,Clap,0.5,Arm Cross,0.992
+A09_clap_slow_big_t1,slow_big,1,5.5,Clap,Arm Cross,0.838,Arm Cross,1.0
+A09_clap_slow_big_t1,slow_big,1,6.0,Clap,Arm Cross,0.894,Arm Cross,0.916
+A09_clap_slow_big_t1,slow_big,1,6.5,Clap,Arm Cross,0.667,Arm Cross,0.967
+A09_clap_slow_big_t1,slow_big,1,7.0,Clap,Arm Cross,0.602,Arm Cross,0.999
+A10_armcross_slow_big_t1,slow_big,1,3.5,Arm Cross,Arm Cross,1.0,Arm Cross,0.999
+A10_armcross_slow_big_t1,slow_big,1,4.0,Arm Cross,Arm Raise,0.974,Arm Cross,0.992
+A10_armcross_slow_big_t1,slow_big,1,4.5,Arm Cross,Arm Raise,1.0,Arm Raise,0.787
+A10_armcross_slow_big_t1,slow_big,1,5.0,Arm Cross,Arm Cross,0.798,Arm Cross,0.999
+A10_armcross_slow_big_t1,slow_big,1,5.5,Arm Cross,Arm Cross,0.999,Arm Cross,0.971
+A10_armcross_slow_big_t1,slow_big,1,6.0,Arm Cross,Arm Cross,0.765,Arm Cross,0.983
+A10_armcross_slow_big_t1,slow_big,1,6.5,Arm Cross,Arm Raise,1.0,Arm Cross,0.922
+A10_armcross_slow_big_t1,slow_big,1,7.0,Arm Cross,Arm Cross,0.762,Arm Cross,0.999
+A11_armraise_left_t2,left,1,3.5,Arm Raise,Arm Raise,0.708,Arm Raise,0.968
+A11_armraise_left_t2,left,1,4.0,Arm Raise,Arm Raise,0.999,Arm Raise,0.671
+A11_armraise_left_t2,left,1,4.5,Arm Raise,Arm Raise,1.0,Arm Raise,0.67
+A11_armraise_left_t2,left,1,5.0,Arm Raise,Arm Raise,1.0,Arm Raise,0.668
+A11_armraise_left_t2,left,1,5.5,Arm Raise,Arm Raise,1.0,Arm Raise,0.657
+A11_armraise_left_t2,left,1,6.0,Arm Raise,Arm Raise,1.0,Arm Raise,0.655
+A11_armraise_left_t2,left,1,6.5,Arm Raise,Arm Raise,0.999,Arm Raise,0.659
+A11_armraise_left_t2,left,1,7.0,Arm Raise,Arm Raise,0.998,Arm Raise,0.659
+A11_armraise_left_t2,left,1,7.5,Arm Raise,Arm Raise,0.999,Arm Raise,0.659
+A11_armraise_left_t2,left,1,8.0,Arm Raise,Arm Raise,1.0,Arm Raise,0.655
+A11_armraise_left_t2,left,1,8.5,Arm Raise,Arm Raise,1.0,Arm Raise,0.655
+A11_armraise_left_t2,left,1,9.0,Arm Raise,Arm Raise,1.0,Arm Raise,0.657
+A11_armraise_left_t2,left,1,9.5,Arm Raise,Arm Raise,0.999,Arm Raise,0.655
+A11_armraise_left_t2,left,1,10.0,Arm Raise,Arm Raise,0.999,Arm Raise,0.656
+A12_neutral_head_moves_t1,head_moves,1,3.5,Neutral,Neutral,0.999,Neutral,0.982
+A12_neutral_head_moves_t1,head_moves,1,4.0,Neutral,Neutral,0.989,Neutral,0.804
+A12_neutral_head_moves_t1,head_moves,1,4.5,Neutral,Neutral,0.996,Arm Raise,0.945
+A12_neutral_head_moves_t1,head_moves,1,5.0,Neutral,Neutral,0.979,Arm Raise,0.819
+A12_neutral_head_moves_t1,head_moves,1,5.5,Neutral,Neutral,0.999,Neutral,0.996
+A12_neutral_head_moves_t1,head_moves,1,6.0,Neutral,Neutral,0.999,Neutral,0.992
+A12_neutral_head_moves_t1,head_moves,1,6.5,Neutral,Neutral,0.999,Neutral,0.99
+A12_neutral_head_moves_t1,head_moves,1,7.0,Neutral,Neutral,0.993,Neutral,0.986
+A13_clap_fast_small_t1,fast_small,2,3.5,Clap,Clap,1.0,Clap,0.999
+A13_clap_fast_small_t1,fast_small,2,4.0,Clap,Clap,1.0,Clap,0.999
+A13_clap_fast_small_t1,fast_small,2,4.5,Clap,Clap,1.0,Clap,0.999
+A13_clap_fast_small_t1,fast_small,2,5.0,Clap,Clap,1.0,Clap,0.999
+A13_clap_fast_small_t1,fast_small,2,5.5,Clap,Clap,1.0,Clap,0.999
+A13_clap_fast_small_t1,fast_small,2,6.0,Clap,Clap,1.0,Clap,0.999
+A13_clap_fast_small_t1,fast_small,2,6.5,Clap,Clap,1.0,Clap,0.999
+A13_clap_fast_small_t1,fast_small,2,7.0,Clap,Clap,1.0,Clap,0.999
+A14_armcross_fast_small_t1,fast_small,2,3.5,Arm Cross,Arm Cross,0.998,Arm Cross,0.984
+A14_armcross_fast_small_t1,fast_small,2,4.0,Arm Cross,Arm Cross,0.875,Arm Cross,0.931
+A14_armcross_fast_small_t1,fast_small,2,4.5,Arm Cross,Clap,0.989,Arm Cross,0.788
+A14_armcross_fast_small_t1,fast_small,2,5.0,Arm Cross,Arm Cross,0.842,Arm Cross,0.958
+A14_armcross_fast_small_t1,fast_small,2,5.5,Arm Cross,Arm Cross,0.957,Arm Cross,0.801
+A14_armcross_fast_small_t1,fast_small,2,6.0,Arm Cross,Arm Cross,0.946,Arm Cross,0.977
+A14_armcross_fast_small_t1,fast_small,2,6.5,Arm Cross,Clap,0.797,Arm Cross,0.971
+A14_armcross_fast_small_t1,fast_small,2,7.0,Arm Cross,Arm Cross,0.958,Arm Cross,0.979
+A15_armraise_right_t1,right,2,3.5,Arm Raise,Arm Raise,0.925,Arm Raise,0.718
+A15_armraise_right_t1,right,2,4.0,Arm Raise,Arm Raise,0.949,Arm Raise,0.867
+A15_armraise_right_t1,right,2,4.5,Arm Raise,Arm Raise,0.96,Arm Raise,0.866
+A15_armraise_right_t1,right,2,5.0,Arm Raise,Arm Raise,0.963,Arm Raise,0.869
+A15_armraise_right_t1,right,2,5.5,Arm Raise,Arm Raise,0.957,Arm Raise,0.872
+A15_armraise_right_t1,right,2,6.0,Arm Raise,Arm Raise,0.97,Arm Raise,0.876
+A15_armraise_right_t1,right,2,6.5,Arm Raise,Arm Raise,0.931,Arm Raise,0.867
+A15_armraise_right_t1,right,2,7.0,Arm Raise,Arm Raise,0.963,Arm Raise,0.856
+A15_armraise_right_t1,right,2,7.5,Arm Raise,Arm Raise,0.93,Arm Raise,0.848
+A15_armraise_right_t1,right,2,8.0,Arm Raise,Arm Raise,0.921,Arm Raise,0.846
+A15_armraise_right_t1,right,2,8.5,Arm Raise,Arm Raise,0.908,Arm Raise,0.831
+A15_armraise_right_t1,right,2,9.0,Arm Raise,Arm Raise,0.936,Arm Raise,0.842
+A15_armraise_right_t1,right,2,9.5,Arm Raise,Arm Raise,0.963,Arm Raise,0.854
+A15_armraise_right_t1,right,2,10.0,Arm Raise,Arm Raise,0.941,Arm Raise,0.859
+A16_neutral_shift_t1,shift,2,3.5,Neutral,Neutral,0.868,Neutral,0.73
+A16_neutral_shift_t1,shift,2,4.0,Neutral,Neutral,0.581,Neutral,0.846
+A16_neutral_shift_t1,shift,2,4.5,Neutral,Neutral,0.804,Neutral,0.93
+A16_neutral_shift_t1,shift,2,5.0,Neutral,Neutral,0.948,Neutral,0.954
+A16_neutral_shift_t1,shift,2,5.5,Neutral,Neutral,0.936,Neutral,0.94
+A16_neutral_shift_t1,shift,2,6.0,Neutral,Neutral,0.936,Neutral,0.936
+A16_neutral_shift_t1,shift,2,6.5,Neutral,Neutral,0.856,Neutral,0.924
+A16_neutral_shift_t1,shift,2,7.0,Neutral,Neutral,0.833,Neutral,0.932
+A17_clap_turned_left_t1,turned_left,3,3.5,Clap,Clap,0.997,Clap,0.997
+A17_clap_turned_left_t1,turned_left,3,4.0,Clap,Clap,0.992,Clap,0.998
+A17_clap_turned_left_t1,turned_left,3,4.5,Clap,Clap,0.991,Clap,0.976
+A17_clap_turned_left_t1,turned_left,3,5.0,Clap,Neutral,0.756,Clap,0.478
+A17_clap_turned_left_t1,turned_left,3,5.5,Clap,Neutral,0.998,Neutral,0.846
+A17_clap_turned_left_t1,turned_left,3,6.0,Clap,Neutral,0.998,Neutral,0.937
+A17_clap_turned_left_t1,turned_left,3,6.5,Clap,Neutral,0.997,Neutral,0.971
+A17_clap_turned_left_t1,turned_left,3,7.0,Clap,Neutral,0.996,Neutral,0.96
+A18_armcross_turned_left_t1,turned_left,3,3.5,Arm Cross,Arm Cross,0.997,Arm Cross,0.977
+A18_armcross_turned_left_t1,turned_left,3,4.0,Arm Cross,Arm Cross,0.989,Arm Cross,0.966
+A18_armcross_turned_left_t1,turned_left,3,4.5,Arm Cross,Arm Cross,0.998,Arm Cross,0.952
+A18_armcross_turned_left_t1,turned_left,3,5.0,Arm Cross,Arm Cross,0.998,Arm Cross,0.91
+A18_armcross_turned_left_t1,turned_left,3,5.5,Arm Cross,Arm Cross,0.996,Arm Cross,0.896
+A18_armcross_turned_left_t1,turned_left,3,6.0,Arm Cross,Arm Cross,0.95,Arm Cross,0.821
+A18_armcross_turned_left_t1,turned_left,3,6.5,Arm Cross,Arm Cross,0.751,Arm Cross,0.682
+A18_armcross_turned_left_t1,turned_left,3,7.0,Arm Cross,Arm Cross,0.971,Clap,0.581
+A19_armraise_alternate_t1,alternate,3,3.5,Arm Raise,Arm Raise,1.0,Arm Cross,0.97
+A19_armraise_alternate_t1,alternate,3,4.0,Arm Raise,Arm Raise,0.987,Arm Cross,0.998
+A19_armraise_alternate_t1,alternate,3,4.5,Arm Raise,Arm Raise,0.738,Arm Cross,1.0
+A19_armraise_alternate_t1,alternate,3,5.0,Arm Raise,Arm Raise,1.0,Arm Cross,0.995
+A19_armraise_alternate_t1,alternate,3,5.5,Arm Raise,Arm Raise,0.966,Arm Cross,0.701
+A19_armraise_alternate_t1,alternate,3,6.0,Arm Raise,Arm Raise,1.0,Arm Cross,0.956
+A19_armraise_alternate_t1,alternate,3,6.5,Arm Raise,Arm Raise,0.986,Arm Cross,0.996
+A19_armraise_alternate_t1,alternate,3,7.0,Arm Raise,Arm Raise,0.998,Arm Cross,0.955
+A19_armraise_alternate_t1,alternate,3,7.5,Arm Raise,Arm Raise,0.629,Arm Cross,0.559
+A19_armraise_alternate_t1,alternate,3,8.0,Arm Raise,Arm Raise,0.998,Arm Cross,0.931
+A19_armraise_alternate_t1,alternate,3,8.5,Arm Raise,Arm Raise,0.992,Arm Cross,0.605
+A19_armraise_alternate_t1,alternate,3,9.0,Arm Raise,Arm Raise,0.809,Arm Cross,0.419
+A19_armraise_alternate_t1,alternate,3,9.5,Arm Raise,Arm Raise,0.91,Arm Cross,0.54
+A19_armraise_alternate_t1,alternate,3,10.0,Arm Raise,Arm Raise,0.895,Arm Raise,0.888
+A20_neutral_turned_left_t1,turned_left,3,3.5,Neutral,Neutral,0.999,Neutral,0.992
+A20_neutral_turned_left_t1,turned_left,3,4.0,Neutral,Neutral,0.999,Neutral,0.993
+A20_neutral_turned_left_t1,turned_left,3,4.5,Neutral,Neutral,0.999,Neutral,0.992
+A20_neutral_turned_left_t1,turned_left,3,5.0,Neutral,Neutral,0.999,Neutral,0.992
+A20_neutral_turned_left_t1,turned_left,3,5.5,Neutral,Neutral,0.999,Neutral,0.993
+A20_neutral_turned_left_t1,turned_left,3,6.0,Neutral,Neutral,0.999,Neutral,0.992
+A20_neutral_turned_left_t1,turned_left,3,6.5,Neutral,Neutral,0.998,Neutral,0.991
+A20_neutral_turned_left_t1,turned_left,3,7.0,Neutral,Neutral,0.998,Neutral,0.993
+A21_clap_turned_right_t1,turned_right,4,3.5,Clap,Clap,0.979,Clap,0.997
+A21_clap_turned_right_t1,turned_right,4,4.0,Clap,Clap,0.989,Clap,0.997
+A21_clap_turned_right_t1,turned_right,4,4.5,Clap,Clap,0.983,Clap,0.997
+A21_clap_turned_right_t1,turned_right,4,5.0,Clap,Clap,0.976,Clap,0.998
+A21_clap_turned_right_t1,turned_right,4,5.5,Clap,Clap,0.988,Clap,0.998
+A21_clap_turned_right_t1,turned_right,4,6.0,Clap,Clap,0.981,Clap,0.998
+A21_clap_turned_right_t1,turned_right,4,6.5,Clap,Clap,0.996,Clap,0.998
+A21_clap_turned_right_t1,turned_right,4,7.0,Clap,Clap,0.996,Clap,0.998
+A22_armcross_turned_right_t1,turned_right,4,3.5,Arm Cross,Clap,0.717,Arm Cross,0.609
+A22_armcross_turned_right_t1,turned_right,4,4.0,Arm Cross,Arm Cross,0.571,Arm Cross,0.509
+A22_armcross_turned_right_t1,turned_right,4,4.5,Arm Cross,Clap,0.568,Arm Cross,0.636
+A22_armcross_turned_right_t1,turned_right,4,5.0,Arm Cross,Arm Cross,0.685,Arm Cross,0.589
+A22_armcross_turned_right_t1,turned_right,4,5.5,Arm Cross,Clap,0.824,Arm Cross,0.599
+A22_armcross_turned_right_t1,turned_right,4,6.0,Arm Cross,Arm Cross,0.687,Arm Cross,0.658
+A22_armcross_turned_right_t1,turned_right,4,6.5,Arm Cross,Clap,0.724,Arm Cross,0.577
+A22_armcross_turned_right_t1,turned_right,4,7.0,Arm Cross,Arm Cross,0.548,Arm Cross,0.648
+A23_armraise_both_turned_t1,both_turned,4,3.5,Arm Raise,Arm Raise,1.0,Arm Raise,0.998
+A23_armraise_both_turned_t1,both_turned,4,4.0,Arm Raise,Arm Raise,1.0,Arm Raise,0.997
+A23_armraise_both_turned_t1,both_turned,4,4.5,Arm Raise,Arm Raise,1.0,Arm Raise,0.991
+A23_armraise_both_turned_t1,both_turned,4,5.0,Arm Raise,Arm Raise,1.0,Arm Raise,0.996
+A23_armraise_both_turned_t1,both_turned,4,5.5,Arm Raise,Arm Raise,1.0,Arm Raise,0.997
+A23_armraise_both_turned_t1,both_turned,4,6.0,Arm Raise,Arm Raise,1.0,Arm Raise,0.992
+A23_armraise_both_turned_t1,both_turned,4,6.5,Arm Raise,Arm Raise,1.0,Arm Raise,0.994
+A23_armraise_both_turned_t1,both_turned,4,7.0,Arm Raise,Arm Raise,1.0,Arm Raise,0.998
+A23_armraise_both_turned_t1,both_turned,4,7.5,Arm Raise,Arm Raise,1.0,Arm Raise,0.997
+A23_armraise_both_turned_t1,both_turned,4,8.0,Arm Raise,Arm Raise,1.0,Arm Raise,0.997
+A23_armraise_both_turned_t1,both_turned,4,8.5,Arm Raise,Arm Raise,1.0,Arm Raise,0.981
+A23_armraise_both_turned_t1,both_turned,4,9.0,Arm Raise,Arm Raise,1.0,Arm Raise,0.982
+A23_armraise_both_turned_t1,both_turned,4,9.5,Arm Raise,Arm Raise,1.0,Arm Raise,0.997
+A23_armraise_both_turned_t1,both_turned,4,10.0,Arm Raise,Arm Raise,1.0,Arm Raise,0.997
+A24_neutral_turned_right_t1,turned_right,4,3.5,Neutral,Neutral,0.998,Neutral,0.992
+A24_neutral_turned_right_t1,turned_right,4,4.0,Neutral,Neutral,0.997,Neutral,0.989
+A24_neutral_turned_right_t1,turned_right,4,4.5,Neutral,Neutral,0.996,Neutral,0.991
+A24_neutral_turned_right_t1,turned_right,4,5.0,Neutral,Neutral,0.999,Neutral,0.991
+A24_neutral_turned_right_t1,turned_right,4,5.5,Neutral,Neutral,0.999,Neutral,0.987
+A24_neutral_turned_right_t1,turned_right,4,6.0,Neutral,Neutral,0.997,Neutral,0.984
+A24_neutral_turned_right_t1,turned_right,4,6.5,Neutral,Neutral,0.998,Neutral,0.986
+A24_neutral_turned_right_t1,turned_right,4,7.0,Neutral,Neutral,0.999,Neutral,0.988

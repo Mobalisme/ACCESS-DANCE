@@ -1,0 +1,433 @@
+{
+ "environment": {
+  "python": "3.13.18",
+  "torch": "2.16.0+cu132",
+  "numpy": "2.5.3",
+  "device": "cpu"
+ },
+ "session": "20261220_A",
+ "classes": [
+  "Clap",
+  "Arm Cross",
+  "Arm Raise",
+  "Neutral"
+ ],
+ "span_s": 1.0,
+ "centre_margin_s": 0.5,
+ "stride_s": 0.5,
+ "lead_s": 0.5,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "split": "leave one video per class out (5 folds: the five ways each class was performed)",
+ "n_windows": 230,
+ "n_videos": 20,
+ "windows_per_class": {
+  "Clap": 50,
+  "Arm Cross": 50,
+  "Arm Raise": 80,
+  "Neutral": 50
+ },
+ "results": {
+  "baseline": {
+   "window_acc": 0.6521739130434783,
+   "macro_f1": 0.6459212271350999,
+   "window_acc_per_seed": [
+    0.6652173913043479,
+    0.6,
+    0.6869565217391305
+   ],
+   "window_acc_seed_mean": 0.6507246376811594,
+   "window_acc_seed_std": 0.03694941676516513,
+   "acc_per_fold": [
+    0.6956521739130435,
+    0.5869565217391305,
+    0.5434782608695652,
+    0.7608695652173914,
+    0.6739130434782609
+   ],
+   "per_class_recall": {
+    "Clap": 0.48,
+    "Arm Cross": 0.72,
+    "Arm Raise": 0.75,
+    "Neutral": 0.6
+   },
+   "video_acc": 0.65,
+   "videos_wrong": [
+    "A05_clap_normal_t1 -> Arm Cross",
+    "A09_clap_slow_big_t1 -> Arm Cross",
+    "A12_neutral_head_moves_t1 -> Arm Raise",
+    "A15_armraise_right_t1 -> Arm Cross",
+    "A16_neutral_shift_t1 -> Arm Raise",
+    "A17_clap_turned_left_t1 -> Neutral",
+    "A22_armcross_turned_right_t1 -> Arm Raise"
+   ],
+   "confusion": [
+    [
+     24,
+     18,
+     2,
+     6
+    ],
+    [
+     1,
+     36,
+     13,
+     0
+    ],
+    [
+     0,
+     16,
+     60,
+     4
+    ],
+    [
+     2,
+     0,
+     18,
+     30
+    ]
+   ]
+  },
+  "body": {
+   "window_acc": 0.7652173913043478,
+   "macro_f1": 0.7445298803732538,
+   "window_acc_per_seed": [
+    0.7869565217391304,
+    0.7347826086956522,
+    0.7608695652173914
+   ],
+   "window_acc_seed_mean": 0.7608695652173912,
+   "window_acc_seed_std": 0.021299910806810256,
+   "acc_per_fold": [
+    0.8260869565217391,
+    0.8260869565217391,
+    0.6304347826086957,
+    0.8695652173913043,
+    0.6739130434782609
+   ],
+   "per_class_recall": {
+    "Clap": 0.78,
+    "Arm Cross": 0.6,
+    "Arm Raise": 0.95,
+    "Neutral": 0.62
+   },
+   "video_acc": 0.75,
+   "videos_wrong": [
+    "A14_armcross_fast_small_t1 -> Clap",
+    "A16_neutral_shift_t1 -> Clap",
+    "A17_clap_turned_left_t1 -> Neutral",
+    "A22_armcross_turned_right_t1 -> Arm Raise",
+    "A24_neutral_turned_right_t1 -> Arm Raise"
+   ],
+   "confusion": [
+    [
+     39,
+     3,
+     2,
+     6
+    ],
+    [
+     8,
+     30,
+     12,
+     0
+    ],
+    [
+     1,
+     0,
+     76,
+     3
+    ],
+    [
+     13,
+     0,
+     6,
+     31
+    ]
+   ]
+  },
+  "rel": {
+   "window_acc": 0.8826086956521739,
+   "macro_f1": 0.8709298446503169,
+   "window_acc_per_seed": [
+    0.8782608695652174,
+    0.8652173913043478,
+    0.8869565217391304
+   ],
+   "window_acc_seed_mean": 0.8768115942028984,
+   "window_acc_seed_std": 0.008933933337636195,
+   "acc_per_fold": [
+    0.9130434782608695,
+    0.717391304347826,
+    0.9782608695652174,
+    0.8913043478260869,
+    0.9130434782608695
+   ],
+   "per_class_recall": {
+    "Clap": 0.72,
+    "Arm Cross": 0.84,
+    "Arm Raise": 0.9375,
+    "Neutral": 1.0
+   },
+   "video_acc": 0.9,
+   "videos_wrong": [
+    "A09_clap_slow_big_t1 -> Arm Cross",
+    "A17_clap_turned_left_t1 -> Neutral"
+   ],
+   "confusion": [
+    [
+     36,
+     8,
+     1,
+     5
+    ],
+    [
+     5,
+     42,
+     3,
+     0
+    ],
+    [
+     0,
+     1,
+     75,
+     4
+    ],
+    [
+     0,
+     0,
+     0,
+     50
+    ]
+   ]
+  },
+  "hpmrel": {
+   "window_acc": 0.8391304347826087,
+   "macro_f1": 0.836120192413535,
+   "window_acc_per_seed": [
+    0.7913043478260869,
+    0.8391304347826087,
+    0.7260869565217392
+   ],
+   "window_acc_seed_mean": 0.7855072463768117,
+   "window_acc_seed_std": 0.04633149960332111,
+   "acc_per_fold": [
+    0.9130434782608695,
+    0.717391304347826,
+    1.0,
+    0.5869565217391305,
+    0.9782608695652174
+   ],
+   "per_class_recall": {
+    "Clap": 0.7,
+    "Arm Cross": 0.94,
+    "Arm Raise": 0.8,
+    "Neutral": 0.94
+   },
+   "video_acc": 0.9,
+   "videos_wrong": [
+    "A09_clap_slow_big_t1 -> Arm Cross",
+    "A19_armraise_alternate_t1 -> Arm Cross"
+   ],
+   "confusion": [
+    [
+     35,
+     10,
+     0,
+     5
+    ],
+    [
+     2,
+     47,
+     1,
+     0
+    ],
+    [
+     2,
+     13,
+     64,
+     1
+    ],
+    [
+     1,
+     0,
+     2,
+     47
+    ]
+   ]
+  },
+  "body+mirror": {
+   "window_acc": 0.7739130434782608,
+   "macro_f1": 0.7501036862329666,
+   "window_acc_per_seed": [
+    0.7869565217391304,
+    0.7652173913043478,
+    0.7782608695652173
+   ],
+   "window_acc_seed_mean": 0.7768115942028985,
+   "window_acc_seed_std": 0.008933933337636188,
+   "acc_per_fold": [
+    0.8043478260869565,
+    0.717391304347826,
+    0.6956521739130435,
+    0.8695652173913043,
+    0.782608695652174
+   ],
+   "per_class_recall": {
+    "Clap": 0.68,
+    "Arm Cross": 0.58,
+    "Arm Raise": 0.95,
+    "Neutral": 0.78
+   },
+   "video_acc": 0.75,
+   "videos_wrong": [
+    "A08_neutral_hands_on_lap_t1 -> Clap",
+    "A09_clap_slow_big_t1 -> Arm Cross",
+    "A14_armcross_fast_small_t1 -> Clap",
+    "A17_clap_turned_left_t1 -> Neutral",
+    "A22_armcross_turned_right_t1 -> Clap"
+   ],
+   "confusion": [
+    [
+     34,
+     8,
+     2,
+     6
+    ],
+    [
+     18,
+     29,
+     2,
+     1
+    ],
+    [
+     1,
+     0,
+     76,
+     3
+    ],
+    [
+     10,
+     0,
+     1,
+     39
+    ]
+   ]
+  },
+  "rel+mirror": {
+   "window_acc": 0.8391304347826087,
+   "macro_f1": 0.8203032782820017,
+   "window_acc_per_seed": [
+    0.8260869565217391,
+    0.8391304347826087,
+    0.8347826086956521
+   ],
+   "window_acc_seed_mean": 0.8333333333333334,
+   "window_acc_seed_std": 0.005422691864889778,
+   "acc_per_fold": [
+    0.8478260869565217,
+    0.6956521739130435,
+    0.9782608695652174,
+    0.8913043478260869,
+    0.782608695652174
+   ],
+   "per_class_recall": {
+    "Clap": 0.7,
+    "Arm Cross": 0.68,
+    "Arm Raise": 0.925,
+    "Neutral": 1.0
+   },
+   "video_acc": 0.85,
+   "videos_wrong": [
+    "A09_clap_slow_big_t1 -> Arm Cross",
+    "A17_clap_turned_left_t1 -> Neutral",
+    "A22_armcross_turned_right_t1 -> Clap"
+   ],
+   "confusion": [
+    [
+     35,
+     10,
+     0,
+     5
+    ],
+    [
+     14,
+     34,
+     2,
+     0
+    ],
+    [
+     1,
+     0,
+     74,
+     5
+    ],
+    [
+     0,
+     0,
+     0,
+     50
+    ]
+   ]
+  },
+  "hpmrel+mirror": {
+   "window_acc": 0.8347826086956521,
+   "macro_f1": 0.8335453693507675,
+   "window_acc_per_seed": [
+    0.8391304347826087,
+    0.8347826086956521,
+    0.7956521739130434
+   ],
+   "window_acc_seed_mean": 0.8231884057971014,
+   "window_acc_seed_std": 0.01955179356990153,
+   "acc_per_fold": [
+    0.9130434782608695,
+    0.717391304347826,
+    1.0,
+    0.5434782608695652,
+    1.0
+   ],
+   "per_class_recall": {
+    "Clap": 0.68,
+    "Arm Cross": 0.98,
+    "Arm Raise": 0.775,
+    "Neutral": 0.94
+   },
+   "video_acc": 0.85,
+   "videos_wrong": [
+    "A09_clap_slow_big_t1 -> Arm Cross",
+    "A17_clap_turned_left_t1 -> Neutral",
+    "A19_armraise_alternate_t1 -> Arm Cross"
+   ],
+   "confusion": [
+    [
+     34,
+     10,
+     1,
+     5
+    ],
+    [
+     0,
+     49,
+     1,
+     0
+    ],
+    [
+     1,
+     15,
+     62,
+     2
+    ],
+    [
+     1,
+     0,
+     2,
+     47
+    ]
+   ]
+  }
+ }
+}

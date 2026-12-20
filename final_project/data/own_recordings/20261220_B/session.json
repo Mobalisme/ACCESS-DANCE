@@ -1,0 +1,67 @@
+{
+ "tool": "own_capture.py v1.4 (2026-12-13)",
+ "session": "B",
+ "role": "evaluation (kept unseen, scored once)",
+ "person": "P01",
+ "bands": {
+  "left": "not given",
+  "right": "not given"
+ },
+ "camera": {
+  "index": 0,
+  "backend": "DSHOW",
+  "fourcc": "MJPG",
+  "asked": [
+   1280,
+   720,
+   30.0
+  ],
+  "size": [
+   1280,
+   720
+  ],
+  "measured_fps": 29.89,
+  "brightness": 123.7
+ },
+ "frame_size": [
+  1280,
+  720
+ ],
+ "rotate": 0,
+ "source_type": "own_recording",
+ "rights": "self-filmed",
+ "consent": true,
+ "allowed_use": "research",
+ "preview_mirrored": true,
+ "saved_mirrored": false,
+ "machine": "Windows-10-10.0.22631-SP0",
+ "created_at": "2026-12-20T13:22:19",
+ "note": "step times are prompt times (what was asked), status 'scripted'; no face or identity data is derived",
+ "updated_at": "2026-12-20T13:28:45",
+ "clips": [
+  {
+   "id": "B00_check",
+   "kind": "check",
+   "posture": "standing",
+   "optional": false,
+   "planned_s": 10.0,
+   "complete_takes": 1
+  },
+  {
+   "id": "B02_test_standing",
+   "kind": "test",
+   "posture": "standing",
+   "optional": true,
+   "planned_s": 150.0,
+   "complete_takes": 1
+  },
+  {
+   "id": "B04_test_seated",
+   "kind": "test",
+   "posture": "seated",
+   "optional": false,
+   "planned_s": 150.0,
+   "complete_takes": 1
+  }
+ ]
+}

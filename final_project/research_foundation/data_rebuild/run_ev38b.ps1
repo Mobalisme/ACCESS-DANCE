@@ -12,11 +12,12 @@
 #                                                                         Start this one only when stage 1 has finished (GPU).
 #   powershell -ExecutionPolicy Bypass -File run_ev38b.ps1 -Name S2 -Kind FD@96x4u -Steps 300000      another stage-2 run
 #   powershell -ExecutionPolicy Bypass -File run_ev38b.ps1 -EvalOnly      only the UTD table of the finished stage-2 runs
+#   -Up 6     people with a raised wrist per batch of 16 (default 4, as in stage 1)
 # A stopped training run continues from its last restart file (every 5,000 steps) when the same command is given again.
 # The choice follows the stage-2 rule written in ev38b_utd_eval.py (fixed before the run): against the stage-1 model,
 # UTD take 1 SELECT subjects with track, plus the COCO people held out in both stages.
 param([switch]$DataOnly, [switch]$EvalOnly, [string]$Base = "", [string]$Name = "S1", [string]$Kind = "", [string]$Aug = "",
-      [int]$Steps = 200000, [string]$Out = "work\ev38b", [string]$Stage1 = "work\ev38")
+      [int]$Steps = 200000, [int]$Up = 4, [string]$Out = "work\ev38b", [string]$Stage1 = "work\ev38")
 $ErrorActionPreference = "Continue"
 $env:PYTHONUTF8 = '1'
 $py = "C:\Users\smsmv\miniconda3\envs\ai_ml_final\python.exe"
@@ -28,7 +29,8 @@ $Data = "work\ev38_data\trainall"
 if (-not (Test-Path "${Data}_manifest.json")) {
     if ($EvalOnly) { "the crop cache ${Data}_* is not there; nothing to evaluate yet"; exit 1 }
     "=== E-V38 stage 2, step 0: download the missing COCO images and build the crop cache of all images  $(Get-Date)" | Tee-Object -FilePath $dlog -Append
-    & $py ev38_data.py --images 0 2>&1 | Tee-Object -FilePath $dlog -Append
+    # --allow-missing 5: an image the server keeps refusing (none of the first 20,000) is left out and listed in the manifest
+    & $py ev38_data.py --images 0 --allow-missing 5 2>&1 | Tee-Object -FilePath $dlog -Append
     if (-not (Test-Path "${Data}_manifest.json")) {
         "=== stopped: the crop cache was not completed (see the message above). Run the same command again: only what is missing is fetched." | Tee-Object -FilePath $dlog -Append
         exit 1
@@ -52,7 +54,7 @@ if (-not $Kind -or -not $Aug) { "could not read kind / aug from $proto; give -Ki
 
 if (-not $EvalOnly) {
     "=== E-V38 stage 2: run $Name = $Kind, aug $Aug, $Steps steps on all images (to beat: stage-1 model $Base)  $(Get-Date)" | Tee-Object -FilePath $log -Append
-    $run = "name=$Name,kind=$Kind,steps=$Steps,aug=$Aug"
+    $run = "name=$Name,kind=$Kind,steps=$Steps,aug=$Aug,up=$Up"
     & $py ev38b_train.py --data $Data --dev work\pose_coco5000 --out $Out --run $run 2>&1 | Tee-Object -FilePath $log -Append
 }
 

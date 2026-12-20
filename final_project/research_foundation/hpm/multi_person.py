@@ -28,6 +28,7 @@ from torch.nn import functional as F
 JOINTS = ("left_shoulder", "right_shoulder", "left_elbow", "right_elbow",
           "left_wrist", "right_wrist", "left_hip", "right_hip")
 CROP, PAD = 128, 1.25
+FLIP = [1, 0, 3, 2, 5, 4, 7, 6]                     # left <-> right joint order (mirrored pass, E-V39)
 
 
 def crop_params(box):
@@ -54,7 +55,10 @@ class HPMMultiPerson:
     2026-12-12: `net` may be a list of networks (same operator, different seeds).  With a `select` function their
     candidates are pooled (E-V30 candidate mode fusion); without one only the first network is used, as before."""
 
-    def __init__(self, net, device):
+    def __init__(self, net, device, flip=False):
+        """flip=True (E-V39): with a `select` function every network also sees the crop mirrored left-right; its
+        candidates are mirrored back (x -> 128 - x, left/right joints swapped, as in ev26_cand_dump.both) and pooled."""
+        self.flip = bool(flip)
         nets = list(net) if isinstance(net, (list, tuple)) else [net]
         self.nets = [n.to(device).eval() for n in nets]
         self.net = self.nets[0]
@@ -82,6 +86,12 @@ class HPMMultiPerson:
         x = batch_crops(frame, params)
         sync(); t.append(time.perf_counter())
         outs = [n(x, 0.) for n in (self.nets if select is not None else self.nets[:1])]
+        if self.flip and select is not None:                                             # E-V39 mirrored pass
+            xf = x.flip(-1)
+            for n in self.nets:
+                lg, st = n(xf, 0.)
+                st = st.clone(); st[..., 0] = CROP - st[..., 0]
+                outs.append((lg[:, FLIP], st[:, FLIP]))
         logits, sites = outs[0]
         sync(); t.append(time.perf_counter())
         prob = logits.softmax(-1)

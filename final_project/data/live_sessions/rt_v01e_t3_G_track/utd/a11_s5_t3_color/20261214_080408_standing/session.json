@@ -1,0 +1,58 @@
+{
+ "session": "20261214_080408_standing",
+ "posture": "standing",
+ "estimator": "pose_landmarker_tasks(n=1)",
+ "source": "video:a11_s5_t3_color.avi",
+ "files": {
+  "motion_raw": "MediaPipe estimate after the live filter (source axes)",
+  "motion_states.npz": "raw model estimate / filtered / per-joint state (observed, held, missing)",
+  "hpm_pose.npz": "OUR HPM-Pose model: 8 upper-body joints, 2D image coords 0..1, box from the MediaPipe pose; kept separate from MediaPipe"
+ },
+ "hpm": {
+  "model": "HPM-Pose FD@40x2u",
+  "ckpt": "C:\\Users\\smsmv\\ACCESS-DANCE\\final_project\\research_foundation\\data_rebuild\\work\\ev38\\ckpt\\G\\final.pt",
+  "device": "cuda",
+  "select": "track",
+  "box": "full",
+  "select_settings": {
+   "method": "E-V30 modes + E-V32 limb calibration + E-V31 contact-aware tracking",
+   "kappa": 4.0,
+   "beta": 10.0,
+   "limb_calibration": true,
+   "checkpoints_pooled": 1,
+   "evaluation": "development evaluation on UTD-MHAD only (EXPERIMENTS E-V31/E-V32); left/right target 0.98 not reached"
+  },
+  "filter": {
+   "method": "outlier gate + One-Euro (E-V28 choice D)",
+   "min_cutoff": 1.0,
+   "beta": 0.3,
+   "gate_torso": 0.6
+  },
+  "arrays": "xy = selected joints (unfiltered); xy_filtered = gate + One-Euro copy; pair_state = wrist pair 0 apart / 1 together / 2 duplicate suspected",
+  "frames": 60,
+  "median_ms": 8.299699999042787
+ },
+ "provenance": {
+  "source_type": "public_dataset",
+  "rights": "UTD-MHAD (Chen, Jafari, Kehtarnavaz, ICIP 2015), research use",
+  "allowed_use": "research",
+  "consent": null
+ },
+ "video_saved": true,
+ "post_processed": true,
+ "skipped_frames(video real-time)": null,
+ "realtime_input": false,
+ "frames": 60,
+ "median_ms": {
+  "capture": 0.59,
+  "infer": 13.97,
+  "post": 0.31,
+  "total": 14.88
+ },
+ "p95_total_ms": 16.59,
+ "effective_fps": 15.25,
+ "dropped_frames(gap>1.5x median)": null,
+ "labels_status": "unreviewed (keyboard, during capture)",
+ "machine": "Windows-10-10.0.22631-SP0",
+ "note": "keypoints and labels are model estimates; review before using as training targets"
+}
