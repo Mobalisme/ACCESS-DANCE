@@ -91,6 +91,67 @@
     ]
    ]
   },
+  "raw33": {
+   "window_acc": 0.6173913043478261,
+   "macro_f1": 0.5739968512259009,
+   "window_acc_per_seed": [
+    0.6130434782608696,
+    0.6173913043478261,
+    0.6217391304347826
+   ],
+   "window_acc_seed_mean": 0.6173913043478261,
+   "window_acc_seed_std": 0.0035499851344683534,
+   "acc_per_fold": [
+    0.6956521739130435,
+    0.5,
+    0.7391304347826086,
+    0.5217391304347826,
+    0.6304347826086957
+   ],
+   "per_class_recall": {
+    "Clap": 0.4,
+    "Arm Cross": 0.64,
+    "Arm Raise": 0.875,
+    "Neutral": 0.4
+   },
+   "video_acc": 0.6,
+   "videos_wrong": [
+    "A05_clap_normal_t1 -> Arm Cross",
+    "A09_clap_slow_big_t1 -> Arm Cross",
+    "A12_neutral_head_moves_t1 -> Arm Raise",
+    "A16_neutral_shift_t1 -> Clap",
+    "A17_clap_turned_left_t1 -> Neutral",
+    "A20_neutral_turned_left_t1 -> Clap",
+    "A22_armcross_turned_right_t1 -> Neutral",
+    "A24_neutral_turned_right_t1 -> Arm Raise"
+   ],
+   "confusion": [
+    [
+     20,
+     20,
+     0,
+     10
+    ],
+    [
+     2,
+     32,
+     6,
+     10
+    ],
+    [
+     6,
+     0,
+     70,
+     4
+    ],
+    [
+     9,
+     7,
+     14,
+     20
+    ]
+   ]
+  },
   "body": {
    "window_acc": 0.7652173913043478,
    "macro_f1": 0.7445298803732538,

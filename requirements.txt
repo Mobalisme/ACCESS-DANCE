@@ -4,6 +4,7 @@ mediapipe==0.10.21
 opencv-python==4.11.0.86
 matplotlib==3.9.2
 imageio-ffmpeg==0.5.1
+pillow==10.4.0
 # Python 3.10
 # mediapipe: only for final_pipeline/s1_extract.py (video -> keypoints)
-# imageio-ffmpeg: only for final_pipeline/s5_demo.py (H.264 demo video)
+# imageio-ffmpeg, pillow: only for final_pipeline/s5_demo.py (demo video: H.264 encoding, text)

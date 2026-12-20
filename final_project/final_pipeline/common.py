@@ -6,6 +6,8 @@ Window: 1.0 s of motion.  Two input formats are built from the same window centr
   time-normalised   the 1.0 s around the centre, linearly resampled to 30 steps (standard_capture/hpm_relation_study.py)
 Models:
   baseline          scripts/p3_train_mlp.ActionMLP, trained exactly as p3 does (Adam 1e-3, batch 16, 30 epochs, no input scaling)
+  raw33             control: the same raw 33 joints as the baseline, but built and trained like the models below
+                    (1.0 s resampled to 30 steps, per-feature scaling, batch 32) - separates "how it is trained" from "what is fed"
   body / rel        the same MLP layout on body-frame joints / hand-made relation features (E-A5, E-B1)
   hpmrel            HPM-Rel, static gates, smoothed approach rate (E-B2, E-B4)
 """
@@ -34,6 +36,7 @@ MARGIN = None         # distance of the window centres from the ends of the usab
                       # (set it to the half of the longest span when two spans are compared, so both use the same centres)
 # model name -> (representation, architecture, mirrored copies in training)
 VARIANTS = {"baseline": None,
+            "raw33": ("raw33", "mlp", False),      # control: the baseline's raw joints, but trained like the models below
             "body": ("body", "mlp", False), "rel": ("rel", "mlp", False),
             "hpmrel": ("nodes", "hpmrel_static_smooth", False),
             "body+mirror": ("body", "mlp", True), "rel+mirror": ("rel", "mlp", True),
