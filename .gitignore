@@ -28,3 +28,4 @@ __pycache__/
 /final_project/data/own_recordings/
 /final_project/data/live_sessions/web_live/
 /final_project/results_final/demo/
+*.gif
